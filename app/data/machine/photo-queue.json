@@ -967,6 +967,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-CA-bodie",
+   "Slug": "CA-bodie",
+   "Entry": "Bodie, the town the mines emptied and the state chose not to restore",
+   "Town": "Bodie",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-bodie",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-CA-coloma-gold-rush-public-history",
    "Slug": "CA-coloma-gold-rush-public-history",
    "Entry": "Coloma: a discovery record is not the whole history",
@@ -11017,6 +11032,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-PA-carrie-blast-furnaces",
+   "Slug": "PA-carrie-blast-furnaces",
+   "Entry": "Carrie Blast Furnaces, the iron plant that outlived its own demolition",
+   "Town": "Rankin",
+   "State": "Pennsylvania",
+   "Entry URL": "https://onoldground.com/sites/PA-carrie-blast-furnaces",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-PA-flight-93-national-memorial-reflection",
    "Slug": "PA-flight-93-national-memorial-reflection",
    "Entry": "Flight 93: a common field and forty names",
@@ -13568,6 +13598,6 @@
   }
  ],
  "counts": {
-  "items": 904
+  "items": 906
  }
 }
