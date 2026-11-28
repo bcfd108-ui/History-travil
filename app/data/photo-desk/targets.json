@@ -1,6 +1,6 @@
 {
- "commit": "5ab22c13196e0df7697d144b2b8eee4def139bf7",
- "catalogCount": 908,
+ "commit": "7dca4e840637ad56c2a1e299094d72fab7f94a07",
+ "catalogCount": 910,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -3334,6 +3334,71 @@
      {
       "key": "Official manager/operator",
       "value": "California State Parks [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-bodie",
+   "slug": "CA-bodie",
+   "title": "Bodie, the town the mines emptied and the state chose not to restore",
+   "town": "Bodie",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Bodie, the town the mines emptied and the state chose not to restore",
+   "stableName": "Bodie",
+   "address": "",
+   "locator": {
+    "stableName": "Bodie",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HABS CAL-1918 (item ca0359); HAER CA-299 for the Standard Mill",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bodie"
+     },
+     {
+      "key": "Historic location",
+      "value": "Bodie townsite, Mono County, California"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Bodie State Historic Park entrance and parking area, end of SR 270"
+     },
+     {
+      "key": "Approach",
+      "value": "SR 270 from U.S. 395: 10 miles paved, 3 miles rough dirt; closed for winter, unplowed"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Park streets and designated paths; building interiors viewed through windows only"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing regulation",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "California State Parks"
      }
     ]
    }
@@ -38175,6 +38240,74 @@
      {
       "key": "Release state",
       "value": "local research draft for QC; no upload, outreach, booking, approval or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-PA-carrie-blast-furnaces",
+   "slug": "PA-carrie-blast-furnaces",
+   "title": "Carrie Blast Furnaces, the iron plant that outlived its own demolition",
+   "town": "Rankin",
+   "state": "Pennsylvania",
+   "stateCode": "PA",
+   "coordinates": {
+    "lat": 40.413687,
+    "lon": -79.892305
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Carrie Blast Furnaces, the iron plant that outlived its own demolition",
+   "stableName": "Carrie Blast Furnaces Number 6 and 7",
+   "address": "",
+   "locator": {
+    "stableName": "Carrie Blast Furnaces Number 6 and 7",
+    "address": "",
+    "latitude": "40.413687",
+    "longitude": "-79.892305",
+    "coordinateSource": "Point A for the Furnaces/Plant property, as published in the 2024 NHL nomination update [2]",
+    "nrhp": "06001070 [3]",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HAER PA-200-A (item pa3323); HAER PA-649-A for the Hot Metal Bridge",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Rankin"
+     },
+     {
+      "key": "Historic location",
+      "value": "U.S. Steel Homestead Works, Blast Furnace Plant, north bank of the Monongahela River, Rankin and Swissvale, Allegheny County, Pennsylvania"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Rivers of Steel tour entrance, 801 Carrie Furnace Blvd., Pittsburgh, PA 15218"
+     },
+     {
+      "key": "Approach",
+      "value": "Ticketed guided tour only, seasonal May–October; no walk-up site access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Guided tour route inside the fence; sections restricted during restoration"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": "https://npgallery.nps.gov/AssetDetail/NRIS/06001070"
+     },
+     {
+      "key": "Governing regulation",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "Rivers of Steel Heritage Corporation"
      }
     ]
    }

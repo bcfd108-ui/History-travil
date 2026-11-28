@@ -101,6 +101,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CA-bodie",
+   "slug": "CA-bodie",
+   "name": "Bodie, the town the mines emptied and the state chose not to restore",
+   "town": "Bodie",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-bodie.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CO-la-junta-harvey-house-workers",
    "slug": "CO-la-junta-harvey-house-workers",
    "name": "La Junta Harvey House workers: the people behind a passenger's welcome",
@@ -2581,6 +2593,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-OR-warm-springs-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_PA-carrie-blast-furnaces",
+   "slug": "PA-carrie-blast-furnaces",
+   "name": "Carrie Blast Furnaces, the iron plant that outlived its own demolition",
+   "town": "Rankin",
+   "state": "PA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-PA-carrie-blast-furnaces.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -10902,8 +10926,8 @@
   }
  ],
  "counts": {
-  "items": 908,
+  "items": 910,
   "dated": 667,
-  "unrecorded": 241
+  "unrecorded": 243
  }
 }

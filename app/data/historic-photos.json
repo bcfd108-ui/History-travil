@@ -7711,5 +7711,55 @@
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
   }
+ ],
+ "CA-bodie": [
+  {
+   "src": "/photos/ca-bodie-c6b717a41b.webp",
+   "imageUrl": "https://www.loc.gov/pictures/item/ca0359.photos.013462p/",
+   "credit": "Ronald Partridge, Historic American Buildings Survey, Library of Congress, Prints & Photographs Division",
+   "license": "Public domain",
+   "licenseUrl": "https://www.loc.gov/pictures/item/ca0359.photos.013462p/",
+   "sourceUrl": "https://www.loc.gov/pictures/item/ca0359.photos.013462p/",
+   "sourceName": "Library of Congress Prints and Photographs Division",
+   "caption": "Main Street, Bodie, looking north: the brick Bodie Bank building at the left foreground with its arched windows, false-front wooden storefronts beside it, the empty dirt street running on past weathered wooden buildings toward the bare hills. The survey mark “HABS No. CAL-1918” is lettered on the film border at the bottom. No people.",
+   "alt": "Main Street, Bodie, looking north: the brick Bodie Bank building at the left foreground with its arched windows, false-front wooden storefronts beside it, the empty dirt street running on past weathered wooden buildings toward the bare hills. The survey mark “HABS No. CAL-1918” is lettered on the film border at the bottom. No people.",
+   "year": 1962,
+   "width": 1024,
+   "height": 731,
+   "sha256": "c6b717a41b103d3af05c2fc62ca4740d94076d992cd4353faea57eac290ca0cd",
+   "rowId": "e07c04ea6cea",
+   "targetSlug": "CA-bodie",
+   "targetId": "HT-CA-bodie",
+   "eraRole": "then",
+   "groundReview": "Desk verified the exact source photograph at the holding collection's record (LOC item ca0359.photos.013462p, HABS CAL,26-BODI,1--8, Ronald Partridge, July 1962) and inspected the frame itself: Main Street looking north, the survey mark HABS No. CAL-1918 lettered on the film border; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked at the holding record: a U.S. Government survey photograph (HABS, National Park Service) whose Library of Congress record carries the no-known-restrictions advisory for images made by the U.S. Government. Resized and re-encoded to WebP by On Old Ground; no crop or content edits.",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
+  }
+ ],
+ "PA-carrie-blast-furnaces": [
+  {
+   "src": "/photos/pa-carrie-blast-furnaces-80d234e834.webp",
+   "imageUrl": "https://www.loc.gov/pictures/item/pa3323.photos.358978p/",
+   "credit": "Jet Lowe, Historic American Engineering Record, Library of Congress, Prints & Photographs Division",
+   "license": "Public domain",
+   "licenseUrl": "https://www.loc.gov/pictures/item/pa3323.photos.358978p/",
+   "sourceUrl": "https://www.loc.gov/pictures/item/pa3323.photos.358978p/",
+   "sourceName": "Library of Congress Prints and Photographs Division",
+   "caption": "The Carrie plant from across the Monongahela River: Blast Furnaces 6 and 7 with their hot blast stoves at the left, the ore bridge truss crossing mid-frame, Furnaces 3 and 4 at the right — demolished after 1988 — and the town of Rankin on the hill behind. The survey mark “HAER No. PA-200-A-1” is lettered on the film border at the right. No people.",
+   "alt": "The Carrie plant from across the Monongahela River: Blast Furnaces 6 and 7 with their hot blast stoves at the left, the ore bridge truss crossing mid-frame, Furnaces 3 and 4 at the right — demolished after 1988 — and the town of Rankin on the hill behind. The survey mark “HAER No. PA-200-A-1” is lettered on the film border at the right. No people.",
+   "year": 1989,
+   "width": 1024,
+   "height": 740,
+   "sha256": "80d234e83482bab61bdd54b1b70212867f35af0374c2cbc9d4fe4bcef2c1252b",
+   "rowId": "df1d301901a4",
+   "targetSlug": "PA-carrie-blast-furnaces",
+   "targetId": "HT-PA-carrie-blast-furnaces",
+   "eraRole": "then",
+   "groundReview": "Desk verified the exact source photograph through the Library's record-service data (item pa3323.photos.358978p, HAER PA,2-HOME,2A--1, Jet Lowe, 1989) and inspected the frame itself: the plant from across the Monongahela, both furnace groups and the ore bridge, the survey mark HAER No. PA-200-A-1 lettered on the film border; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked against the HABS/HAER collection advisory: a U.S. Government survey photograph (HAER, National Park Service), the class the Library's no-known-restrictions advisory for government images clears. The item's web page returned 403 during research; the citation rests on the Library's record-service data and the collection advisory, as recorded in the dossier. Resized and re-encoded to WebP by On Old Ground; no crop or content edits.",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
+  }
  ]
 }
