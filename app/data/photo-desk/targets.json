@@ -1,6 +1,6 @@
 {
- "commit": "00bcd5c87d06b582bb9ae374d6b7516b4506674f",
- "catalogCount": 911,
+ "commit": "0adc8830330a6ac9c9b109dd3bf18acac049700c",
+ "catalogCount": 912,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -1858,6 +1858,74 @@
      {
       "key": "Permanent rule",
       "value": "**a historic road or district pin is not a public entrance.** No historic store, private home, workplace or neighborhood-footprint pin is authorized by this dossier."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-two-guns",
+   "slug": "AZ-two-guns",
+   "title": "Two Guns, the tourist trap that outlived its highway",
+   "town": "Two Guns",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 35.11778,
+    "lon": -111.09361
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Two Guns, the tourist trap that outlived its highway",
+   "stableName": "Two Guns",
+   "address": "",
+   "locator": {
+    "stableName": "Two Guns",
+    "address": "",
+    "latitude": "35.11778",
+    "longitude": "-111.09361",
+    "coordinateSource": "Townsite point per Wikipedia infobox, agreeing within seconds of arc with the USGS-derived point at Rusty Ghost; Canyon Diablo Bridge separately at 35.11556, -111.09472 per the National Register list",
+    "nrhp": "Canyon Diablo Bridge, ref. no. 88001664, listed September 30, 1988",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, Carol M. Highsmith Archive, item 2018702645 (LC-DIG-highsm-54657)",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Two Guns"
+     },
+     {
+      "key": "Historic location",
+      "value": "East rim of Canyon Diablo, Coconino County, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Interstate 40 Exit 230 (Two Guns) and the old Route 66 alignment west toward Canyon Diablo Bridge"
+     },
+     {
+      "key": "Approach",
+      "value": "I-40 Exit 230; dirt tracks south and west of the exit; no maintained roads within the site"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Private land (Historic Two Guns Property LLC per camping-directory listing); posted signs govern; structure exteriors only; cave viewed from the rim, no descent"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing regulation",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "None — privately owned, unstaffed, no operating attraction"
      }
     ]
    }
@@ -10419,7 +10487,7 @@
     "extra": [
      {
       "key": "Town",
-      "value": "Spalding"
+      "value": "Lapwai"
      },
      {
       "key": "Historic location",
