@@ -127,6 +127,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AL-fort-gaines",
+   "Slug": "AL-fort-gaines",
+   "Entry": "Fort Gaines, the fort that was finished by the army that seized it",
+   "Town": "Dauphin Island",
+   "State": "Alabama",
+   "Entry URL": "https://onoldground.com/sites/AL-fort-gaines",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AL-landmark-park-wiregrass-farmstead",
    "Slug": "AL-landmark-park-wiregrass-farmstead",
    "Entry": "Landmark Park and the Wiregrass buildings that were carried forward",
@@ -13628,6 +13643,6 @@
   }
  ],
  "counts": {
-  "items": 908
+  "items": 909
  }
 }
