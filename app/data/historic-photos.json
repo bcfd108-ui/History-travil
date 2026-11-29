@@ -7786,5 +7786,30 @@
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
   }
+ ],
+ "AZ-two-guns": [
+  {
+   "src": "/photos/az-two-guns-5a0952fa74.webp",
+   "imageUrl": "https://www.loc.gov/item/2018702645/",
+   "credit": "Carol M. Highsmith, 2018. Library of Congress, Prints and Photographs Division, LC-DIG-highsm-54657.",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/item/2018702645/",
+   "sourceUrl": "https://www.loc.gov/item/2018702645/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "caption": "The front of Miller's zoo at Two Guns: a roofless stone building whose curved stone parapet still carries its painted sign, MOUNTAIN LIONS, in black letters across the top, fallen rubble heaped before its open doorway and the desert flats stretching beyond. Carol M. Highsmith photographed it in 2018, nearly a century after the sign was painted to stop motorists on the old highway.",
+   "alt": "The front of Miller's zoo at Two Guns: a roofless stone building whose curved stone parapet still carries its painted sign, MOUNTAIN LIONS, in black letters across the top, fallen rubble heaped before its open doorway and the desert flats stretching beyond. Carol M. Highsmith photographed it in 2018, nearly a century after the sign was painted to stop motorists on the old highway.",
+   "year": 2018,
+   "width": 1024,
+   "height": 768,
+   "sha256": "5a0952fa74423c7f9b048451fc7b36c48ab9554a986b142358c59563e6e81081",
+   "rowId": "4375aa571d7f",
+   "targetSlug": "AZ-two-guns",
+   "targetId": "HT-AZ-two-guns",
+   "eraRole": "now",
+   "groundReview": "Desk verified the exact source photograph at the holding collection's record (Library of Congress item 2018702645, LC-DIG-highsm-54657, Carol M. Highsmith, 2018) and inspected the frame itself: the roofless stone zoo building at Two Guns, its parapet painted MOUNTAIN LIONS, fallen rubble before the doorway; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked at the holding record: the Library of Congress item record for 2018702645 carries the Rights Advisory, verbatim: “No known restrictions on publication.” Resized and re-encoded to WebP by On Old Ground; no crop or content edits.",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
+  }
  ]
 }
