@@ -5,6 +5,18 @@
  "orderRule": "Every live catalog entry, oldest verifiedOn first. A dossier with no Checked date sorts first (unrecorded), then by slug.",
  "items": [
   {
+   "id": "vq_AL-fort-gaines",
+   "slug": "AL-fort-gaines",
+   "name": "Fort Gaines, the fort that was finished by the army that seized it",
+   "town": "Dauphin Island",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-fort-gaines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-dyess-colony-households",
    "slug": "AR-dyess-colony-households",
    "name": "Dyess — What came with twenty acres",
@@ -10950,8 +10962,8 @@
   }
  ],
  "counts": {
-  "items": 912,
+  "items": 913,
   "dated": 667,
-  "unrecorded": 245
+  "unrecorded": 246
  }
 }

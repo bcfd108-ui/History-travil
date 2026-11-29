@@ -7811,5 +7811,30 @@
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
   }
+ ],
+ "AL-fort-gaines": [
+  {
+   "src": "/photos/al-fort-gaines-018eabe465.webp",
+   "imageUrl": "https://www.loc.gov/item/al0382/",
+   "credit": "W. N. Manning, 1934. Library of Congress, Prints and Photographs Division, HABS ALA,49-DAUPI,1--1.",
+   "license": "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+   "licenseUrl": "https://www.loc.gov/item/al0382/",
+   "sourceUrl": "https://www.loc.gov/item/al0382/",
+   "sourceName": "Library of Congress, Historic American Buildings Survey",
+   "caption": "The entrance side of Fort Gaines in 1934: the long brick scarp wall running west to a bastion, its row of rifle slits weathered dark, the arched entrance at the right and a wooden bridge crossing the ditch in the foreground, sand and yucca at the wall's foot. W. N. Manning photographed it for the Historic American Buildings Survey on March 17, 1934, when the fort was a working piece of a small resort and its officers' quarters were rented out as the Dauphin Island Hotel.",
+   "alt": "The entrance side of Fort Gaines in 1934: the long brick scarp wall running west to a bastion, its row of rifle slits weathered dark, the arched entrance at the right and a wooden bridge crossing the ditch in the foreground, sand and yucca at the wall's foot. W. N. Manning photographed it for the Historic American Buildings Survey on March 17, 1934, when the fort was a working piece of a small resort and its officers' quarters were rented out as the Dauphin Island Hotel.",
+   "year": 1934,
+   "width": 1024,
+   "height": 738,
+   "sha256": "018eabe4659d3253cfda262c8826b8ba3d76f23bf7ae2a20b8d0d761a54c92eb",
+   "rowId": "cddd6c063c98",
+   "targetSlug": "AL-fort-gaines",
+   "targetId": "HT-AL-fort-gaines",
+   "eraRole": "then",
+   "groundReview": "Desk verified the exact source photograph at the holding collection's record (Library of Congress item al0382, HABS AL-102 Photo 1, al0382.photos.004189p, W. N. Manning, March 17, 1934) and inspected the frame itself: the entrance side of Fort Gaines, its long brick scarp wall and rifle slits running to a bastion, the arched entrance at the right and the wooden bridge over the ditch in the foreground, the negative border lettered ALA,49-DAUPI,1--1; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked at the holding record: the Library of Congress survey record for al0382 carries the Rights Advisory, verbatim: “No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.” Resized and re-encoded to WebP by On Old Ground; no crop or content edits.",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
+  }
  ]
 }
