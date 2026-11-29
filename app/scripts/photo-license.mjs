@@ -211,6 +211,9 @@ const reviewedLoc = new Map([
   ["AZ-two-guns", [
     "https://www.loc.gov/item/2018702645/", noKnown,
   ]],
+  ["AL-fort-gaines", [
+    "https://www.loc.gov/item/al0382/", federal,
+  ]],
   ["WV-west-virginia-penitentiary", ["https://www.loc.gov/item/2015632114/", noKnown]],
   ["WV-trans-allegheny-lunatic-asylum", ["https://www.loc.gov/item/2015631730/", noKnown]],
   ["WI-taliesin", [
