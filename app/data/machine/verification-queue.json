@@ -101,6 +101,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-two-guns",
+   "slug": "AZ-two-guns",
+   "name": "Two Guns, the tourist trap that outlived its highway",
+   "town": "Two Guns",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-two-guns.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CA-bodie",
    "slug": "CA-bodie",
    "name": "Bodie, the town the mines emptied and the state chose not to restore",
@@ -10938,8 +10950,8 @@
   }
  ],
  "counts": {
-  "items": 911,
+  "items": 912,
   "dated": 667,
-  "unrecorded": 244
+  "unrecorded": 245
  }
 }
