@@ -208,6 +208,9 @@ const reviewedLoc = new Map([
     federal + " http://www.loc.gov/rr/print/res/114_habs.html",
   ]],
   ["OH-ohio-state-reformatory", ["https://www.loc.gov/item/2016632461/", noKnown]],
+  ["AZ-two-guns", [
+    "https://www.loc.gov/item/2018702645/", noKnown,
+  ]],
   ["WV-west-virginia-penitentiary", ["https://www.loc.gov/item/2015632114/", noKnown]],
   ["WV-trans-allegheny-lunatic-asylum", ["https://www.loc.gov/item/2015631730/", noKnown]],
   ["WI-taliesin", [
