@@ -7761,5 +7761,30 @@
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
   }
+ ],
+ "ID-spalding-mission": [
+  {
+   "src": "/photos/id-spalding-mission-2328d4cef2.webp",
+   "imageUrl": "https://objects.lib.uidaho.edu/cities/cities470.jpg",
+   "credit": "University of Idaho Library, Idaho Cities and Towns Collection, 5-013-1e",
+   "license": "Public domain",
+   "licenseUrl": "https://www.lib.uidaho.edu/digital/cities/items/cities470.html",
+   "sourceUrl": "https://www.lib.uidaho.edu/digital/cities/items/cities470.html",
+   "sourceName": "University of Idaho Library, Idaho Cities and Towns Collection",
+   "caption": "The Spalding mission cabin at Lapwai in its last years: a dilapidated log house with a sagging shake roof and fallen boards at its walls, a man in a dark suit standing at the door at right, two small trees and a fence line at left, the bare Lapwai Valley hills rising behind. No caption or mark is lettered on the frame.",
+   "alt": "The Spalding mission cabin at Lapwai in its last years: a dilapidated log house with a sagging shake roof and fallen boards at its walls, a man in a dark suit standing at the door at right, two small trees and a fence line at left, the bare Lapwai Valley hills rising behind. No caption or mark is lettered on the frame.",
+   "year": 1901,
+   "width": 1024,
+   "height": 596,
+   "sha256": "2328d4cef2fce96502f9759370253d6bfccc257c00482b30fe61abe8d9d61d83",
+   "rowId": "3c40ec212997",
+   "targetSlug": "ID-spalding-mission",
+   "targetId": "HT-ID-spalding-mission",
+   "eraRole": "then",
+   "groundReview": "Desk verified the exact source photograph at the holding collection's record (University of Idaho Library item cities470, Photo Group 5 identifier 5-013-1e, donor W.C. Edmundson, dated 1901 approximate) and inspected the frame itself: the mission cabin as a ruined log house under the bare Lapwai Valley hills, a man standing at the door; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked at the holding record: the University of Idaho Library's own item record determines the material to be in the public domain based on date of publication (standardized rights: CC Public Domain Mark 1.0). Resized and re-encoded to WebP by On Old Ground; no crop or content edits.",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits."
+  }
  ]
 }
