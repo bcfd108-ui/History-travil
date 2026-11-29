@@ -13109,7 +13109,7 @@
   {
    "id": "lq_6b85c34b18e0ab35",
    "projectedSlug": "al-fort-gaines",
-   "targetSlug": null,
+   "targetSlug": "AL-fort-gaines",
    "name": "Fort Gaines",
    "town": "Dauphin Island",
    "county": "Mobile",
@@ -13131,8 +13131,8 @@
      "role": "have"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 56,
-   "queued": 6924
+   "published": 57,
+   "queued": 6923
   },
   "byState": {
    "AK": 121,
