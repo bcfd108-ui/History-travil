@@ -1,6 +1,6 @@
 {
- "commit": "0adc8830330a6ac9c9b109dd3bf18acac049700c",
- "catalogCount": 912,
+ "commit": "2d6c827161b6cc560d0c2f93f1a269c69d5b3dfb",
+ "catalogCount": 913,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -482,6 +482,74 @@
      {
       "key": "Hunts",
       "value": "DISABLED"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-fort-gaines",
+   "slug": "AL-fort-gaines",
+   "title": "Fort Gaines, the fort that was finished by the army that seized it",
+   "town": "Dauphin Island",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": {
+    "lat": 30.248561,
+    "lon": -88.075999
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Fort Gaines, the fort that was finished by the army that seized it",
+   "stableName": "Fort Gaines",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Gaines",
+    "address": "",
+    "latitude": "30.248561",
+    "longitude": "-88.075999",
+    "coordinateSource": "Library of Congress HABS survey record for Fort Gaines (item al0382), the record's own latlong for the fort",
+    "nrhp": "NRIS 76000348",
+    "hmdb": "87219 (Siege of Fort Gaines marker)",
+    "ark": "",
+    "archiveId": "Library of Congress HABS AL-102 (item al0382); companion records AL-102-A (al0886), AL-102-B (al0887), AL-102-C (al0888), AL-102-D (al0889)",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Dauphin Island"
+     },
+     {
+      "key": "Historic location",
+      "value": "East end of Dauphin Island, Mobile County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort entrance, 51 Bienville Boulevard, Dauphin Island, AL 36528"
+     },
+     {
+      "key": "Approach",
+      "value": "Dauphin Island, about thirty miles south of Mobile; or the Mobile Bay Ferry from Fort Morgan, across the bay entrance"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Fort grounds, ramparts, tunnels, courtyard buildings and museum during posted hours (9 a.m.–5 p.m.; closed Thanksgiving Day, Christmas Eve, Christmas Day, New Year's Day)"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing regulation",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "Dauphin Island Park and Beach Board"
      }
     ]
    }
