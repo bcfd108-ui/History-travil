@@ -2977,6 +2977,21 @@
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
   },
   {
+   "Entry ID": "HT-ID-spalding-mission",
+   "Slug": "ID-spalding-mission",
+   "Entry": "Spalding Mission, where the Northwest's first press printed in the Nez Perce language",
+   "Town": "Lapwai",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-spalding-mission",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-ID-st-alphonsus-nurses-home-and-heating-plant-boise",
    "Slug": "ID-st-alphonsus-nurses-home-and-heating-plant-boise",
    "Entry": "St. Alphonsus' Hospital Nurses' Home and Heating Plant, Boise — surviving Catholic hospital block",
@@ -13598,6 +13613,6 @@
   }
  ],
  "counts": {
-  "items": 906
+  "items": 907
  }
 }

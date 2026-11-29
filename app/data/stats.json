@@ -1,7 +1,7 @@
 {
   "generatedFrom": "corpus dossiers (~/workspace/history-travel/corpus + home-bench root)",
-  "filesSeen": 917,
-  "sitesConverted": 910,
+  "filesSeen": 918,
+  "sitesConverted": 911,
   "perState": {
     "AL": 10,
     "AK": 4,
@@ -13,7 +13,7 @@
     "DE": 1,
     "FL": 3,
     "GA": 4,
-    "ID": 82,
+    "ID": 83,
     "IL": 22,
     "IN": 2,
     "IA": 24,
@@ -53,17 +53,17 @@
     "WI": 10,
     "WY": 25
   },
-  "withCoordinates": 114,
+  "withCoordinates": 115,
   "coordinateKinds": {
-    "locatorFields": 104,
+    "locatorFields": 105,
     "printedPair": 10
   },
-  "withAnyLocatorId": 716,
-  "withNrhp": 426,
+  "withAnyLocatorId": 717,
+  "withNrhp": 427,
   "withHmdb": 110,
   "blankCoordinates": 796,
   "reflection": 293,
-  "view": 617,
+  "view": 618,
   "reflectionSignals": {
     "slug": 48,
     "candSec": 194,
@@ -80,10 +80,10 @@
   "sec8FieldLinesDropped": 51,
   "candidateFindsSurfaced": 19,
   "sitesWithCandidates": 8,
-  "townsRecorded": 754,
+  "townsRecorded": 755,
   "emptyAccess": 14,
   "emptyStory": 0,
-  "unmappedSectionsCarried": 273,
+  "unmappedSectionsCarried": 274,
   "collisions": [
     "bayhorse: corpus (R02) vs corpus",
     "cataldo-mission: corpus (R02) vs corpus",

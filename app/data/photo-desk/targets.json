@@ -1,6 +1,6 @@
 {
- "commit": "7dca4e840637ad56c2a1e299094d72fab7f94a07",
- "catalogCount": 910,
+ "commit": "00bcd5c87d06b582bb9ae374d6b7516b4506674f",
+ "catalogCount": 911,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -10384,6 +10384,74 @@
      {
       "key": "Official manager/operator",
       "value": "Idaho Department of Parks and Recreation [1] **Other record locators.** The grazing-map attachment describes section 20, township 8 south, range 14 east. The surveyed lease area does not supply an island visitor pin. [2] The operator’s brochure is `Ritter-Island-2025.pdf`. [4] The newspaper folder is `Times-News_TN586`, file `1998_09_30.pdf`, printed B1 (PDF page 8). [5] Image reuse is unverified."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-spalding-mission",
+   "slug": "ID-spalding-mission",
+   "title": "Spalding Mission, where the Northwest's first press printed in the Nez Perce language",
+   "town": "Lapwai",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": {
+    "lat": 46.447463,
+    "lon": -116.822708
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Spalding Mission, where the Northwest's first press printed in the Nez Perce language",
+   "stableName": "Spalding Mission",
+   "address": "",
+   "locator": {
+    "stableName": "Spalding Mission",
+    "address": "",
+    "latitude": "46.447463",
+    "longitude": "-116.822708",
+    "coordinateSource": "National Park Service place record for the Nez Perce NHP Visitor Center at the Spalding site (entrance/visitor-center point, G1). The holding collection's photograph record gives 46.449444, -116.817744 for the cabin view.",
+    "nrhp": "66000310 (Nez Perce National Historical Park listing; the Spalding Historic District is National Register-listed within it, per the park's Cultural Landscapes Inventory)",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "University of Idaho Library, Idaho Cities and Towns Collection, Photo Group 5, identifier 5-013-1e",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Spalding"
+     },
+     {
+      "key": "Historic location",
+      "value": "Spalding site, Nez Perce National Historical Park, Nez Perce County, Idaho — delta at the mouth of Lapwai Creek on the south shore of the Clearwater River"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Nez Perce National Historical Park visitor center, 39063 US Hwy 95, Lapwai, ID 83540"
+     },
+     {
+      "key": "Approach",
+      "value": "U.S. Highway 95: about 10 miles east of Lewiston (turn left into the park entrance heading south) or 3 miles north of Lapwai"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Park grounds dawn to dusk; visitor center 8:30 a.m.–4:00 p.m. (daily in summer, Tuesday–Saturday in winter); Spalding Presbyterian Church is an active congregation, visited on its own terms"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing regulation",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "National Park Service, Nez Perce National Historical Park"
      }
     ]
    }

@@ -605,6 +605,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-spalding-mission",
+   "slug": "ID-spalding-mission",
+   "name": "Spalding Mission, where the Northwest's first press printed in the Nez Perce language",
+   "town": "Lapwai",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-spalding-mission.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-stanley-valley-creek-ranger-station",
    "slug": "ID-stanley-valley-creek-ranger-station",
    "name": "Stanley · Valley Creek Ranger Station",
@@ -10926,8 +10938,8 @@
   }
  ],
  "counts": {
-  "items": 910,
+  "items": 911,
   "dated": 667,
-  "unrecorded": 243
+  "unrecorded": 244
  }
 }
