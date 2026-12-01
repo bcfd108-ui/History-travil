@@ -1,6 +1,6 @@
 {
- "commit": "b357aac97c7c5d6295d11b40cecc9fc8be37491a",
- "catalogCount": 951,
+ "commit": "cf66e6e4f8b35f2d898bc73be9b2049506b4b8de",
+ "catalogCount": 956,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -2256,6 +2256,66 @@
    }
   },
   {
+   "id": "HT-AR-camden-missouri-pacific-depot",
+   "slug": "AR-camden-missouri-pacific-depot",
+   "title": "Camden Missouri Pacific Depot, the Mediterranean station at Main and First",
+   "town": "Camden",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": {
+    "lat": 33.580523,
+    "lon": -92.827908
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Camden Missouri Pacific Depot, the Mediterranean station at Main and First",
+   "stableName": "Missouri-Pacific Railroad Depot — Camden",
+   "address": "",
+   "locator": {
+    "stableName": "Missouri-Pacific Railroad Depot — Camden",
+    "address": "",
+    "latitude": "33.580523",
+    "longitude": "-92.827908",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Camden"
+     },
+     {
+      "key": "County",
+      "value": "Ouachita"
+     },
+     {
+      "key": "State",
+      "value": "Arkansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Depot at Main and First Streets, Camden"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Mississippi–Arkansas wave — south Arkansas rail"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Mississippi/Arkansas, December 1, 2026; NPGallery NRIS 92000605"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-camden-ouachita-river-workers",
    "slug": "AR-camden-ouachita-river-workers",
    "title": "Camden’s Ouachita harbor and McCollum–Chidester House Museum",
@@ -2418,6 +2478,66 @@
      {
       "key": "Manager/operator",
       "value": "City of Crossett [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-crossett-experimental-forest-building-6",
+   "slug": "AR-crossett-experimental-forest-building-6",
+   "title": "Crossett Experimental Forest Building No. 6, the CCC office in the pines",
+   "town": "Crossett vicinity",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": {
+    "lat": 33.031054,
+    "lon": -91.938698
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Crossett Experimental Forest Building No. 6, the CCC office in the pines",
+   "stableName": "Crossett Experimental Forest Building No. 6",
+   "address": "",
+   "locator": {
+    "stableName": "Crossett Experimental Forest Building No. 6",
+    "address": "",
+    "latitude": "33.031054",
+    "longitude": "-91.938698",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Crossett vicinity"
+     },
+     {
+      "key": "County",
+      "value": "Ashley"
+     },
+     {
+      "key": "State",
+      "value": "Arkansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Crossett Experimental Forest headquarters, AR Highway 133"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Mississippi–Arkansas wave — CCC / experimental forest"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Mississippi/Arkansas, December 1, 2026; NPGallery NRIS 93001085"
      }
     ]
    }
@@ -2949,6 +3069,66 @@
    }
   },
   {
+   "id": "HT-AR-lincoln-avenue-viaduct",
+   "slug": "AR-lincoln-avenue-viaduct",
+   "title": "Lincoln Avenue Viaduct, the rainbow arch the railroad gave the city",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": {
+    "lat": 34.750509,
+    "lon": -92.283175
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Lincoln Avenue Viaduct, the rainbow arch the railroad gave the city",
+   "stableName": "Lincoln Avenue Viaduct",
+   "address": "",
+   "locator": {
+    "stableName": "Lincoln Avenue Viaduct",
+    "address": "",
+    "latitude": "34.750509",
+    "longitude": "-92.283175",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "County",
+      "value": "Pulaski"
+     },
+     {
+      "key": "State",
+      "value": "Arkansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Cantrell Road (State Highway 10) over the Union Pacific tracks, Little Rock"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Mississippi–Arkansas wave — Little Rock rail throat (paired with Little Rock Union Station)"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Mississippi/Arkansas, December 1, 2026; NPGallery NRIS 90000731; LOC HAER AR-6"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-little-rock-central-high-students",
    "slug": "AR-little-rock-central-high-students",
    "title": "Little Rock Central High School National Historic Site",
@@ -2997,6 +3177,63 @@
      {
       "key": "Official manager or operator",
       "value": "National Park Service, visitor center and garden [1, 2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-little-rock-union-station",
+   "slug": "AR-little-rock-union-station",
+   "title": "Little Rock Union Station, the million-dollar station raised in fifteen months",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Little Rock Union Station, the million-dollar station raised in fifteen months",
+   "stableName": "Little Rock Union Station (MoPac Station)",
+   "address": "",
+   "locator": {
+    "stableName": "Little Rock Union Station (MoPac Station)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "County",
+      "value": "Pulaski"
+     },
+     {
+      "key": "State",
+      "value": "Arkansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Union Station, 1400 W. Markham Street, Little Rock"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Mississippi–Arkansas wave — Little Rock rail throat (paired with the Lincoln Avenue Viaduct)"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Mississippi/Arkansas, December 1, 2026; NPGallery NRIS 77000270"
      }
     ]
    }
@@ -23660,6 +23897,63 @@
      {
       "key": "Official manager/operator",
       "value": "Regina's Kitchen / Pilgrimage Garden Club (owner per historic filings)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MS-kramertown-railroad-historic-district",
+   "slug": "MS-kramertown-railroad-historic-district",
+   "title": "Kramertown–Railroad Historic District, the Illinois Central yard that built McComb",
+   "town": "McComb",
+   "state": "Mississippi",
+   "stateCode": "MS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Kramertown–Railroad Historic District, the Illinois Central yard that built McComb",
+   "stableName": "Kramertown-Railroad Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Kramertown-Railroad Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "McComb"
+     },
+     {
+      "key": "County",
+      "value": "Pike"
+     },
+     {
+      "key": "State",
+      "value": "Mississippi"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Illinois Central yard corridor along South Railroad Boulevard, McComb"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Mississippi–Arkansas wave — Illinois Central shop town"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Mississippi/Arkansas, December 1, 2026; NPGallery NRIS 80002301"
      }
     ]
    }
