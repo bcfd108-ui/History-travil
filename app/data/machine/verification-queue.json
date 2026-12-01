@@ -17,6 +17,30 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-camden-missouri-pacific-depot",
+   "slug": "AR-camden-missouri-pacific-depot",
+   "name": "Camden Missouri Pacific Depot, the Mediterranean station at Main and First",
+   "town": "Camden",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-camden-missouri-pacific-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-crossett-experimental-forest-building-6",
+   "slug": "AR-crossett-experimental-forest-building-6",
+   "name": "Crossett Experimental Forest Building No. 6, the CCC office in the pines",
+   "town": "Crossett vicinity",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-crossett-experimental-forest-building-6.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-dyess-colony-households",
    "slug": "AR-dyess-colony-households",
    "name": "Dyess — What came with twenty acres",
@@ -101,6 +125,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-lincoln-avenue-viaduct",
+   "slug": "AR-lincoln-avenue-viaduct",
+   "name": "Lincoln Avenue Viaduct, the rainbow arch the railroad gave the city",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-lincoln-avenue-viaduct.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-little-rock-central-high-students",
    "slug": "AR-little-rock-central-high-students",
    "name": "Little Rock Central High School National Historic Site",
@@ -109,6 +145,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-little-rock-central-high-students.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-little-rock-union-station",
+   "slug": "AR-little-rock-union-station",
+   "name": "Little Rock Union Station, the million-dollar station raised in fifteen months",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-little-rock-union-station.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1789,6 +1837,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MS-kings-tavern-natchez.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-kramertown-railroad-historic-district",
+   "slug": "MS-kramertown-railroad-historic-district",
+   "name": "Kramertown–Railroad Historic District, the Illinois Central yard that built McComb",
+   "town": "McComb",
+   "state": "MS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MS-kramertown-railroad-historic-district.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11418,8 +11478,8 @@
   }
  ],
  "counts": {
-  "items": 951,
+  "items": 956,
   "dated": 667,
-  "unrecorded": 284
+  "unrecorded": 289
  }
 }
