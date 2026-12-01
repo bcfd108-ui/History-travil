@@ -15,6 +15,7 @@ import {
   type Site,
 } from "@/lib/data";
 import { Md } from "@/lib/md";
+import { getHubsForSite, HUB_TIERS } from "@/lib/hubs";
 import { entryJsonLd } from "@/lib/seo";
 import VisitorUpdate from "@/components/VisitorUpdate";
 import SiteActions from "@/components/SiteActions";
@@ -117,6 +118,31 @@ function ConnectionsPanel({ site }: { site: Site }) {
           ))}
         </div>
       )}
+    </section>
+  );
+}
+
+// Part of (hub build, Dec 1, 2026): the connection hubs this entry belongs
+// to — the desk's connection files read as threads across entries, compiled
+// into data/hubs.json. Where the entry stands in no compiled hub, the panel
+// does not render.
+function HubPanel({ site }: { site: Site }) {
+  const hubs = getHubsForSite(site.slug);
+  if (hubs.length === 0) return null;
+  return (
+    <section className="panel" aria-label="Part of">
+      <h2>Part of</h2>
+      <div className="rows">
+        {hubs.map((h) => (
+          <Link key={h.path} className="row" href={h.path}>
+            <span className="t">{h.title}</span>
+            <span className="small">
+              {HUB_TIERS.find((t) => t.tier === h.tier)?.label || h.tier} · {h.entries.length}{" "}
+              entries on this thread
+            </span>
+          </Link>
+        ))}
+      </div>
     </section>
   );
 }
@@ -355,6 +381,7 @@ export default function SiteArticle({ site, context }: { site: Site; context?: Q
         </section>
       ))}
 
+      <HubPanel site={site} />
       <ConnectionsPanel site={site} />
       <MoreGround slug={slug}/>
 

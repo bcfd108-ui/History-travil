@@ -115,13 +115,34 @@ export function entryJsonLd(site: Site) {
   return ld;
 }
 
-/** Site-level structured data for the front door. */
+/** Site-level structured data for the front door: the Organization that
+ * publishes the research (with its public profiles as sameAs) and the
+ * WebSite it publishes, whose publisher and copyright holder are that
+ * Organization. */
 export function siteJsonLd() {
-  return {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
+  const organization = {
+    "@type": "Organization",
+    "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
     url: SITE_URL,
-    description: SITE_DESCRIPTION,
+    sameAs: [
+      "https://www.youtube.com/@OnOldGround",
+      "https://www.tiktok.com/@genejack47",
+    ],
+  };
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      organization,
+      {
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        name: SITE_NAME,
+        url: SITE_URL,
+        description: SITE_DESCRIPTION,
+        publisher: { "@id": `${SITE_URL}/#organization` },
+        copyrightHolder: { "@id": `${SITE_URL}/#organization` },
+      },
+    ],
   };
 }
