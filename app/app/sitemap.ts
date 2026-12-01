@@ -1,5 +1,6 @@
 import type { MetadataRoute } from "next";
 import { getHunts, getMapLibrary, getSites, getStates, getTours } from "@/lib/data";
+import { getHubs } from "@/lib/hubs";
 import { DESK_GUIDES } from "@/lib/content";
 import {stateUrl,themeList,themeUrl} from "@/lib/browse";
 import { SITE_URL } from "@/lib/seo";
@@ -21,6 +22,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...getStates().map(s=>page(stateUrl(s.code),0.8)),
     ...themeList().map(t=>page(themeUrl(t),0.8)),
     page("/desk", 0.8),
+    page("/hubs", 0.8),
+    ...getHubs().map((h) => page(h.path, 0.7)),
     page("/hunts", 0.8),
     page("/tours", 0.8),
     page("/maps", 0.8),

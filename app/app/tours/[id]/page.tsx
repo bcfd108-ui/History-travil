@@ -49,7 +49,7 @@ export default async function TourPage({ params }: { params: Promise<{ id: strin
             </>
           );
           return s.siteSlug ? (
-            <Link key={i} className="row" href={`/sites/${s.siteSlug}?from=route&group=${encodeURIComponent(id)}`}>
+            <Link key={i} className="row" href={`/sites/${s.siteSlug}`}>
               {inner}
             </Link>
           ) : (

@@ -100,12 +100,12 @@ export function EntryNavigation({
       <Crumbs items={[...crumbs, { name: row.title }]} />
       <nav className="reading-nav" aria-label="Entries in this group">
         {pos > 0 && (
-          <a rel="prev" href={entryUrl(items[pos - 1], ctx)}>
+          <a rel="prev" href={entryUrl(items[pos - 1])}>
             ← Previous entry<span>{items[pos - 1].title}</span>
           </a>
         )}
         {pos + 1 < items.length && (
-          <a rel="next" href={entryUrl(items[pos + 1], ctx)}>
+          <a rel="next" href={entryUrl(items[pos + 1])}>
             Next entry →<span>{items[pos + 1].title}</span>
           </a>
         )}

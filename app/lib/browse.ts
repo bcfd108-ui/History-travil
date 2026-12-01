@@ -65,8 +65,14 @@ export function url(base: string, params: Query = {}) {
   ).toString();
   return base + (qs ? "?" + qs : "");
 }
-export function entryUrl(r: BrowseRow, ctx: Query = {}) {
-  return url("/sites/" + encodeURIComponent(r.slug), ctx);
+// Entry links are the clean canonical URL, with no ?from= context params
+// (hub build, Dec 1, 2026): the /sites page never read them — SiteArticle
+// takes its reading context only from the /reading route — so the params
+// were inert on arrival while splitting the entry's search presence across
+// parameterized duplicates. The browse views keep their own view state on
+// their own URLs (/catalog, /states, /themes), which is read server-side.
+export function entryUrl(r: BrowseRow) {
+  return "/sites/" + encodeURIComponent(r.slug);
 }
 export function buckets(rows: BrowseRow[], keys: (r: BrowseRow) => string[]) {
   const index = new Map<string, BrowseRow[]>();

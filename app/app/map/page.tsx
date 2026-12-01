@@ -54,7 +54,7 @@ export default async function MapPage({
           slug: r.slug,
           title: r.title,
           ...r.mapPoint!,
-          href: entryUrl(r, ctx),
+          href: entryUrl(r),
         }))}
       />
       <h2>Places on this map</h2>

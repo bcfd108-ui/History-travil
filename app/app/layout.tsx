@@ -11,6 +11,7 @@ export const metadata: Metadata = {
   title: SITE_NAME,
   description: SITE_DESCRIPTION,
   alternates: { canonical: "/" },
+  other: { copyright: "© 2026 On Old Ground. All rights reserved." },
   openGraph: {
     type: "website",
     siteName: SITE_NAME,
@@ -29,6 +30,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
+        <div
+          hidden
+          aria-hidden="true"
+          dangerouslySetInnerHTML={{
+            __html:
+              "<!-- © 2026 On Old Ground. All rights reserved. Original research dossiers, text, and site code are the property of On Old Ground. Unauthorized reproduction or republication is prohibited. -->",
+          }}
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteJsonLd()) }}
@@ -58,6 +67,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                 invented to fill them.
               </p>
               <FooterSponsor />
+              <p>
+                <Link href="/hubs">Connection hubs</Link> — the events, routes, place
+                clusters, and people that bind the catalog together.
+              </p>
+              <p className="small">© 2026 On Old Ground. All rights reserved.</p>
             </div>
           </footer>
         </AccountProvider>
