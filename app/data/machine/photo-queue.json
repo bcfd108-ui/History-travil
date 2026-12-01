@@ -652,6 +652,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AR-camden-missouri-pacific-depot",
+   "Slug": "AR-camden-missouri-pacific-depot",
+   "Entry": "Camden Missouri Pacific Depot, the Mediterranean station at Main and First",
+   "Town": "Camden",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-camden-missouri-pacific-depot",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AR-camden-ouachita-river-workers",
    "Slug": "AR-camden-ouachita-river-workers",
    "Entry": "Camden’s Ouachita harbor and McCollum–Chidester House Museum",
@@ -690,6 +705,21 @@
    "Entry URL": "https://onoldground.com/sites/AR-crossett-mill-and-forest-workers",
    "What was searched": "Dossier source unavailable — https://www.srs.fs.usda.gov/pubs/gtr/gtr_so032.pdf; Commons file search — site:commons.wikimedia.org/wiki/File: Centennial Park Crossett Arkansas photograph; Archive search — Centennial Park Crossett Arkansas historic photograph site:loc.gov OR site:nps.gov OR site:archives.gov OR site:edu; Library of Congress search — Centennial Park (request failed); Candidate records — https://commons.wikimedia.org/wiki/File%3ACrossett%2C_Arkansas_%2890134%29.jpg | https://commons.wikimedia.org/wiki/File%3AFlowers_in_Centennial_Park.jpg | https://hlr.cast.uark.edu/ | https://rosenwald.fisk.edu/s/rosenwald-fund-collection/item/60220",
    "Why photo is needed": "The inspected candidate could not be confirmed as a qualifying photograph of this entry’s specific ground or subject. Other leads require desk review.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-AR-crossett-experimental-forest-building-6",
+   "Slug": "AR-crossett-experimental-forest-building-6",
+   "Entry": "Crossett Experimental Forest Building No. 6, the CCC office in the pines",
+   "Town": "Crossett vicinity",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-crossett-experimental-forest-building-6",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
@@ -847,6 +877,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AR-lincoln-avenue-viaduct",
+   "Slug": "AR-lincoln-avenue-viaduct",
+   "Entry": "Lincoln Avenue Viaduct, the rainbow arch the railroad gave the city",
+   "Town": "Little Rock",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-lincoln-avenue-viaduct",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AR-little-rock-central-high-students",
    "Slug": "AR-little-rock-central-high-students",
    "Entry": "Little Rock Central High School National Historic Site",
@@ -859,6 +904,21 @@
    "Coverage": "now-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-AR-little-rock-union-station",
+   "Slug": "AR-little-rock-union-station",
+   "Entry": "Little Rock Union Station, the million-dollar station raised in fifteen months",
+   "Town": "Little Rock",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-little-rock-union-station",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -6723,6 +6783,21 @@
    "Next desk or field action": "Field option — Jefferson Street public sidewalk opposite 613 Jefferson Street, exterior only.",
    "Coverage": "then-only",
    "Eligibility": "PUBLIC GROUND",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-MS-kramertown-railroad-historic-district",
+   "Slug": "MS-kramertown-railroad-historic-district",
+   "Entry": "Kramertown–Railroad Historic District, the Illinois Central yard that built McComb",
+   "Town": "McComb",
+   "State": "Mississippi",
+   "Entry URL": "https://onoldground.com/sites/MS-kramertown-railroad-historic-district",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
    "Access decision": ""
   },
@@ -14213,6 +14288,6 @@
   }
  ],
  "counts": {
-  "items": 947
+  "items": 952
  }
 }
