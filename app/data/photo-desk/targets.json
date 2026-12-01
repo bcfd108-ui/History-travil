@@ -1,6 +1,6 @@
 {
- "commit": "59ff0c1dfd83492cea8dd5b28864079c03f825a5",
- "catalogCount": 928,
+ "commit": "b357aac97c7c5d6295d11b40cecc9fc8be37491a",
+ "catalogCount": 951,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -6630,6 +6630,63 @@
    }
   },
   {
+   "id": "HT-ID-avery-depot",
+   "slug": "ID-avery-depot",
+   "title": "Avery Depot, the Milwaukee Road frame depot in the St. Joe River canyon",
+   "town": "Avery",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Avery Depot, the Milwaukee Road frame depot in the St. Joe River canyon",
+   "stableName": "Avery Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Avery Depot",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Avery"
+     },
+     {
+      "key": "County",
+      "value": "Shoshone"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Avery Citizens Committee (per the Register datasheet)"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Milwaukee Road Pacific extension"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 84001142"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-bayhorse",
    "slug": "bayhorse",
    "title": "Bayhorse: the town that had to feed its furnace",
@@ -10192,6 +10249,66 @@
    }
   },
   {
+   "id": "HT-ID-nampa-depot",
+   "slug": "ID-nampa-depot",
+   "title": "Nampa Depot, Idaho's Baroque Revival station at the junction",
+   "town": "Nampa",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": {
+    "lat": 43.581944,
+    "lon": -116.5575
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Nampa Depot, Idaho's Baroque Revival station at the junction",
+   "stableName": "Nampa Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Nampa Depot",
+    "address": "",
+    "latitude": "43.581944",
+    "longitude": "-116.5575",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Nampa"
+     },
+     {
+      "key": "County",
+      "value": "Canyon"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Standing depot, 12th Avenue and Front Street, Nampa"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Idaho spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 72000438"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-lewiston-normal-hill",
    "slug": "lewiston-normal-hill",
    "title": "Normal Hill: the clock tower Lewiston built twice",
@@ -10346,6 +10463,63 @@
    }
   },
   {
+   "id": "HT-ID-new-meadows-depot",
+   "slug": "ID-new-meadows-depot",
+   "title": "Pacific and Idaho Northern Depot, New Meadows, the brick terminus of the Weiser line",
+   "town": "New Meadows",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Pacific and Idaho Northern Depot, New Meadows, the brick terminus of the Weiser line",
+   "stableName": "Pacific and Idaho Northern Railroad Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Pacific and Idaho Northern Railroad Depot",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "New Meadows"
+     },
+     {
+      "key": "County",
+      "value": "Adams"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Historical society museum, New Meadows"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Idaho spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 78001042"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-ID-paris-tabernacle",
    "slug": "ID-paris-tabernacle",
    "title": "Paris Tabernacle / Bear Lake Stake Tabernacle",
@@ -10467,6 +10641,120 @@
      {
       "key": "Discovery locus (story only, marker-indexed)",
       "value": "Canal Gulch, Oro Fino Creek — HMdb discovery marker m=121518; pullout not field-verified Register number 72000100 verified against the NPS NRIS asset record (P5), not an aggregator."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-pocatello-historic-district",
+   "slug": "ID-pocatello-historic-district",
+   "title": "Pocatello Historic District, the junction town and its 1915 Oregon Short Line depot",
+   "town": "Pocatello",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Pocatello Historic District, the junction town and its 1915 Oregon Short Line depot",
+   "stableName": "Pocatello Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Pocatello Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Pocatello"
+     },
+     {
+      "key": "County",
+      "value": "Bannock"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Downtown Pocatello"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 82002505"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-potlatch-commercial-historic-district",
+   "slug": "ID-potlatch-commercial-historic-district",
+   "title": "Potlatch Commercial Historic District, the company town's main street and its 1906 WI&M depot",
+   "town": "Potlatch",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Potlatch Commercial Historic District, the company town's main street and its 1906 WI&M depot",
+   "stableName": "Potlatch Commercial Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Potlatch Commercial Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Potlatch"
+     },
+     {
+      "key": "County",
+      "value": "Latah"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Pine Street, Potlatch"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Idaho spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 86002201"
      }
     ]
    }
@@ -10903,6 +11191,63 @@
      {
       "key": "Official manager/operator",
       "value": "City of Wallace (public street right-of-way)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-weiser-depot",
+   "slug": "ID-weiser-depot",
+   "title": "Weiser Depot, the Oregon Short Line's standard-plan station of 1906",
+   "town": "Weiser",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Weiser Depot, the Oregon Short Line's standard-plan station of 1906",
+   "stableName": "Weiser Oregon Short Line Railroad Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Weiser Oregon Short Line Railroad Depot",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Weiser"
+     },
+     {
+      "key": "County",
+      "value": "Washington"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Weiser Architectural Preservation Committee / City of Weiser"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Idaho spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 07000006"
      }
     ]
    }
@@ -27974,6 +28319,63 @@
    }
   },
   {
+   "id": "HT-MT-anaconda-stack",
+   "slug": "MT-anaconda-stack",
+   "title": "Anaconda Smelter Stack, the 585-foot masonry stack over the Washoe smelter ground",
+   "town": "Anaconda",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Anaconda Smelter Stack, the 585-foot masonry stack over the Washoe smelter ground",
+   "stableName": "Anaconda Copper Mining Company Smoke Stack",
+   "address": "",
+   "locator": {
+    "stableName": "Anaconda Copper Mining Company Smoke Stack",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Anaconda"
+     },
+     {
+      "key": "County",
+      "value": "Deer Lodge"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Anaconda Smoke Stack State Park, Montana Fish, Wildlife and Parks"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Butte–Anaconda copper ground"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 87000607; LOC HAER MT-37"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-bear-paw-reflection",
    "slug": "MT-bear-paw-reflection",
    "title": "Bear Paw: separation, survival, and remembrance",
@@ -28150,6 +28552,120 @@
    }
   },
   {
+   "id": "HT-MT-butte-anaconda-historic-district",
+   "slug": "MT-butte-anaconda-historic-district",
+   "title": "Butte-Anaconda Historic District, the copper nation's landmark landscape",
+   "town": "Butte",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Butte-Anaconda Historic District, the copper nation's landmark landscape",
+   "stableName": "Butte-Anaconda Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Butte-Anaconda Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Butte"
+     },
+     {
+      "key": "County",
+      "value": "Silver Bow"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Cities of Butte, Walkerville and Anaconda"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Butte–Anaconda copper ground"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 66000438"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-great-falls-milwaukee-depot",
+   "slug": "MT-great-falls-milwaukee-depot",
+   "title": "Chicago, Milwaukee and St. Paul Passenger Depot, Great Falls, the depot with the 135-foot tower",
+   "town": "Great Falls",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Chicago, Milwaukee and St. Paul Passenger Depot, Great Falls, the depot with the 135-foot tower",
+   "stableName": "Chicago, Milwaukee and St. Paul Passenger Depot, Great Falls",
+   "address": "",
+   "locator": {
+    "stableName": "Chicago, Milwaukee and St. Paul Passenger Depot, Great Falls",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Great Falls"
+     },
+     {
+      "key": "County",
+      "value": "Cascade"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "River Drive North, Great Falls"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 88001119"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-cskt-bison-range",
    "slug": "MT-cskt-bison-range",
    "title": "CSKT Bison Range: restoration means responsibility",
@@ -28178,6 +28694,63 @@
      {
       "key": "CFR/spec",
       "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-elkhorn-coolidge-historic-district",
+   "slug": "MT-elkhorn-coolidge-historic-district",
+   "title": "Elkhorn-Coolidge Historic District, the silver project the 1927 flood finished",
+   "town": "Coolidge",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Elkhorn-Coolidge Historic District, the silver project the 1927 flood finished",
+   "stableName": "Elkhorn-Coolidge Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Elkhorn-Coolidge Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Coolidge"
+     },
+     {
+      "key": "County",
+      "value": "Beaverhead"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Beaverhead-Deerlodge National Forest"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — mining spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 08000884"
      }
     ]
    }
@@ -28317,6 +28890,63 @@
    }
   },
   {
+   "id": "HT-MT-garnet-historic-district",
+   "slug": "MT-garnet-historic-district",
+   "title": "Garnet Historic District, the ghost town the Bureau of Land Management keeps",
+   "town": "Garnet",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Garnet Historic District, the ghost town the Bureau of Land Management keeps",
+   "stableName": "Garnet Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Garnet Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Garnet"
+     },
+     {
+      "key": "County",
+      "value": "Granite"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Bureau of Land Management, Garnet ghost town"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — mining spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 10000547"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-glacier-hospitality-labor",
    "slug": "MT-glacier-hospitality-labor",
    "title": "Glacier hospitality labor: the person serving the view",
@@ -28386,6 +29016,63 @@
    }
   },
   {
+   "id": "HT-MT-granite-ghost-town",
+   "slug": "MT-granite-ghost-town",
+   "title": "Granite Ghost Town, the silver town that emptied in a day in 1893",
+   "town": "Granite",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Granite Ghost Town, the silver town that emptied in a day in 1893",
+   "stableName": "Granite Ghost Town",
+   "address": "",
+   "locator": {
+    "stableName": "Granite Ghost Town",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Granite"
+     },
+     {
+      "key": "County",
+      "value": "Granite"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Granite ghost town ground, above Philipsburg"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — mining spurs"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 74001096 and 74001097"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-grant-kohrs-ranch-labor",
    "slug": "MT-grant-kohrs-ranch-labor",
    "title": "Grant-Kohrs Ranch: the people who kept everyone fed",
@@ -28418,6 +29105,63 @@
      {
       "key": "Public approach reference",
       "value": "251 Grant Circle, Deer Lodge, MT, as printed by NPS; incomplete printed ZIP withheld pending correction. No coordinates inferred from a map, property polygon, mailing address, or historic structure. Blank registry fields mean not verified here, not nonexistent. **a historic road or district pin is not a public entrance.**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-great-falls-railroad-historic-district",
+   "slug": "MT-great-falls-railroad-historic-district",
+   "title": "Great Falls Railroad Historic District, two depots, the parks and the railroad core of the city",
+   "town": "Great Falls",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Great Falls Railroad Historic District, two depots, the parks and the railroad core of the city",
+   "stableName": "Great Falls Railroad Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Great Falls Railroad Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Great Falls"
+     },
+     {
+      "key": "County",
+      "value": "Cascade"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "City of Great Falls — railroad core and Gibson/Riverside Parks"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 93000038"
      }
     ]
    }
@@ -28522,6 +29266,63 @@
      {
       "key": "Release state",
       "value": "local reflection-only QC draft; no upload, outreach, booking, approval, reenactment or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-helena-railroad-depot-historic-district",
+   "slug": "MT-helena-railroad-depot-historic-district",
+   "title": "Helena Railroad Depot Historic District, Union Station and the working-class railroad neighborhood",
+   "town": "Helena",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Helena Railroad Depot Historic District, Union Station and the working-class railroad neighborhood",
+   "stableName": "Helena Railroad Depot Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Helena Railroad Depot Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Helena"
+     },
+     {
+      "key": "County",
+      "value": "Lewis and Clark"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Railroad Avenue neighborhood, Helena"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 03001330"
      }
     ]
    }
@@ -28894,6 +29695,63 @@
    }
   },
   {
+   "id": "HT-MT-livingston-commercial-district",
+   "slug": "MT-livingston-commercial-district",
+   "title": "Livingston Commercial District, the Northern Pacific's Yellowstone gateway town",
+   "town": "Livingston",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Livingston Commercial District, the Northern Pacific's Yellowstone gateway town",
+   "stableName": "Livingston Commercial District",
+   "address": "",
+   "locator": {
+    "stableName": "Livingston Commercial District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Livingston"
+     },
+     {
+      "key": "County",
+      "value": "Park"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Downtown Livingston"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 79001409"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-livingston-railroad-workers",
    "slug": "MT-livingston-railroad-workers",
    "title": "Livingston railroad workers: the railway as a household livelihood",
@@ -28972,6 +29830,63 @@
    }
   },
   {
+   "id": "HT-MT-missoula-milwaukee-depot",
+   "slug": "MT-missoula-milwaukee-depot",
+   "title": "Milwaukee Depot, Missoula, the last transcontinental's Mission-style station of 1910",
+   "town": "Missoula",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Milwaukee Depot, Missoula, the last transcontinental's Mission-style station of 1910",
+   "stableName": "Milwaukee Depot, Missoula",
+   "address": "",
+   "locator": {
+    "stableName": "Milwaukee Depot, Missoula",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Missoula"
+     },
+     {
+      "key": "County",
+      "value": "Missoula"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "250 Station Street, Missoula"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 82003175"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-missoula-smokejumper-history",
    "slug": "MT-missoula-smokejumper-history",
    "title": "Missoula smokejumper history: joining the crew, finding belonging",
@@ -29036,6 +29951,120 @@
      {
       "key": "Release state",
       "value": "local QC draft; no upload, contact, booking, approval or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-helena-veterans-pioneers-memorial-building",
+   "slug": "MT-helena-veterans-pioneers-memorial-building",
+   "title": "Montana Veterans and Pioneers Memorial Building, the Historical Society's International Style home",
+   "town": "Helena",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Montana Veterans and Pioneers Memorial Building, the Historical Society's International Style home",
+   "stableName": "Montana Veterans and Pioneers Memorial Building",
+   "address": "",
+   "locator": {
+    "stableName": "Montana Veterans and Pioneers Memorial Building",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Helena"
+     },
+     {
+      "key": "County",
+      "value": "Lewis and Clark"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Montana Historical Society, Helena"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 04001357"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-missoula-northern-pacific-depot",
+   "slug": "MT-missoula-northern-pacific-depot",
+   "title": "Northern Pacific Depot, Missoula, Reed and Stem's 1901 station at Circle Square",
+   "town": "Missoula",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Northern Pacific Depot, Missoula, Reed and Stem's 1901 station at Circle Square",
+   "stableName": "Northern Pacific Railroad Depot, Missoula",
+   "address": "",
+   "locator": {
+    "stableName": "Northern Pacific Railroad Depot, Missoula",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Missoula"
+     },
+     {
+      "key": "County",
+      "value": "Missoula"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Circle Square, downtown Missoula"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 85000644"
      }
     ]
    }
@@ -43686,6 +44715,66 @@
    }
   },
   {
+   "id": "HT-UT-ogden-union-station",
+   "slug": "UT-ogden-union-station",
+   "title": "Ogden Union Station, the 1924 station on the burned station's foundation",
+   "town": "Ogden",
+   "state": "Utah",
+   "stateCode": "UT",
+   "coordinates": {
+    "lat": 41.220833,
+    "lon": -111.978889
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Ogden Union Station, the 1924 station on the burned station's foundation",
+   "stableName": "Ogden Union Station",
+   "address": "",
+   "locator": {
+    "stableName": "Ogden Union Station",
+    "address": "",
+    "latitude": "41.220833",
+    "longitude": "-111.978889",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Ogden"
+     },
+     {
+      "key": "County",
+      "value": "Weber"
+     },
+     {
+      "key": "State",
+      "value": "Utah"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Union Station museums, Ogden"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — main stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 71000867"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-UT-park-city-ski-labor",
    "slug": "UT-park-city-ski-labor",
    "title": "Park City ski labor: somebody else's day off",
@@ -46585,6 +47674,63 @@
    }
   },
   {
+   "id": "HT-WY-centennial-depot",
+   "slug": "WY-centennial-depot",
+   "title": "Centennial Depot, the Hahn's Peak line's depot that became the Nici Self Museum",
+   "town": "Centennial",
+   "state": "Wyoming",
+   "stateCode": "WY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Centennial Depot, the Hahn's Peak line's depot that became the Nici Self Museum",
+   "stableName": "Centennial Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Centennial Depot",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Centennial"
+     },
+     {
+      "key": "County",
+      "value": "Albany"
+     },
+     {
+      "key": "State",
+      "value": "Wyoming"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Nici Self Museum, Centennial Valley Historical Association"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Wyoming railroad stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 82001828"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WY-cheyenne-railroad-community",
    "slug": "WY-cheyenne-railroad-community",
    "title": "Cheyenne railroad community: a job, a family, a right to stay",
@@ -46866,6 +48012,63 @@
      {
       "key": "Access scope",
       "value": "currently open NPS visitor areas only; actual treaty ground is not a routing destination. NPS prints 965 Gray Rocks Road as a **mailing address**; it is not silently reclassified as a verified visitor door. No coordinates or cultural-site locators are inferred."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WY-fremont-elkhorn-missouri-valley-depot",
+   "slug": "WY-fremont-elkhorn-missouri-valley-depot",
+   "title": "Fremont, Elkhorn and Missouri Valley Railroad Depot, Douglas's unchanged 1886 depot",
+   "town": "Douglas",
+   "state": "Wyoming",
+   "stateCode": "WY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fremont, Elkhorn and Missouri Valley Railroad Depot, Douglas's unchanged 1886 depot",
+   "stableName": "Fremont, Elkhorn and Missouri Valley Railroad Passenger Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Fremont, Elkhorn and Missouri Valley Railroad Passenger Depot",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Douglas"
+     },
+     {
+      "key": "County",
+      "value": "Converse"
+     },
+     {
+      "key": "State",
+      "value": "Wyoming"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Standing depot, Douglas"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Wyoming railroad stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 94000741"
      }
     ]
    }
@@ -47382,6 +48585,63 @@
    }
   },
   {
+   "id": "HT-WY-laramie-railroad-depot",
+   "slug": "WY-laramie-railroad-depot",
+   "title": "Laramie Downtown Historic District, the Mountain Division town and its 1925 Union Pacific depot",
+   "town": "Laramie",
+   "state": "Wyoming",
+   "stateCode": "WY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Laramie Downtown Historic District, the Mountain Division town and its 1925 Union Pacific depot",
+   "stableName": "Laramie Downtown Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Laramie Downtown Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Laramie"
+     },
+     {
+      "key": "County",
+      "value": "Albany"
+     },
+     {
+      "key": "State",
+      "value": "Wyoming"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Downtown Laramie; Union Pacific Depot at Custer and First Street"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Wyoming railroad stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 88002541"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WY-northern-arapaho-public-history",
    "slug": "WY-northern-arapaho-public-history",
    "title": "Northern Arapaho public history: an invitation to learn is not permission to enter everywhere",
@@ -47552,6 +48812,63 @@
      {
       "key": "Release state",
       "value": "local QC draft; no upload, contact, purchase, approval or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WY-cheyenne-union-pacific-depot",
+   "slug": "WY-cheyenne-union-pacific-depot",
+   "title": "Union Pacific Depot, Cheyenne, the last grand depot of the transcontinental railroad",
+   "town": "Cheyenne",
+   "state": "Wyoming",
+   "stateCode": "WY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Union Pacific Depot, Cheyenne, the last grand depot of the transcontinental railroad",
+   "stableName": "Union Pacific Railroad Depot, Cheyenne",
+   "address": "",
+   "locator": {
+    "stableName": "Union Pacific Railroad Depot, Cheyenne",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Cheyenne"
+     },
+     {
+      "key": "County",
+      "value": "Laramie"
+     },
+     {
+      "key": "State",
+      "value": "Wyoming"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Cheyenne Depot Plaza / depot museum building"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northern Rockies corridor — Wyoming railroad stem"
+     },
+     {
+      "key": "Search lead",
+      "value": "Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 73001934"
      }
     ]
    }

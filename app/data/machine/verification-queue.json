@@ -413,6 +413,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-avery-depot",
+   "slug": "ID-avery-depot",
+   "name": "Avery Depot, the Milwaukee Road frame depot in the St. Joe River canyon",
+   "town": "Avery",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-avery-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-bethany-deaconess-hospital-american-falls",
    "slug": "ID-bethany-deaconess-hospital-american-falls",
    "name": "Bethany Deaconess Hospital, American Falls — the hospital the reservoir moved",
@@ -617,6 +629,54 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-nampa-depot",
+   "slug": "ID-nampa-depot",
+   "name": "Nampa Depot, Idaho's Baroque Revival station at the junction",
+   "town": "Nampa",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-nampa-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-new-meadows-depot",
+   "slug": "ID-new-meadows-depot",
+   "name": "Pacific and Idaho Northern Depot, New Meadows, the brick terminus of the Weiser line",
+   "town": "New Meadows",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-new-meadows-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-pocatello-historic-district",
+   "slug": "ID-pocatello-historic-district",
+   "name": "Pocatello Historic District, the junction town and its 1915 Oregon Short Line depot",
+   "town": "Pocatello",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-pocatello-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-potlatch-commercial-historic-district",
+   "slug": "ID-potlatch-commercial-historic-district",
+   "name": "Potlatch Commercial Historic District, the company town's main street and its 1906 WI&M depot",
+   "town": "Potlatch",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-potlatch-commercial-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-ritter-island",
    "slug": "ID-ritter-island",
    "name": "Ritter Island: the work behind a prize herd",
@@ -661,6 +721,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-ID-troy-hospital.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-weiser-depot",
+   "slug": "ID-weiser-depot",
+   "name": "Weiser Depot, the Oregon Short Line's standard-plan station of 1906",
+   "town": "Weiser",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-weiser-depot.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2165,6 +2237,150 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-anaconda-stack",
+   "slug": "MT-anaconda-stack",
+   "name": "Anaconda Smelter Stack, the 585-foot masonry stack over the Washoe smelter ground",
+   "town": "Anaconda",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-anaconda-stack.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-butte-anaconda-historic-district",
+   "slug": "MT-butte-anaconda-historic-district",
+   "name": "Butte-Anaconda Historic District, the copper nation's landmark landscape",
+   "town": "Butte",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-butte-anaconda-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-elkhorn-coolidge-historic-district",
+   "slug": "MT-elkhorn-coolidge-historic-district",
+   "name": "Elkhorn-Coolidge Historic District, the silver project the 1927 flood finished",
+   "town": "Coolidge",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-elkhorn-coolidge-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-garnet-historic-district",
+   "slug": "MT-garnet-historic-district",
+   "name": "Garnet Historic District, the ghost town the Bureau of Land Management keeps",
+   "town": "Garnet",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-garnet-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-granite-ghost-town",
+   "slug": "MT-granite-ghost-town",
+   "name": "Granite Ghost Town, the silver town that emptied in a day in 1893",
+   "town": "Granite",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-granite-ghost-town.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-great-falls-milwaukee-depot",
+   "slug": "MT-great-falls-milwaukee-depot",
+   "name": "Chicago, Milwaukee and St. Paul Passenger Depot, Great Falls, the depot with the 135-foot tower",
+   "town": "Great Falls",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-great-falls-milwaukee-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-great-falls-railroad-historic-district",
+   "slug": "MT-great-falls-railroad-historic-district",
+   "name": "Great Falls Railroad Historic District, two depots, the parks and the railroad core of the city",
+   "town": "Great Falls",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-great-falls-railroad-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-helena-railroad-depot-historic-district",
+   "slug": "MT-helena-railroad-depot-historic-district",
+   "name": "Helena Railroad Depot Historic District, Union Station and the working-class railroad neighborhood",
+   "town": "Helena",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-helena-railroad-depot-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-helena-veterans-pioneers-memorial-building",
+   "slug": "MT-helena-veterans-pioneers-memorial-building",
+   "name": "Montana Veterans and Pioneers Memorial Building, the Historical Society's International Style home",
+   "town": "Helena",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-helena-veterans-pioneers-memorial-building.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-livingston-commercial-district",
+   "slug": "MT-livingston-commercial-district",
+   "name": "Livingston Commercial District, the Northern Pacific's Yellowstone gateway town",
+   "town": "Livingston",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-livingston-commercial-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-missoula-milwaukee-depot",
+   "slug": "MT-missoula-milwaukee-depot",
+   "name": "Milwaukee Depot, Missoula, the last transcontinental's Mission-style station of 1910",
+   "town": "Missoula",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-missoula-milwaukee-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-missoula-northern-pacific-depot",
+   "slug": "MT-missoula-northern-pacific-depot",
+   "name": "Northern Pacific Depot, Missoula, Reed and Stem's 1901 station at Circle Square",
+   "town": "Missoula",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-missoula-northern-pacific-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-travelers-rest-bitterroot",
    "slug": "MT-travelers-rest-bitterroot",
    "name": "Travelers’ Rest: a homeland crossroads, not history's starting line",
@@ -2945,6 +3161,18 @@
    "attempts": []
   },
   {
+   "id": "vq_UT-ogden-union-station",
+   "slug": "UT-ogden-union-station",
+   "name": "Ogden Union Station, the 1924 station on the burned station's foundation",
+   "town": "Ogden",
+   "state": "UT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-UT-ogden-union-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WA-clarkston-asotin-river",
    "slug": "WA-clarkston-asotin-river",
    "name": "Asotin: a river town addressed to someone at home",
@@ -3013,6 +3241,54 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-WA-whitman-mission.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-centennial-depot",
+   "slug": "WY-centennial-depot",
+   "name": "Centennial Depot, the Hahn's Peak line's depot that became the Nici Self Museum",
+   "town": "Centennial",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-centennial-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-cheyenne-union-pacific-depot",
+   "slug": "WY-cheyenne-union-pacific-depot",
+   "name": "Union Pacific Depot, Cheyenne, the last grand depot of the transcontinental railroad",
+   "town": "Cheyenne",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-cheyenne-union-pacific-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-fremont-elkhorn-missouri-valley-depot",
+   "slug": "WY-fremont-elkhorn-missouri-valley-depot",
+   "name": "Fremont, Elkhorn and Missouri Valley Railroad Depot, Douglas's unchanged 1886 depot",
+   "town": "Douglas",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-fremont-elkhorn-missouri-valley-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-laramie-railroad-depot",
+   "slug": "WY-laramie-railroad-depot",
+   "name": "Laramie Downtown Historic District, the Mountain Division town and its 1925 Union Pacific depot",
+   "town": "Laramie",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-laramie-railroad-depot.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11142,8 +11418,8 @@
   }
  ],
  "counts": {
-  "items": 928,
+  "items": 951,
   "dated": 667,
-  "unrecorded": 261
+  "unrecorded": 284
  }
 }
