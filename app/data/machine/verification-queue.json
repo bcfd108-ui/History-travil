@@ -2705,6 +2705,186 @@
    "attempts": []
   },
   {
+   "id": "vq_TN-cloyd-hotel",
+   "slug": "TN-cloyd-hotel",
+   "name": "Cloyd Hotel, the brick resort hotel raised from its own fire",
+   "town": "Red Boiling Springs",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-cloyd-hotel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-counts-hotel",
+   "slug": "TN-counts-hotel",
+   "name": "Counts Hotel, the resort hotel that stayed open when the springs town closed",
+   "town": "Red Boiling Springs",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-counts-hotel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-cragfont",
+   "slug": "TN-cragfont",
+   "name": "Cragfont, the stone house James Winchester built above Bledsoe Creek",
+   "town": "Gallatin",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-cragfont.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-davies-manor",
+   "slug": "TN-davies-manor",
+   "name": "Davies Manor, the oldest surviving house in Shelby County",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-davies-manor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-donoho-hotel",
+   "slug": "TN-donoho-hotel",
+   "name": "Donoho Hotel, the last frame resort hotel on Salt Lick Creek",
+   "town": "Red Boiling Springs",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-donoho-hotel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-downtown-presbyterian-church",
+   "slug": "TN-downtown-presbyterian-church",
+   "name": "Downtown Presbyterian Church, the Egyptian Revival church Strickland built after the fire",
+   "town": "Nashville",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-downtown-presbyterian-church.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-fairfax",
+   "slug": "TN-fairfax",
+   "name": "Fairfax, the stark Greek Revival house above the French Broad River",
+   "town": "White Pine",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-fairfax.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-fort-pillow",
+   "slug": "TN-fort-pillow",
+   "name": "Fort Pillow, the river-bluff fort overrun in April 1864",
+   "town": "Fort Pillow",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-fort-pillow.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-long-island-of-the-holston",
+   "slug": "TN-long-island-of-the-holston",
+   "name": "Long Island of the Holston, the Cherokee council ground where the Wilderness Road began",
+   "town": "Kingsport",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-long-island-of-the-holston.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-ryman-auditorium",
+   "slug": "TN-ryman-auditorium",
+   "name": "Ryman Auditorium, the gospel tabernacle that housed the Grand Ole Opry",
+   "town": "Nashville",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-ryman-auditorium.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-samuel-cleage-house",
+   "slug": "TN-samuel-cleage-house",
+   "name": "Samuel Cleage House, the early brick house built by the firm of Cleage and Crutchfield",
+   "town": "Athens",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-samuel-cleage-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-stony-point",
+   "slug": "TN-stony-point",
+   "name": "Stony Point, the stuccoed brick house on the old stage route",
+   "town": "Surgoinsville",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-stony-point.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-tennessee-school-for-the-deaf",
+   "slug": "TN-tennessee-school-for-the-deaf",
+   "name": "Tennessee School for the Deaf, the cottage-plan campus designed by one of its own graduates",
+   "town": "Knoxville",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-tennessee-school-for-the-deaf.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-tennessee-state-capitol",
+   "slug": "TN-tennessee-state-capitol",
+   "name": "Tennessee State Capitol, the Greek Revival capitol whose architect is buried in its wall",
+   "town": "Nashville",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-tennessee-state-capitol.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-union-station",
+   "slug": "TN-union-station",
+   "name": "Nashville Union Station, the Romanesque terminus that lost its train shed and its landmark status",
+   "town": "Nashville",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-union-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TX-beaumont-spindletop-oil-work",
    "slug": "TX-beaumont-spindletop-oil-work",
    "name": "Beaumont — the day the drill crew could no longer work",
@@ -10962,8 +11142,8 @@
   }
  ],
  "counts": {
-  "items": 913,
+  "items": 928,
   "dated": 667,
-  "unrecorded": 246
+  "unrecorded": 261
  }
 }

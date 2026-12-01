@@ -14577,7 +14577,7 @@
   {
    "id": "lq_179c4286c47f1e93",
    "projectedSlug": "tn-tennessee-state-capitol",
-   "targetSlug": null,
+   "targetSlug": "TN-tennessee-state-capitol",
    "name": "Tennessee State Capitol",
    "town": "Nashville",
    "county": "",
@@ -14593,8 +14593,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -15861,7 +15861,7 @@
   {
    "id": "lq_ef9b9463595d2f05",
    "projectedSlug": "tn-long-island-of-the-holston",
-   "targetSlug": null,
+   "targetSlug": "TN-long-island-of-the-holston",
    "name": "Long Island of the Holston",
    "town": "Kingsport",
    "county": "Sullivan",
@@ -15877,8 +15877,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -15982,7 +15982,7 @@
   {
    "id": "lq_fb979a310b5e2fc1",
    "projectedSlug": "tn-ryman-auditorium",
-   "targetSlug": null,
+   "targetSlug": "TN-ryman-auditorium",
    "name": "Ryman Auditorium",
    "town": "Nashville",
    "county": "",
@@ -16004,8 +16004,8 @@
      "role": "listed"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 57,
-   "queued": 6923
+   "published": 60,
+   "queued": 6920
   },
   "byState": {
    "AK": 121,
