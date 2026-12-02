@@ -2657,6 +2657,30 @@
    "attempts": []
   },
   {
+   "id": "vq_NY-erie-canal-schoharie-crossing",
+   "slug": "NY-erie-canal-schoharie-crossing",
+   "name": "Erie Canal at Schoharie Crossing, where the 1820 ditch and the 1841 canal lie in one ground",
+   "town": "Fort Hunter",
+   "state": "NY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NY-erie-canal-schoharie-crossing.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NY-harmony-mills-cohoes",
+   "slug": "NY-harmony-mills-cohoes",
+   "name": "Harmony Mills, the largest cotton factory in the world in 1872, and the company town around it",
+   "town": "Cohoes",
+   "state": "NY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NY-harmony-mills-cohoes.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_OK-aline-sod-house-household-work",
    "slug": "OK-aline-sod-house-household-work",
    "name": "Aline — the room that counted as proof",
@@ -11478,8 +11502,8 @@
   }
  ],
  "counts": {
-  "items": 956,
+  "items": 958,
   "dated": 667,
-  "unrecorded": 289
+  "unrecorded": 291
  }
 }
