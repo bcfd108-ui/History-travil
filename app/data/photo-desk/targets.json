@@ -1,6 +1,6 @@
 {
- "commit": "37236fa1d595237319b3579a2e7b5c8a43c4581d",
- "catalogCount": 958,
+ "commit": "7eb480b2aabcea98b55c049a75a204bb0e442403",
+ "catalogCount": 966,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -14534,6 +14534,63 @@
    }
   },
   {
+   "id": "HT-KS-wichita-east-douglas-avenue-district",
+   "slug": "KS-wichita-east-douglas-avenue-district",
+   "title": "East Douglas Avenue Historic District, Wichita's main street and its 1914 Union Station",
+   "town": "Wichita",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "East Douglas Avenue Historic District, Wichita's main street and its 1914 Union Station",
+   "stableName": "East Douglas Avenue Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "East Douglas Avenue Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Wichita"
+     },
+     {
+      "key": "County",
+      "value": "Sedgwick"
+     },
+     {
+      "key": "State",
+      "value": "Kansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "East Douglas Avenue Historic District, Wichita"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Wichita commercial core"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 04000777"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-KS-emporia-red-rocks-newspaper-work",
    "slug": "KS-emporia-red-rocks-newspaper-work",
    "title": "Emporia Red Rocks — Sallie White and the work behind the byline",
@@ -15297,6 +15354,63 @@
    }
   },
   {
+   "id": "HT-KS-newton-main-street-district",
+   "slug": "KS-newton-main-street-district",
+   "title": "Newton Main Street Historic District II, the Santa Fe division point's commercial spine",
+   "town": "Newton",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Newton Main Street Historic District II, the Santa Fe division point's commercial spine",
+   "stableName": "Newton Main Street Historic District II",
+   "address": "",
+   "locator": {
+    "stableName": "Newton Main Street Historic District II",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Newton"
+     },
+     {
+      "key": "County",
+      "value": "Harvey"
+     },
+     {
+      "key": "State",
+      "value": "Kansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Newton Main Street Historic District II, Newton"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Newton Main Street"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 03001146"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-KS-newton-warkentin-wheat-household",
    "slug": "KS-newton-warkentin-wheat-household",
    "title": "Newton Warkentin House — The letters and the wheat",
@@ -15501,6 +15615,66 @@
    }
   },
   {
+   "id": "HT-KS-abilene-rock-island-depot",
+   "slug": "KS-abilene-rock-island-depot",
+   "title": "Rock Island Depot, Abilene, the 1887 combination depot that outlived its railroad",
+   "town": "Abilene",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": {
+    "lat": 38.90876,
+    "lon": -97.21304
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Rock Island Depot, Abilene, the 1887 combination depot that outlived its railroad",
+   "stableName": "Rock Island Depot, Abilene",
+   "address": "",
+   "locator": {
+    "stableName": "Rock Island Depot, Abilene",
+    "address": "",
+    "latitude": "38.90876",
+    "longitude": "-97.21304",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Abilene"
+     },
+     {
+      "key": "County",
+      "value": "Dickinson"
+     },
+     {
+      "key": "State",
+      "value": "Kansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Abilene & Smoky Valley Railroad Association, 200 SE Fifth Street, Abilene"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Kansas railroad depots"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 10000177"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-KS-strong-city-spring-hill-ranch-work",
    "slug": "KS-strong-city-spring-hill-ranch-work",
    "title": "Spring Hill ranch work: the showplace and the work behind it",
@@ -15582,6 +15756,63 @@
      {
       "key": "Official manager / operator",
       "value": "National Park Service [1,2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-topeka-union-pacific-depot",
+   "slug": "KS-topeka-union-pacific-depot",
+   "title": "Union Pacific Depot, Topeka, the 1927 station on the town's first depot ground",
+   "town": "Topeka",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Union Pacific Depot, Topeka, the 1927 station on the town's first depot ground",
+   "stableName": "Union Pacific Railroad Passenger Depot (Great Overland Station), Topeka",
+   "address": "",
+   "locator": {
+    "stableName": "Union Pacific Railroad Passenger Depot (Great Overland Station), Topeka",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Topeka"
+     },
+     {
+      "key": "County",
+      "value": "Shawnee"
+     },
+     {
+      "key": "State",
+      "value": "Kansas"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Great Overland Station, 701 N. Kansas Avenue, Topeka"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Kansas railroad depots"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 02000492"
      }
     ]
    }
@@ -30532,6 +30763,63 @@
    }
   },
   {
+   "id": "HT-NE-lincoln-beatrice-creamery",
+   "slug": "NE-lincoln-beatrice-creamery",
+   "title": "Beatrice Creamery Company Lincoln Plant, the Meadow Gold Block",
+   "town": "Lincoln",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Beatrice Creamery Company Lincoln Plant, the Meadow Gold Block",
+   "stableName": "Beatrice Creamery Company Lincoln Plant (Meadow Gold Block)",
+   "address": "",
+   "locator": {
+    "stableName": "Beatrice Creamery Company Lincoln Plant (Meadow Gold Block)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Lincoln"
+     },
+     {
+      "key": "County",
+      "value": "Lancaster"
+     },
+     {
+      "key": "State",
+      "value": "Nebraska"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Meadow Gold Block, Block 84, Lincoln"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Lincoln industrial block"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 12000104"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NE-brownville-river-landings",
    "slug": "NE-brownville-river-landings",
    "title": "Brownville’s Missouri River crossings",
@@ -30580,6 +30868,123 @@
      {
       "key": "Official manager / operator",
       "value": "Village of Brownville, public village streets [2]. Brownville Historical Society, its own visitor properties [1,8]."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NE-beatrice-burlington-depot",
+   "slug": "NE-beatrice-burlington-depot",
+   "title": "Burlington Depot, Beatrice, the station the Burlington built for itself alone",
+   "town": "Beatrice",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": {
+    "lat": 40.26639,
+    "lon": -96.7525
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Burlington Depot, Beatrice, the station the Burlington built for itself alone",
+   "stableName": "Burlington Passenger and Freight Station (Burlington Depot), Beatrice",
+   "address": "",
+   "locator": {
+    "stableName": "Burlington Passenger and Freight Station (Burlington Depot), Beatrice",
+    "address": "",
+    "latitude": "40.26639",
+    "longitude": "-96.75250",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Beatrice"
+     },
+     {
+      "key": "County",
+      "value": "Gage"
+     },
+     {
+      "key": "State",
+      "value": "Nebraska"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Gage County Historical Society, 118 Court Street, Beatrice"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Burlington depots of Nebraska"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 75001092"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NE-grand-island-burlington-depot",
+   "slug": "NE-grand-island-burlington-depot",
+   "title": "Burlington Depot, Grand Island, the last passenger depot standing in the city",
+   "town": "Grand Island",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Burlington Depot, Grand Island, the last passenger depot standing in the city",
+   "stableName": "Burlington Railroad Depot (Burlington Station), Grand Island",
+   "address": "",
+   "locator": {
+    "stableName": "Burlington Railroad Depot (Burlington Station), Grand Island",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Grand Island"
+     },
+     {
+      "key": "County",
+      "value": "Hall"
+     },
+     {
+      "key": "State",
+      "value": "Nebraska"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Burlington Station, 603 N. Plum Street, Grand Island"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Burlington depots of Nebraska"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 14001013"
      }
     ]
    }
@@ -31318,6 +31723,63 @@
      {
       "key": "Official manager / operator",
       "value": "Petrified Wood Gallery, public reading anchor [1,2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NE-omaha-rail-and-commerce-district",
+   "slug": "NE-omaha-rail-and-commerce-district",
+   "title": "Omaha Rail and Commerce Historic District, where six railroads fed a wholesale city",
+   "town": "Omaha",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Omaha Rail and Commerce Historic District, where six railroads fed a wholesale city",
+   "stableName": "Omaha Rail and Commerce Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Omaha Rail and Commerce Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Omaha"
+     },
+     {
+      "key": "County",
+      "value": "Douglas"
+     },
+     {
+      "key": "State",
+      "value": "Nebraska"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Omaha Rail and Commerce Historic District, Omaha"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Central Plains wave — Omaha rail and commerce corridor"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 96000769"
      }
     ]
    }

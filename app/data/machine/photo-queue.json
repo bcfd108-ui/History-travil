@@ -4117,6 +4117,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KS-wichita-east-douglas-avenue-district",
+   "Slug": "KS-wichita-east-douglas-avenue-district",
+   "Entry": "East Douglas Avenue Historic District, Wichita's main street and its 1914 Union Station",
+   "Town": "Wichita",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-wichita-east-douglas-avenue-district",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KS-emporia-red-rocks-newspaper-work",
    "Slug": "KS-emporia-red-rocks-newspaper-work",
    "Entry": "Emporia Red Rocks — Sallie White and the work behind the byline",
@@ -4342,6 +4357,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KS-newton-main-street-district",
+   "Slug": "KS-newton-main-street-district",
+   "Entry": "Newton Main Street Historic District II, the Santa Fe division point's commercial spine",
+   "Town": "Newton",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-newton-main-street-district",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KS-newton-warkentin-wheat-household",
    "Slug": "KS-newton-warkentin-wheat-household",
    "Entry": "Newton Warkentin House — The letters and the wheat",
@@ -4402,6 +4432,21 @@
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
   },
   {
+   "Entry ID": "HT-KS-abilene-rock-island-depot",
+   "Slug": "KS-abilene-rock-island-depot",
+   "Entry": "Rock Island Depot, Abilene, the 1887 combination depot that outlived its railroad",
+   "Town": "Abilene",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-abilene-rock-island-depot",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KS-strong-city-spring-hill-ranch-work",
    "Slug": "KS-strong-city-spring-hill-ranch-work",
    "Entry": "Spring Hill ranch work: the showplace and the work behind it",
@@ -4429,6 +4474,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-topeka-union-pacific-depot",
+   "Slug": "KS-topeka-union-pacific-depot",
+   "Entry": "Union Pacific Depot, Topeka, the 1927 station on the town's first depot ground",
+   "Town": "Topeka",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-topeka-union-pacific-depot",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -8647,6 +8707,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-NE-lincoln-beatrice-creamery",
+   "Slug": "NE-lincoln-beatrice-creamery",
+   "Entry": "Beatrice Creamery Company Lincoln Plant, the Meadow Gold Block",
+   "Town": "Lincoln",
+   "State": "Nebraska",
+   "Entry URL": "https://onoldground.com/sites/NE-lincoln-beatrice-creamery",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-NE-brownville-river-landings",
    "Slug": "NE-brownville-river-landings",
    "Entry": "Brownville’s Missouri River crossings",
@@ -8659,6 +8734,36 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NE-beatrice-burlington-depot",
+   "Slug": "NE-beatrice-burlington-depot",
+   "Entry": "Burlington Depot, Beatrice, the station the Burlington built for itself alone",
+   "Town": "Beatrice",
+   "State": "Nebraska",
+   "Entry URL": "https://onoldground.com/sites/NE-beatrice-burlington-depot",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NE-grand-island-burlington-depot",
+   "Slug": "NE-grand-island-burlington-depot",
+   "Entry": "Burlington Depot, Grand Island, the last passenger depot standing in the city",
+   "Town": "Grand Island",
+   "State": "Nebraska",
+   "Entry URL": "https://onoldground.com/sites/NE-grand-island-burlington-depot",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -8869,6 +8974,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NE-omaha-rail-and-commerce-district",
+   "Slug": "NE-omaha-rail-and-commerce-district",
+   "Entry": "Omaha Rail and Commerce Historic District, where six railroads fed a wholesale city",
+   "Town": "Omaha",
+   "State": "Nebraska",
+   "Entry URL": "https://onoldground.com/sites/NE-omaha-rail-and-commerce-district",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -14318,6 +14438,6 @@
   }
  ],
  "counts": {
-  "items": 954
+  "items": 962
  }
 }
