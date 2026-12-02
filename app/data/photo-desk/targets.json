@@ -1,6 +1,6 @@
 {
- "commit": "cf66e6e4f8b35f2d898bc73be9b2049506b4b8de",
- "catalogCount": 956,
+ "commit": "37236fa1d595237319b3579a2e7b5c8a43c4581d",
+ "catalogCount": 958,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -34753,6 +34753,120 @@
      {
       "key": "Status",
       "value": "archive-only pending a current winter public-entry gate. No wider access, image rights or sensitive coordinates inferred."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NY-erie-canal-schoharie-crossing",
+   "slug": "NY-erie-canal-schoharie-crossing",
+   "title": "Erie Canal at Schoharie Crossing, where the 1820 ditch and the 1841 canal lie in one ground",
+   "town": "Fort Hunter",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Erie Canal at Schoharie Crossing, where the 1820 ditch and the 1841 canal lie in one ground",
+   "stableName": "Erie Canal — Schoharie Crossing segment",
+   "address": "",
+   "locator": {
+    "stableName": "Erie Canal — Schoharie Crossing segment",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Fort Hunter"
+     },
+     {
+      "key": "County",
+      "value": "Montgomery"
+     },
+     {
+      "key": "State",
+      "value": "New York"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Schoharie Crossing State Historic Site, Fort Hunter"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "New York canals wave — Erie Canal, Mohawk Valley segment"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, New York canals, December 1, 2026; NPGallery NRIS 66000530"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NY-harmony-mills-cohoes",
+   "slug": "NY-harmony-mills-cohoes",
+   "title": "Harmony Mills, the largest cotton factory in the world in 1872, and the company town around it",
+   "town": "Cohoes",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Harmony Mills, the largest cotton factory in the world in 1872, and the company town around it",
+   "stableName": "Harmony Mills Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Harmony Mills Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Cohoes"
+     },
+     {
+      "key": "County",
+      "value": "Albany"
+     },
+     {
+      "key": "State",
+      "value": "New York"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Harmony Mills Historic District, Cohoes"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "New York canals wave — Cohoes Company water power"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, New York canals, December 1, 2026; NPGallery NRIS 78003151"
      }
     ]
    }
