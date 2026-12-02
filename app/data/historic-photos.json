@@ -8997,5 +8997,59 @@
    "width": 1024,
    "height": 837
   }
+ ],
+ "NY-erie-canal-schoharie-crossing": [
+  {
+   "src": "/photos/ny-erie-canal-schoharie-crossing-2addb7dd1a.webp",
+   "imageUrl": "https://npgallery.nps.gov/GetAsset/1a1e997d-0eb3-4eb4-bcf3-265f7a6f3e88",
+   "alt": "Looking west into Yankee Hill Lock: the masonry double-lock chamber in the foreground with the canal water in it, and the Lock Grocery (#1) at the right — the best-preserved lock of the Schoharie Crossing segment in 1983. The frame is photograph 1 of 21 of the National Register nomination photo set for the Erie Canal (NRIS 66000530), held by the National Park Service at NPGallery.",
+   "caption": "Looking west into Yankee Hill Lock: the masonry double-lock chamber in the foreground with the canal water in it, and the Lock Grocery (#1) at the right — the best-preserved lock of the Schoharie Crossing segment in 1983. The frame is photograph 1 of 21 of the National Register nomination photo set for the Erie Canal (NRIS 66000530), held by the National Park Service at NPGallery.",
+   "credit": "Charles H. Ashton, 1983. National Park Service, NPGallery — National Register photo set for the Erie Canal, Schoharie Crossing segment (NRIS 66000530).",
+   "license": "Public domain",
+   "licenseUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/66000530",
+   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/66000530",
+   "sourceName": "NPGallery — National Park Service",
+   "eraRole": "then",
+   "year": 1983,
+   "dateNote": "Dated by the photo set's caption card: October 1983, Charles H. Ashton, Heritage Studies, Inc.; negative at MARO, NPS.",
+   "photographer": "Charles H. Ashton",
+   "groundReview": "Desk verified the exact source photograph in the National Park Service's NPGallery photo set for NRIS 66000530 (asset 1a1e997d-0eb3-4eb4-bcf3-265f7a6f3e88) and inspected the frame itself: the Yankee Hill Lock chamber looking west, with the Lock Grocery at the right; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked at the holding record: the NPGallery National Register photo set for NRIS 66000530 is U.S. Government documentation distributed by the National Park Service as public domain. Rendered from the photo set PDF page, cropped at the photograph's own bounds and re-encoded to WebP by On Old Ground; no content edits.",
+   "medium": "photograph",
+   "modificationNote": "Frame rendered by On Old Ground from the nomination photo set PDF page and cropped at the photograph's own bounds; converted to WebP; resized to a maximum width of 1024 px; no content edits.",
+   "rowId": "1cc92f39fc5f",
+   "targetId": "HT-NY-erie-canal-schoharie-crossing",
+   "targetSlug": "NY-erie-canal-schoharie-crossing",
+   "sha256": "2addb7dd1aace49a92f79cd8b2dfa6fb027e4723a4530057d84a57c309d160c4",
+   "width": 966,
+   "height": 665
+  }
+ ],
+ "NY-harmony-mills-cohoes": [
+  {
+   "src": "/photos/ny-harmony-mills-cohoes-c5f438feff.webp",
+   "imageUrl": "https://npgallery.nps.gov/GetAsset/6e2f39cd-d519-4760-aadc-056cbbd8da60",
+   "alt": "The east facade of Mill No. 1 — the 1853 addition's long brick front and Italianate tower, with a portion of the original 1837 mill at the left — at Cohoes in 1994. The frame is photograph #1 of the National Register nomination photo set for the Harmony Mills Historic District (NRIS 78003151), held by the National Park Service at NPGallery.",
+   "caption": "The east facade of Mill No. 1 — the 1853 addition's long brick front and Italianate tower, with a portion of the original 1837 mill at the left — at Cohoes in 1994. The frame is photograph #1 of the National Register nomination photo set for the Harmony Mills Historic District (NRIS 78003151), held by the National Park Service at NPGallery.",
+   "credit": "Ann Luby, 1994. National Park Service, NPGallery — National Register photo set for the Harmony Mills Historic District (NRIS 78003151).",
+   "license": "Public domain",
+   "licenseUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/78003151",
+   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/NRIS/78003151",
+   "sourceName": "NPGallery — National Park Service",
+   "eraRole": "then",
+   "year": 1994,
+   "dateNote": "Dated by the photo set's caption card: September 1994, Ann Luby.",
+   "photographer": "Ann Luby",
+   "groundReview": "Desk verified the exact source photograph in the National Park Service's NPGallery photo set for NRIS 78003151 (asset 6e2f39cd-d519-4760-aadc-056cbbd8da60) and inspected the frame itself: Mill No. 1's east facade and a portion of the 1837 mill; unique exact slug, source link and source SHA-256; not applied to any other entry.",
+   "rightsReview": "Rights checked at the holding record: the NPGallery National Register photo set for NRIS 78003151 is U.S. Government documentation distributed by the National Park Service as public domain. Rendered from the photo set PDF page, cropped at the photograph's own bounds and re-encoded to WebP by On Old Ground; no content edits.",
+   "medium": "photograph",
+   "modificationNote": "Frame rendered by On Old Ground from the nomination photo set PDF page and cropped at the photograph's own bounds; converted to WebP; resized to a maximum width of 1024 px; no content edits.",
+   "rowId": "242681938c99",
+   "targetId": "HT-NY-harmony-mills-cohoes",
+   "targetSlug": "NY-harmony-mills-cohoes",
+   "sha256": "c5f438feffcd364214eb7882816dde72a1796cf3fd7749209bbb219f155ce1d1",
+   "width": 968,
+   "height": 788
+  }
  ]
 }
