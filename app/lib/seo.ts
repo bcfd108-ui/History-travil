@@ -59,6 +59,13 @@ export function entryDescription(site: Site): string {
     ? ""
     : site.standfirst;
   let raw = topParagraph || standfirst || site.lead || site.story || "";
+  // A story can open with its own scaffolding: a subheading line, or a
+  // bolded stamp line ("… · Research draft · Fred"). Both are labels, not
+  // prose — the description starts at the first real sentence, the same
+  // treatment the "One-minute hook:" label gets below.
+  raw = raw
+    .replace(/^\s*#{1,6}\s+[^\n]*\n+/, "")
+    .replace(/^\s*\*\*[^*]*(research draft|draft for independent)[^*]*\*\*\s*\n+/i, "");
   let text = plainText(raw);
   // Story openings carry a bolded label ("One-minute hook:") — the label is
   // apparatus, not prose; the sentence after it is the entry's own words.

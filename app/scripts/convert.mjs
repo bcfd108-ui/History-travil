@@ -281,7 +281,7 @@ function extractCandidates(candSec, isReflection) {
 // us do not. (Gene, Nov 19, 2026: readers never see the machinery.)
 function cleanPreamble(raw) {
   if (!raw) return "";
-  const headerRe = /dash qc|desk review|local only|no upload|no publication|research draft|draft feedstock|draft research|for dash|drafted for independent qc|fred\s*→\s*dash|\bOP\d{2}\b/i;
+  const headerRe = /dash qc|desk review|local only|no upload|no publication|research draft|draft feedstock|draft research|for dash|drafted for independent qc|draft for independent|fred\s*→\s*dash|\bOP\d{2}\b/i;
   const instructionRe = /do not publish|not verified|in this pass|reopening date: blank|do not schedule|recheck before promising/i;
   const kept = [];
   for (const para of raw.split(/\n\s*\n/)) {
