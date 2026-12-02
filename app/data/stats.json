@@ -1,7 +1,7 @@
 {
   "generatedFrom": "corpus dossiers (~/workspace/history-travel/corpus + home-bench root)",
-  "filesSeen": 965,
-  "sitesConverted": 958,
+  "filesSeen": 973,
+  "sitesConverted": 966,
   "perState": {
     "AL": 11,
     "AK": 4,
@@ -17,7 +17,7 @@
     "IL": 22,
     "IN": 2,
     "IA": 24,
-    "KS": 32,
+    "KS": 36,
     "KY": 8,
     "LA": 38,
     "ME": 7,
@@ -28,7 +28,7 @@
     "MS": 118,
     "MO": 25,
     "MT": 37,
-    "NE": 20,
+    "NE": 24,
     "NV": 24,
     "NH": 7,
     "NJ": 10,
@@ -53,17 +53,17 @@
     "WI": 10,
     "WY": 29
   },
-  "withCoordinates": 127,
+  "withCoordinates": 129,
   "coordinateKinds": {
-    "locatorFields": 117,
+    "locatorFields": 119,
     "printedPair": 10
   },
   "withAnyLocatorId": 719,
   "withNrhp": 429,
   "withHmdb": 111,
-  "blankCoordinates": 831,
+  "blankCoordinates": 837,
   "reflection": 293,
-  "view": 665,
+  "view": 673,
   "reflectionSignals": {
     "slug": 48,
     "candSec": 194,
@@ -80,10 +80,10 @@
   "sec8FieldLinesDropped": 51,
   "candidateFindsSurfaced": 19,
   "sitesWithCandidates": 8,
-  "townsRecorded": 802,
+  "townsRecorded": 810,
   "emptyAccess": 14,
   "emptyStory": 0,
-  "unmappedSectionsCarried": 321,
+  "unmappedSectionsCarried": 329,
   "collisions": [
     "bayhorse: corpus (R02) vs corpus",
     "cataldo-mission: corpus (R02) vs corpus",

@@ -797,6 +797,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KS-abilene-rock-island-depot",
+   "slug": "KS-abilene-rock-island-depot",
+   "name": "Rock Island Depot, Abilene, the 1887 combination depot that outlived its railroad",
+   "town": "Abilene",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-abilene-rock-island-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-atchison-earhart-family-house",
    "slug": "KS-atchison-earhart-family-house",
    "name": "Atchison: the house Amelia Earhart kept calling home",
@@ -881,6 +893,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KS-newton-main-street-district",
+   "slug": "KS-newton-main-street-district",
+   "name": "Newton Main Street Historic District II, the Santa Fe division point's commercial spine",
+   "town": "Newton",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-newton-main-street-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-nicodemus-township-households",
    "slug": "KS-nicodemus-township-households",
    "name": "Nicodemus — a household becomes a town",
@@ -913,6 +937,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-topeka-monroe-school-family-records.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-topeka-union-pacific-depot",
+   "slug": "KS-topeka-union-pacific-depot",
+   "name": "Union Pacific Depot, Topeka, the 1927 station on the town's first depot ground",
+   "town": "Topeka",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-topeka-union-pacific-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-wichita-east-douglas-avenue-district",
+   "slug": "KS-wichita-east-douglas-avenue-district",
+   "name": "East Douglas Avenue Historic District, Wichita's main street and its 1914 Union Station",
+   "town": "Wichita",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-wichita-east-douglas-avenue-district.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2477,6 +2525,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NE-beatrice-burlington-depot",
+   "slug": "NE-beatrice-burlington-depot",
+   "name": "Burlington Depot, Beatrice, the station the Burlington built for itself alone",
+   "town": "Beatrice",
+   "state": "NE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NE-beatrice-burlington-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NE-brownville-river-landings",
    "slug": "NE-brownville-river-landings",
    "name": "Brownville’s Missouri River crossings",
@@ -2513,6 +2573,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NE-grand-island-burlington-depot",
+   "slug": "NE-grand-island-burlington-depot",
+   "name": "Burlington Depot, Grand Island, the last passenger depot standing in the city",
+   "town": "Grand Island",
+   "state": "NE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NE-grand-island-burlington-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NE-grand-island-railroad-workers",
    "slug": "NE-grand-island-railroad-workers",
    "name": "Grand Island railroad workers — reporting for duty",
@@ -2533,6 +2605,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NE-homestead-claim-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NE-lincoln-beatrice-creamery",
+   "slug": "NE-lincoln-beatrice-creamery",
+   "name": "Beatrice Creamery Company Lincoln Plant, the Meadow Gold Block",
+   "town": "Lincoln",
+   "state": "NE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NE-lincoln-beatrice-creamery.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2581,6 +2665,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NE-north-platte-canteen.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NE-omaha-rail-and-commerce-district",
+   "slug": "NE-omaha-rail-and-commerce-district",
+   "name": "Omaha Rail and Commerce Historic District, where six railroads fed a wholesale city",
+   "town": "Omaha",
+   "state": "NE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NE-omaha-rail-and-commerce-district.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11502,8 +11598,8 @@
   }
  ],
  "counts": {
-  "items": 958,
+  "items": 966,
   "dated": 667,
-  "unrecorded": 291
+  "unrecorded": 299
  }
 }
