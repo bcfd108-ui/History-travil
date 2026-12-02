@@ -9907,6 +9907,36 @@
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
   },
   {
+   "Entry ID": "HT-NY-erie-canal-schoharie-crossing",
+   "Slug": "NY-erie-canal-schoharie-crossing",
+   "Entry": "Erie Canal at Schoharie Crossing, where the 1820 ditch and the 1841 canal lie in one ground",
+   "Town": "Fort Hunter",
+   "State": "New York",
+   "Entry URL": "https://onoldground.com/sites/NY-erie-canal-schoharie-crossing",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NY-harmony-mills-cohoes",
+   "Slug": "NY-harmony-mills-cohoes",
+   "Entry": "Harmony Mills, the largest cotton factory in the world in 1872, and the company town around it",
+   "Town": "Cohoes",
+   "State": "New York",
+   "Entry URL": "https://onoldground.com/sites/NY-harmony-mills-cohoes",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-NY-camp-santanoni",
    "Slug": "NY-camp-santanoni",
    "Entry": "HT-RES-NY-camp-santanoni — Five miles of carriage road between the gate and the lake",
@@ -14288,6 +14318,6 @@
   }
  ],
  "counts": {
-  "items": 952
+  "items": 954
  }
 }
