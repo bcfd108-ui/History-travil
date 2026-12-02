@@ -2,7 +2,7 @@
 Research revision R01 • Checked 2026-11-19 • Research draft for Dash QC; not published or field verified.
 
 ## 1. Interpretive proposition
-**Strongest moment, editorial recommendation:** read a named tribal witness before looking from Celilo Park toward the reservoir. The visitor should encounter the difference between a place's apparent quiet and its remembered sound, livelihood, and obligations. This is not a hunt for a vanished people, a game on a sacred site, or a debate in which a visitor decides whose identity is authentic.
+Celilo Falls — Wy-am — was a salmon fishery, exchange center, and lived community on the Columbia River, fished for at least 10,000 years; in 1957 the closure of The Dalles Dam's gates raised the reservoir over the falls. **Strongest moment, editorial recommendation:** read a named tribal witness before looking from Celilo Park toward the reservoir. The visitor should encounter the difference between a place's apparent quiet and its remembered sound, livelihood, and obligations. This is not a hunt for a vanished people, a game on a sacred site, or a debate in which a visitor decides whose identity is authentic.
 
 Public-facing draft line: *The water changed in a day. The relationship to this place did not end.* That sentence is original editorial synthesis, not a tribal quotation.
 
