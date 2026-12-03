@@ -161,6 +161,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-painted-desert-inn",
+   "slug": "AZ-painted-desert-inn",
+   "name": "Painted Desert Inn, a CCC-built pueblo on the rim of the Painted Desert",
+   "town": "Petrified Forest National Park",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-painted-desert-inn.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AZ-two-guns",
    "slug": "AZ-two-guns",
    "name": "Two Guns, the tourist trap that outlived its highway",
@@ -181,6 +193,42 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CA-bodie.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-grandma-prisbreys-bottle-village",
+   "slug": "CA-grandma-prisbreys-bottle-village",
+   "name": "Grandma Prisbrey's Bottle Village, a third of an acre one woman built out of the dump",
+   "town": "Simi Valley",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-grandma-prisbreys-bottle-village.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-knights-ferry-bridge",
+   "slug": "CA-knights-ferry-bridge",
+   "name": "Knight's Ferry Bridge, the longest covered bridge west of the Mississippi",
+   "town": "Knights Ferry",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-knights-ferry-bridge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-watts-towers",
+   "slug": "CA-watts-towers",
+   "name": "Watts Towers of Simon Rodia, seventeen sculptures one man built alone in his yard",
+   "town": "Los Angeles",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-watts-towers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -217,6 +265,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-DE-eleutherian-mills.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-log-dogtrot-house",
+   "slug": "GA-log-dogtrot-house",
+   "name": "Log Dogtrot House, a hand-hewn dogtrot that never took electricity or plumbing",
+   "town": "Kathleen",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-log-dogtrot-house.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -989,6 +1049,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KY-louisville-water-company-pumping-station",
+   "slug": "KY-louisville-water-company-pumping-station",
+   "name": "Louisville Water Company Pumping Station, a temple and a triumphal column built to pump river water",
+   "town": "Louisville",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-louisville-water-company-pumping-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_LA-angola-state-penitentiary",
    "slug": "LA-angola-state-penitentiary",
    "name": "Louisiana State Penitentiary (Angola) — Tunica Hills plantation prison, Red Hat Cell Block, and Point Lookout",
@@ -1261,6 +1333,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MD-chesapeake-and-ohio-canal.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-peavey-haglin-experimental-concrete-grain-elevator",
+   "slug": "MN-peavey-haglin-experimental-concrete-grain-elevator",
+   "name": "Peavey–Haglin Experimental Concrete Grain Elevator, the concrete tube that proved a material",
+   "town": "St. Louis Park",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-peavey-haglin-experimental-concrete-grain-elevator.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2813,6 +2897,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NJ-lucy-the-margate-elephant",
+   "slug": "NJ-lucy-the-margate-elephant",
+   "name": "Lucy, the Margate Elephant, a six-story elephant built to sell seashore lots",
+   "town": "Margate City",
+   "state": "NJ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NJ-lucy-the-margate-elephant.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NJ-morris-canal",
    "slug": "NJ-morris-canal",
    "name": "Morris Canal, the inclined-plane canal that climbed 1,674 feet across New Jersey",
@@ -2893,6 +2989,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-OK-altus-lugert-irrigation-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-boston-avenue-methodist-church",
+   "slug": "OK-boston-avenue-methodist-church",
+   "name": "Boston Avenue Methodist Church, a skyscraper built for a congregation",
+   "town": "Tulsa",
+   "state": "OK",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OK-boston-avenue-methodist-church.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3125,6 +3233,18 @@
    "attempts": []
   },
   {
+   "id": "vq_OR-watchman-lookout-station",
+   "slug": "OR-watchman-lookout-station",
+   "name": "Watchman Lookout Station No. 68, a stone fire lookout on Crater Lake's west rim",
+   "town": "Crater Lake National Park",
+   "state": "OR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OR-watchman-lookout-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_PA-carrie-blast-furnaces",
    "slug": "PA-carrie-blast-furnaces",
    "name": "Carrie Blast Furnaces, the iron plant that outlived its own demolition",
@@ -3157,6 +3277,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-RI-lippitt-mill.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_SC-holy-cross-episcopal-church-stateburg",
+   "slug": "SC-holy-cross-episcopal-church-stateburg",
+   "name": "Holy Cross Episcopal Church, a Gothic church built of rammed earth at Stateburg",
+   "town": "Stateburg",
+   "state": "SC",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-SC-holy-cross-episcopal-church-stateburg.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3545,6 +3677,18 @@
    "attempts": []
   },
   {
+   "id": "vq_WA-teapot-dome-service-station",
+   "slug": "WA-teapot-dome-service-station",
+   "name": "Teapot Dome Service Station, a gas station built as a teapot to laugh at a scandal",
+   "town": "Zillah",
+   "state": "WA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WA-teapot-dome-service-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WA-whitman-mission",
    "slug": "WA-whitman-mission",
    "name": "Waiilatpu · Whitman Mission National Historic Site",
@@ -3553,6 +3697,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-WA-whitman-mission.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-octagon-house-watertown",
+   "slug": "WI-octagon-house-watertown",
+   "name": "Octagon House, John Richards' five-level brick octagon on the Rock River",
+   "town": "Watertown",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-octagon-house-watertown.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11730,8 +11886,8 @@
   }
  ],
  "counts": {
-  "items": 977,
+  "items": 990,
   "dated": 667,
-  "unrecorded": 310
+  "unrecorded": 323
  }
 }
