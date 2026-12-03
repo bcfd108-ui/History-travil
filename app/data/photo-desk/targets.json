@@ -1,6 +1,6 @@
 {
- "commit": "2603dbfd7067589f1c2a133f7978025ab86caed1",
- "catalogCount": 977,
+ "commit": "8f22f2f8e49ee12f31439124beb065fb3c4145c4",
+ "catalogCount": 990,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -1534,6 +1534,66 @@
      {
       "key": "Release state",
       "value": "local draft only, audio-content gap retained; no upload, publication, outreach, booking, approval or Route Group activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-painted-desert-inn",
+   "slug": "AZ-painted-desert-inn",
+   "title": "Painted Desert Inn, a CCC-built pueblo on the rim of the Painted Desert",
+   "town": "Petrified Forest National Park",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 35.08219,
+    "lon": -109.78733
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Painted Desert Inn, a CCC-built pueblo on the rim of the Painted Desert",
+   "stableName": "Painted Desert Inn",
+   "address": "",
+   "locator": {
+    "stableName": "Painted Desert Inn",
+    "address": "",
+    "latitude": "35.08219",
+    "longitude": "-109.78733",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Petrified Forest National Park"
+     },
+     {
+      "key": "County",
+      "value": "Navajo"
+     },
+     {
+      "key": "State",
+      "value": "Arizona"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Painted Desert Inn, Kachina Point, Petrified Forest National Park"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — National Park Service rustic"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 87001421"
      }
     ]
    }
@@ -3933,6 +3993,66 @@
    }
   },
   {
+   "id": "HT-CA-grandma-prisbreys-bottle-village",
+   "slug": "CA-grandma-prisbreys-bottle-village",
+   "title": "Grandma Prisbrey's Bottle Village, a third of an acre one woman built out of the dump",
+   "town": "Simi Valley",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 34.27715,
+    "lon": -118.70382
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Grandma Prisbrey's Bottle Village, a third of an acre one woman built out of the dump",
+   "stableName": "Grandma Prisbrey's Bottle Village",
+   "address": "",
+   "locator": {
+    "stableName": "Grandma Prisbrey's Bottle Village",
+    "address": "",
+    "latitude": "34.27715",
+    "longitude": "-118.70382",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Simi Valley"
+     },
+     {
+      "key": "County",
+      "value": "Ventura"
+     },
+     {
+      "key": "State",
+      "value": "California"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Grandma Prisbrey's Bottle Village, 4595 Cochran Street"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — vernacular art environments"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 96001076"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-alcatraz-island",
    "slug": "CA-alcatraz-island",
    "title": "HT-RES-CA-alcatraz-island — A fortress, a military prison, and a federal penitentiary on one bay island",
@@ -4319,6 +4439,66 @@
      {
       "key": "Permanent rule",
       "value": "**a historic road or district pin is not a public entrance.** No geocoded pin, historic camp address, private residential locator or inferred route is supplied."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-knights-ferry-bridge",
+   "slug": "CA-knights-ferry-bridge",
+   "title": "Knight's Ferry Bridge, the longest covered bridge west of the Mississippi",
+   "town": "Knights Ferry",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 37.81942,
+    "lon": -120.66372
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Knight's Ferry Bridge, the longest covered bridge west of the Mississippi",
+   "stableName": "Knight's Ferry Bridge",
+   "address": "",
+   "locator": {
+    "stableName": "Knight's Ferry Bridge",
+    "address": "",
+    "latitude": "37.81942",
+    "longitude": "-120.66372",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Knights Ferry"
+     },
+     {
+      "key": "County",
+      "value": "Stanislaus"
+     },
+     {
+      "key": "State",
+      "value": "California"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Knight's Ferry Bridge, bypassed Stockton–Sonora Road, Knights Ferry"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — covered bridges"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; Library of Congress HAER CA-314 (item ca3186); NPGallery NRIS 12001014"
      }
     ]
    }
@@ -4828,6 +5008,66 @@
      {
       "key": "Official manager/operator",
       "value": "California State Parks [1,2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-watts-towers",
+   "slug": "CA-watts-towers",
+   "title": "Watts Towers of Simon Rodia, seventeen sculptures one man built alone in his yard",
+   "town": "Los Angeles",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 33.93699,
+    "lon": -118.23839
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Watts Towers of Simon Rodia, seventeen sculptures one man built alone in his yard",
+   "stableName": "Watts Towers of Simon Rodia (Nuestro Pueblo)",
+   "address": "",
+   "locator": {
+    "stableName": "Watts Towers of Simon Rodia (Nuestro Pueblo)",
+    "address": "",
+    "latitude": "33.93699",
+    "longitude": "-118.23839",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Los Angeles"
+     },
+     {
+      "key": "County",
+      "value": "Los Angeles"
+     },
+     {
+      "key": "State",
+      "value": "California"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Watts Towers of Simon Rodia, 1765 East 107th Street"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — vernacular art environments"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 77000297"
      }
     ]
    }
@@ -6872,6 +7112,66 @@
      {
       "key": "Official manager/operator",
       "value": "National Infantry Museum and Soldier Center, U.S. Army Museum Enterprise [1, 3]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-log-dogtrot-house",
+   "slug": "GA-log-dogtrot-house",
+   "title": "Log Dogtrot House, a hand-hewn dogtrot that never took electricity or plumbing",
+   "town": "Kathleen",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": {
+    "lat": 32.49422,
+    "lon": -83.60119
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Log Dogtrot House, a hand-hewn dogtrot that never took electricity or plumbing",
+   "stableName": "Log Dogtrot House (Robert C. Bryan House)",
+   "address": "",
+   "locator": {
+    "stableName": "Log Dogtrot House (Robert C. Bryan House)",
+    "address": "",
+    "latitude": "32.49422",
+    "longitude": "-83.60119",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Kathleen"
+     },
+     {
+      "key": "County",
+      "value": "Houston"
+     },
+     {
+      "key": "State",
+      "value": "Georgia"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Log Dogtrot House, Kathleen vicinity"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — log vernacular"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 91000681"
      }
     ]
    }
@@ -16494,6 +16794,66 @@
    }
   },
   {
+   "id": "HT-KY-louisville-water-company-pumping-station",
+   "slug": "KY-louisville-water-company-pumping-station",
+   "title": "Louisville Water Company Pumping Station, a temple and a triumphal column built to pump river water",
+   "town": "Louisville",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": {
+    "lat": 38.28056,
+    "lon": -85.70139
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Louisville Water Company Pumping Station, a temple and a triumphal column built to pump river water",
+   "stableName": "Louisville Water Company Pumping Station",
+   "address": "",
+   "locator": {
+    "stableName": "Louisville Water Company Pumping Station",
+    "address": "",
+    "latitude": "38.28056",
+    "longitude": "-85.70139",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Louisville"
+     },
+     {
+      "key": "County",
+      "value": "Jefferson"
+     },
+     {
+      "key": "State",
+      "value": "Kentucky"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Louisville Water Company Pumping Station, Zorn Avenue"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — monumental industrial classicism"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 71000348"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-LA-1850-house",
    "slug": "LA-1850-house",
    "title": "1850 House — a Baroness's Paris row house, its enslaved and immigrant workers, and a middle-class interior that belongs to no single family",
@@ -21204,6 +21564,63 @@
      {
       "key": "Official manager/operator",
       "value": "Winona County Historical Society (visitor anchor)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MN-peavey-haglin-experimental-concrete-grain-elevator",
+   "slug": "MN-peavey-haglin-experimental-concrete-grain-elevator",
+   "title": "Peavey–Haglin Experimental Concrete Grain Elevator, the concrete tube that proved a material",
+   "town": "St. Louis Park",
+   "state": "Minnesota",
+   "stateCode": "MN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Peavey–Haglin Experimental Concrete Grain Elevator, the concrete tube that proved a material",
+   "stableName": "Peavey–Haglin Experimental Concrete Grain Elevator",
+   "address": "",
+   "locator": {
+    "stableName": "Peavey–Haglin Experimental Concrete Grain Elevator",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "St. Louis Park"
+     },
+     {
+      "key": "County",
+      "value": "Hennepin"
+     },
+     {
+      "key": "State",
+      "value": "Minnesota"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Peavey–Haglin Experimental Concrete Grain Elevator, southeast corner of Highways 7 and 100"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — industrial concrete firsts"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 78001547"
      }
     ]
    }
@@ -34354,6 +34771,66 @@
    }
   },
   {
+   "id": "HT-NJ-lucy-the-margate-elephant",
+   "slug": "NJ-lucy-the-margate-elephant",
+   "title": "Lucy, the Margate Elephant, a six-story elephant built to sell seashore lots",
+   "town": "Margate City",
+   "state": "New Jersey",
+   "stateCode": "NJ",
+   "coordinates": {
+    "lat": 39.32083,
+    "lon": -74.51222
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Lucy, the Margate Elephant, a six-story elephant built to sell seashore lots",
+   "stableName": "Lucy, the Margate Elephant (Elephant Hotel)",
+   "address": "",
+   "locator": {
+    "stableName": "Lucy, the Margate Elephant (Elephant Hotel)",
+    "address": "",
+    "latitude": "39.32083",
+    "longitude": "-74.51222",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Margate City"
+     },
+     {
+      "key": "County",
+      "value": "Atlantic"
+     },
+     {
+      "key": "State",
+      "value": "New Jersey"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Lucy, the Margate Elephant, Atlantic Avenue & Decatur Street"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — novelty architecture"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 71000493"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NJ-morris-canal",
    "slug": "NJ-morris-canal",
    "title": "Morris Canal, the inclined-plane canal that climbed 1,674 feet across New Jersey",
@@ -38534,6 +39011,66 @@
    }
   },
   {
+   "id": "HT-OK-boston-avenue-methodist-church",
+   "slug": "OK-boston-avenue-methodist-church",
+   "title": "Boston Avenue Methodist Church, a skyscraper built for a congregation",
+   "town": "Tulsa",
+   "state": "Oklahoma",
+   "stateCode": "OK",
+   "coordinates": {
+    "lat": 36.14204,
+    "lon": -95.9845
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Boston Avenue Methodist Church, a skyscraper built for a congregation",
+   "stableName": "Boston Avenue Methodist Episcopal Church South (Boston Avenue Methodist Church)",
+   "address": "",
+   "locator": {
+    "stableName": "Boston Avenue Methodist Episcopal Church South (Boston Avenue Methodist Church)",
+    "address": "",
+    "latitude": "36.14204",
+    "longitude": "-95.98450",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Tulsa"
+     },
+     {
+      "key": "County",
+      "value": "Tulsa"
+     },
+     {
+      "key": "State",
+      "value": "Oklahoma"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Boston Avenue Methodist Church, 1301 South Boston Avenue"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — Art Deco sacred architecture"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 78002270"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-OK-clinton-route-66-road-work",
    "slug": "OK-clinton-route-66-road-work",
    "title": "Clinton: the road made the work, then moved it",
@@ -40728,6 +41265,63 @@
    }
   },
   {
+   "id": "HT-OR-watchman-lookout-station",
+   "slug": "OR-watchman-lookout-station",
+   "title": "Watchman Lookout Station No. 68, a stone fire lookout on Crater Lake's west rim",
+   "town": "Crater Lake National Park",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Watchman Lookout Station No. 68, a stone fire lookout on Crater Lake's west rim",
+   "stableName": "Watchman Lookout Station No. 68 (Building #168)",
+   "address": "",
+   "locator": {
+    "stableName": "Watchman Lookout Station No. 68 (Building #168)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Crater Lake National Park"
+     },
+     {
+      "key": "County",
+      "value": "Klamath"
+     },
+     {
+      "key": "State",
+      "value": "Oregon"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Watchman Lookout Station, The Watchman, Crater Lake National Park"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — National Park Service rustic"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 88002626"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-OR-yaquina-lightkeepers",
    "slug": "OR-yaquina-lightkeepers",
    "title": "Yaquina Head lightkeepers: a station's work between the dramatic moments",
@@ -41725,6 +42319,66 @@
      {
       "key": "Official manager/operator",
       "value": "National Park Service"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-SC-holy-cross-episcopal-church-stateburg",
+   "slug": "SC-holy-cross-episcopal-church-stateburg",
+   "title": "Holy Cross Episcopal Church, a Gothic church built of rammed earth at Stateburg",
+   "town": "Stateburg",
+   "state": "South Carolina",
+   "stateCode": "SC",
+   "coordinates": {
+    "lat": 33.95417,
+    "lon": -80.53194
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Holy Cross Episcopal Church, a Gothic church built of rammed earth at Stateburg",
+   "stableName": "Holy Cross Episcopal Church (Church of the Holy Cross)",
+   "address": "",
+   "locator": {
+    "stableName": "Holy Cross Episcopal Church (Church of the Holy Cross)",
+    "address": "",
+    "latitude": "33.95417",
+    "longitude": "-80.53194",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Stateburg"
+     },
+     {
+      "key": "County",
+      "value": "Sumter"
+     },
+     {
+      "key": "State",
+      "value": "South Carolina"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Holy Cross Episcopal Church, SC Highway 261, Stateburg"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — rammed-earth construction"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 73001732"
      }
     ]
    }
@@ -48479,6 +49133,63 @@
    }
   },
   {
+   "id": "HT-WA-teapot-dome-service-station",
+   "slug": "WA-teapot-dome-service-station",
+   "title": "Teapot Dome Service Station, a gas station built as a teapot to laugh at a scandal",
+   "town": "Zillah",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Teapot Dome Service Station, a gas station built as a teapot to laugh at a scandal",
+   "stableName": "Teapot Dome Service Station",
+   "address": "",
+   "locator": {
+    "stableName": "Teapot Dome Service Station",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Zillah"
+     },
+     {
+      "key": "County",
+      "value": "Yakima"
+     },
+     {
+      "key": "State",
+      "value": "Washington"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Teapot Dome Service Station, Old State Highway 12, Zillah"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — roadside mimetic architecture"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 85001943"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WA-whitman-mission",
    "slug": "WA-whitman-mission",
    "title": "Waiilatpu · Whitman Mission National Historic Site",
@@ -49099,6 +49810,66 @@
      {
       "key": "Status",
       "value": "research draft; Wisconsin seed catalog; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WI-octagon-house-watertown",
+   "slug": "WI-octagon-house-watertown",
+   "title": "Octagon House, John Richards' five-level brick octagon on the Rock River",
+   "town": "Watertown",
+   "state": "Wisconsin",
+   "stateCode": "WI",
+   "coordinates": {
+    "lat": 43.17972,
+    "lon": -88.70583
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Octagon House, John Richards' five-level brick octagon on the Rock River",
+   "stableName": "Octagon House (Richards Octagon House)",
+   "address": "",
+   "locator": {
+    "stableName": "Octagon House (Richards Octagon House)",
+    "address": "",
+    "latitude": "43.17972",
+    "longitude": "-88.70583",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Watertown"
+     },
+     {
+      "key": "County",
+      "value": "Jefferson"
+     },
+     {
+      "key": "State",
+      "value": "Wisconsin"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Octagon House, 919 Charles Street"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Architecture wave — octagon houses"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 71000039"
      }
     ]
    }
