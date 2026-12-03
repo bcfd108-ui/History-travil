@@ -1,6 +1,6 @@
 {
- "commit": "478df47067614a1a001c794a586b22b1ea0613b0",
- "catalogCount": 991,
+ "commit": "14a67a272f76c5920d873a497672775981ba7f80",
+ "catalogCount": 999,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -4350,6 +4350,54 @@
    }
   },
   {
+   "id": "HT-CA-san-francisco-tadich-grill",
+   "slug": "CA-san-francisco-tadich-grill",
+   "title": "HT-RES-CA-san-francisco-tadich-grill — A waterfront food stand's lineage, carried inland to California Street",
+   "town": "San Francisco",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 37.79356,
+    "lon": -122.39948
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CA-san-francisco-tadich-grill — A waterfront food stand's lineage, carried inland to California Street",
+   "stableName": "Tadich Grill",
+   "address": "240 California Street, San Francisco, CA 94111",
+   "locator": {
+    "stableName": "Tadich Grill",
+    "address": "240 California Street, San Francisco, CA 94111",
+    "latitude": "37.79356",
+    "longitude": "-122.39948",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 240 California Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-14298",
+    "registerUrl": "",
+    "operator": "Tadich Grill",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "San Francisco"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 240 California Street, San Francisco, CA 94111"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-tule-lake-reflection",
    "slug": "CA-tule-lake-reflection",
    "title": "HT-RES-CA-tule-lake-reflection — A family behind a label",
@@ -5758,6 +5806,54 @@
    }
   },
   {
+   "id": "HT-CO-denver-buckhorn-exchange",
+   "slug": "CO-denver-buckhorn-exchange",
+   "title": "HT-RES-CO-denver-buckhorn-exchange — An 1893 saloon in an 1886 brick block beside Denver's old railroad yards",
+   "town": "Denver",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 39.73225,
+    "lon": -105.00513
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CO-denver-buckhorn-exchange — An 1893 saloon in an 1886 brick block beside Denver's old railroad yards",
+   "stableName": "Buckhorn Exchange",
+   "address": "1000 Osage Street, Denver, CO 80204",
+   "locator": {
+    "stableName": "Buckhorn Exchange",
+    "address": "1000 Osage Street, Denver, CO 80204",
+    "latitude": "39.73225",
+    "longitude": "-105.00513",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 1000 Osage Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-48454",
+    "registerUrl": "",
+    "operator": "Buckhorn Exchange",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Denver"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 1000 Osage Street, Denver, CO 80204"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CO-denver-chicano-education",
    "slug": "CO-denver-chicano-education",
    "title": "HT-RES-CO-denver-chicano-education — Who belongs in the lesson?",
@@ -7112,6 +7208,102 @@
      {
       "key": "Official manager/operator",
       "value": "National Infantry Museum and Soldier Center, U.S. Army Museum Enterprise [1, 3]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-savannah-habersham-house-olde-pink-house",
+   "slug": "GA-savannah-habersham-house-olde-pink-house",
+   "title": "HT-RES-GA-savannah-habersham-house-olde-pink-house — A Habersham residence turned bank, now a dining room on Reynolds Square",
+   "town": "Savannah",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": {
+    "lat": 32.07964,
+    "lon": -81.08982
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-GA-savannah-habersham-house-olde-pink-house — A Habersham residence turned bank, now a dining room on Reynolds Square",
+   "stableName": "Habersham House / The Olde Pink House",
+   "address": "23 Abercorn Street, Savannah, GA 31401",
+   "locator": {
+    "stableName": "Habersham House / The Olde Pink House",
+    "address": "23 Abercorn Street, Savannah, GA 31401",
+    "latitude": "32.07964",
+    "longitude": "-81.08982",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 23 Abercorn Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-csas-00631",
+    "registerUrl": "",
+    "operator": "Habersham House / The Olde Pink House",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Savannah"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 23 Abercorn Street, Savannah, GA 31401"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-savannah-pirates-house",
+   "slug": "GA-savannah-pirates-house",
+   "title": "HT-RES-GA-savannah-pirates-house — An inn at Trustees' Garden, altered in plain sight",
+   "town": "Savannah",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": {
+    "lat": 32.07806,
+    "lon": -81.0839
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-GA-savannah-pirates-house — An inn at Trustees' Garden, altered in plain sight",
+   "stableName": "The Pirates' House",
+   "address": "20 East Broad Street, Savannah, GA 31401",
+   "locator": {
+    "stableName": "The Pirates' House",
+    "address": "20 East Broad Street, Savannah, GA 31401",
+    "latitude": "32.07806",
+    "longitude": "-81.08390",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 20 East Broad Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-43545",
+    "registerUrl": "",
+    "operator": "The Pirates' House",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Savannah"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 20 East Broad Street, Savannah, GA 31401"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -17629,6 +17821,54 @@
    }
   },
   {
+   "id": "HT-LA-new-orleans-antoines",
+   "slug": "LA-new-orleans-antoines",
+   "title": "HT-RES-LA-new-orleans-antoines — An 1840 founding carried to Saint Louis Street in 1868, still a family dining room",
+   "town": "New Orleans",
+   "state": "Louisiana",
+   "stateCode": "LA",
+   "coordinates": {
+    "lat": 29.95673,
+    "lon": -90.06642
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-LA-new-orleans-antoines — An 1840 founding carried to Saint Louis Street in 1868, still a family dining room",
+   "stableName": "Antoine's Restaurant",
+   "address": "713 Saint Louis Street, New Orleans, LA 70130",
+   "locator": {
+    "stableName": "Antoine's Restaurant",
+    "address": "713 Saint Louis Street, New Orleans, LA 70130",
+    "latitude": "29.95673",
+    "longitude": "-90.06642",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 713 Saint Louis Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-16372",
+    "registerUrl": "",
+    "operator": "Antoine's Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New Orleans"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 713 Saint Louis Street, New Orleans, LA 70130"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-LA-jackson-square-st-louis-cathedral",
    "slug": "LA-jackson-square-st-louis-cathedral",
    "title": "Jackson Square and St. Louis Cathedral — the Place d'Armes and its church",
@@ -19597,6 +19837,54 @@
      {
       "key": "Photo Points",
       "value": "** None"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MA-boston-union-oyster-house",
+   "slug": "MA-boston-union-oyster-house",
+   "title": "HT-RES-MA-boston-union-oyster-house — A shopfront that became an oyster counter in 1826",
+   "town": "Boston",
+   "state": "Massachusetts",
+   "stateCode": "MA",
+   "coordinates": {
+    "lat": 42.36128,
+    "lon": -71.05688
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MA-boston-union-oyster-house — A shopfront that became an oyster counter in 1826",
+   "stableName": "Union Oyster House",
+   "address": "41 Union Street, Boston, MA 02108",
+   "locator": {
+    "stableName": "Union Oyster House",
+    "address": "41 Union Street, Boston, MA 02108",
+    "latitude": "42.36128",
+    "longitude": "-71.05688",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 41 Union Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS MASS,13-BOST,45--1; ma0923.photos.076194p",
+    "registerUrl": "",
+    "operator": "Union Oyster House",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Boston"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 41 Union Street, Boston, MA 02108"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -36438,6 +36726,54 @@
    }
   },
   {
+   "id": "HT-NY-new-york-fraunces-tavern",
+   "slug": "NY-new-york-fraunces-tavern",
+   "title": "HT-RES-NY-new-york-fraunces-tavern — The Pearl Street tavern corner, before and after the 1907 restoration",
+   "town": "New York",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": {
+    "lat": 40.70344,
+    "lon": -74.01135
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NY-new-york-fraunces-tavern — The Pearl Street tavern corner, before and after the 1907 restoration",
+   "stableName": "Fraunces Tavern",
+   "address": "54 Pearl Street, New York, NY 10004",
+   "locator": {
+    "stableName": "Fraunces Tavern",
+    "address": "54 Pearl Street, New York, NY 10004",
+    "latitude": "40.70344",
+    "longitude": "-74.01135",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 54 Pearl Street address.",
+    "nrhp": "08000140",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-det-4a29894",
+    "registerUrl": "",
+    "operator": "Fraunces Tavern",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New York City"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 54 Pearl Street, New York, NY 10004"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NY-niagara-reservation",
    "slug": "NY-niagara-reservation",
    "title": "HT-RES-NY-niagara-reservation — The falls fenced off, bought back, and wired for power",
@@ -47608,6 +47944,54 @@
      {
       "key": "Search lead",
       "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 66000796"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-VA-alexandria-gadsbys-tavern",
+   "slug": "VA-alexandria-gadsbys-tavern",
+   "title": "HT-RES-VA-alexandria-gadsbys-tavern — Two brick buildings — about 1785 and 1792 — behind one tavern name",
+   "town": "Alexandria",
+   "state": "Virginia",
+   "stateCode": "VA",
+   "coordinates": {
+    "lat": 38.80562,
+    "lon": -77.04355
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-VA-alexandria-gadsbys-tavern — Two brick buildings — about 1785 and 1792 — behind one tavern name",
+   "stableName": "Gadsby's Tavern Restaurant",
+   "address": "138 North Royal Street, Alexandria, VA 22314",
+   "locator": {
+    "stableName": "Gadsby's Tavern Restaurant",
+    "address": "138 North Royal Street, Alexandria, VA 22314",
+    "latitude": "38.80562",
+    "longitude": "-77.04355",
+    "coordinateSource": "Street-address geocode, full-address match, checked by Dash Dec 3, 2026. Point is the 138 North Royal Street address.",
+    "nrhp": "66000913",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Virginia DHR 100-0029; HABS 1936 image 2",
+    "registerUrl": "",
+    "operator": "Gadsby's Tavern Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Alexandria"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 138 North Royal Street, Alexandria, VA 22314"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant areas open to customers during service; no restricted areas or adjoining sites"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
      }
     ]
    }
