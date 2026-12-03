@@ -156848,7 +156848,7 @@
   {
    "id": "lq_cd5c4af234d30868",
    "projectedSlug": "pa-cornwall-iron-furnace",
-   "targetSlug": null,
+   "targetSlug": "PA-cornwall-iron-furnace",
    "name": "Cornwall Iron Furnace",
    "town": "Cornwall",
    "county": "Lebanon",
@@ -156864,8 +156864,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 60,
-   "queued": 6920
+   "published": 61,
+   "queued": 6919
   },
   "byState": {
    "AK": 121,
