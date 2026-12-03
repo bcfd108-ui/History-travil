@@ -10781,6 +10781,18 @@
    "attempts": []
   },
   {
+   "id": "vq_PA-pennhurst-state-school",
+   "slug": "PA-pennhurst-state-school",
+   "name": "HT-RES-PA-pennhurst-state-school — A cottage-plan state school built for 500 people and filled with more than 3,500, closed by the movement its residents started",
+   "town": "Spring City",
+   "state": "PA",
+   "verifiedOn": "2026-11-22",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-PA-pennhurst-state-school.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_PA-valley-forge",
    "slug": "PA-valley-forge",
    "name": "HT-RES-PA-valley-forge — The stone house at the edge of a log city of twelve thousand",
@@ -11886,8 +11898,8 @@
   }
  ],
  "counts": {
-  "items": 990,
-  "dated": 667,
+  "items": 991,
+  "dated": 668,
   "unrecorded": 323
  }
 }
