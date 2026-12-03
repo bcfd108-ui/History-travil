@@ -197,6 +197,30 @@
    "attempts": []
   },
   {
+   "id": "vq_CT-cheney-brothers-manchester",
+   "slug": "CT-cheney-brothers-manchester",
+   "name": "Cheney Brothers Historic District, the silk-mill village of South Manchester",
+   "town": "Manchester",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-cheney-brothers-manchester.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-eleutherian-mills",
+   "slug": "DE-eleutherian-mills",
+   "name": "Eleutherian Mills, the du Pont black powder works on Brandywine Creek",
+   "town": "Greenville",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-eleutherian-mills.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_IA-amana-woolen-mill-workers",
    "slug": "IA-amana-woolen-mill-workers",
    "name": "Amana — The weaver who went out to buy wool",
@@ -1201,6 +1225,42 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-LA-whitney-plantation.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MA-holyoke-canal-system",
+   "slug": "MA-holyoke-canal-system",
+   "name": "Holyoke Canal System, three levels of power canals under the Connecticut River dam",
+   "town": "Holyoke",
+   "state": "MA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MA-holyoke-canal-system.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MA-new-bedford-whaling-district",
+   "slug": "MA-new-bedford-whaling-district",
+   "name": "New Bedford Historic District, the whaling port's counting-room quarter",
+   "town": "New Bedford",
+   "state": "MA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MA-new-bedford-whaling-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MD-chesapeake-and-ohio-canal",
+   "slug": "MD-chesapeake-and-ohio-canal",
+   "name": "Chesapeake and Ohio Canal, 184.5 miles of towpath from Georgetown to Cumberland",
+   "town": "Georgetown",
+   "state": "MD",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MD-chesapeake-and-ohio-canal.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2741,6 +2801,30 @@
    "attempts": []
   },
   {
+   "id": "vq_NJ-delaware-and-raritan-canal",
+   "slug": "NJ-delaware-and-raritan-canal",
+   "name": "Delaware and Raritan Canal, the coal-carrying waterway across New Jersey",
+   "town": "Trenton",
+   "state": "NJ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NJ-delaware-and-raritan-canal.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NJ-morris-canal",
+   "slug": "NJ-morris-canal",
+   "name": "Morris Canal, the inclined-plane canal that climbed 1,674 feet across New Jersey",
+   "town": "Phillipsburg",
+   "state": "NJ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NJ-morris-canal.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NV-henderson-wartime-households",
    "slug": "NV-henderson-wartime-households",
    "name": "Henderson wartime households: making a home was work, too",
@@ -2773,6 +2857,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NY-harmony-mills-cohoes.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NY-old-croton-aqueduct",
+   "slug": "NY-old-croton-aqueduct",
+   "name": "Old Croton Aqueduct, the gravity line that carried Croton River water forty miles to New York City",
+   "town": "Ossining",
+   "state": "NY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NY-old-croton-aqueduct.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3037,6 +3133,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-PA-carrie-blast-furnaces.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_PA-cornwall-iron-furnace",
+   "slug": "PA-cornwall-iron-furnace",
+   "name": "Cornwall Iron Furnace, the charcoal furnace that ran from 1742 to 1883 beside the great ore banks",
+   "town": "Cornwall",
+   "state": "PA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-PA-cornwall-iron-furnace.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_RI-lippitt-mill",
+   "slug": "RI-lippitt-mill",
+   "name": "Lippitt Mill, the 1809 wood-frame cotton mill on Main Street, West Warwick",
+   "town": "West Warwick",
+   "state": "RI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-RI-lippitt-mill.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3349,6 +3469,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-UT-ogden-union-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_VT-robbins-and-lawrence-armory",
+   "slug": "VT-robbins-and-lawrence-armory",
+   "name": "Robbins and Lawrence Armory and Machine Shop, the interchangeable-parts armory at Windsor",
+   "town": "Windsor",
+   "state": "VT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-VT-robbins-and-lawrence-armory.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11598,8 +11730,8 @@
   }
  ],
  "counts": {
-  "items": 966,
+  "items": 977,
   "dated": 667,
-  "unrecorded": 299
+  "unrecorded": 310
  }
 }
