@@ -1,6 +1,6 @@
 {
- "commit": "7eb480b2aabcea98b55c049a75a204bb0e442403",
- "catalogCount": 966,
+ "commit": "2603dbfd7067589f1c2a133f7978025ab86caed1",
+ "catalogCount": 977,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -6093,6 +6093,63 @@
    }
   },
   {
+   "id": "HT-CT-cheney-brothers-manchester",
+   "slug": "CT-cheney-brothers-manchester",
+   "title": "Cheney Brothers Historic District, the silk-mill village of South Manchester",
+   "town": "Manchester",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cheney Brothers Historic District, the silk-mill village of South Manchester",
+   "stableName": "Cheney Brothers Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Cheney Brothers Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Manchester"
+     },
+     {
+      "key": "County",
+      "value": "Hartford"
+     },
+     {
+      "key": "State",
+      "value": "Connecticut"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Cheney Brothers Historic District, South Manchester"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Connecticut mill villages"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 78002885"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CT-coventry-nathan-hale-homestead",
    "slug": "CT-coventry-nathan-hale-homestead",
    "title": "HT-RES-CT-coventry-nathan-hale-homestead — Coventry: the farm Nathan Hale grew up on",
@@ -6302,6 +6359,63 @@
      {
       "key": "Town",
       "value": "Woodstock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-eleutherian-mills",
+   "slug": "DE-eleutherian-mills",
+   "title": "Eleutherian Mills, the du Pont black powder works on Brandywine Creek",
+   "town": "Greenville",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Eleutherian Mills, the du Pont black powder works on Brandywine Creek",
+   "stableName": "Eleutherian Mills",
+   "address": "",
+   "locator": {
+    "stableName": "Eleutherian Mills",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Greenville"
+     },
+     {
+      "key": "County",
+      "value": "New Castle"
+     },
+     {
+      "key": "State",
+      "value": "Delaware"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Eleutherian Mills — Hagley Museum, Brandywine Creek"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Brandywine industry"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 66000259"
      }
     ]
    }
@@ -18734,6 +18848,63 @@
    }
   },
   {
+   "id": "HT-MD-chesapeake-and-ohio-canal",
+   "slug": "MD-chesapeake-and-ohio-canal",
+   "title": "Chesapeake and Ohio Canal, 184.5 miles of towpath from Georgetown to Cumberland",
+   "town": "Georgetown",
+   "state": "Maryland",
+   "stateCode": "MD",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Chesapeake and Ohio Canal, 184.5 miles of towpath from Georgetown to Cumberland",
+   "stableName": "Chesapeake and Ohio Canal National Historical Park",
+   "address": "",
+   "locator": {
+    "stableName": "Chesapeake and Ohio Canal National Historical Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Georgetown"
+     },
+     {
+      "key": "County",
+      "value": "District of Columbia"
+     },
+     {
+      "key": "State",
+      "value": "Maryland"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Chesapeake and Ohio Canal, Georgetown to Cumberland"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Potomac canal corridor"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 66000036"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MD-annapolis-chase-lloyd-house",
    "slug": "MD-annapolis-chase-lloyd-house",
    "title": "HT-RES-MD-annapolis-chase-lloyd-house — Annapolis: the mansion a signer began",
@@ -18892,6 +19063,63 @@
      {
       "key": "Photo Points",
       "value": "** None"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MA-holyoke-canal-system",
+   "slug": "MA-holyoke-canal-system",
+   "title": "Holyoke Canal System, three levels of power canals under the Connecticut River dam",
+   "town": "Holyoke",
+   "state": "Massachusetts",
+   "stateCode": "MA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Holyoke Canal System, three levels of power canals under the Connecticut River dam",
+   "stableName": "Holyoke Canal System",
+   "address": "",
+   "locator": {
+    "stableName": "Holyoke Canal System",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Holyoke"
+     },
+     {
+      "key": "County",
+      "value": "Hampden"
+     },
+     {
+      "key": "State",
+      "value": "Massachusetts"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Holyoke Canal System, downtown Holyoke"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Massachusetts water power"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 80000473"
      }
     ]
    }
@@ -19189,6 +19417,63 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MA-new-bedford-whaling-district",
+   "slug": "MA-new-bedford-whaling-district",
+   "title": "New Bedford Historic District, the whaling port's counting-room quarter",
+   "town": "New Bedford",
+   "state": "Massachusetts",
+   "stateCode": "MA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "New Bedford Historic District, the whaling port's counting-room quarter",
+   "stableName": "New Bedford Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "New Bedford Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "New Bedford"
+     },
+     {
+      "key": "County",
+      "value": "Bristol"
+     },
+     {
+      "key": "State",
+      "value": "Massachusetts"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "New Bedford Historic District, downtown New Bedford"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Massachusetts maritime"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 66000773"
      }
     ]
    }
@@ -33507,6 +33792,63 @@
    }
   },
   {
+   "id": "HT-NJ-delaware-and-raritan-canal",
+   "slug": "NJ-delaware-and-raritan-canal",
+   "title": "Delaware and Raritan Canal, the coal-carrying waterway across New Jersey",
+   "town": "Trenton",
+   "state": "New Jersey",
+   "stateCode": "NJ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Delaware and Raritan Canal, the coal-carrying waterway across New Jersey",
+   "stableName": "Delaware and Raritan Canal",
+   "address": "",
+   "locator": {
+    "stableName": "Delaware and Raritan Canal",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Trenton"
+     },
+     {
+      "key": "County",
+      "value": "Mercer"
+     },
+     {
+      "key": "State",
+      "value": "New Jersey"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Delaware and Raritan Canal, Bordentown to New Brunswick, with feeder"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — New Jersey canals"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 73001105"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NJ-allaire-village",
    "slug": "NJ-allaire-village",
    "title": "HT-RES-NJ-allaire-village — A steam engine maker's iron town, kept at its peak year",
@@ -34007,6 +34349,63 @@
      {
       "key": "Status",
       "value": "research draft; New Jersey seed catalog; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NJ-morris-canal",
+   "slug": "NJ-morris-canal",
+   "title": "Morris Canal, the inclined-plane canal that climbed 1,674 feet across New Jersey",
+   "town": "Phillipsburg",
+   "state": "New Jersey",
+   "stateCode": "NJ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Morris Canal, the inclined-plane canal that climbed 1,674 feet across New Jersey",
+   "stableName": "Morris Canal",
+   "address": "",
+   "locator": {
+    "stableName": "Morris Canal",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Phillipsburg"
+     },
+     {
+      "key": "County",
+      "value": "Warren"
+     },
+     {
+      "key": "State",
+      "value": "New Jersey"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Morris Canal, Phillipsburg to Jersey City"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — New Jersey canals"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 74002228"
      }
     ]
    }
@@ -35782,6 +36181,63 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NY-old-croton-aqueduct",
+   "slug": "NY-old-croton-aqueduct",
+   "title": "Old Croton Aqueduct, the gravity line that carried Croton River water forty miles to New York City",
+   "town": "Ossining",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old Croton Aqueduct, the gravity line that carried Croton River water forty miles to New York City",
+   "stableName": "Croton Aqueduct (Old Croton Aqueduct)",
+   "address": "",
+   "locator": {
+    "stableName": "Croton Aqueduct (Old Croton Aqueduct)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Ossining"
+     },
+     {
+      "key": "County",
+      "value": "Westchester"
+     },
+     {
+      "key": "State",
+      "value": "New York"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Old Croton Aqueduct, New Croton Dam to High Bridge"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — New York water and canal works"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 74001324"
      }
     ]
    }
@@ -40416,6 +40872,63 @@
    }
   },
   {
+   "id": "HT-PA-cornwall-iron-furnace",
+   "slug": "PA-cornwall-iron-furnace",
+   "title": "Cornwall Iron Furnace, the charcoal furnace that ran from 1742 to 1883 beside the great ore banks",
+   "town": "Cornwall",
+   "state": "Pennsylvania",
+   "stateCode": "PA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cornwall Iron Furnace, the charcoal furnace that ran from 1742 to 1883 beside the great ore banks",
+   "stableName": "Cornwall Iron Furnace",
+   "address": "",
+   "locator": {
+    "stableName": "Cornwall Iron Furnace",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Cornwall"
+     },
+     {
+      "key": "County",
+      "value": "Lebanon"
+     },
+     {
+      "key": "State",
+      "value": "Pennsylvania"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Cornwall Iron Furnace, Cornwall Borough"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Pennsylvania iron"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 66000671"
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-PA-flight-93-national-memorial-reflection",
    "slug": "PA-flight-93-national-memorial-reflection",
    "title": "Flight 93: a common field and forty names",
@@ -41095,6 +41608,66 @@
      {
       "key": "Status",
       "value": "research draft; Rhode Island seed catalog; hunts disabled."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-RI-lippitt-mill",
+   "slug": "RI-lippitt-mill",
+   "title": "Lippitt Mill, the 1809 wood-frame cotton mill on Main Street, West Warwick",
+   "town": "West Warwick",
+   "state": "Rhode Island",
+   "stateCode": "RI",
+   "coordinates": {
+    "lat": 41.72003,
+    "lon": -71.52721
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Lippitt Mill, the 1809 wood-frame cotton mill on Main Street, West Warwick",
+   "stableName": "Lippitt Mill",
+   "address": "",
+   "locator": {
+    "stableName": "Lippitt Mill",
+    "address": "",
+    "latitude": "41.72003",
+    "longitude": "-71.52721",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "West Warwick"
+     },
+     {
+      "key": "County",
+      "value": "Kent"
+     },
+     {
+      "key": "State",
+      "value": "Rhode Island"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "Lippitt Mill, 825 Main Street, West Warwick"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Rhode Island mills"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 74000053"
      }
     ]
    }
@@ -46276,6 +46849,66 @@
      {
       "key": "Town",
       "value": "Montpelier"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-VT-robbins-and-lawrence-armory",
+   "slug": "VT-robbins-and-lawrence-armory",
+   "title": "Robbins and Lawrence Armory and Machine Shop, the interchangeable-parts armory at Windsor",
+   "town": "Windsor",
+   "state": "Vermont",
+   "stateCode": "VT",
+   "coordinates": {
+    "lat": 43.47275,
+    "lon": -72.38972
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Robbins and Lawrence Armory and Machine Shop, the interchangeable-parts armory at Windsor",
+   "stableName": "Robbins and Lawrence Armory and Machine Shop (American Precision Museum)",
+   "address": "",
+   "locator": {
+    "stableName": "Robbins and Lawrence Armory and Machine Shop (American Precision Museum)",
+    "address": "",
+    "latitude": "43.47275",
+    "longitude": "-72.38972",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Field",
+      "value": "Entry"
+     },
+     {
+      "key": "Town",
+      "value": "Windsor"
+     },
+     {
+      "key": "County",
+      "value": "Windsor"
+     },
+     {
+      "key": "State",
+      "value": "Vermont"
+     },
+     {
+      "key": "Current site or collection",
+      "value": "American Precision Museum, 196 Main Street, Windsor"
+     },
+     {
+      "key": "Route or collection grouping",
+      "value": "Northeast wave — Vermont precision industry"
+     },
+     {
+      "key": "Search lead",
+      "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 66000796"
      }
     ]
    }
