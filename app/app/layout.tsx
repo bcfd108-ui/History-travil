@@ -62,7 +62,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             <div className="wrap">
               <strong>On Old Ground</strong>
               <p>
-                A research app with a game. Every entry is published research — the record, with its
+                A research site with a game. Every entry is published research — the record, with its
                 gaps printed. Blank locator fields are blank in the source record; nothing here is
                 invented to fill them.
               </p>
