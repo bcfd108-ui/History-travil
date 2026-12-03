@@ -1,6 +1,6 @@
 {
- "commit": "8f22f2f8e49ee12f31439124beb065fb3c4145c4",
- "catalogCount": 990,
+ "commit": "478df47067614a1a001c794a586b22b1ea0613b0",
+ "catalogCount": 991,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -41977,6 +41977,51 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-PA-pennhurst-state-school",
+   "slug": "PA-pennhurst-state-school",
+   "title": "HT-RES-PA-pennhurst-state-school — A cottage-plan state school built for 500 people and filled with more than 3,500, closed by the movement its residents started",
+   "town": "Spring City",
+   "state": "Pennsylvania",
+   "stateCode": "PA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "HT-RES-PA-pennhurst-state-school — A cottage-plan state school built for 500 people and filled with more than 3,500, closed by the movement its residents started",
+   "stableName": "Pennhurst State School and Hospital — opened as the Eastern Pennsylvania State Institution for the Feeble-Minded and Epileptic (Act No. 424, Laws of Pennsylvania, 1903)",
+   "address": "601 N Church Street, Spring City, PA 19475 (operator's published address; the tract in the 2026 land-use record is addressed 1205 Commonwealth Drive — see §6)",
+   "locator": {
+    "stableName": "Pennhurst State School and Hospital — opened as the Eastern Pennsylvania State Institution for the Feeble-Minded and Epileptic (Act No. 424, Laws of Pennsylvania, 1903)",
+    "address": "601 N Church Street, Spring City, PA 19475 (operator's published address; the tract in the 2026 land-use record is addressed 1205 Commonwealth Drive — see §6)",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "none carried in the agency, court, or operator records checked; none prints.",
+    "nrhp": "**None found.** No nomination, NRIS record, or listing date located in NPS records checked November 22, 2026; the widely repeated listing claim is carried in §6 as unverified; no Register number prints.",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Department of Public Welfare Collection, Pennsylvania State Archives, Harrisburg (per the Encyclopedia's related-collections listing)",
+    "registerUrl": "",
+    "operator": "Pennhurst Asylum (private); landowner of record in the 2026 proceedings: Penn Hurst Holdings DE, LLC",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Spring City (postal address), East Vincent Township, Chester County, Pennsylvania"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Pennhurst Administration Building and the lower campus, on Commonwealth Drive above the Schuylkill River"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The ticketed tour visit at 601 N Church Street — the §1 daytime tour and the operator's other ticketed events. Otherwise private and closed; the upper campus is the Southeastern Veterans' Center, an operating state veterans home, not visitor ground."
+     },
+     {
+      "key": "Status",
+      "value": "LANDED December 3, 2026 on Gene's direct order (the Nov 22, 2026 approval had never been executed; the desk's hold lists carried it forward in error). Reflection posture; photo gate cleared on evidence (§7); Commons original downloaded and hashed at assembly December 3, 2026; no route or hunt activation. (3,521 words)"
      }
     ]
    }

@@ -9915,5 +9915,30 @@
    "width": 992,
    "height": 664
   }
+ ],
+ "PA-pennhurst-state-school": [
+  {
+   "src": "/photos/pa-pennhurst-state-school-fb02fbba7f.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Admin-current-pennhurst.jpg",
+   "credit": "Andrew Biggerstaff",
+   "license": "Public domain (released by the author)",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Admin-current-pennhurst.jpg",
+   "sourceName": "Wikimedia Commons",
+   "caption": "Pennhurst's Administration Building from its drive — red brick, three stories over a raised basement, shaped center gable, stone-trimmed sash windows, and the green copper cupola behind the roofline.",
+   "alt": "The red-brick Administration Building at Pennhurst, seen from its drive, with a shaped center gable and green copper cupola.",
+   "year": null,
+   "width": 550,
+   "height": 350,
+   "sha256": "fb02fbba7ffc71e011c2d39c6976bd452c383f41ffa23388d99285b4ab23d619",
+   "rowId": "ff9705e978fb",
+   "targetSlug": "PA-pennhurst-state-school",
+   "targetId": "HT-PA-pennhurst-state-school",
+   "eraRole": "now",
+   "groundReview": "Desk verified the exact source photograph at the holding collection's record (Wikimedia Commons file Admin-current-pennhurst.jpg) and inspected the frame itself on November 22, 2026, as recorded in the entry's §7: a color view of a red-brick Jacobean Revival building from its drive — three stories over a raised basement, shaped center gable, tall sash windows with stone trim, several open or broken, and the green copper cupola behind the roofline at left; flowering tree at left foreground, brush overgrowing the verge, cracked asphalt below; no people. The cupola, gable, and brick massing match the documented description of Philip H. Johnson's Administration Building (1918) — the subject test this frame passes; unique exact slug, source link and source SHA-256; not applied to any other entry. The Commons original (JPEG, 550 × 350) hashes to 39257eca16ebc3b40e9e646347b5bef9417db318033b70426d532ce21a744941, computed at assembly December 3, 2026.",
+   "rightsReview": "Rights checked at the holding record: the Wikimedia Commons file page for Admin-current-pennhurst.jpg carries the author's release, verbatim: “I, the copyright holder of this work, release this work into the public domain. This applies worldwide.” Credit follows the file page's description line (Andrew Biggerstaff; author field: uploader Smccphotog), as recorded in the entry's §7. Converted to WebP by On Old Ground at native size; no crop or content edits. No year prints in the entry, per the §7 year ruling (the file page's 14 July 2010 date is the photographer's own date for their own work).",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground at native 550 × 350; no crop or content edits."
+  }
  ]
 }

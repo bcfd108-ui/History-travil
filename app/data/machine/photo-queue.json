@@ -12022,6 +12022,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-PA-pennhurst-state-school",
+   "Slug": "PA-pennhurst-state-school",
+   "Entry": "HT-RES-PA-pennhurst-state-school — A cottage-plan state school built for 500 people and filled with more than 3,500, closed by the movement its residents started",
+   "Town": "Spring City",
+   "State": "Pennsylvania",
+   "Entry URL": "https://onoldground.com/sites/PA-pennhurst-state-school",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-PA-valley-forge",
    "Slug": "PA-valley-forge",
    "Entry": "HT-RES-PA-valley-forge — The stone house at the edge of a log city of twelve thousand",
@@ -14798,6 +14813,6 @@
   }
  ],
  "counts": {
-  "items": 986
+  "items": 987
  }
 }
