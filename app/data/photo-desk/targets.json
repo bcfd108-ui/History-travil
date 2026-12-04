@@ -1,6 +1,6 @@
 {
- "commit": "7238de40b92827e535686711271c2869d59bc6db",
- "catalogCount": 1069,
+ "commit": "b8304a24ea78fb45f393bc582e2dc0561eb71d11",
+ "catalogCount": 1071,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -52776,6 +52776,54 @@
    }
   },
   {
+   "id": "HT-WV-hawks-nest-tunnel-disaster",
+   "slug": "WV-hawks-nest-tunnel-disaster",
+   "title": "HT-RES-WV-hawks-nest-tunnel-disaster — The men who carried the cost of the tunnel through Gauley Mountain",
+   "town": "Ansted",
+   "state": "West Virginia",
+   "stateCode": "WV",
+   "coordinates": {
+    "lat": 38.12267,
+    "lon": -81.12752
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "reflection",
+   "subject": "HT-RES-WV-hawks-nest-tunnel-disaster — The men who carried the cost of the tunnel through Gauley Mountain",
+   "stableName": "Hawks Nest Tunnel Disaster; public reflection at Hawks Nest State Park Overlook",
+   "address": "49 Hawks Nest Park Road, Ansted, WV 25812",
+   "locator": {
+    "stableName": "Hawks Nest Tunnel Disaster; public reflection at Hawks Nest State Park Overlook",
+    "address": "49 Hawks Nest Park Road, Ansted, WV 25812",
+    "latitude": "38.12267",
+    "longitude": "-81.12752",
+    "coordinateSource": "GPS coordinates published by the National Park Service for the Hawks Nest State Park Overlook in its African American Heritage Driving Tour (stop 6, the dossier's source 9), carried at packet build, December 4, 2026; the point reverse-geocodes to the Midland Trail (US-60) overlook frontage, 17839 Midland Trail, Ansted. Scope: the public overlook anchor only — not the tunnel, its portals, the dam or power works, the workers' camps or any burial ground. The depicted tunnel's own NPGallery record location (37.84026, -80.98971, the Gauley Bridge end of the alignment) is carried in §7, not here: the locator is the visitor anchor, per house practice.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "74th Congress, 2nd session, House Committee on Labor hearing on H.J. Res. 449, printed pp. 37–42, 66–68; not an asset ID",
+    "registerUrl": "",
+    "operator": "West Virginia State Parks (park and overlook only). NPS is a historical interpreter, not the operator of this park approach",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Ansted"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Hawks Nest State Park Overlook, Ansted, WV (the operator's named overlook lot; 49 Hawks Nest Park Road is the park address, not a tunnel or overlook pin)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Operator-posted-open overlook lot, short paved approach and public overlook only; no tunnel, power works, riverbank, camp or burial ground"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division WV); photo gate cleared on the November 23, 2026 Dash QC evidence (§7); the full-resolution NPGallery original (800 × 628) was pulled at landing, December 4, 2026, and is the landed source file. Reflection stop; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WV-helvetia-the-hutte",
    "slug": "WV-helvetia-the-hutte",
    "title": "HT-RES-WV-helvetia-the-hutte — A village restaurant built out of a cultural revival",
@@ -52819,6 +52867,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WV-matewan-mine-wars-museum",
+   "slug": "WV-matewan-mine-wars-museum",
+   "title": "HT-RES-WV-matewan-mine-wars-museum — The eviction fight of May 1920, read from the museum on Mate Street",
+   "town": "Matewan",
+   "state": "West Virginia",
+   "stateCode": "WV",
+   "coordinates": {
+    "lat": 37.62288,
+    "lon": -82.16522
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "reflection",
+   "subject": "HT-RES-WV-matewan-mine-wars-museum — The eviction fight of May 1920, read from the museum on Mate Street",
+   "stableName": "Matewan Historic District / West Virginia Mine Wars Museum",
+   "address": "112 Mate Street, Matewan, WV 25678",
+   "locator": {
+    "stableName": "Matewan Historic District / West Virginia Mine Wars Museum",
+    "address": "112 Mate Street, Matewan, WV 25678",
+    "latitude": "37.62288",
+    "longitude": "-82.16522",
+    "coordinateSource": "Desk geocode of the museum's published street address (112 Mate Street, Matewan, WV 25678) at packet build, December 4, 2026; the point reverse-geocodes to the Mate Street frontage (113 Mate Street returned for the same point). Scope: the museum building and public-entrance anchor inside the Matewan Historic District — not a surveyed door pin, and not the 1920 gunfight ground, the depot, or any railroad property. The dossier's §10 carried the pair blank (\"No independent pair for the precise public entrance reconciled in this pass\"); this value closes that gap at the address level only.",
+    "nrhp": "93000303 — Matewan Historic District",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "WVRHC A&M 3608; WV Archives and History Ms90-82, 114:22",
+    "registerUrl": "https://mapwv.gov/shpo/docs/PDFs/NationalRegister/93000303.pdf",
+    "operator": "West Virginia Mine Wars Museum (anchor only)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Matewan"
+     },
+     {
+      "key": "Public anchor",
+      "value": "West Virginia Mine Wars Museum, Cecil E. Roberts Building, 112 Mate Street"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed museum entrance and staffed first-floor public galleries during regular admission hours; railroad and private/event ground excluded"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division WV); photo gate cleared on the November 23, 2026 Dash QC evidence (§7) — the Commons ground frame elected under CC BY-SA 3.0 from the author's dual license. Reflection stop; no route or hunt activation from this page."
      }
     ]
    }

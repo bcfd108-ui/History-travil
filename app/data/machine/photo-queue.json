@@ -15262,12 +15262,42 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-WV-hawks-nest-tunnel-disaster",
+   "Slug": "WV-hawks-nest-tunnel-disaster",
+   "Entry": "HT-RES-WV-hawks-nest-tunnel-disaster — The men who carried the cost of the tunnel through Gauley Mountain",
+   "Town": "Ansted",
+   "State": "West Virginia",
+   "Entry URL": "https://onoldground.com/sites/WV-hawks-nest-tunnel-disaster",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-WV-helvetia-the-hutte",
    "Slug": "WV-helvetia-the-hutte",
    "Entry": "HT-RES-WV-helvetia-the-hutte — A village restaurant built out of a cultural revival",
    "Town": "Helvetia",
    "State": "West Virginia",
    "Entry URL": "https://onoldground.com/sites/WV-helvetia-the-hutte",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-WV-matewan-mine-wars-museum",
+   "Slug": "WV-matewan-mine-wars-museum",
+   "Entry": "HT-RES-WV-matewan-mine-wars-museum — The eviction fight of May 1920, read from the museum on Mate Street",
+   "Town": "Matewan",
+   "State": "West Virginia",
+   "Entry URL": "https://onoldground.com/sites/WV-matewan-mine-wars-museum",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -15983,6 +16013,6 @@
   }
  ],
  "counts": {
-  "items": 1065
+  "items": 1067
  }
 }

@@ -11890,5 +11890,55 @@
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground at native 3949 × 1507; no crop or content edits."
   }
+ ],
+ "WV-hawks-nest-tunnel-disaster": [
+  {
+   "src": "/photos/wv-hawks-nest-tunnel-disaster-d592ebe614.webp",
+   "imageUrl": "https://npgallery.nps.gov/GetAsset/e5e8cbdf-19de-4650-a0a6-e3b081b4ddef/original.jpg",
+   "credit": "National Park Service (NPGallery)",
+   "license": "Public Domain Dedication",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/e5e8cbdf-19de-4650-a0a6-e3b081b4ddef",
+   "sourceName": "National Park Service (NPGallery)",
+   "caption": "Inside the Hawks Nest Tunnel during its deadly construction, c. 1930–31.",
+   "alt": "Inside the Hawks Nest Tunnel during construction, c. 1930: a circular tunnel bore with steel formwork, timber lagging and twin rail tracks running into the light.",
+   "year": 1930,
+   "width": 800,
+   "height": 628,
+   "sha256": "d592ebe61439512085929f7b415d7dc0555d9fdea77b07ce148cecb58734a290",
+   "rowId": "7485e32f8070",
+   "targetSlug": "WV-hawks-nest-tunnel-disaster",
+   "targetId": "HT-WV-hawks-nest-tunnel-disaster",
+   "eraRole": "then",
+   "groundReview": "Desk inspection November 23, 2026 (Dash QC photo batch): a circular tunnel bore with steel formwork gantry, timber lagging and twin rail tracks running into the light — an interior construction view matching the NPS caption and alt text on the holding agency's page — no burial ground, camp or memorial imagery and no prominent identifiable faces — the subject test this frame passes on that stated basis. The landed source file is the full-resolution NPGallery original (800 × 628), SHA-256 7485e32f80703124b8462889625cdb2d0f12a1b5a9fc1a6bb93017699bc6be24, pulled from the asset record at landing, December 4, 2026; the November 23, 2026 QC inspection was performed on the NPS web derivative of the same frame.",
+   "rightsReview": "Rights checked at the holding record: the NPGallery (National Parks Gallery) record for this asset states \"Public Domain Dedication\"; the image is NPS-held, credited to NPS on the agency page, with no third-party credit and no restrictions stated at the holding collection. Credit follows the PHOTO.md line (National Park Service (NPGallery)). Converted to WebP by On Old Ground at native size; no crop or content edits. The landed file is the full-resolution original (800 × 628) pulled from the NPGallery asset page at landing, December 4, 2026, superseding the 363 × 285 web derivative inspected at QC. NPS captions the frame c. 1930; the NPGallery record dates it 1930–1939.",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground at native 800 × 628 (the full-resolution NPGallery original); no crop or content edits."
+  }
+ ],
+ "WV-matewan-mine-wars-museum": [
+  {
+   "src": "/photos/wv-matewan-mine-wars-museum-5b889f42dc.webp",
+   "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Matewan%2C_West_Virginia.JPG/960px-Matewan%2C_West_Virginia.JPG",
+   "credit": "FloNight (Sydney Poore)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matewan,_West_Virginia.JPG",
+   "sourceName": "Wikimedia Commons",
+   "caption": "Mate Street's commercial row in the Matewan Historic District, facing the railroad tracks, 2008.",
+   "alt": "Matewan, West Virginia in 2008: the brick commercial row of the Matewan Historic District facing the railroad tracks, with a crossing sign in the foreground and the forested ridge behind.",
+   "year": 2008,
+   "width": 960,
+   "height": 527,
+   "sha256": "5b889f42dc5ec32a233afd872dc36de3c2ed75597c3c1a82499370e4198cb5a3",
+   "rowId": "be45dbf141f4",
+   "targetSlug": "WV-matewan-mine-wars-museum",
+   "targetId": "HT-WV-matewan-mine-wars-museum",
+   "eraRole": "now",
+   "groundReview": "Desk inspection November 23, 2026 (Dash QC photo batch): the brick commercial row with track-facing double facades along the curving Norfolk & Western line, a railroad crossing sign in the foreground building group and the forested ridge behind — the compact Matewan Historic District commercial ground exactly as the entry describes it (buildings facing both the tracks and Mate Street); the historic commercial ground, not a museum-entrance close-up — the subject test this frame passes on that stated basis. The supplied source file (960 × 527) hashes to be45dbf141f4cadbffe146d8cb071ce6502a63efc21d52ea9981ec9e622ed28c, verified against the QC batch manifest, November 23, 2026.",
+   "rightsReview": "Rights checked at the holding record: the Wikimedia Commons file page carries the photograph under the author's dual-license offer (\"You may select the license of your choice\"; the pair is CC BY-SA 3.0 / GFDL per independent credit lines for this file), and CC BY-SA 3.0 was elected at staging; attribution and share-alike apply to derivatives. Credit follows the PHOTO.md line (FloNight (Sydney Poore), 2008, via Wikimedia Commons, CC BY-SA 3.0). The supplied file is the Commons-served 960 × 527 rendition of the 2811 × 1542 original upload, as staged and QC-passed; converted to WebP by On Old Ground at that size; no crop or content edits. The display WebP is a modification under CC BY-SA 3.0 and is distributed under CC BY-SA 3.0. The frame is dated June 29, 2008 in the holding record (file-page Exif).",
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground at native 960 × 527 (the Commons-served rendition as supplied); no crop or content edits. This conversion is a modification under CC BY-SA 3.0; the displayed photo is distributed under CC BY-SA 3.0."
+  }
  ]
 }
