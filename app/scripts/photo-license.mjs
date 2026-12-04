@@ -255,6 +255,12 @@ const reviewedLoc = new Map([
   ["PA-bedford-jean-bonnet-tavern", [
     "https://www.loc.gov/resource/hhh.pa4047.photos/?sp=1", federal,
   ]],
+  ["NH-bretton-woods-mount-washington-hotel-1902", [
+    "https://www.loc.gov/item/2016802367/", noKnown,
+  ]],
+  ["WA-spokane-davenport-palm-court-grill", [
+    "https://loc.gov/pictures/resource/mrg.00890/", noKnown,
+  ]],
 ]);
 const centraliaSource = "https://commons.wikimedia.org/wiki/File:A421,_Centralia,_Pennsylvania,_USA,_Route_61,_abandoned_section_above_coal_mine_fire,_2016.jpg";
 
