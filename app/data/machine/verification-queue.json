@@ -12833,6 +12833,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-green-monarch-ridge",
+   "slug": "ID-green-monarch-ridge",
+   "name": "Green Monarch Ridge, the rock shoulder of the Missoula ice dam",
+   "town": "Hope vicinity",
+   "state": "ID",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-ID-green-monarch-ridge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MI-sleeping-bear-dune-overlook",
    "slug": "MI-sleeping-bear-dune-overlook",
    "name": "HT-RES-MI-sleeping-bear-dune-overlook — A sand hill on a moving edge",
@@ -12853,6 +12865,30 @@
    "verifiedOn": "2026-12-04",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MT-camas-prairie-ripples.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-missoula-strandlines",
+   "slug": "MT-missoula-strandlines",
+   "name": "The old shorelines above Missoula",
+   "town": "Missoula",
+   "state": "MT",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MT-missoula-strandlines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NE-ashfall-fossil-beds",
+   "slug": "NE-ashfall-fossil-beds",
+   "name": "Ashfall Fossil Beds, an ancient Nebraska waterhole still in the ground",
+   "town": "Royal",
+   "state": "NE",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NE-ashfall-fossil-beds.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12881,6 +12917,42 @@
    "attempts": []
   },
   {
+   "id": "vq_OR-bellevue-erratic",
+   "slug": "OR-bellevue-erratic",
+   "name": "Bellevue Erratic, a rock the Ice Age floods carried into the Willamette Valley",
+   "town": "McMinnville vicinity",
+   "state": "OR",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OR-bellevue-erratic.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-crown-point-promontory",
+   "slug": "OR-crown-point-promontory",
+   "name": "Crown Point, where lava filled a canyon and became a cliff",
+   "town": "Corbett vicinity",
+   "state": "OR",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OR-crown-point-promontory.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_SD-big-badlands-overlook",
+   "slug": "SD-big-badlands-overlook",
+   "name": "Big Badlands Overlook, where South Dakota’s layered wall breaks into gullies",
+   "town": "Northeast Entrance area, Badlands Loop Road",
+   "state": "SD",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-SD-big-badlands-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_SD-yellow-mounds-overlook",
    "slug": "SD-yellow-mounds-overlook",
    "name": "HT-RES-SD-yellow-mounds-overlook — When the seafloor became soil",
@@ -12889,6 +12961,42 @@
    "verifiedOn": "2026-12-04",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-SD-yellow-mounds-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WA-mount-st-helens-hummocks",
+   "slug": "WA-mount-st-helens-hummocks",
+   "name": "Mount St. Helens Hummocks, pieces of a mountain on the valley floor",
+   "town": "Toutle vicinity, SR 504",
+   "state": "WA",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WA-mount-st-helens-hummocks.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WA-potholes-coulee",
+   "slug": "WA-potholes-coulee",
+   "name": "Potholes Coulee, two abandoned waterfalls and the rock between them",
+   "town": "Quincy vicinity",
+   "state": "WA",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WA-potholes-coulee.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WA-wallula-gap",
+   "slug": "WA-wallula-gap",
+   "name": "Wallula Gap, the outlet too narrow for an Ice Age flood",
+   "town": "Wallula Junction vicinity",
+   "state": "WA",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WA-wallula-gap.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12918,8 +13026,8 @@
   }
  ],
  "counts": {
-  "items": 1076,
-  "dated": 753,
+  "items": 1085,
+  "dated": 762,
   "unrecorded": 323
  }
 }
