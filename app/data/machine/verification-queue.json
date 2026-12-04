@@ -12831,11 +12831,35 @@
    "corpusFile": "HT-RES-WY-yellowstone-old-faithful-inn-dining-room.md",
    "queueState": "queued",
    "attempts": []
+  },
+  {
+   "id": "vq_WV-hawks-nest-tunnel-disaster",
+   "slug": "WV-hawks-nest-tunnel-disaster",
+   "name": "HT-RES-WV-hawks-nest-tunnel-disaster — The men who carried the cost of the tunnel through Gauley Mountain",
+   "town": "Ansted",
+   "state": "WV",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WV-hawks-nest-tunnel-disaster.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WV-matewan-mine-wars-museum",
+   "slug": "WV-matewan-mine-wars-museum",
+   "name": "HT-RES-WV-matewan-mine-wars-museum — The eviction fight of May 1920, read from the museum on Mate Street",
+   "town": "Matewan",
+   "state": "WV",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WV-matewan-mine-wars-museum.md",
+   "queueState": "queued",
+   "attempts": []
   }
  ],
  "counts": {
-  "items": 1069,
-  "dated": 746,
+  "items": 1071,
+  "dated": 748,
   "unrecorded": 323
  }
 }
