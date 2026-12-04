@@ -11897,6 +11897,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-athens-washington-street-diner",
+   "slug": "AL-athens-washington-street-diner",
+   "name": "HT-RES-AL-athens-washington-street-diner — One storefront, two kinds of work",
+   "town": "Athens",
+   "state": "AL",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AL-athens-washington-street-diner.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-eureka-springs-crescent-crystal-dining-room",
    "slug": "AR-eureka-springs-crescent-crystal-dining-room",
    "name": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room — A hilltop hotel whose public rooms outlasted its original use",
@@ -11905,6 +11917,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-hot-springs-baileys-dairy-treat",
+   "slug": "AR-hot-springs-baileys-dairy-treat",
+   "name": "HT-RES-AR-hot-springs-baileys-dairy-treat — The drive-in at the north end of town",
+   "town": "Hot Springs",
+   "state": "AR",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AR-hot-springs-baileys-dairy-treat.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12113,6 +12137,18 @@
    "attempts": []
   },
   {
+   "id": "vq_IA-amana-ox-yoke-inn",
+   "slug": "IA-amana-ox-yoke-inn",
+   "name": "HT-RES-IA-amana-ox-yoke-inn — Two kinds of kitchen in one Amana building",
+   "town": "Amana",
+   "state": "IA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IA-amana-ox-yoke-inn.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_IL-chicago-berghoff",
    "slug": "IL-chicago-berghoff",
    "name": "HT-RES-IL-chicago-berghoff — What a Loop beer house became when it could no longer sell beer",
@@ -12133,6 +12169,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-IL-springfield-maldaners.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-riverton-old-riverton-store",
+   "slug": "KS-riverton-old-riverton-store",
+   "name": "HT-RES-KS-riverton-old-riverton-store — Lunch and groceries before Route 66",
+   "town": "Riverton",
+   "state": "KS",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KS-riverton-old-riverton-store.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12305,6 +12353,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NJ-summit-summit-diner",
+   "slug": "NJ-summit-summit-diner",
+   "name": "HT-RES-NJ-summit-summit-diner — A stationary dining car across from the station",
+   "town": "Summit",
+   "state": "NJ",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NJ-summit-summit-diner.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NM-cimarron-st-james-hotel-lamberts",
    "slug": "NM-cimarron-st-james-hotel-lamberts",
    "name": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
@@ -12313,6 +12373,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NM-cimarron-st-james-hotel-lamberts.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-gallup-el-rancho-silver-screen-cafe",
+   "slug": "NM-gallup-el-rancho-silver-screen-cafe",
+   "name": "HT-RES-NM-gallup-el-rancho-silver-screen-cafe — Where the roadside hotel put its dining room",
+   "town": "Gallup",
+   "state": "NM",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NM-gallup-el-rancho-silver-screen-cafe.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12337,6 +12409,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NY-new-york-fraunces-tavern.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OH-lebanon-golden-lamb",
+   "slug": "OH-lebanon-golden-lamb",
+   "name": "HT-RES-OH-lebanon-golden-lamb — The porch that changed how Lebanon's old inn was seen",
+   "town": "Lebanon",
+   "state": "OH",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OH-lebanon-golden-lamb.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12373,6 +12457,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-PA-philadelphia-reading-terminal-dutch-eating-place.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_RI-pawtucket-modern-diner",
+   "slug": "RI-pawtucket-modern-diner",
+   "name": "HT-RES-RI-pawtucket-modern-diner — A building made to look as if it could leave",
+   "town": "Pawtucket",
+   "state": "RI",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-RI-pawtucket-modern-diner.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12437,6 +12533,18 @@
    "attempts": []
   },
   {
+   "id": "vq_VT-chester-country-girl-diner",
+   "slug": "VT-chester-country-girl-diner",
+   "name": "HT-RES-VT-chester-country-girl-diner — A movable restaurant that stayed put",
+   "town": "Chester",
+   "state": "VT",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-VT-chester-country-girl-diner.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WA-spokane-davenport-palm-court-grill",
    "slug": "WA-spokane-davenport-palm-court-grill",
    "name": "HT-RES-WA-spokane-davenport-palm-court-grill — The Spokane restaurant that grew into a hotel",
@@ -12445,6 +12553,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WA-spokane-davenport-palm-court-grill.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-ephraim-wilsons-restaurant",
+   "slug": "WI-ephraim-wilsons-restaurant",
+   "name": "HT-RES-WI-ephraim-wilsons-restaurant — A place built around summer",
+   "town": "Ephraim",
+   "state": "WI",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WI-ephraim-wilsons-restaurant.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12474,8 +12594,8 @@
   }
  ],
  "counts": {
-  "items": 1039,
-  "dated": 716,
+  "items": 1049,
+  "dated": 726,
   "unrecorded": 323
  }
 }
