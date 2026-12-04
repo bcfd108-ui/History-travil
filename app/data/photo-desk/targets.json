@@ -1,6 +1,6 @@
 {
- "commit": "c9dc4360865adc75d83c03571929df8c00d6b1eb",
- "catalogCount": 1059,
+ "commit": "7238de40b92827e535686711271c2869d59bc6db",
+ "catalogCount": 1069,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -864,6 +864,54 @@
    }
   },
   {
+   "id": "HT-AK-seward-zudys-cafe-depot",
+   "slug": "AK-seward-zudys-cafe-depot",
+   "title": "HT-RES-AK-seward-zudys-cafe-depot — The 1917 depot that moved to meet the docks",
+   "town": "Seward",
+   "state": "Alaska",
+   "stateCode": "AK",
+   "coordinates": {
+    "lat": 60.10072,
+    "lon": -149.4388
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AK-seward-zudys-cafe-depot — The 1917 depot that moved to meet the docks",
+   "stableName": "Zudy's Café at the Seward Depot",
+   "address": "501 Railway Avenue, Seward, AK 99664",
+   "locator": {
+    "stableName": "Zudy's Café at the Seward Depot",
+    "address": "501 Railway Avenue, Seward, AK 99664",
+    "latitude": "60.10072",
+    "longitude": "-149.43880",
+    "coordinateSource": "Mapped WGS84 building footprint (OSM feature 541982454), tied to official preservation address and site boundary. Not a surveyed door or parking pin.",
+    "nrhp": "87000652",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Zudy's Café",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Seward"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Railway Avenue near Hoben Park; ordinary posted customer approach only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Lawful public approach on Railway Avenue near Hoben Park; customer areas of the operating café during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on the QC repair evidence (§7) — the originally filed frame was withdrawn at QC and replaced by the Gillfoto frame, whose depot is the principal subject with the café sign legible. Relocation motives carried as a conflict (National Register dock-transfer account vs. city flooding account); restaurant opening date not independently verified."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AK-skagway-1915",
    "slug": "AK-skagway-1915",
    "title": "HT-RES-AK-skagway-1915 — Skagway in 1915: the Klondike gateway town in a panorama",
@@ -1612,6 +1660,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-winslow-turquoise-room",
+   "slug": "AZ-winslow-turquoise-room",
+   "title": "HT-RES-AZ-winslow-turquoise-room — La Posada's dining room, restored to service in a railroad hotel",
+   "town": "Winslow",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 35.022413,
+    "lon": -110.695898
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "reflection",
+   "subject": "HT-RES-AZ-winslow-turquoise-room — La Posada's dining room, restored to service in a railroad hotel",
+   "stableName": "The Turquoise Room at La Posada",
+   "address": "305 East Second Street, Winslow, AZ 86047 (restaurant contact address)",
+   "locator": {
+    "stableName": "The Turquoise Room at La Posada",
+    "address": "305 East Second Street, Winslow, AZ 86047 (restaurant contact address)",
+    "latitude": "35.022413",
+    "longitude": "-110.695898",
+    "coordinateSource": "U.S. Census TIGER WGS84 street address-range point for 305 East Second Street; approximate public street, not building entrance or rail access.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "The Turquoise Room (La Posada Hotel)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Winslow"
+     },
+     {
+      "key": "Public anchor",
+      "value": "East Second Street, followed by marked hotel guest approach"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Lawful East Second Street frontage and the marked hotel guest approach; restaurant and hotel customer areas during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). Distinct from the live AZ-winslow-rail-hospitality entry (Old Trails Museum, North Kinsley Avenue), which this entry names and separates. Construction 1929, opening 1930, dining closure 1957 and restaurant opening 2000 carried as distinct events; the 303/305 address split is printed, both being the same complex."
      }
     ]
    }
@@ -3310,6 +3406,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Operating hours/season not independently verified."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-marianna-jones-bar-b-q-diner",
+   "slug": "AR-marianna-jones-bar-b-q-diner",
+   "title": "HT-RES-AR-marianna-jones-bar-b-q-diner — A longstanding Black family restaurant history in the Arkansas Delta",
+   "town": "Marianna",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": {
+    "lat": 34.768573,
+    "lon": -90.765117
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AR-marianna-jones-bar-b-q-diner — A longstanding Black family restaurant history in the Arkansas Delta",
+   "stableName": "Jones Bar-B-Q Diner",
+   "address": "219 West Louisiana Street, Marianna, AR 72360",
+   "locator": {
+    "stableName": "Jones Bar-B-Q Diner",
+    "address": "219 West Louisiana Street, Marianna, AR 72360",
+    "latitude": "34.768573",
+    "longitude": "-90.765117",
+    "coordinateSource": "Census TIGER WGS84 street-range interpolation for the restaurant's published address, approximate street frontage, not the actual guest entrance.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Jones Bar-B-Q Diner",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Marianna"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public West Louisiana Street frontage at the signed diner"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Lawful public street frontage; the signed guest approach and dining service when open."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). Business origin (1910s, exact year unresolved), the 1964 move to this address, the 2012 Beard America's Classics award and the 2021 fire and July reopening are carried as separate facts; the 2015 photograph predates the fire."
      }
     ]
    }
@@ -7282,6 +7426,54 @@
      {
       "key": "Town",
       "value": "Coventry"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-essex-griswold-inn",
+   "slug": "CT-essex-griswold-inn",
+   "title": "HT-RES-CT-essex-griswold-inn — An inn tradition of 1776 in a building of 1801",
+   "town": "Essex",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": {
+    "lat": 41.351432,
+    "lon": -72.386869
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CT-essex-griswold-inn — An inn tradition of 1776 in a building of 1801",
+   "stableName": "The Griswold Inn",
+   "address": "36 Main Street, Essex, CT 06426",
+   "locator": {
+    "stableName": "The Griswold Inn",
+    "address": "36 Main Street, Essex, CT 06426",
+    "latitude": "41.351432",
+    "longitude": "-72.386869",
+    "coordinateSource": "U.S. Census TIGER WGS84 street-address interpolation for 36 Main Street, approximate frontage, not a surveyed entrance.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "The Griswold Inn",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Essex"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Main Street sidewalk near Scholes Lane"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public Main Street frontage; ordinary guest areas of the operating inn and restaurant during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). The 1776 inn tradition, the 1801 surviving core and tavern use by 1806 are carried as an explicit unresolved discrepancy; the June 2026 district document is treated as a nomination, with no federal listing inferred."
      }
     ]
    }
@@ -14277,6 +14469,54 @@
    }
   },
   {
+   "id": "HT-IN-story-story-inn",
+   "slug": "IN-story-story-inn",
+   "title": "HT-RES-IN-story-story-inn — Dining in the 1916 Wheeler-Hedrick General Store",
+   "town": "Nashville",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": {
+    "lat": 39.099334,
+    "lon": -86.213271
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-IN-story-story-inn — Dining in the 1916 Wheeler-Hedrick General Store",
+   "stableName": "Story Inn Restaurant in the Wheeler-Hedrick General Store",
+   "address": "6404 South State Road 135, Nashville, IN 47448 (Story)",
+   "locator": {
+    "stableName": "Story Inn Restaurant in the Wheeler-Hedrick General Store",
+    "address": "6404 South State Road 135, Nashville, IN 47448 (Story)",
+    "latitude": "39.099334",
+    "longitude": "-86.213271",
+    "coordinateSource": "U.S. Census TIGER WGS84 roadside address-range match. Approximate rural approach, not front door, parking or directions.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Story Inn Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Story"
+     },
+     {
+      "key": "Public anchor",
+      "value": "SR 135 at Elkinsville Road, then posted guest access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Posted guest access at the crossroads and customer areas of the restaurant during service; no uninvited access to adjoining houses, barns, mill or grounds."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). Village 1851, first store 1882 and surviving store 1916 carried as three separate dates; the 6404 address governs over the 6704 inspection-form variant, as QC directed."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-IA-amana-woolen-mill-workers",
    "slug": "IA-amana-woolen-mill-workers",
    "title": "Amana — The weaver who went out to buy wool",
@@ -16723,6 +16963,54 @@
      {
       "key": "Official manager/operator",
       "value": "Sheridan County [1,2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-beaumont-beaumont-hotel-cafe",
+   "slug": "KS-beaumont-beaumont-hotel-cafe",
+   "title": "HT-RES-KS-beaumont-beaumont-hotel-cafe — An 1879 railroad hotel rebuilt in 1953 for fly-in guests",
+   "town": "Beaumont",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": {
+    "lat": 37.655693,
+    "lon": -96.532554
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-KS-beaumont-beaumont-hotel-cafe — An 1879 railroad hotel rebuilt in 1953 for fly-in guests",
+   "stableName": "Beaumont Hotel Café",
+   "address": "11651 SE Main Street, Beaumont, KS 67012",
+   "locator": {
+    "stableName": "Beaumont Hotel Café",
+    "address": "11651 SE Main Street, Beaumont, KS 67012",
+    "latitude": "37.655693",
+    "longitude": "-96.532554",
+    "coordinateSource": "Census TIGER WGS84 street-range point for numbered hotel frontage, approximate, not an airfield or a surveyed entry.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Beaumont Hotel Café",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Beaumont"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public SE Main Street frontage, outside aircraft movement areas"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Legally accessible public frontage on SE Main Street; restaurant and hotel guest areas in season. The airstrip and aircraft movement areas are not part of the public walking route."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). Seasonal operation stated as QC directed — the operator's April 18, 2026 season opening is the basis for dining access, with no year-round claim. Explicitly not the Beaumont, Texas property (the live TX-beaumont-spindletop entry is a different place)."
      }
     ]
    }
@@ -41834,6 +42122,54 @@
    }
   },
   {
+   "id": "HT-OK-oklahoma-city-cattlemens-steakhouse",
+   "slug": "OK-oklahoma-city-cattlemens-steakhouse",
+   "title": "HT-RES-OK-oklahoma-city-cattlemens-steakhouse — Two names on one Stockyards City frontage",
+   "town": "Oklahoma City",
+   "state": "Oklahoma",
+   "stateCode": "OK",
+   "coordinates": {
+    "lat": 35.452684,
+    "lon": -97.554699
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-OK-oklahoma-city-cattlemens-steakhouse — Two names on one Stockyards City frontage",
+   "stableName": "Cattlemen's Steakhouse",
+   "address": "1309 South Agnew Avenue, Oklahoma City, OK 73108",
+   "locator": {
+    "stableName": "Cattlemen's Steakhouse",
+    "address": "1309 South Agnew Avenue, Oklahoma City, OK 73108",
+    "latitude": "35.452684",
+    "longitude": "-97.554699",
+    "coordinateSource": "U.S. Census TIGER WGS84 street-range interpolation for the restaurant address; approximate frontage, not a surveyed doorway.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Cattlemen's Steakhouse",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Oklahoma City"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public South Agnew Avenue sidewalk at the restaurant frontage"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public South Agnew Avenue sidewalk; restaurant guest areas during service. Not a visit into the active yards."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7) with the QC finding carried: the 2006 photograph is 560 × 374 and will display soft. The 1910 date is a business origin, never the construction date of the present fabric; the district nomination is not inflated into an individual listing."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-OK-hydro-provine-service-station",
    "slug": "OK-hydro-provine-service-station",
    "title": "Hydro — Lucille Hamons and the work under the bay",
@@ -42911,6 +43247,54 @@
      {
       "key": "Release state",
       "value": "local draft for QC; dedicated mill exhibit not verified current; no upload, contact, approval or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OR-astoria-fort-george-public-house",
+   "slug": "OR-astoria-fort-george-public-house",
+   "title": "HT-RES-OR-astoria-fort-george-public-house — The 1924 automobile showroom and garage on Duane Street",
+   "town": "Astoria",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": {
+    "lat": 46.188482,
+    "lon": -123.82745
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-OR-astoria-fort-george-public-house — The 1924 automobile showroom and garage on Duane Street",
+   "stableName": "Fort George Brewery & Public House",
+   "address": "1483 Duane Street, Astoria, OR 97103",
+   "locator": {
+    "stableName": "Fort George Brewery & Public House",
+    "address": "1483 Duane Street, Astoria, OR 97103",
+    "latitude": "46.188482",
+    "longitude": "-123.827450",
+    "coordinateSource": "U.S. Census TIGER WGS84 street-range interpolation for the service address, not the photo camera tag or a surveyed entrance.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Fort George Brewery & Public House",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Astoria"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Duane Street sidewalk in front of the Fort George Building"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public Duane Street sidewalk; restaurant guest areas during service. No entry to production areas, loading zones or the adjacent Lovell Building business."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). The 1924 date is the operator's and is labeled as such; the Lovell Building (west) / Fort George Building (east) boundary is carried from the city staff inventory; the photo's camera geotag is rejected in favor of the street locator, as QC directed."
      }
     ]
    }
@@ -52806,6 +53190,54 @@
    }
   },
   {
+   "id": "HT-WI-madison-great-dane-fess-hotel",
+   "slug": "WI-madison-great-dane-fess-hotel",
+   "title": "HT-RES-WI-madison-great-dane-fess-hotel — Two hotel facades, 1883 and 1901, on East Doty Street",
+   "town": "Madison",
+   "state": "Wisconsin",
+   "stateCode": "WI",
+   "coordinates": {
+    "lat": 43.074444,
+    "lon": -89.38
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WI-madison-great-dane-fess-hotel — Two hotel facades, 1883 and 1901, on East Doty Street",
+   "stableName": "The Great Dane at the Fess Hotel",
+   "address": "123 East Doty Street, Madison, WI 53703",
+   "locator": {
+    "stableName": "The Great Dane at the Fess Hotel",
+    "address": "123 East Doty Street, Madison, WI 53703",
+    "latitude": "43.074444",
+    "longitude": "-89.380000",
+    "coordinateSource": "Approximate WGS84 depicted-building point on the exact photo record, address cross-checked against the City of Madison property description and operator; not surveyed or a promised entrance. Block-level pin (QC finding carried): the Census interpolation was coarse at the head of the Doty block, so the depicted-property point is used and its approximate scope is stated, not smoothed over.",
+    "nrhp": "78003204",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "The Great Dane Pub & Brewing Co. (downtown Madison)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Madison"
+     },
+     {
+      "key": "Public anchor",
+      "value": "East Doty Street sidewalk at the Fess Hotel frontage"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "East Doty Street sidewalk; restaurant guest areas during service. No invitation to back stairs, roofs or adjacent premises."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7) with the QC finding carried: the coordinate is a block-level depicted-property point, not an entrance pin. Mid-1850s business origin (on the adjacent, since-demolished lot), 1883 adaptation, 1901 reconstruction and the operator's 1994 restaurant launch are carried as separate facts."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WI-man-mound",
    "slug": "WI-man-mound",
    "title": "HT-RES-WI-man-mound — A horned figure walking west, cut by a road and saved for $300",
@@ -53964,6 +54396,54 @@
      {
       "key": "Status",
       "value": "LOCAL DRAFT; no upload, outreach, activation, acceptance or field verification."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WY-riverton-depot-restaurant",
+   "slug": "WY-riverton-depot-restaurant",
+   "title": "HT-RES-WY-riverton-depot-restaurant — The long red depot south of Main Street",
+   "town": "Riverton",
+   "state": "Wyoming",
+   "stateCode": "WY",
+   "coordinates": {
+    "lat": 43.02439,
+    "lon": -108.390627
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WY-riverton-depot-restaurant — The long red depot south of Main Street",
+   "stableName": "The Depot Restaurant at the Riverton Railroad Depot",
+   "address": "110 South 1st Street, Riverton, WY 82501",
+   "locator": {
+    "stableName": "The Depot Restaurant at the Riverton Railroad Depot",
+    "address": "110 South 1st Street, Riverton, WY 82501",
+    "latitude": "43.024390",
+    "longitude": "-108.390627",
+    "coordinateSource": "Census TIGER WGS84 interpolation, northern near-Main result cross-checked against NRHP boundary and corresponding depot location; approximate street anchor, not a surveyed doorway.",
+    "nrhp": "78002827",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "The Depot Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Riverton"
+     },
+     {
+      "key": "Public anchor",
+      "value": "South 1st Street public frontage, immediately south of Main Street"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Lawful street or trail frontage; restaurant guest areas during service. No shortcut from the former track side."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 08); photo gate cleared on evidence (§7). The construction/relocation conflict is printed, not blended — the nomination's 1906–07 present-depot account against the museums' 1917 move date. Explicitly not the Wave 06 Kansas Riverton store and not other states' Rivertons."
      }
     ]
    }
