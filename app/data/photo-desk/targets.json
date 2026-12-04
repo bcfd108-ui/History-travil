@@ -1,6 +1,6 @@
 {
- "commit": "b8304a24ea78fb45f393bc582e2dc0561eb71d11",
- "catalogCount": 1071,
+ "commit": "593069fdd41dd9afee40acf44cbeb8e255fbeff2",
+ "catalogCount": 1076,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -22137,6 +22137,55 @@
    }
   },
   {
+   "id": "HT-MI-sleeping-bear-dune-overlook",
+   "slug": "MI-sleeping-bear-dune-overlook",
+   "title": "HT-RES-MI-sleeping-bear-dune-overlook — A sand hill on a moving edge",
+   "town": "Sleeping Bear Dunes National Lakeshore",
+   "state": "Michigan",
+   "stateCode": "MI",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "HT-RES-MI-sleeping-bear-dune-overlook — A sand hill on a moving edge",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Stable ID",
+      "value": "** MI-sleeping-bear-dune-overlook. **Public viewpoint:** Stop 10, Pierce Stocking Scenic Drive, Sleeping Bear Dunes National Lakeshore."
+     },
+     {
+      "key": "NPS viewpoint reference",
+      "value": "** 44.8593, −86.0657 decimal degrees, as published by the park. It is the designated viewpoint and not the Bear, a trailhead or the drive entrance. [1]"
+     },
+     {
+      "key": "Access class",
+      "value": "** paved scenic drive during the open vehicle season, followed by the signed sandy pedestrian approach. Temporary conditions and winter/spring closure govern. No dune descent or off-route access implied. [1, 5, 6]"
+     },
+     {
+      "key": "Town",
+      "value": "Sleeping Bear Dunes National Lakeshore"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division MI); photo gate cleared on the Geology Wave 01 Part 1 packet evidence (§7) at Dash QC, December 4, 2026. Seasonal scenic-drive stop; the drive closes to vehicles in winter and spring and park conditions govern. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MI-whitefish-point-light",
    "slug": "MI-whitefish-point-light",
    "title": "HT-RES-MI-whitefish-point-light — The oldest light on Superior, standing over the Shipwreck Coast",
@@ -32711,6 +32760,58 @@
    }
   },
   {
+   "id": "HT-MT-camas-prairie-ripples",
+   "slug": "MT-camas-prairie-ripples",
+   "title": "HT-RES-MT-camas-prairie-ripples — When the bottom of the lake moved",
+   "town": "Perma",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": {
+    "lat": 47.54006,
+    "lon": -114.60606
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MT-camas-prairie-ripples — When the bottom of the lake moved",
+   "stableName": "Glacial Lake Missoula National Natural Landmark — Camas Prairie Ripples.",
+   "address": "",
+   "locator": {
+    "stableName": "Glacial Lake Missoula National Natural Landmark — Camas Prairie Ripples.",
+    "address": "",
+    "latitude": "47.54006",
+    "longitude": "-114.60606",
+    "coordinateSource": "MDT WGS84 geometry for marker 13, 47.5400605724, -114.6060580253, rounded; local driving guide associates the pullout with that marker. Approximate roadway reference, not the landmark boundary, exact parking point, entrance or camera location. Public view only.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "State",
+      "value": "Montana. Locality: north of Perma, Sanders County."
+     },
+     {
+      "key": "Public anchor",
+      "value": "interpretation pullout at Montana 382 reference marker 13."
+     },
+     {
+      "key": "Stop type",
+      "value": "public view."
+     },
+     {
+      "key": "Town",
+      "value": "Perma"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division MT); photo gate cleared on the Geology Wave 01 Part 1 packet evidence (§7) at Dash QC, December 4, 2026. Public view only from the signed roadside stop; the landmark ground is not open and no entry is offered. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-ekalaka-community-paleontology",
    "slug": "MT-ekalaka-community-paleontology",
    "title": "HT-RES-MT-ekalaka-community-paleontology — Keeping knowledge close to home",
@@ -37779,6 +37880,58 @@
    }
   },
   {
+   "id": "HT-NM-capulin-volcano",
+   "slug": "NM-capulin-volcano",
+   "title": "HT-RES-NM-capulin-volcano — A mountain built around its own opening",
+   "town": "Capulin",
+   "state": "New Mexico",
+   "stateCode": "NM",
+   "coordinates": {
+    "lat": 36.78249,
+    "lon": -103.97224
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NM-capulin-volcano — A mountain built around its own opening",
+   "stableName": "Capulin Volcano National Monument.",
+   "address": "",
+   "locator": {
+    "stableName": "Capulin Volcano National Monument.",
+    "address": "",
+    "latitude": "36.78249",
+    "longitude": "-103.97224",
+    "coordinateSource": "approximate western rim parking lot center, measured on georeferenced Esri World Imagery WGS84 and matched to the named lot on the NPS map and parking page. Not the crater center, a trailhead survey, a road entrance, or an assertion that the road is currently open.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Region",
+      "value": "northeastern New Mexico, near Capulin, Union County."
+     },
+     {
+      "key": "Public anchor",
+      "value": "NPS Volcano Road Parking, top of Volcano Road at crater rim, when open."
+     },
+     {
+      "key": "Stop type",
+      "value": "public view."
+     },
+     {
+      "key": "Town",
+      "value": "Capulin"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division NM); photo gate cleared on the Geology Wave 01 Part 1 packet evidence (§7) at Dash QC, December 4, 2026. Rim parking and viewing area when Volcano Road is open; road conditions govern. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NM-cimarron-st-james-hotel-lamberts",
    "slug": "NM-cimarron-st-james-hotel-lamberts",
    "title": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
@@ -37822,6 +37975,55 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NM-el-malpais-sandstone-bluffs",
+   "slug": "NM-el-malpais-sandstone-bluffs",
+   "title": "HT-RES-NM-el-malpais-sandstone-bluffs — Old cliff, young lava",
+   "town": "Grants",
+   "state": "New Mexico",
+   "stateCode": "NM",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "HT-RES-NM-el-malpais-sandstone-bluffs — Old cliff, young lava",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Stable ID",
+      "value": "** NM-el-malpais-sandstone-bluffs. **Public stop:** Sandstone Bluffs Overlook, El Malpais National Monument, New Mexico."
+     },
+     {
+      "key": "Public-view reference",
+      "value": "** 34.945376, −107.837805, decimal degrees, exact as printed on the NPS place record. It represents the named overlook, not an asserted precise viewpoint, separate entrance or path to the cliff edge. [1]"
+     },
+     {
+      "key": "Access class",
+      "value": "** designated public overlook, via the signed gravel spur when open. No back-country route or lava-field access inferred. [2, 5, 6]"
+     },
+     {
+      "key": "Town",
+      "value": "Grants"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division NM); photo gate cleared on the Geology Wave 01 Part 1 packet evidence (§7) at Dash QC, December 4, 2026. Designated public overlook via the signed gravel spur when open; unguarded drop-offs — the view is taken back from the edge. No route or hunt activation from this page."
      }
     ]
    }
@@ -45823,6 +46025,55 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-SD-yellow-mounds-overlook",
+   "slug": "SD-yellow-mounds-overlook",
+   "title": "HT-RES-SD-yellow-mounds-overlook — When the seafloor became soil",
+   "town": "Wall",
+   "state": "South Dakota",
+   "stateCode": "SD",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "HT-RES-SD-yellow-mounds-overlook — When the seafloor became soil",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Stable ID",
+      "value": "** SD-yellow-mounds-overlook. **Public stop:** Yellow Mounds Overlook, Pennington County, South Dakota."
+     },
+     {
+      "key": "Approximate public viewpoint",
+      "value": "** 43.84329, −102.19486 WGS84. Basis: visually checked paved pullout on georeferenced imagery, matched to the NPS maps and nearby [OpenStreetMap viewpoint node 422936420](https://www.openstreetmap.org/node/422936420). Not an entrance coordinate, outcrop sample location or photographer geotag."
+     },
+     {
+      "key": "Access class",
+      "value": "** designated public roadside overlook inside the NPS unit, subject to posted park road and weather restrictions. Do not redirect to neighboring overlooks if this one is closed and call it the same stop."
+     },
+     {
+      "key": "Town",
+      "value": "Wall"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division SD); photo gate cleared on the Geology Wave 01 Part 1 packet evidence (§7) at Dash QC, December 4, 2026. Designated paved pullout on the Badlands Loop Road; park alerts govern. No route or hunt activation from this page."
      }
     ]
    }

@@ -6337,6 +6337,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MI-sleeping-bear-dune-overlook",
+   "Slug": "MI-sleeping-bear-dune-overlook",
+   "Entry": "HT-RES-MI-sleeping-bear-dune-overlook — A sand hill on a moving edge",
+   "Town": "Sleeping Bear Dunes National Lakeshore",
+   "State": "Michigan",
+   "Entry URL": "https://onoldground.com/sites/MI-sleeping-bear-dune-overlook",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MI-whitefish-point-light",
    "Slug": "MI-whitefish-point-light",
    "Entry": "HT-RES-MI-whitefish-point-light — The oldest light on Superior, standing over the Shipwreck Coast",
@@ -9277,6 +9292,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MT-camas-prairie-ripples",
+   "Slug": "MT-camas-prairie-ripples",
+   "Entry": "HT-RES-MT-camas-prairie-ripples — When the bottom of the lake moved",
+   "Town": "Perma",
+   "State": "Montana",
+   "Entry URL": "https://onoldground.com/sites/MT-camas-prairie-ripples",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MT-ekalaka-community-paleontology",
    "Slug": "MT-ekalaka-community-paleontology",
    "Entry": "HT-RES-MT-ekalaka-community-paleontology — Keeping knowledge close to home",
@@ -10792,6 +10822,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-NM-capulin-volcano",
+   "Slug": "NM-capulin-volcano",
+   "Entry": "HT-RES-NM-capulin-volcano — A mountain built around its own opening",
+   "Town": "Capulin",
+   "State": "New Mexico",
+   "Entry URL": "https://onoldground.com/sites/NM-capulin-volcano",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-NM-cimarron-st-james-hotel-lamberts",
    "Slug": "NM-cimarron-st-james-hotel-lamberts",
    "Entry": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
@@ -10804,6 +10849,21 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NM-el-malpais-sandstone-bluffs",
+   "Slug": "NM-el-malpais-sandstone-bluffs",
+   "Entry": "HT-RES-NM-el-malpais-sandstone-bluffs — Old cliff, young lava",
+   "Town": "Grants",
+   "State": "New Mexico",
+   "Entry URL": "https://onoldground.com/sites/NM-el-malpais-sandstone-bluffs",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -13198,6 +13258,21 @@
    "Town": "Deadwood",
    "State": "South Dakota",
    "Entry URL": "https://onoldground.com/sites/SD-deadwood-bullock-hotel-bullys",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-SD-yellow-mounds-overlook",
+   "Slug": "SD-yellow-mounds-overlook",
+   "Entry": "HT-RES-SD-yellow-mounds-overlook — When the seafloor became soil",
+   "Town": "Wall",
+   "State": "South Dakota",
+   "Entry URL": "https://onoldground.com/sites/SD-yellow-mounds-overlook",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -16013,6 +16088,6 @@
   }
  ],
  "counts": {
-  "items": 1067
+  "items": 1072
  }
 }
