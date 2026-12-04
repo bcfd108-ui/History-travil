@@ -1,6 +1,6 @@
 {
- "commit": "90c29448280056f38331fa25050ab01184ced0b4",
- "catalogCount": 1018,
+ "commit": "7345003e33ce241cfd9dce4f724b0a2e0285b739",
+ "catalogCount": 1029,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -1375,6 +1375,54 @@
      {
       "key": "Status",
       "value": "archive-first local draft. Physical gate, winter details and media permissions unresolved. No upload, outreach or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-seligman-delgadillos-snow-cap",
+   "slug": "AZ-seligman-delgadillos-snow-cap",
+   "title": "HT-RES-AZ-seligman-delgadillos-snow-cap — A railroad worker's roadside restaurant",
+   "town": "Seligman",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 35.32561,
+    "lon": -112.87194
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AZ-seligman-delgadillos-snow-cap — A railroad worker's roadside restaurant",
+   "stableName": "Delgadillo's Snow Cap Drive-In",
+   "address": "301 East Chino Avenue, Seligman, AZ 86337",
+   "locator": {
+    "stableName": "Delgadillo's Snow Cap Drive-In",
+    "address": "301 East Chino Avenue, Seligman, AZ 86337",
+    "latitude": "35.32561",
+    "longitude": "-112.87194",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 301 East Chino Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-49557",
+    "registerUrl": "",
+    "operator": "Delgadillo's Snow Cap Drive-In",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Seligman"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 301 East Chino Avenue, Seligman, AZ 86337"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public customer approach during current service. No guaranteed winter hours."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -4441,6 +4489,54 @@
    }
   },
   {
+   "id": "HT-CA-san-francisco-palace-hotel-garden-court",
+   "slug": "CA-san-francisco-palace-hotel-garden-court",
+   "title": "HT-RES-CA-san-francisco-palace-hotel-garden-court — A hotel court rebuilt as a public dining room",
+   "town": "San Francisco",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 37.78806,
+    "lon": -122.40194
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CA-san-francisco-palace-hotel-garden-court — A hotel court rebuilt as a public dining room",
+   "stableName": "Garden Court at the Palace Hotel",
+   "address": "2 New Montgomery Street, San Francisco, CA 94105",
+   "locator": {
+    "stableName": "Garden Court at the Palace Hotel",
+    "address": "2 New Montgomery Street, San Francisco, CA 94105",
+    "latitude": "37.78806",
+    "longitude": "-122.40194",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 2 New Montgomery Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-13926",
+    "registerUrl": "",
+    "operator": "Garden Court at the Palace Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "San Francisco"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 2 New Montgomery Street, San Francisco, CA 94105"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Hotel's public approach and the Garden Court during meal service. Separate outlets and hotel-only areas are outside the route."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-san-francisco-queer-community-archives",
    "slug": "CA-san-francisco-queer-community-archives",
    "title": "HT-RES-CA-san-francisco-queer-community-archives — The work of keeping a community's record",
@@ -5998,6 +6094,54 @@
    }
   },
   {
+   "id": "HT-CO-denver-brown-palace-ellyngtons",
+   "slug": "CO-denver-brown-palace-ellyngtons",
+   "title": "HT-RES-CO-denver-brown-palace-ellyngtons — The hotel that used Denver's triangular block",
+   "town": "Denver",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 39.74392,
+    "lon": -104.98747
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CO-denver-brown-palace-ellyngtons — The hotel that used Denver's triangular block",
+   "stableName": "Ellyngton's at the Brown Palace",
+   "address": "321 17th Street, Denver, CO 80202",
+   "locator": {
+    "stableName": "Ellyngton's at the Brown Palace",
+    "address": "321 17th Street, Denver, CO 80202",
+    "latitude": "39.74392",
+    "longitude": "-104.98747",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 321 17th Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-48690",
+    "registerUrl": "",
+    "operator": "Ellyngton's at the Brown Palace",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Denver"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 321 17th Street, Denver, CO 80202"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant and customary public hotel approach only."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CO-denver-buckhorn-exchange",
    "slug": "CO-denver-buckhorn-exchange",
    "title": "HT-RES-CO-denver-buckhorn-exchange — An 1893 saloon in an 1886 brick block beside Denver's old railroad yards",
@@ -6204,6 +6348,54 @@
      {
       "key": "Status",
       "value": "local research draft, not exhibit approval, community endorsement, booking or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-durango-strater-hotel-diamond-belle",
+   "slug": "CO-durango-strater-hotel-diamond-belle",
+   "title": "HT-RES-CO-durango-strater-hotel-diamond-belle — A Victorian hotel corner with more than one commercial life",
+   "town": "Durango",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 37.27031,
+    "lon": -107.88219
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CO-durango-strater-hotel-diamond-belle — A Victorian hotel corner with more than one commercial life",
+   "stableName": "Diamond Belle Saloon at the Strater Hotel",
+   "address": "699 Main Avenue, Durango, CO 81301",
+   "locator": {
+    "stableName": "Diamond Belle Saloon at the Strater Hotel",
+    "address": "699 Main Avenue, Durango, CO 81301",
+    "latitude": "37.27031",
+    "longitude": "-107.88219",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 699 Main Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-32872",
+    "registerUrl": "",
+    "operator": "Diamond Belle Saloon at the Strater Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Durango"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 699 Main Avenue, Durango, CO 81301"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant public area. Walk-in service at the Diamond Belle rather than booking a hotel room."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -7448,6 +7640,54 @@
      {
       "key": "Official manager/operator",
       "value": "National Infantry Museum and Soldier Center, U.S. Army Museum Enterprise [1, 3]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-atlanta-the-varsity",
+   "slug": "GA-atlanta-the-varsity",
+   "title": "HT-RES-GA-atlanta-the-varsity — A small North Avenue restaurant that grew around cars",
+   "town": "Atlanta",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": {
+    "lat": 33.77169,
+    "lon": -84.38936
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-GA-atlanta-the-varsity — A small North Avenue restaurant that grew around cars",
+   "stableName": "The Varsity, North Avenue",
+   "address": "61 North Avenue NW, Atlanta, GA 30308",
+   "locator": {
+    "stableName": "The Varsity, North Avenue",
+    "address": "61 North Avenue NW, Atlanta, GA 30308",
+    "latitude": "33.77169",
+    "longitude": "-84.38936",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 61 North Avenue NW address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-44429",
+    "registerUrl": "",
+    "operator": "The Varsity, North Avenue",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Atlanta"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 61 North Avenue NW, Atlanta, GA 30308"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public dining counters and customer approaches. Do not cross vehicle service aisles unnecessarily."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -12865,6 +13105,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IL-springfield-maldaners",
+   "slug": "IL-springfield-maldaners",
+   "title": "HT-RES-IL-springfield-maldaners — A storefront business on Springfield's Sixth Street",
+   "town": "Springfield",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": {
+    "lat": 39.79778,
+    "lon": -89.64833
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-IL-springfield-maldaners — A storefront business on Springfield's Sixth Street",
+   "stableName": "Maldaner's Restaurant",
+   "address": "222 South Sixth Street, Springfield, IL 62701",
+   "locator": {
+    "stableName": "Maldaner's Restaurant",
+    "address": "222 South Sixth Street, Springfield, IL 62701",
+    "latitude": "39.79778",
+    "longitude": "-89.64833",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 222 South Sixth Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-59164",
+    "registerUrl": "",
+    "operator": "Maldaner's Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Springfield"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 222 South Sixth Street, Springfield, IL 62701"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The public storefront and dining room during restaurant hours."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -21237,6 +21525,54 @@
    }
   },
   {
+   "id": "HT-MN-taylors-falls-the-drive-in",
+   "slug": "MN-taylors-falls-the-drive-in",
+   "title": "HT-RES-MN-taylors-falls-the-drive-in — A river-town drive-in with a repeatable summer season",
+   "town": "Taylors Falls",
+   "state": "Minnesota",
+   "stateCode": "MN",
+   "coordinates": {
+    "lat": 45.40278,
+    "lon": -92.65472
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MN-taylors-falls-the-drive-in — A river-town drive-in with a repeatable summer season",
+   "stableName": "The Drive-In at Taylors Falls",
+   "address": "572 Bench Street, Taylors Falls, MN 55084",
+   "locator": {
+    "stableName": "The Drive-In at Taylors Falls",
+    "address": "572 Bench Street, Taylors Falls, MN 55084",
+    "latitude": "45.40278",
+    "longitude": "-92.65472",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 572 Bench Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-60084",
+    "registerUrl": "",
+    "operator": "The Drive-In at Taylors Falls",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Taylors Falls"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 572 Bench Street, Taylors Falls, MN 55084"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public restaurant customer area in season. It is not a December stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MN-international-falls-paper-mill-workers",
    "slug": "MN-international-falls-paper-mill-workers",
    "title": "International Falls — The paper machine and the people who built it",
@@ -25233,6 +25569,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MS-natchez-mammys-cupboard",
+   "slug": "MS-natchez-mammys-cupboard",
+   "title": "HT-RES-MS-natchez-mammys-cupboard — A highway restaurant that made its building the sign",
+   "town": "Natchez",
+   "state": "Mississippi",
+   "stateCode": "MS",
+   "coordinates": {
+    "lat": 31.48333,
+    "lon": -91.38611
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MS-natchez-mammys-cupboard — A highway restaurant that made its building the sign",
+   "stableName": "Mammy's Cupboard",
+   "address": "555 US Highway 61 South, Natchez, MS 39120",
+   "locator": {
+    "stableName": "Mammy's Cupboard",
+    "address": "555 US Highway 61 South, Natchez, MS 39120",
+    "latitude": "31.48333",
+    "longitude": "-91.38611",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 555 US Highway 61 South address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-13271",
+    "registerUrl": "",
+    "operator": "Mammy's Cupboard",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Natchez"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 555 US Highway 61 South, Natchez, MS 39120"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Customer area and public entrance during lunch hours. No access from the highway shoulder."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -43179,6 +43563,54 @@
    }
   },
   {
+   "id": "HT-PA-philadelphia-reading-terminal-dutch-eating-place",
+   "slug": "PA-philadelphia-reading-terminal-dutch-eating-place",
+   "title": "HT-RES-PA-philadelphia-reading-terminal-dutch-eating-place — A lunch counter in a market under the railroad",
+   "town": "Philadelphia",
+   "state": "Pennsylvania",
+   "stateCode": "PA",
+   "coordinates": {
+    "lat": 39.95336,
+    "lon": -75.15917
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-PA-philadelphia-reading-terminal-dutch-eating-place — A lunch counter in a market under the railroad",
+   "stableName": "Dutch Eating Place at Reading Terminal Market",
+   "address": "51 North 12th Street, Philadelphia, PA 19107",
+   "locator": {
+    "stableName": "Dutch Eating Place at Reading Terminal Market",
+    "address": "51 North 12th Street, Philadelphia, PA 19107",
+    "latitude": "39.95336",
+    "longitude": "-75.15917",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 51 North 12th Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-16775",
+    "registerUrl": "",
+    "operator": "Dutch Eating Place at Reading Terminal Market",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Philadelphia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 51 North 12th Street, Philadelphia, PA 19107"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public market and Dutch Eating Place during merchant hours. Do not follow rail infrastructure or back-of-house doors."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-PA-valley-forge",
    "slug": "PA-valley-forge",
    "title": "HT-RES-PA-valley-forge — The stone house at the edge of a log city of twelve thousand",
@@ -46276,6 +46708,54 @@
      {
       "key": "Official manager/operator",
       "value": "Harris County Precinct 2 (public ferry); Port Houston (port facilities)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TX-austin-driskill-1886-cafe",
+   "slug": "TX-austin-driskill-1886-cafe",
+   "title": "HT-RES-TX-austin-driskill-1886-cafe — A hotel café beneath the old cattle-country stonework",
+   "town": "Austin",
+   "state": "Texas",
+   "stateCode": "TX",
+   "coordinates": {
+    "lat": 30.26861,
+    "lon": -97.74194
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-TX-austin-driskill-1886-cafe — A hotel café beneath the old cattle-country stonework",
+   "stableName": "1886 Café & Bakery at The Driskill",
+   "address": "604 Brazos Street, Austin, TX 78701",
+   "locator": {
+    "stableName": "1886 Café & Bakery at The Driskill",
+    "address": "604 Brazos Street, Austin, TX 78701",
+    "latitude": "30.26861",
+    "longitude": "-97.74194",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 604 Brazos Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-28439",
+    "registerUrl": "",
+    "operator": "1886 Café & Bakery at The Driskill",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Austin"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 604 Brazos Street, Austin, TX 78701"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Café at its usual customer entrance. Hotel guest floors and other dining rooms are separate."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -50611,6 +51091,54 @@
      {
       "key": "Governing CFR/spec",
       "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WV-helvetia-the-hutte",
+   "slug": "WV-helvetia-the-hutte",
+   "title": "HT-RES-WV-helvetia-the-hutte — A village restaurant built out of a cultural revival",
+   "town": "Helvetia",
+   "state": "West Virginia",
+   "stateCode": "WV",
+   "coordinates": {
+    "lat": 38.70583,
+    "lon": -80.20194
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WV-helvetia-the-hutte — A village restaurant built out of a cultural revival",
+   "stableName": "The Hütte",
+   "address": "1 West Main Street, Helvetia, WV 26224",
+   "locator": {
+    "stableName": "The Hütte",
+    "address": "1 West Main Street, Helvetia, WV 26224",
+    "latitude": "38.70583",
+    "longitude": "-80.20194",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 1 West Main Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-34419",
+    "registerUrl": "",
+    "operator": "The Hütte",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Helvetia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 1 West Main Street, Helvetia, WV 26224"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Use the restaurant's public porch and dining space. Neighboring houses and private work areas are not part of the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
      }
     ]
    }

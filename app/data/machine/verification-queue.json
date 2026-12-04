@@ -11909,6 +11909,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-seligman-delgadillos-snow-cap",
+   "slug": "AZ-seligman-delgadillos-snow-cap",
+   "name": "HT-RES-AZ-seligman-delgadillos-snow-cap — A railroad worker's roadside restaurant",
+   "town": "Seligman",
+   "state": "AZ",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AZ-seligman-delgadillos-snow-cap.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AZ-tombstone-crystal-palace-saloon",
    "slug": "AZ-tombstone-crystal-palace-saloon",
    "name": "HT-RES-AZ-tombstone-crystal-palace-saloon — A Tombstone corner rebuilt to serve more than one trade",
@@ -11929,6 +11941,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CA-coronado-hotel-del-veranda.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-san-francisco-palace-hotel-garden-court",
+   "slug": "CA-san-francisco-palace-hotel-garden-court",
+   "name": "HT-RES-CA-san-francisco-palace-hotel-garden-court — A hotel court rebuilt as a public dining room",
+   "town": "San Francisco",
+   "state": "CA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-san-francisco-palace-hotel-garden-court.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11957,6 +11981,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CO-denver-brown-palace-ellyngtons",
+   "slug": "CO-denver-brown-palace-ellyngtons",
+   "name": "HT-RES-CO-denver-brown-palace-ellyngtons — The hotel that used Denver's triangular block",
+   "town": "Denver",
+   "state": "CO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-denver-brown-palace-ellyngtons.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CO-denver-buckhorn-exchange",
    "slug": "CO-denver-buckhorn-exchange",
    "name": "HT-RES-CO-denver-buckhorn-exchange — An 1893 saloon in an 1886 brick block beside Denver's old railroad yards",
@@ -11969,6 +12005,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CO-durango-strater-hotel-diamond-belle",
+   "slug": "CO-durango-strater-hotel-diamond-belle",
+   "name": "HT-RES-CO-durango-strater-hotel-diamond-belle — A Victorian hotel corner with more than one commercial life",
+   "town": "Durango",
+   "state": "CO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-durango-strater-hotel-diamond-belle.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CO-estes-park-stanley-cascades",
    "slug": "CO-estes-park-stanley-cascades",
    "name": "HT-RES-CO-estes-park-stanley-cascades — A hotel that turned an Estes Park hillside into a resort address",
@@ -11977,6 +12025,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CO-estes-park-stanley-cascades.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-atlanta-the-varsity",
+   "slug": "GA-atlanta-the-varsity",
+   "name": "HT-RES-GA-atlanta-the-varsity — A small North Avenue restaurant that grew around cars",
+   "town": "Atlanta",
+   "state": "GA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-GA-atlanta-the-varsity.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12013,6 +12073,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-IL-chicago-berghoff.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-springfield-maldaners",
+   "slug": "IL-springfield-maldaners",
+   "name": "HT-RES-IL-springfield-maldaners — A storefront business on Springfield's Sixth Street",
+   "town": "Springfield",
+   "state": "IL",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-springfield-maldaners.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12077,6 +12149,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MN-taylors-falls-the-drive-in",
+   "slug": "MN-taylors-falls-the-drive-in",
+   "name": "HT-RES-MN-taylors-falls-the-drive-in — A river-town drive-in with a repeatable summer season",
+   "town": "Taylors Falls",
+   "state": "MN",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MN-taylors-falls-the-drive-in.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MO-kansas-city-union-station-harveys",
    "slug": "MO-kansas-city-union-station-harveys",
    "name": "HT-RES-MO-kansas-city-union-station-harveys — Eating in the Grand Hall of a working railroad landmark",
@@ -12109,6 +12193,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MS-clarksdale-abes-bar-b-q.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-natchez-mammys-cupboard",
+   "slug": "MS-natchez-mammys-cupboard",
+   "name": "HT-RES-MS-natchez-mammys-cupboard — A highway restaurant that made its building the sign",
+   "town": "Natchez",
+   "state": "MS",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-natchez-mammys-cupboard.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12185,6 +12281,30 @@
    "attempts": []
   },
   {
+   "id": "vq_PA-philadelphia-reading-terminal-dutch-eating-place",
+   "slug": "PA-philadelphia-reading-terminal-dutch-eating-place",
+   "name": "HT-RES-PA-philadelphia-reading-terminal-dutch-eating-place — A lunch counter in a market under the railroad",
+   "town": "Philadelphia",
+   "state": "PA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-PA-philadelphia-reading-terminal-dutch-eating-place.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TX-austin-driskill-1886-cafe",
+   "slug": "TX-austin-driskill-1886-cafe",
+   "name": "HT-RES-TX-austin-driskill-1886-cafe — A hotel café beneath the old cattle-country stonework",
+   "town": "Austin",
+   "state": "TX",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-TX-austin-driskill-1886-cafe.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TX-salado-stagecoach-inn",
    "slug": "TX-salado-stagecoach-inn",
    "name": "HT-RES-TX-salado-stagecoach-inn — The Salado inn that followed the road without moving",
@@ -12219,11 +12339,23 @@
    "corpusFile": "HT-RES-WA-spokane-davenport-palm-court-grill.md",
    "queueState": "queued",
    "attempts": []
+  },
+  {
+   "id": "vq_WV-helvetia-the-hutte",
+   "slug": "WV-helvetia-the-hutte",
+   "name": "HT-RES-WV-helvetia-the-hutte — A village restaurant built out of a cultural revival",
+   "town": "Helvetia",
+   "state": "WV",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WV-helvetia-the-hutte.md",
+   "queueState": "queued",
+   "attempts": []
   }
  ],
  "counts": {
-  "items": 1018,
-  "dated": 695,
+  "items": 1029,
+  "dated": 706,
   "unrecorded": 323
  }
 }
