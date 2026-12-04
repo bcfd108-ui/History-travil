@@ -1,6 +1,6 @@
 {
- "commit": "14a67a272f76c5920d873a497672775981ba7f80",
- "catalogCount": 999,
+ "commit": "1e7af086d080960deb535fe580b32ccce2d0c0c0",
+ "catalogCount": 1009,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -1375,6 +1375,54 @@
      {
       "key": "Status",
       "value": "archive-first local draft. Physical gate, winter details and media permissions unresolved. No upload, outreach or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-tombstone-crystal-palace-saloon",
+   "slug": "AZ-tombstone-crystal-palace-saloon",
+   "title": "HT-RES-AZ-tombstone-crystal-palace-saloon — A Tombstone corner rebuilt to serve more than one trade",
+   "town": "Tombstone",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 31.712643,
+    "lon": -110.066712
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AZ-tombstone-crystal-palace-saloon — A Tombstone corner rebuilt to serve more than one trade",
+   "stableName": "Crystal Palace Saloon",
+   "address": "436 East Allen Street, Tombstone, AZ 85638",
+   "locator": {
+    "stableName": "Crystal Palace Saloon",
+    "address": "436 East Allen Street, Tombstone, AZ 85638",
+    "latitude": "31.712643",
+    "longitude": "-110.066712",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; TIGER address-range interpolation, not a doorway. Point is the 436 East Allen Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-fsa-8b32358",
+    "registerUrl": "",
+    "operator": "Crystal Palace Saloon",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tombstone"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 436 East Allen Street, Tombstone, AZ 85638"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public restaurant/saloon service areas only; upper rooms and service areas unverified and excluded"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -4442,6 +4490,54 @@
      {
       "key": "Status",
       "value": "LOCAL DRAFT; not field-checked, uploaded, published, route-activated or QC-approved"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-yosemite-village-ahwahnee-dining-room",
+   "slug": "CA-yosemite-village-ahwahnee-dining-room",
+   "title": "HT-RES-CA-yosemite-village-ahwahnee-dining-room — Architecture that had to work as a restaurant, then as a hospital",
+   "town": "Yosemite Village",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 37.746295,
+    "lon": -119.574352
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CA-yosemite-village-ahwahnee-dining-room — Architecture that had to work as a restaurant, then as a hospital",
+   "stableName": "The Ahwahnee Dining Room",
+   "address": "1 Ahwahnee Drive, Yosemite Village, CA 95389",
+   "locator": {
+    "stableName": "The Ahwahnee Dining Room",
+    "address": "1 Ahwahnee Drive, Yosemite Village, CA 95389",
+    "latitude": "37.746295",
+    "longitude": "-119.574352",
+    "coordinateSource": "NPS event locator (Historic Ahwahnee Hotel Tour meeting-area point), as filed at build and spot-checked at Dash QC, December 3, 2026; hotel-area point, not the dining-room door.",
+    "nrhp": "77000149",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-04260",
+    "registerUrl": "",
+    "operator": "Yosemite Hospitality",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Yosemite Village"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 1 Ahwahnee Drive, Yosemite Village, CA 95389"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public dining spaces during posted service; no access to lodging corridors, offices or work areas inferred"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -12582,6 +12678,54 @@
    }
   },
   {
+   "id": "HT-IL-chicago-berghoff",
+   "slug": "IL-chicago-berghoff",
+   "title": "HT-RES-IL-chicago-berghoff — What a Loop beer house became when it could no longer sell beer",
+   "town": "Chicago",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": {
+    "lat": 41.8794,
+    "lon": -87.628028
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-IL-chicago-berghoff — What a Loop beer house became when it could no longer sell beer",
+   "stableName": "The Berghoff",
+   "address": "17 West Adams Street, Chicago, IL 60603",
+   "locator": {
+    "stableName": "The Berghoff",
+    "address": "17 West Adams Street, Chicago, IL 60603",
+    "latitude": "41.879400",
+    "longitude": "-87.628028",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; TIGER address-range interpolation, not a doorway. Point is the 17 West Adams Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-14131",
+    "registerUrl": "",
+    "operator": "The Berghoff Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Chicago"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 17 West Adams Street, Chicago, IL 60603"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Downtown restaurant public food service only; bar, tasting, and event rooms have distinct hours and access"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-IL-illinois-michigan-canal-lockport",
    "slug": "IL-illinois-michigan-canal-lockport",
    "title": "Illinois & Michigan Canal at Lockport — the canal's headquarters town, its office, and its warehouse",
@@ -16514,6 +16658,54 @@
    }
   },
   {
+   "id": "HT-KY-bardstown-old-talbott-tavern",
+   "slug": "KY-bardstown-old-talbott-tavern",
+   "title": "HT-RES-KY-bardstown-old-talbott-tavern — The Court Square stone house between a stage road and a coffee shop",
+   "town": "Bardstown",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": {
+    "lat": 37.809188,
+    "lon": -85.467508
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-KY-bardstown-old-talbott-tavern — The Court Square stone house between a stage road and a coffee shop",
+   "stableName": "Old Talbott Tavern",
+   "address": "107 West Stephen Foster Avenue, Bardstown, KY 40004",
+   "locator": {
+    "stableName": "Old Talbott Tavern",
+    "address": "107 West Stephen Foster Avenue, Bardstown, KY 40004",
+    "latitude": "37.809188",
+    "longitude": "-85.467508",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; TIGER address-range interpolation, not a doorway. Point is the 107 West Stephen Foster Avenue address.",
+    "nrhp": "73000822",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-fsa-8a43112",
+    "registerUrl": "",
+    "operator": "Talbott Tavern Restaurant & Inn",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bardstown"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 107 West Stephen Foster Avenue, Bardstown, KY 40004"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public dining during restaurant hours; separate bar, hotel and event access"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-KY-waverly-hills-sanatorium",
    "slug": "KY-waverly-hills-sanatorium",
    "title": "HT-RES-KY-waverly-hills-sanatorium — A tuberculosis sanatorium on a Louisville hill, built in two campaigns against an epidemic",
@@ -17864,6 +18056,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 01); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-LA-new-orleans-cafe-du-monde-french-market",
+   "slug": "LA-new-orleans-cafe-du-monde-french-market",
+   "title": "HT-RES-LA-new-orleans-cafe-du-monde-french-market — A coffee counter where the city once sold meat",
+   "town": "New Orleans",
+   "state": "Louisiana",
+   "stateCode": "LA",
+   "coordinates": {
+    "lat": 29.957576,
+    "lon": -90.061926
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-LA-new-orleans-cafe-du-monde-french-market — A coffee counter where the city once sold meat",
+   "stableName": "Original Café du Monde, French Market",
+   "address": "800 Decatur Street, New Orleans, LA 70116",
+   "locator": {
+    "stableName": "Original Café du Monde, French Market",
+    "address": "800 Decatur Street, New Orleans, LA 70116",
+    "latitude": "29.957576",
+    "longitude": "-90.061926",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; address interpolation, not an entrance pin. Point is the 800 Decatur Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS LA-15; THNOC Vieux Carré Survey negative 2-003_oldnumber-016",
+    "registerUrl": "",
+    "operator": "Café du Monde",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New Orleans"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 800 Decatur Street, New Orleans, LA 70116"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Customer space at the original coffee stand, plus public market paths; other branches and service areas excluded"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -20065,6 +20305,54 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MA-sudbury-wayside-inn",
+   "slug": "MA-sudbury-wayside-inn",
+   "title": "HT-RES-MA-sudbury-wayside-inn — How a roadside license became a place in literature",
+   "town": "Sudbury",
+   "state": "Massachusetts",
+   "stateCode": "MA",
+   "coordinates": {
+    "lat": 42.357376,
+    "lon": -71.469397
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MA-sudbury-wayside-inn — How a roadside license became a place in literature",
+   "stableName": "Longfellow's Wayside Inn",
+   "address": "72 Wayside Inn Road, Sudbury, MA 01776",
+   "locator": {
+    "stableName": "Longfellow's Wayside Inn",
+    "address": "72 Wayside Inn Road, Sudbury, MA 01776",
+    "latitude": "42.357376",
+    "longitude": "-71.469397",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; exact street match, interpolated, not a doorway. Point is the 72 Wayside Inn Road address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS MA-632 (MASS,9-SUDS,1-8)",
+    "registerUrl": "",
+    "operator": "The Wayside Inn Foundation",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Sudbury"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 72 Wayside Inn Road, Sudbury, MA 01776"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public host and dining spaces during operating service; grounds dawn to dusk per the foundation, museum and other building access separate"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -35715,6 +36003,54 @@
    }
   },
   {
+   "id": "HT-NM-cimarron-st-james-hotel-lamberts",
+   "slug": "NM-cimarron-st-james-hotel-lamberts",
+   "title": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
+   "town": "Cimarron",
+   "state": "New Mexico",
+   "stateCode": "NM",
+   "coordinates": {
+    "lat": 36.504996,
+    "lon": -104.920698
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
+   "stableName": "Lambert's at the St. James Hotel",
+   "address": "617 South Collison Avenue, Cimarron, NM 87714",
+   "locator": {
+    "stableName": "Lambert's at the St. James Hotel",
+    "address": "617 South Collison Avenue, Cimarron, NM 87714",
+    "latitude": "36.504996",
+    "longitude": "-104.920698",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; interpolated, not the dining entrance. Point is the 617 South Collison Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS NM-115; frame 114241p",
+    "registerUrl": "",
+    "operator": "Lambert's (M Vacation Properties & Resorts)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Cimarron"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 617 South Collison Avenue, Cimarron, NM 87714"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Restaurant and saloon hours distinct; guest rooms and service spaces excluded"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NM-santa-fe-internment-reflection",
    "slug": "NM-santa-fe-internment-reflection",
    "title": "HT-RES-NM-santa-fe-internment-reflection — Waiting to write home",
@@ -41002,6 +41338,54 @@
    }
   },
   {
+   "id": "HT-OR-government-camp-timberline-lodge-cascade-dining-room",
+   "slug": "OR-government-camp-timberline-lodge-cascade-dining-room",
+   "title": "HT-RES-OR-government-camp-timberline-lodge-cascade-dining-room — A public works project still setting tables on Mount Hood",
+   "town": "Government Camp",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": {
+    "lat": 45.330951,
+    "lon": -121.711465
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-OR-government-camp-timberline-lodge-cascade-dining-room — A public works project still setting tables on Mount Hood",
+   "stableName": "Cascade Dining Room at Timberline Lodge",
+   "address": "27500 East Timberline Road, Government Camp, OR 97028",
+   "locator": {
+    "stableName": "Cascade Dining Room at Timberline Lodge",
+    "address": "27500 East Timberline Road, Government Camp, OR 97028",
+    "latitude": "45.330951",
+    "longitude": "-121.711465",
+    "coordinateSource": "GNIS feature 1158522 (Timberline Lodge), as filed at build and spot-checked at Dash QC, December 3, 2026; lodge point, not the door.",
+    "nrhp": "73001572",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS OR-161; frame OR-161-97",
+    "registerUrl": "",
+    "operator": "Timberline Lodge (R.L.K. and Company)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Government Camp"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Historic Timberline Lodge entrance, 27500 East Timberline Road, Government Camp, OR 97028"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public lodge entrance and dining service only; dinner reservation required; separate ski, lodging and back-of-house restrictions"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-OR-oregon-women-suffrage",
    "slug": "OR-oregon-women-suffrage",
    "title": "HT-RES-OR-oregon-women-suffrage — The signature and the coalition",
@@ -41947,6 +42331,54 @@
      {
       "key": "Status",
       "value": "research draft; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-PA-bedford-jean-bonnet-tavern",
+   "slug": "PA-bedford-jean-bonnet-tavern",
+   "title": "HT-RES-PA-bedford-jean-bonnet-tavern — The stone public house at the fork west of Bedford",
+   "town": "Bedford",
+   "state": "Pennsylvania",
+   "stateCode": "PA",
+   "coordinates": {
+    "lat": 40.042341,
+    "lon": -78.56161
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-PA-bedford-jean-bonnet-tavern — The stone public house at the fork west of Bedford",
+   "stableName": "Jean Bonnet Tavern",
+   "address": "6048 Lincoln Highway, Bedford, PA 15522",
+   "locator": {
+    "stableName": "Jean Bonnet Tavern",
+    "address": "6048 Lincoln Highway, Bedford, PA 15522",
+    "latitude": "40.042341",
+    "longitude": "-78.561610",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; interpolated, not surveyed. Point is the 6048 Lincoln Highway address.",
+    "nrhp": "79002164",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS PA-6732; frame PA-6732-1",
+    "registerUrl": "",
+    "operator": "Jean Bonnet Tavern",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bedford"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 6048 Lincoln Highway, Bedford, PA 15522"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "First-come, first-served dining and designated customer paths; guest rooms are separate"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -45460,6 +45892,54 @@
      {
       "key": "Official manager/operator",
       "value": "Harris County Precinct 2 (public ferry); Port Houston (port facilities)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TX-salado-stagecoach-inn",
+   "slug": "TX-salado-stagecoach-inn",
+   "title": "HT-RES-TX-salado-stagecoach-inn — The Salado inn that followed the road without moving",
+   "town": "Salado",
+   "state": "Texas",
+   "stateCode": "TX",
+   "coordinates": {
+    "lat": 30.941785,
+    "lon": -97.537449
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-TX-salado-stagecoach-inn — The Salado inn that followed the road without moving",
+   "stableName": "Stagecoach Restaurant at the Stagecoach Inn",
+   "address": "401 South Main Street, Salado, TX 76571",
+   "locator": {
+    "stableName": "Stagecoach Restaurant at the Stagecoach Inn",
+    "address": "401 South Main Street, Salado, TX 76571",
+    "latitude": "30.941785",
+    "longitude": "-97.537449",
+    "coordinateSource": "Census street-address match (Public_AR_Current), as filed at build and spot-checked at Dash QC, December 3, 2026; the Census match omits the seller's S prefix; address interpolation, not an entrance survey. Point is the 401 South Main Street address.",
+    "nrhp": "83003085",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-29760",
+    "registerUrl": "",
+    "operator": "Stagecoach Restaurant at Stagecoach Inn",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Salado"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 401 South Main Street, Salado, TX 76571"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public dining rooms reached via the restaurant approach; hotel, working and former resort areas have separate access"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
      }
     ]
    }
