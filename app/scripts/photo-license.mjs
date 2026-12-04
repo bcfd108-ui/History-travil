@@ -234,6 +234,27 @@ const reviewedLoc = new Map([
   ["VA-alexandria-gadsbys-tavern", [
     "https://www.dhr.virginia.gov/historic-registers/100-0029/", federal,
   ]],
+  ["AZ-tombstone-crystal-palace-saloon", [
+    "https://www.loc.gov/pictures/item/2017770579/", noKnown,
+  ]],
+  ["KY-bardstown-old-talbott-tavern", [
+    "https://www.loc.gov/item/2017756807/", noKnown,
+  ]],
+  ["LA-new-orleans-cafe-du-monde-french-market", [
+    "https://vcs.hnoc.org/property_info.php?cpage=5&lot=18332-03", noKnown,
+  ]],
+  ["MA-sudbury-wayside-inn", [
+    "https://www.loc.gov/item/ma0810/", federal,
+  ]],
+  ["NM-cimarron-st-james-hotel-lamberts", [
+    "https://www.loc.gov/item/nm0028/", federal,
+  ]],
+  ["OR-government-camp-timberline-lodge-cascade-dining-room", [
+    "https://www.loc.gov/resource/hhh.or0356.photos/?sp=97", federal,
+  ]],
+  ["PA-bedford-jean-bonnet-tavern", [
+    "https://www.loc.gov/resource/hhh.pa4047.photos/?sp=1", federal,
+  ]],
 ]);
 const centraliaSource = "https://commons.wikimedia.org/wiki/File:A421,_Centralia,_Pennsylvania,_USA,_Route_61,_abandoned_section_above_coal_mine_fire,_2016.jpg";
 

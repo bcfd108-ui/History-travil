@@ -11897,6 +11897,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-tombstone-crystal-palace-saloon",
+   "slug": "AZ-tombstone-crystal-palace-saloon",
+   "name": "HT-RES-AZ-tombstone-crystal-palace-saloon — A Tombstone corner rebuilt to serve more than one trade",
+   "town": "Tombstone",
+   "state": "AZ",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AZ-tombstone-crystal-palace-saloon.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CA-san-francisco-tadich-grill",
    "slug": "CA-san-francisco-tadich-grill",
    "name": "HT-RES-CA-san-francisco-tadich-grill — A waterfront food stand's lineage, carried inland to California Street",
@@ -11905,6 +11917,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CA-san-francisco-tadich-grill.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-yosemite-village-ahwahnee-dining-room",
+   "slug": "CA-yosemite-village-ahwahnee-dining-room",
+   "name": "HT-RES-CA-yosemite-village-ahwahnee-dining-room — Architecture that had to work as a restaurant, then as a hospital",
+   "town": "Yosemite Village",
+   "state": "CA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-yosemite-village-ahwahnee-dining-room.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11945,6 +11969,30 @@
    "attempts": []
   },
   {
+   "id": "vq_IL-chicago-berghoff",
+   "slug": "IL-chicago-berghoff",
+   "name": "HT-RES-IL-chicago-berghoff — What a Loop beer house became when it could no longer sell beer",
+   "town": "Chicago",
+   "state": "IL",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-chicago-berghoff.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-bardstown-old-talbott-tavern",
+   "slug": "KY-bardstown-old-talbott-tavern",
+   "name": "HT-RES-KY-bardstown-old-talbott-tavern — The Court Square stone house between a stage road and a coffee shop",
+   "town": "Bardstown",
+   "state": "KY",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KY-bardstown-old-talbott-tavern.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_LA-new-orleans-antoines",
    "slug": "LA-new-orleans-antoines",
    "name": "HT-RES-LA-new-orleans-antoines — An 1840 founding carried to Saint Louis Street in 1868, still a family dining room",
@@ -11953,6 +12001,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-LA-new-orleans-antoines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_LA-new-orleans-cafe-du-monde-french-market",
+   "slug": "LA-new-orleans-cafe-du-monde-french-market",
+   "name": "HT-RES-LA-new-orleans-cafe-du-monde-french-market — A coffee counter where the city once sold meat",
+   "town": "New Orleans",
+   "state": "LA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-LA-new-orleans-cafe-du-monde-french-market.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11969,6 +12029,30 @@
    "attempts": []
   },
   {
+   "id": "vq_MA-sudbury-wayside-inn",
+   "slug": "MA-sudbury-wayside-inn",
+   "name": "HT-RES-MA-sudbury-wayside-inn — How a roadside license became a place in literature",
+   "town": "Sudbury",
+   "state": "MA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MA-sudbury-wayside-inn.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-cimarron-st-james-hotel-lamberts",
+   "slug": "NM-cimarron-st-james-hotel-lamberts",
+   "name": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
+   "town": "Cimarron",
+   "state": "NM",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NM-cimarron-st-james-hotel-lamberts.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NY-new-york-fraunces-tavern",
    "slug": "NY-new-york-fraunces-tavern",
    "name": "HT-RES-NY-new-york-fraunces-tavern — The Pearl Street tavern corner, before and after the 1907 restoration",
@@ -11977,6 +12061,42 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NY-new-york-fraunces-tavern.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-government-camp-timberline-lodge-cascade-dining-room",
+   "slug": "OR-government-camp-timberline-lodge-cascade-dining-room",
+   "name": "HT-RES-OR-government-camp-timberline-lodge-cascade-dining-room — A public works project still setting tables on Mount Hood",
+   "town": "Government Camp",
+   "state": "OR",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OR-government-camp-timberline-lodge-cascade-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_PA-bedford-jean-bonnet-tavern",
+   "slug": "PA-bedford-jean-bonnet-tavern",
+   "name": "HT-RES-PA-bedford-jean-bonnet-tavern — The stone public house at the fork west of Bedford",
+   "town": "Bedford",
+   "state": "PA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-PA-bedford-jean-bonnet-tavern.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TX-salado-stagecoach-inn",
+   "slug": "TX-salado-stagecoach-inn",
+   "name": "HT-RES-TX-salado-stagecoach-inn — The Salado inn that followed the road without moving",
+   "town": "Salado",
+   "state": "TX",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-TX-salado-stagecoach-inn.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11994,8 +12114,8 @@
   }
  ],
  "counts": {
-  "items": 999,
-  "dated": 676,
+  "items": 1009,
+  "dated": 686,
   "unrecorded": 323
  }
 }
