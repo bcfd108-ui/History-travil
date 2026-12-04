@@ -12833,6 +12833,66 @@
    "attempts": []
   },
   {
+   "id": "vq_MI-sleeping-bear-dune-overlook",
+   "slug": "MI-sleeping-bear-dune-overlook",
+   "name": "HT-RES-MI-sleeping-bear-dune-overlook — A sand hill on a moving edge",
+   "town": "Sleeping Bear Dunes National Lakeshore",
+   "state": "MI",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-sleeping-bear-dune-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-camas-prairie-ripples",
+   "slug": "MT-camas-prairie-ripples",
+   "name": "HT-RES-MT-camas-prairie-ripples — When the bottom of the lake moved",
+   "town": "Perma",
+   "state": "MT",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MT-camas-prairie-ripples.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-capulin-volcano",
+   "slug": "NM-capulin-volcano",
+   "name": "HT-RES-NM-capulin-volcano — A mountain built around its own opening",
+   "town": "Capulin",
+   "state": "NM",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NM-capulin-volcano.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-el-malpais-sandstone-bluffs",
+   "slug": "NM-el-malpais-sandstone-bluffs",
+   "name": "HT-RES-NM-el-malpais-sandstone-bluffs — Old cliff, young lava",
+   "town": "Grants",
+   "state": "NM",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NM-el-malpais-sandstone-bluffs.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_SD-yellow-mounds-overlook",
+   "slug": "SD-yellow-mounds-overlook",
+   "name": "HT-RES-SD-yellow-mounds-overlook — When the seafloor became soil",
+   "town": "Wall",
+   "state": "SD",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-SD-yellow-mounds-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WV-hawks-nest-tunnel-disaster",
    "slug": "WV-hawks-nest-tunnel-disaster",
    "name": "HT-RES-WV-hawks-nest-tunnel-disaster — The men who carried the cost of the tunnel through Gauley Mountain",
@@ -12858,8 +12918,8 @@
   }
  ],
  "counts": {
-  "items": 1071,
-  "dated": 748,
+  "items": 1076,
+  "dated": 753,
   "unrecorded": 323
  }
 }
