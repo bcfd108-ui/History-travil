@@ -1,6 +1,6 @@
 {
- "commit": "897d7a4a3a295560b6650fb39cf45490a6ddb464",
- "catalogCount": 1049,
+ "commit": "c9dc4360865adc75d83c03571929df8c00d6b1eb",
+ "catalogCount": 1059,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -6777,6 +6777,54 @@
      {
       "key": "Status",
       "value": "research draft only, not release approval, visitor clearance or Tribal endorsement."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-yampa-antlers-cafe",
+   "slug": "CO-yampa-antlers-cafe",
+   "title": "HT-RES-CO-yampa-antlers-cafe — Yampa's stopping room on Moffat Avenue",
+   "town": "Yampa",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 40.1503828,
+    "lon": -106.9083369
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CO-yampa-antlers-cafe — Yampa's stopping room on Moffat Avenue",
+   "stableName": "Antlers Café and Bar",
+   "address": "40 Moffat Avenue, Yampa, CO 80483",
+   "locator": {
+    "stableName": "Antlers Café and Bar",
+    "address": "40 Moffat Avenue, Yampa, CO 80483",
+    "latitude": "40.1503828",
+    "longitude": "-106.9083369",
+    "coordinateSource": "Census exact address-range point, TIGER 608263368; not a surveyed entrance. Point is the 40 Moffat Avenue address.",
+    "nrhp": "14000251",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Antlers Café and Bar",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Yampa"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 40 Moffat Avenue, Yampa, CO 80483"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Marked customer storefront and dining areas during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). The registered property covers 40 and 46 Moffat Avenue; the café anchor is number 40 only. The §7 photograph is the 2016 pre-fire exterior; a fire interrupted service and a June 2026 reopening is documented — no continuous operation is claimed."
      }
     ]
    }
@@ -20659,6 +20707,54 @@
    }
   },
   {
+   "id": "HT-MD-annapolis-middleton-tavern",
+   "slug": "MD-annapolis-middleton-tavern",
+   "title": "HT-RES-MD-annapolis-middleton-tavern — A tavern where the ferry met the town",
+   "town": "Annapolis",
+   "state": "Maryland",
+   "stateCode": "MD",
+   "coordinates": {
+    "lat": 38.97809,
+    "lon": -76.486823
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MD-annapolis-middleton-tavern — A tavern where the ferry met the town",
+   "stableName": "Middleton Tavern",
+   "address": "2 Market Space, Annapolis, MD 21401",
+   "locator": {
+    "stableName": "Middleton Tavern",
+    "address": "2 Market Space, Annapolis, MD 21401",
+    "latitude": "38.978090",
+    "longitude": "-76.486823",
+    "coordinateSource": "Census TIGER address-range match, WGS84, approximate street-front locator; not a ferry landing or doorway survey. Point is the 2 Market Space address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Middleton Tavern",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Annapolis"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Market Space sidewalk outside the posted restaurant address, 2 Market Space, Annapolis, MD 21401"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Posted restaurant address and ordinary customer space during service; public Market Space streetscape otherwise."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Maryland Historical Trust inventory AA-1817; HABS MD-28 (Old Inn). This dossier recovers the Wave 03 photo-hold row for Middleton Tavern — the hold row closes against this entry at landing and is not counted twice. Founding conflict carried unresolved: operator 1750 vs. inventory c.1754 construction."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MD-baltimore-fort-mchenry",
    "slug": "MD-baltimore-fort-mchenry",
    "title": "HT-RES-MD-baltimore-fort-mchenry — Baltimore: the flag that was still there",
@@ -21952,6 +22048,54 @@
      {
       "key": "Official manager/operator",
       "value": "Minnesota Historical Society (visitor anchor)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MN-minneapolis-als-breakfast",
+   "slug": "MN-minneapolis-als-breakfast",
+   "title": "HT-RES-MN-minneapolis-als-breakfast — A restaurant made out of the space between buildings",
+   "town": "Minneapolis",
+   "state": "Minnesota",
+   "stateCode": "MN",
+   "coordinates": {
+    "lat": 44.9806758,
+    "lon": -93.2356876
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MN-minneapolis-als-breakfast — A restaurant made out of the space between buildings",
+   "stableName": "Al's Breakfast",
+   "address": "413 14th Avenue SE, Minneapolis, MN 55414",
+   "locator": {
+    "stableName": "Al's Breakfast",
+    "address": "413 14th Avenue SE, Minneapolis, MN 55414",
+    "latitude": "44.9806758",
+    "longitude": "-93.2356876",
+    "coordinateSource": "Census exact address-range point, TIGER 43836303; not a threshold. Point is the 413 14th Avenue SE address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Al's Breakfast",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Minneapolis"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer entrance, 413 14th Avenue SE, Minneapolis, MN 55414"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Marked entrance and customer counter during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Former alley infill at 413, Al's business established 1950; Dinkytown historic district inventory. Operator 1938 date vs. city c.1940 building date carried unresolved."
      }
     ]
    }
@@ -33831,6 +33975,54 @@
    }
   },
   {
+   "id": "HT-NE-bassett-range-cafe",
+   "slug": "NE-bassett-range-cafe",
+   "title": "HT-RES-NE-bassett-range-cafe — A room that Bassett's cattle trade needed",
+   "town": "Bassett",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": {
+    "lat": 42.5854484,
+    "lon": -99.5378516
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NE-bassett-range-cafe — A room that Bassett's cattle trade needed",
+   "stableName": "Range Café at Bassett Lodge",
+   "address": "205 Clark Street, Bassett, NE 68714",
+   "locator": {
+    "stableName": "Range Café at Bassett Lodge",
+    "address": "205 Clark Street, Bassett, NE 68714",
+    "latitude": "42.5854484",
+    "longitude": "-99.5378516",
+    "coordinateSource": "Census exact address-range match, TIGER 168642135; not a surveyed door. Point is the 205 Clark Street address.",
+    "nrhp": "06000640",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Range Café at Bassett Lodge",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bassett"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Signed Clark Street café approach, 205 Clark Street, Bassett, NE 68714"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed Clark Street café approach and customer space during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Bassett Lodge and Range Cafe, NRIS 06000640; the earlier Hotel Crook is incorporated in the account, not a separate destination. June 1951 opening dinner documented; exact first-service date and uninterrupted operation not claimed."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NE-nebraska-city-river-commerce",
    "slug": "NE-nebraska-city-river-commerce",
    "title": "Nebraska City river commerce — from warehouse to wagon",
@@ -37390,6 +37582,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Operator states seven days, broad span 7 a.m.–10 p.m.; exact service intervals may differ."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NM-mesilla-la-posta",
+   "slug": "NM-mesilla-la-posta",
+   "title": "HT-RES-NM-mesilla-la-posta — A restaurant opened in 1939 inside a stage-era plaza compound",
+   "town": "Mesilla",
+   "state": "New Mexico",
+   "stateCode": "NM",
+   "coordinates": {
+    "lat": 32.274211,
+    "lon": -106.794415
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NM-mesilla-la-posta — A restaurant opened in 1939 inside a stage-era plaza compound",
+   "stableName": "La Posta de Mesilla",
+   "address": "2410 Calle de San Albino, Mesilla, NM 88046",
+   "locator": {
+    "stableName": "La Posta de Mesilla",
+    "address": "2410 Calle de San Albino, Mesilla, NM 88046",
+    "latitude": "32.274211",
+    "longitude": "-106.794415",
+    "coordinateSource": "U.S. Census TIGER address-range match in WGS84; maps the street position, not an exact door, camera or courtyard center. Point is the 2410 Calle de San Albino address.",
+    "nrhp": "66000475",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "NPS accession d33a2a05-9e44-4a28-a074-3e13619a7c5f",
+    "registerUrl": "",
+    "operator": "La Posta de Mesilla",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mesilla"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public San Albino sidewalk and plaza near frontage, 2410 Calle de San Albino, Mesilla, NM 88046"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public plaza and sidewalk frontage; restaurant rooms and courtyard as a customer only."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Mesilla Plaza Historic District, NRIS 66000475. La Posta is the Corn Exchange Hotel compound and is kept explicitly separate from the Transportation Block and from the published Mesilla trades entry. Founder spelling split printed (Katie in the NPS record / Katy Griggs Camunez in the operator account); c.1854 dating scoped to early compound history, not every wall."
      }
     ]
    }
@@ -42671,6 +42911,54 @@
      {
       "key": "Release state",
       "value": "local draft for QC; dedicated mill exhibit not verified current; no upload, contact, approval or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OR-baker-city-geiser-palm-court",
+   "slug": "OR-baker-city-geiser-palm-court",
+   "title": "HT-RES-OR-baker-city-geiser-palm-court — The corner hotel that Baker City got back",
+   "town": "Baker City",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": {
+    "lat": 44.777083,
+    "lon": -117.8297367
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-OR-baker-city-geiser-palm-court — The corner hotel that Baker City got back",
+   "stableName": "Palm Court at the Geiser Grand Hotel",
+   "address": "1996 Main Street, Baker City, OR 97814",
+   "locator": {
+    "stableName": "Palm Court at the Geiser Grand Hotel",
+    "address": "1996 Main Street, Baker City, OR 97814",
+    "latitude": "44.7770830",
+    "longitude": "-117.8297367",
+    "coordinateSource": "Census exact street-address interpolation, TIGER 137639115; not a measured doorway. Point is the 1996 Main Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Geiser Grand Hotel (Palm Court)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Baker City"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted hotel entrance, 1996 Main Street, Baker City, OR 97814"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed hotel customer approach and publicly offered dining space."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Washauer Hotel / Geiser Grand Hotel, Oregon property inventory. Built 1889; closed 1968, near-demolition, 1993 purchase and restoration; no continuous-dining claim and stained-glass provenance expressly unsettled."
      }
     ]
    }
@@ -49921,6 +50209,54 @@
    }
   },
   {
+   "id": "HT-VT-east-middlebury-waybury-inn",
+   "slug": "VT-east-middlebury-waybury-inn",
+   "title": "HT-RES-VT-east-middlebury-waybury-inn — A turnpike tavern at the foot of the Green Mountain climb",
+   "town": "East Middlebury",
+   "state": "Vermont",
+   "stateCode": "VT",
+   "coordinates": {
+    "lat": 43.971264,
+    "lon": -73.091596
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-VT-east-middlebury-waybury-inn — A turnpike tavern at the foot of the Green Mountain climb",
+   "stableName": "Waybury Inn & Restaurant",
+   "address": "457 East Main Street, East Middlebury, VT 05740 (operator mailing)",
+   "locator": {
+    "stableName": "Waybury Inn & Restaurant",
+    "address": "457 East Main Street, East Middlebury, VT 05740 (operator mailing)",
+    "latitude": "43.971264",
+    "longitude": "-73.091596",
+    "coordinateSource": "U.S. Census TIGER approximate address frontage, WGS84; no doorway or parking claim. Caveat, as filed in the dossier and carried per QC: the Census point falls in Middlebury's base ZIP rather than the inn's mailing ZIP (05740) — the coordinate is an address-range frontage point, consistent with the evidence register, and is usable on that stated basis.",
+    "nrhp": "83003204",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Waybury Inn & Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "East Middlebury"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Route 125 frontage, then ordinary posted guest arrival if visiting — 457 East Main Street, East Middlebury, VT 05740"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public Route 125 frontage and ordinary posted guest arrival if visiting."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Waybury Inn / Glen House, NRIS 83003204. Circa-1810 dating uncertainty, the 1942–1945 wartime hiatus, and the 1929 ballroom conversion are all printed; no unbroken-service claim. The §7 photograph is small (879 × 633), honestly recorded, and accepted as the verified first photo."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-VT-hildene",
    "slug": "VT-hildene",
    "title": "HT-RES-VT-hildene — The Ancestral Home Above the Battenkill",
@@ -50436,6 +50772,54 @@
    }
   },
   {
+   "id": "HT-VA-middleburg-red-fox-inn",
+   "slug": "VA-middleburg-red-fox-inn",
+   "title": "HT-RES-VA-middleburg-red-fox-inn — A crossroads tavern site in a stone building of about 1830",
+   "town": "Middleburg",
+   "state": "Virginia",
+   "stateCode": "VA",
+   "coordinates": {
+    "lat": 38.969082,
+    "lon": -77.735452
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-VA-middleburg-red-fox-inn — A crossroads tavern site in a stone building of about 1830",
+   "stableName": "Red Fox Inn & Tavern",
+   "address": "2 East Washington Street, Middleburg, VA 20117",
+   "locator": {
+    "stableName": "Red Fox Inn & Tavern",
+    "address": "2 East Washington Street, Middleburg, VA 20117",
+    "latitude": "38.969082",
+    "longitude": "-77.735452",
+    "coordinateSource": "Census TIGER address-range interpolation at posted East Washington frontage; not a doorway survey. Point is the 2 East Washington Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Red Fox Inn & Tavern",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Middleburg"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Washington Street sidewalk in sight of the inn, 2 East Washington Street, Middleburg, VA 20117"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public Washington Street sidewalk and posted guest areas as a customer."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Virginia DHR 259-0162-0055, individually listed and within the Middleburg Historic District. The 1728 date is carried as local tradition for the tavern site; c.1830 is the extant-building basis; the two are not alternatives for one construction date."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-VA-monticello",
    "slug": "VA-monticello",
    "title": "HT-RES-VA-monticello — The little mountain one man designed, and the enslaved people who built and ran it",
@@ -50569,6 +50953,54 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-VA-richmond-lemaire-jefferson-hotel",
+   "slug": "VA-richmond-lemaire-jefferson-hotel",
+   "title": "HT-RES-VA-richmond-lemaire-jefferson-hotel — A block-wide hotel rebuilt after its 1901 fire",
+   "town": "Richmond",
+   "state": "Virginia",
+   "stateCode": "VA",
+   "coordinates": {
+    "lat": 37.544439,
+    "lon": -77.444572
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-VA-richmond-lemaire-jefferson-hotel — A block-wide hotel rebuilt after its 1901 fire",
+   "stableName": "Lemaire at The Jefferson Hotel",
+   "address": "101 West Franklin Street, Richmond, VA 23220",
+   "locator": {
+    "stableName": "Lemaire at The Jefferson Hotel",
+    "address": "101 West Franklin Street, Richmond, VA 23220",
+    "latitude": "37.544439",
+    "longitude": "-77.444572",
+    "coordinateSource": "TIGER address-range at Franklin frontage, WGS84; approximate street pin, not the dining room, doorway or site centroid. Point is the 101 West Franklin Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Lemaire (The Jefferson Hotel)",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Richmond"
+     },
+     {
+      "key": "Public anchor",
+      "value": "West Franklin public sidewalk near Adams Street, 101 West Franklin Street, Richmond, VA 23220"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public sidewalks around the block; hotel interior only where the property permits a customer that day."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Virginia DHR 127-0001; LOC HABS va0559. This dossier recovers the Wave 03 photo-hold row for Lemaire — the hold row closes against this entry at landing and is not counted twice. 1895 opening vs. 1901 fire and rebuild kept on separate timelines; Lemaire is not backdated to 1895."
      }
     ]
    }
@@ -52321,6 +52753,54 @@
      {
       "key": "Status",
       "value": "research draft; Wisconsin seed catalog; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WI-kenosha-franks-diner",
+   "slug": "WI-kenosha-franks-diner",
+   "title": "HT-RES-WI-kenosha-franks-diner — The lunch car that arrived by freight",
+   "town": "Kenosha",
+   "state": "Wisconsin",
+   "stateCode": "WI",
+   "coordinates": {
+    "lat": 42.5834648,
+    "lon": -87.8171834
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WI-kenosha-franks-diner — The lunch car that arrived by freight",
+   "stableName": "Franks Diner",
+   "address": "508 58th Street, Kenosha, WI 53140",
+   "locator": {
+    "stableName": "Franks Diner",
+    "address": "508 58th Street, Kenosha, WI 53140",
+    "latitude": "42.5834648",
+    "longitude": "-87.8171834",
+    "coordinateSource": "Census exact match, TIGER 79800915, address-range interpolation; not a doorway. Point is the 508 58th Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "Franks Diner",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Kenosha"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer entrance, 508 58th Street, Kenosha, WI 53140"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed customer entrance and regular service areas only."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 07); photo gate cleared on evidence (§7). Jerry O'Mahony manufactured diner; opening 1926. The 1925-arrival vs. 1926-opening split is printed, and the freight-load vs. converted-railcar distinction is explicit."
      }
     ]
    }

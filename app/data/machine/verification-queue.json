@@ -12101,6 +12101,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CO-yampa-antlers-cafe",
+   "slug": "CO-yampa-antlers-cafe",
+   "name": "HT-RES-CO-yampa-antlers-cafe — Yampa's stopping room on Moffat Avenue",
+   "town": "Yampa",
+   "state": "CO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-yampa-antlers-cafe.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_GA-atlanta-the-varsity",
    "slug": "GA-atlanta-the-varsity",
    "name": "HT-RES-GA-atlanta-the-varsity — A small North Avenue restaurant that grew around cars",
@@ -12245,6 +12257,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MD-annapolis-middleton-tavern",
+   "slug": "MD-annapolis-middleton-tavern",
+   "name": "HT-RES-MD-annapolis-middleton-tavern — A tavern where the ferry met the town",
+   "town": "Annapolis",
+   "state": "MD",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MD-annapolis-middleton-tavern.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MI-mackinac-island-grand-hotel-main-dining-room",
    "slug": "MI-mackinac-island-grand-hotel-main-dining-room",
    "name": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room — A porch and a dining room on an island resort",
@@ -12253,6 +12277,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-minneapolis-als-breakfast",
+   "slug": "MN-minneapolis-als-breakfast",
+   "name": "HT-RES-MN-minneapolis-als-breakfast — A restaurant made out of the space between buildings",
+   "town": "Minneapolis",
+   "state": "MN",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MN-minneapolis-als-breakfast.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12341,6 +12377,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NE-bassett-range-cafe",
+   "slug": "NE-bassett-range-cafe",
+   "name": "HT-RES-NE-bassett-range-cafe — A room that Bassett's cattle trade needed",
+   "town": "Bassett",
+   "state": "NE",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NE-bassett-range-cafe.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NH-bretton-woods-mount-washington-hotel-1902",
    "slug": "NH-bretton-woods-mount-washington-hotel-1902",
    "name": "HT-RES-NH-bretton-woods-mount-washington-hotel-1902 — The dining room of a White Mountains grand hotel",
@@ -12389,6 +12437,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NM-mesilla-la-posta",
+   "slug": "NM-mesilla-la-posta",
+   "name": "HT-RES-NM-mesilla-la-posta — A restaurant opened in 1939 inside a stage-era plaza compound",
+   "town": "Mesilla",
+   "state": "NM",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NM-mesilla-la-posta.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NY-new-york-chelsea-market-lobster-place",
    "slug": "NY-new-york-chelsea-market-lobster-place",
    "name": "HT-RES-NY-new-york-chelsea-market-lobster-place — A public eating counter in a former biscuit factory",
@@ -12421,6 +12481,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-OH-lebanon-golden-lamb.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-baker-city-geiser-palm-court",
+   "slug": "OR-baker-city-geiser-palm-court",
+   "name": "HT-RES-OR-baker-city-geiser-palm-court — The corner hotel that Baker City got back",
+   "town": "Baker City",
+   "state": "OR",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OR-baker-city-geiser-palm-court.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12533,6 +12605,30 @@
    "attempts": []
   },
   {
+   "id": "vq_VA-middleburg-red-fox-inn",
+   "slug": "VA-middleburg-red-fox-inn",
+   "name": "HT-RES-VA-middleburg-red-fox-inn — A crossroads tavern site in a stone building of about 1830",
+   "town": "Middleburg",
+   "state": "VA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-VA-middleburg-red-fox-inn.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_VA-richmond-lemaire-jefferson-hotel",
+   "slug": "VA-richmond-lemaire-jefferson-hotel",
+   "name": "HT-RES-VA-richmond-lemaire-jefferson-hotel — A block-wide hotel rebuilt after its 1901 fire",
+   "town": "Richmond",
+   "state": "VA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-VA-richmond-lemaire-jefferson-hotel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_VT-chester-country-girl-diner",
    "slug": "VT-chester-country-girl-diner",
    "name": "HT-RES-VT-chester-country-girl-diner — A movable restaurant that stayed put",
@@ -12541,6 +12637,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-VT-chester-country-girl-diner.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_VT-east-middlebury-waybury-inn",
+   "slug": "VT-east-middlebury-waybury-inn",
+   "name": "HT-RES-VT-east-middlebury-waybury-inn — A turnpike tavern at the foot of the Green Mountain climb",
+   "town": "East Middlebury",
+   "state": "VT",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-VT-east-middlebury-waybury-inn.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12565,6 +12673,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WI-ephraim-wilsons-restaurant.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-kenosha-franks-diner",
+   "slug": "WI-kenosha-franks-diner",
+   "name": "HT-RES-WI-kenosha-franks-diner — The lunch car that arrived by freight",
+   "town": "Kenosha",
+   "state": "WI",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WI-kenosha-franks-diner.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12594,8 +12714,8 @@
   }
  ],
  "counts": {
-  "items": 1049,
-  "dated": 726,
+  "items": 1059,
+  "dated": 736,
   "unrecorded": 323
  }
 }
