@@ -442,6 +442,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AZ-tucson-hotel-congress-cup-cafe",
+   "Slug": "AZ-tucson-hotel-congress-cup-cafe",
+   "Entry": "HT-RES-AZ-tucson-hotel-congress-cup-cafe — A café off the lobby of a railroad-era hotel",
+   "Town": "Tucson",
+   "State": "Arizona",
+   "Entry URL": "https://onoldground.com/sites/AZ-tucson-hotel-congress-cup-cafe",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AZ-yuma-river-crossing-workers",
    "Slug": "AZ-yuma-river-crossing-workers",
    "Entry": "HT-RES-AZ-yuma-river-crossing-workers — Movement depended on somebody's work",
@@ -1267,6 +1282,21 @@
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
   },
   {
+   "Entry ID": "HT-CA-furnace-creek-inn-death-valley-dining-room",
+   "Slug": "CA-furnace-creek-inn-death-valley-dining-room",
+   "Entry": "HT-RES-CA-furnace-creek-inn-death-valley-dining-room — An early desert hotel dining room preserved in stereo",
+   "Town": "Death Valley National Park",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-furnace-creek-inn-death-valley-dining-room",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-CA-manzanar-reflection",
    "Slug": "CA-manzanar-reflection",
    "Entry": "HT-RES-CA-manzanar-reflection — Making a place for the record",
@@ -1275,6 +1305,21 @@
    "Entry URL": "https://onoldground.com/sites/CA-manzanar-reflection",
    "What was searched": "Dossier source opened — https://home.nps.gov/manz/learn/management/yourdollarsatwork.htm; Commons file search — site:commons.wikimedia.org/wiki/File: Manzanar Independence California photograph; Archive search — Manzanar Independence California historic photograph site:loc.gov OR site:nps.gov OR site:archives.gov OR site:edu; Library of Congress search — Manzanar (request failed); Candidate records — https://commons.wikimedia.org/wiki/File%3AManzanar_War_Relocation_Center%2C_Observation_%28Guard%29_Tower%2C_Independence%2C_Inyo_County%2C_CA_HABS_CAL%2C14-INDEP.V%2C1K-_%28sheet_1_of_1%29.png | https://commons.wikimedia.org/wiki/File%3AManzanar_001.jpg | https://home.nps.gov/manz/learn/photosmultimedia/index.htm | https://www.loc.gov/resource/hhh.ca2082.photos?st=gallery",
    "Why photo is needed": "The inspected candidate could not be confirmed as a qualifying photograph of this entry’s specific ground or subject. Other leads require desk review.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CA-riverside-mission-inn-restaurant",
+   "Slug": "CA-riverside-mission-inn-restaurant",
+   "Entry": "HT-RES-CA-riverside-mission-inn-restaurant — A restaurant in a hotel built as successive courts and wings",
+   "Town": "Riverside",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-riverside-mission-inn-restaurant",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
@@ -1760,6 +1805,21 @@
    "Eligibility": "ARCHIVAL-ONLY",
    "Gap": "no lawful ground photo — not a field task",
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
+  },
+  {
+   "Entry ID": "HT-CO-colorado-springs-broadmoor-lake-terrace",
+   "Slug": "CO-colorado-springs-broadmoor-lake-terrace",
+   "Entry": "HT-RES-CO-colorado-springs-broadmoor-lake-terrace — An early Colorado resort that looked onto its own lake",
+   "Town": "Colorado Springs",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-colorado-springs-broadmoor-lake-terrace",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
   },
   {
    "Entry ID": "HT-CO-denver-brown-palace-ellyngtons",
@@ -6052,6 +6112,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MI-mackinac-island-grand-hotel-main-dining-room",
+   "Slug": "MI-mackinac-island-grand-hotel-main-dining-room",
+   "Entry": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room — A porch and a dining room on an island resort",
+   "Town": "Mackinac Island",
+   "State": "Michigan",
+   "Entry URL": "https://onoldground.com/sites/MI-mackinac-island-grand-hotel-main-dining-room",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MI-port-oneida",
    "Slug": "MI-port-oneida",
    "Entry": "HT-RES-MI-port-oneida — A whole farming neighborhood, kept",
@@ -9052,6 +9127,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MT-glacier-lake-mcdonald-russells-fireside",
+   "Slug": "MT-glacier-lake-mcdonald-russells-fireside",
+   "Entry": "HT-RES-MT-glacier-lake-mcdonald-russells-fireside — A dining room in a lodge that changed how visitors arrived",
+   "Town": "West Glacier",
+   "State": "Montana",
+   "Entry URL": "https://onoldground.com/sites/MT-glacier-lake-mcdonald-russells-fireside",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MT-helena-black-community",
    "Slug": "MT-helena-black-community",
    "Entry": "HT-RES-MT-helena-black-community — Printing a claim to the city",
@@ -10789,6 +10879,21 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NY-new-york-chelsea-market-lobster-place",
+   "Slug": "NY-new-york-chelsea-market-lobster-place",
+   "Entry": "HT-RES-NY-new-york-chelsea-market-lobster-place — A public eating counter in a former biscuit factory",
+   "Town": "New York",
+   "State": "New York",
+   "Entry URL": "https://onoldground.com/sites/NY-new-york-chelsea-market-lobster-place",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -12757,6 +12862,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-SD-deadwood-bullock-hotel-bullys",
+   "Slug": "SD-deadwood-bullock-hotel-bullys",
+   "Entry": "HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage",
+   "Town": "Deadwood",
+   "State": "South Dakota",
+   "Entry URL": "https://onoldground.com/sites/SD-deadwood-bullock-hotel-bullys",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-SD-huron-suffrage-organizers",
    "Slug": "SD-huron-suffrage-organizers",
    "Entry": "Huron suffrage organizers",
@@ -13408,6 +13528,21 @@
    "Town": "Austin",
    "State": "Texas",
    "Entry URL": "https://onoldground.com/sites/TX-austin-driskill-1886-cafe",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TX-marathon-gage-hotel-12-gage",
+   "Slug": "TX-marathon-gage-hotel-12-gage",
+   "Entry": "HT-RES-TX-marathon-gage-hotel-12-gage — A ranching headquarters that also faced the highway",
+   "Town": "Marathon",
+   "State": "Texas",
+   "Entry URL": "https://onoldground.com/sites/TX-marathon-gage-hotel-12-gage",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -15247,6 +15382,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-WY-yellowstone-old-faithful-inn-dining-room",
+   "Slug": "WY-yellowstone-old-faithful-inn-dining-room",
+   "Entry": "HT-RES-WY-yellowstone-old-faithful-inn-dining-room — A dining room reached through a lodge built around a stone hearth",
+   "Town": "Yellowstone National Park",
+   "State": "Wyoming",
+   "Entry URL": "https://onoldground.com/sites/WY-yellowstone-old-faithful-inn-dining-room",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-WY-jackson-valley-tourism-labor",
    "Slug": "WY-jackson-valley-tourism-labor",
    "Entry": "Jackson valley tourism labor: the visitor's holiday, the household's work",
@@ -15383,6 +15533,6 @@
   }
  ],
  "counts": {
-  "items": 1025
+  "items": 1035
  }
 }
