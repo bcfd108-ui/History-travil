@@ -1,6 +1,6 @@
 {
- "commit": "4bbeca2b4de739696724dfa1a228d36c09eb6bd3",
- "catalogCount": 1039,
+ "commit": "897d7a4a3a295560b6650fb39cf45490a6ddb464",
+ "catalogCount": 1049,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -550,6 +550,54 @@
      {
       "key": "Official manager/operator",
       "value": "Dauphin Island Park and Beach Board"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-athens-washington-street-diner",
+   "slug": "AL-athens-washington-street-diner",
+   "title": "HT-RES-AL-athens-washington-street-diner — One storefront, two kinds of work",
+   "town": "Athens",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": {
+    "lat": 34.8022582,
+    "lon": -86.9698555
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AL-athens-washington-street-diner — One storefront, two kinds of work",
+   "stableName": "Washington Street Diner",
+   "address": "100 East Washington Street, Suite C, Athens, AL 35611",
+   "locator": {
+    "stableName": "Washington Street Diner",
+    "address": "100 East Washington Street, Suite C, Athens, AL 35611",
+    "latitude": "34.8022582",
+    "longitude": "-86.9698555",
+    "coordinateSource": "Census address-range match, TIGER 95231620, vicinity of block address; suite confirmed by photo, not pin. Point is the 100 East Washington Street address.",
+    "nrhp": "97001164 (Athens Courthouse Square Commercial Historic District; no separate listing claimed)",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-09034",
+    "registerUrl": "",
+    "operator": "Friendship Church",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Athens"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 100 East Washington Street, door C, Athens, AL 35611"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed customer entry and dining area during ordinary service. Work areas and the training process are outside the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -3214,6 +3262,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-hot-springs-baileys-dairy-treat",
+   "slug": "AR-hot-springs-baileys-dairy-treat",
+   "title": "HT-RES-AR-hot-springs-baileys-dairy-treat — The drive-in at the north end of town",
+   "town": "Hot Springs",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": {
+    "lat": 34.5231715,
+    "lon": -93.0540173
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AR-hot-springs-baileys-dairy-treat — The drive-in at the north end of town",
+   "stableName": "Bailey's Dairy Treat (Butchie's Drive-In)",
+   "address": "510 Park Avenue, Hot Springs, AR 71901 (current visitor-bureau listing); 534 Park Avenue in the 2004 federal notice — the address discrepancy is retained, unresolved",
+   "locator": {
+    "stableName": "Bailey's Dairy Treat (Butchie's Drive-In)",
+    "address": "510 Park Avenue, Hot Springs, AR 71901 (current visitor-bureau listing); 534 Park Avenue in the 2004 federal notice — the address discrepancy is retained, unresolved",
+    "latitude": "34.5231715",
+    "longitude": "-93.0540173",
+    "coordinateSource": "Visit Hot Springs exact business map point; site orientation, not a surveyed doorway. Highsmith JPEG geotag depicts the same frontage from nearby. Point is the 510 Park Avenue business listing.",
+    "nrhp": "04000004 (listed February 11, 2004 per Encyclopedia of Arkansas)",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-64961",
+    "registerUrl": "",
+    "operator": "Bailey's Dairy Treat",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hot Springs"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer frontage, 510 Park Avenue, Hot Springs, AR 71901"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Posted customer frontage and outdoor order window during service; obey access and parking signs; no staff-space access."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Operating hours/season not independently verified."
      }
     ]
    }
@@ -15003,6 +15099,54 @@
    }
   },
   {
+   "id": "HT-IA-amana-ox-yoke-inn",
+   "slug": "IA-amana-ox-yoke-inn",
+   "title": "HT-RES-IA-amana-ox-yoke-inn — Two kinds of kitchen in one Amana building",
+   "town": "Amana",
+   "state": "Iowa",
+   "stateCode": "IA",
+   "coordinates": {
+    "lat": 41.8000124,
+    "lon": -91.8716594
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-IA-amana-ox-yoke-inn — Two kinds of kitchen in one Amana building",
+   "stableName": "Ox Yoke Inn (former Hertel Küche)",
+   "address": "4420 220th Trail, Amana, IA 52203",
+   "locator": {
+    "stableName": "Ox Yoke Inn (former Hertel Küche)",
+    "address": "4420 220th Trail, Amana, IA 52203",
+    "latitude": "41.8000124",
+    "longitude": "-91.8716594",
+    "coordinateSource": "Census exact street-address match, TIGER 84397449, interpolated; not a surveyed doorway. Point is the 4420 220th Trail address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "File:OX Yoke Inn Restaurant Amana IA - panoramio.jpg (Wikimedia Commons)",
+    "registerUrl": "",
+    "operator": "Ox Yoke Inn",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Amana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 4420 220th Trail, Amana, IA 52203"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed customer areas during restaurant service. Basement, kitchen, rear wing and staff areas are outside the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Within the Amana Colonies National Historic Landmark context; no separate individual listing asserted."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-IA-keokuk-lock-and-dam-workers",
    "slug": "IA-keokuk-lock-and-dam-workers",
    "title": "Keokuk — Three ways through the rapids",
@@ -16531,6 +16675,54 @@
      {
       "key": "Official manager/operator",
       "value": "Sheridan County [1,2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-riverton-old-riverton-store",
+   "slug": "KS-riverton-old-riverton-store",
+   "title": "HT-RES-KS-riverton-old-riverton-store — Lunch and groceries before Route 66",
+   "town": "Riverton",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": {
+    "lat": 37.0725816,
+    "lon": -94.7110044
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-KS-riverton-old-riverton-store — Lunch and groceries before Route 66",
+   "stableName": "Old Riverton Store (Williams' Store)",
+   "address": "7109 KS-66, Riverton, KS 66770",
+   "locator": {
+    "stableName": "Old Riverton Store (Williams' Store)",
+    "address": "7109 KS-66, Riverton, KS 66770",
+    "latitude": "37.0725816",
+    "longitude": "-94.7110044",
+    "coordinateSource": "Census exact address-range match, TIGER 65904550; not a surveyed entrance. Point is the 7109 KS-66 address.",
+    "nrhp": "03000843",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "File:Eisler Brothers.jpg (Wikimedia Commons)",
+    "registerUrl": "",
+    "operator": "Old Riverton Store",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Riverton"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer entrance, 7109 KS-66, Riverton, KS 66770"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed public shop approach and customer counter during service; private and work areas excluded."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -36313,6 +36505,54 @@
    }
   },
   {
+   "id": "HT-NJ-summit-summit-diner",
+   "slug": "NJ-summit-summit-diner",
+   "title": "HT-RES-NJ-summit-summit-diner — A stationary dining car across from the station",
+   "town": "Summit",
+   "state": "New Jersey",
+   "stateCode": "NJ",
+   "coordinates": {
+    "lat": 40.7168226,
+    "lon": -74.3562598
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NJ-summit-summit-diner — A stationary dining car across from the station",
+   "stableName": "Summit Diner",
+   "address": "1 Union Place, Summit, NJ 07901",
+   "locator": {
+    "stableName": "Summit Diner",
+    "address": "1 Union Place, Summit, NJ 07901",
+    "latitude": "40.7168226",
+    "longitude": "-74.3562598",
+    "coordinateSource": "Census exact street-address match, TIGER 60565249, interpolated; not a surveyed threshold. Point is the 1 Union Place address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "File:Summit diner 1024x658.jpg (Wikimedia Commons)",
+    "registerUrl": "",
+    "operator": "Summit Diner",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Summit"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted diner entrance, 1 Union Place, Summit, NJ 07901"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public customer entrance and service area as posted. The station platforms are outside the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Summit Downtown Historic District, contributing resource 126; no standalone registration asserted."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NJ-twin-lights",
    "slug": "NJ-twin-lights",
    "title": "HT-RES-NJ-twin-lights — Two stone towers over the Navesink, and the hill where wireless began",
@@ -37102,6 +37342,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 02); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NM-gallup-el-rancho-silver-screen-cafe",
+   "slug": "NM-gallup-el-rancho-silver-screen-cafe",
+   "title": "HT-RES-NM-gallup-el-rancho-silver-screen-cafe — Where the roadside hotel put its dining room",
+   "town": "Gallup",
+   "state": "New Mexico",
+   "stateCode": "NM",
+   "coordinates": {
+    "lat": 35.5299763,
+    "lon": -108.7280488
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NM-gallup-el-rancho-silver-screen-cafe — Where the roadside hotel put its dining room",
+   "stableName": "Silver Screen Café at El Rancho Hotel",
+   "address": "1000 East Highway 66, Gallup, NM 87301 (nomination: 1000 East 66th Avenue)",
+   "locator": {
+    "stableName": "Silver Screen Café at El Rancho Hotel",
+    "address": "1000 East Highway 66, Gallup, NM 87301 (nomination: 1000 East 66th Avenue)",
+    "latitude": "35.5299763",
+    "longitude": "-108.7280488",
+    "coordinateSource": "Census exact address match, TIGER segment 178848733, address-range interpolation; not a doorway. Point is the 1000 East Highway 66 address.",
+    "nrhp": "87002222",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "File:El Rancho Hotel & Motel, Gallup, NM, US (1).jpg (Wikimedia Commons)",
+    "registerUrl": "",
+    "operator": "El Rancho Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Gallup"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer approach, 1000 East Highway 66, Gallup, NM 87301 (hotel main entry; café west of the entry)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed customer approach and restaurant during service. Guest corridors, rooftop patios, offices and back-of-house areas are outside the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Operator states seven days, broad span 7 a.m.–10 p.m.; exact service intervals may differ."
      }
     ]
    }
@@ -40246,6 +40534,54 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OH-lebanon-golden-lamb",
+   "slug": "OH-lebanon-golden-lamb",
+   "title": "HT-RES-OH-lebanon-golden-lamb — The porch that changed how Lebanon's old inn was seen",
+   "town": "Lebanon",
+   "state": "Ohio",
+   "stateCode": "OH",
+   "coordinates": {
+    "lat": 39.4341218,
+    "lon": -84.2083726
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-OH-lebanon-golden-lamb — The porch that changed how Lebanon's old inn was seen",
+   "stableName": "The Golden Lamb",
+   "address": "27 South Broadway, Lebanon, OH 45036",
+   "locator": {
+    "stableName": "The Golden Lamb",
+    "address": "27 South Broadway, Lebanon, OH 45036",
+    "latitude": "39.4341218",
+    "longitude": "-84.2083726",
+    "coordinateSource": "Census exact address-range match, TIGER 159013750; not a surveyed doorway. Point is the 27 South Broadway address.",
+    "nrhp": "78002204",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "HABS OH-625 (HABS OHIO,83-LEBA,1-1)",
+    "registerUrl": "",
+    "operator": "The Golden Lamb",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Lebanon"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 27 South Broadway, Lebanon, OH 45036"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed customer dining areas; hotel, guest and work areas separate."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -44167,6 +44503,54 @@
      {
       "key": "Status",
       "value": "research draft; Rhode Island seed catalog; hunts disabled."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-RI-pawtucket-modern-diner",
+   "slug": "RI-pawtucket-modern-diner",
+   "title": "HT-RES-RI-pawtucket-modern-diner — A building made to look as if it could leave",
+   "town": "Pawtucket",
+   "state": "Rhode Island",
+   "stateCode": "RI",
+   "coordinates": {
+    "lat": 41.8689114,
+    "lon": -71.3869867
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-RI-pawtucket-modern-diner — A building made to look as if it could leave",
+   "stableName": "Modern Diner",
+   "address": "364 East Avenue, Pawtucket, RI 02860 (current operating address); historic location 13 Dexter Street, Pawtucket — former site only, as labeled in §7",
+   "locator": {
+    "stableName": "Modern Diner",
+    "address": "364 East Avenue, Pawtucket, RI 02860 (current operating address); historic location 13 Dexter Street, Pawtucket — former site only, as labeled in §7",
+    "latitude": "41.8689114",
+    "longitude": "-71.3869867",
+    "coordinateSource": "U.S. Census Geocoder exact match, TIGER segment 47518287, address-range interpolation; not an entry-door survey. Point is the 364 East Avenue address.",
+    "nrhp": "78000002 (current East Avenue address)",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-mrg-00109 (Dexter Street, 1978); HABS survey RI-385, original Dexter Street location",
+    "registerUrl": "",
+    "operator": "Modern Diner",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Pawtucket"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer entrance, 364 East Avenue, Pawtucket, RI 02860"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Customer entrance and public part of the operating restaurant during posted hours."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Operator lists daily 7 a.m.–1 p.m., holidays may vary."
      }
     ]
    }
@@ -49440,6 +49824,54 @@
    }
   },
   {
+   "id": "HT-VT-chester-country-girl-diner",
+   "slug": "VT-chester-country-girl-diner",
+   "title": "HT-RES-VT-chester-country-girl-diner — A movable restaurant that stayed put",
+   "town": "Chester",
+   "state": "Vermont",
+   "stateCode": "VT",
+   "coordinates": {
+    "lat": 43.262059,
+    "lon": -72.5932106
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-VT-chester-country-girl-diner — A movable restaurant that stayed put",
+   "stableName": "Country Girl Diner",
+   "address": "46 VT Route 103 South, Chester, VT 05143",
+   "locator": {
+    "stableName": "Country Girl Diner",
+    "address": "46 VT Route 103 South, Chester, VT 05143",
+    "latitude": "43.2620590",
+    "longitude": "-72.5932106",
+    "coordinateSource": "Census exact street-address match, TIGER 139246290, interpolated; not a doorway. Point is the 46 VT Route 103 South address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-45630",
+    "registerUrl": "",
+    "operator": "Country Girl Diner",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Chester"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer entrance, 46 VT Route 103 South, Chester, VT 05143"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Signed customer entrance and service space only."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). Manufacturer evidence: Silk City, Paterson; serial 178 per operator; manufacture year disputed (1944 vs c.1951). Formerly in Jaffrey, NH per local report; moved to Chester in 1966."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-VT-coolidge-homestead",
    "slug": "VT-coolidge-homestead",
    "title": "HT-RES-VT-coolidge-homestead — The Village That Swore In a President",
@@ -51796,6 +52228,54 @@
      {
       "key": "Status",
       "value": "research draft; Wisconsin seed catalog; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WI-ephraim-wilsons-restaurant",
+   "slug": "WI-ephraim-wilsons-restaurant",
+   "title": "HT-RES-WI-ephraim-wilsons-restaurant — A place built around summer",
+   "town": "Ephraim",
+   "state": "Wisconsin",
+   "stateCode": "WI",
+   "coordinates": {
+    "lat": 45.1558634,
+    "lon": -87.1712973
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WI-ephraim-wilsons-restaurant — A place built around summer",
+   "stableName": "Wilson's Restaurant & Ice Cream Parlor",
+   "address": "9990 South Water Street (WI-42), Ephraim, WI 54211 (current 1910 building; not the first 1906 shop at Cedar and Water streets)",
+   "locator": {
+    "stableName": "Wilson's Restaurant & Ice Cream Parlor",
+    "address": "9990 South Water Street (WI-42), Ephraim, WI 54211 (current 1910 building; not the first 1906 shop at Cedar and Water streets)",
+    "latitude": "45.1558634",
+    "longitude": "-87.1712973",
+    "coordinateSource": "Census exact street-address match, TIGER segment 657516965, interpolated; not the surveyed door. Point is the 9990 South Water Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Flickr 54221535611 (via Wikimedia Commons)",
+    "registerUrl": "",
+    "operator": "Wilson's Restaurant & Ice Cream Parlor",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Ephraim"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted customer entrance, 9990 South Water Street (WI-42), Ephraim, WI 54211"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Marked customer approach and service area during season; lawful exterior viewing only outside service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7). **Seasonal: the posted 2026 season ran May 14–October 18, 2026 and has ended; no 2027 dates are verified.** Wisconsin property record HI26080."
      }
     ]
    }
