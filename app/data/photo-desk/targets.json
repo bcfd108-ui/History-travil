@@ -1,6 +1,6 @@
 {
- "commit": "1e7af086d080960deb535fe580b32ccce2d0c0c0",
- "catalogCount": 1009,
+ "commit": "90c29448280056f38331fa25050ab01184ced0b4",
+ "catalogCount": 1018,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -3075,6 +3075,54 @@
    }
   },
   {
+   "id": "HT-AR-eureka-springs-crescent-crystal-dining-room",
+   "slug": "AR-eureka-springs-crescent-crystal-dining-room",
+   "title": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room — A hilltop hotel whose public rooms outlasted its original use",
+   "town": "Eureka Springs",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": {
+    "lat": 36.40841,
+    "lon": -93.74021
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room — A hilltop hotel whose public rooms outlasted its original use",
+   "stableName": "Crystal Dining Room at the Crescent Hotel",
+   "address": "75 Prospect Avenue, Eureka Springs, AR 72632",
+   "locator": {
+    "stableName": "Crystal Dining Room at the Crescent Hotel",
+    "address": "75 Prospect Avenue, Eureka Springs, AR 72632",
+    "latitude": "36.40841",
+    "longitude": "-93.74021",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 75 Prospect Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-64730",
+    "registerUrl": "",
+    "operator": "Crystal Dining Room at the Crescent Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Eureka Springs"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 75 Prospect Avenue, Eureka Springs, AR 72632"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The restaurant's documented public use is breakfast. Upper guest floors are not part of the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-jacksonport-steamboat-workers",
    "slug": "AR-jacksonport-steamboat-workers",
    "title": "Jacksonport State Park, White River port",
@@ -4189,6 +4237,54 @@
      {
       "key": "Status",
       "value": "LOCAL DRAFT; not field-checked, uploaded, published, route-activated or QC-approved"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-coronado-hotel-del-veranda",
+   "slug": "CA-coronado-hotel-del-veranda",
+   "title": "HT-RES-CA-coronado-hotel-del-veranda — A seaside hotel's outdoor public room",
+   "town": "Coronado",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 32.68061,
+    "lon": -117.17836
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CA-coronado-hotel-del-veranda — A seaside hotel's outdoor public room",
+   "stableName": "Veranda at Hotel del Coronado",
+   "address": "1500 Orange Avenue, Coronado, CA 92118",
+   "locator": {
+    "stableName": "Veranda at Hotel del Coronado",
+    "address": "1500 Orange Avenue, Coronado, CA 92118",
+    "latitude": "32.68061",
+    "longitude": "-117.17836",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 1500 Orange Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-12739",
+    "registerUrl": "",
+    "operator": "Veranda at Hotel del Coronado",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Coronado"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 1500 Orange Avenue, Coronado, CA 92118"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Use the Veranda restaurant and publicly accessible approaches only."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -6108,6 +6204,54 @@
      {
       "key": "Status",
       "value": "local research draft, not exhibit approval, community endorsement, booking or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-estes-park-stanley-cascades",
+   "slug": "CO-estes-park-stanley-cascades",
+   "title": "HT-RES-CO-estes-park-stanley-cascades — A hotel that turned an Estes Park hillside into a resort address",
+   "town": "Estes Park",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 40.38317,
+    "lon": -105.51871
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CO-estes-park-stanley-cascades — A hotel that turned an Estes Park hillside into a resort address",
+   "stableName": "Cascades Restaurant at the Stanley Hotel",
+   "address": "333 East Wonderview Avenue, Estes Park, CO 80517",
+   "locator": {
+    "stableName": "Cascades Restaurant at the Stanley Hotel",
+    "address": "333 East Wonderview Avenue, Estes Park, CO 80517",
+    "latitude": "40.38317",
+    "longitude": "-105.51871",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 333 East Wonderview Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-33392",
+    "registerUrl": "",
+    "operator": "Cascades Restaurant at the Stanley Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Estes Park"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 333 East Wonderview Avenue, Estes Park, CO 80517"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The stop is limited to Cascades and the approved public approach. The restaurant is not a general hotel tour."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -25046,6 +25190,54 @@
    }
   },
   {
+   "id": "HT-MS-clarksdale-abes-bar-b-q",
+   "slug": "MS-clarksdale-abes-bar-b-q",
+   "title": "HT-RES-MS-clarksdale-abes-bar-b-q — A barbecue business that moved with Clarksdale traffic",
+   "town": "Clarksdale",
+   "state": "Mississippi",
+   "stateCode": "MS",
+   "coordinates": {
+    "lat": 34.19347,
+    "lon": -90.56877
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MS-clarksdale-abes-bar-b-q — A barbecue business that moved with Clarksdale traffic",
+   "stableName": "Abe's Bar-B-Q",
+   "address": "616 North State Street, Clarksdale, MS 38614",
+   "locator": {
+    "stableName": "Abe's Bar-B-Q",
+    "address": "616 North State Street, Clarksdale, MS 38614",
+    "latitude": "34.19347",
+    "longitude": "-90.56877",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 616 North State Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-37284",
+    "registerUrl": "",
+    "operator": "Abe's Bar-B-Q",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Clarksdale"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 616 North State Street, Clarksdale, MS 38614"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The photograph is of public dining space. Room access is for patrons during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MS-ida-b-wells-barnett-holly-springs",
    "slug": "MS-ida-b-wells-barnett-holly-springs",
    "title": "Ida B. Wells-Barnett, Holly Springs and the work of putting facts in print",
@@ -29073,6 +29265,54 @@
    }
   },
   {
+   "id": "HT-MO-kansas-city-union-station-harveys",
+   "slug": "MO-kansas-city-union-station-harveys",
+   "title": "HT-RES-MO-kansas-city-union-station-harveys — Eating in the Grand Hall of a working railroad landmark",
+   "town": "Kansas City",
+   "state": "Missouri",
+   "stateCode": "MO",
+   "coordinates": {
+    "lat": 39.08507,
+    "lon": -94.58517
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MO-kansas-city-union-station-harveys — Eating in the Grand Hall of a working railroad landmark",
+   "stableName": "Harvey's at Kansas City Union Station",
+   "address": "30 West Pershing Road, Kansas City, MO 64108",
+   "locator": {
+    "stableName": "Harvey's at Kansas City Union Station",
+    "address": "30 West Pershing Road, Kansas City, MO 64108",
+    "latitude": "39.08507",
+    "longitude": "-94.58517",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 30 West Pershing Road address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-04193",
+    "registerUrl": "",
+    "operator": "Harvey's at Kansas City Union Station",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Kansas City"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 30 West Pershing Road, Kansas City, MO 64108"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The current restaurant occupies public hall space. Railway platforms and other controlled spaces are not part of the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MO-missouri-state-penitentiary",
    "slug": "MO-missouri-state-penitentiary",
    "title": "HT-RES-MO-missouri-state-penitentiary — The stone front on Lafayette Street",
@@ -29113,6 +29353,54 @@
      {
       "key": "Status",
       "value": "research draft; prisons-asylums-tours-001; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MO-st-louis-union-station-station-grille",
+   "slug": "MO-st-louis-union-station-station-grille",
+   "title": "HT-RES-MO-st-louis-union-station-station-grille — A former railroad terminal still serving travelers",
+   "town": "St. Louis",
+   "state": "Missouri",
+   "stateCode": "MO",
+   "coordinates": {
+    "lat": 38.62953,
+    "lon": -90.2077
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MO-st-louis-union-station-station-grille — A former railroad terminal still serving travelers",
+   "stableName": "Station Grille at St. Louis Union Station",
+   "address": "1820 Market Street, St. Louis, MO 63103",
+   "locator": {
+    "stableName": "Station Grille at St. Louis Union Station",
+    "address": "1820 Market Street, St. Louis, MO 63103",
+    "latitude": "38.62953",
+    "longitude": "-90.20770",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 1820 Market Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-66822",
+    "registerUrl": "",
+    "operator": "Station Grille at St. Louis Union Station",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "St. Louis"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 1820 Market Street, St. Louis, MO 63103"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The current restaurant is public, subject to posted service and event access."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -31360,6 +31648,54 @@
      {
       "key": "Publication / route / access approval",
       "value": "none; local research only."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-livingston-murray-hotel-second-street-bistro",
+   "slug": "MT-livingston-murray-hotel-second-street-bistro",
+   "title": "HT-RES-MT-livingston-murray-hotel-second-street-bistro — A railroad hotel block where a traveler could get a meal",
+   "town": "Livingston",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": {
+    "lat": 45.66162,
+    "lon": -110.70342
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MT-livingston-murray-hotel-second-street-bistro — A railroad hotel block where a traveler could get a meal",
+   "stableName": "2nd Street Bistro at the Murray Hotel",
+   "address": "123 North Second Street, Livingston, MT 59047",
+   "locator": {
+    "stableName": "2nd Street Bistro at the Murray Hotel",
+    "address": "123 North Second Street, Livingston, MT 59047",
+    "latitude": "45.66162",
+    "longitude": "-110.70342",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 123 North Second Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-71589",
+    "registerUrl": "",
+    "operator": "2nd Street Bistro at the Murray Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Livingston"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 123 North Second Street, Livingston, MT 59047"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "The operator lists walk-in bar seating. The guest areas of the hotel are outside the route."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -34402,6 +34738,54 @@
      {
       "key": "CFR/spec",
       "value": "**"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NH-bretton-woods-mount-washington-hotel-1902",
+   "slug": "NH-bretton-woods-mount-washington-hotel-1902",
+   "title": "HT-RES-NH-bretton-woods-mount-washington-hotel-1902 — The dining room of a White Mountains grand hotel",
+   "town": "Bretton Woods",
+   "state": "New Hampshire",
+   "stateCode": "NH",
+   "coordinates": {
+    "lat": 44.25781,
+    "lon": -71.43966
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NH-bretton-woods-mount-washington-hotel-1902 — The dining room of a White Mountains grand hotel",
+   "stableName": "1902 at the Mount Washington Hotel",
+   "address": "310 Mount Washington Hotel Road, Bretton Woods, NH 03575",
+   "locator": {
+    "stableName": "1902 at the Mount Washington Hotel",
+    "address": "310 Mount Washington Hotel Road, Bretton Woods, NH 03575",
+    "latitude": "44.25781",
+    "longitude": "-71.43966",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 310 Mount Washington Hotel Road address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-det-4a10021",
+    "registerUrl": "",
+    "operator": "1902 at the Mount Washington Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bretton Woods"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 310 Mount Washington Hotel Road, Bretton Woods, NH 03575"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public restaurant service. In-house guests and club members receive priority. A dinner reservation is required."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -49728,6 +50112,54 @@
      {
       "key": "Status",
       "value": "DRAFTED; no QC approval, hunt clearance, upload, outreach or route activation"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WA-spokane-davenport-palm-court-grill",
+   "slug": "WA-spokane-davenport-palm-court-grill",
+   "title": "HT-RES-WA-spokane-davenport-palm-court-grill — The Spokane restaurant that grew into a hotel",
+   "town": "Spokane",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": {
+    "lat": 47.65689,
+    "lon": -117.42436
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WA-spokane-davenport-palm-court-grill — The Spokane restaurant that grew into a hotel",
+   "stableName": "Palm Court Grill at the Historic Davenport",
+   "address": "10 South Post Street, Spokane, WA 99201",
+   "locator": {
+    "stableName": "Palm Court Grill at the Historic Davenport",
+    "address": "10 South Post Street, Spokane, WA 99201",
+    "latitude": "47.65689",
+    "longitude": "-117.42436",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 10 South Post Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-mrg-00890",
+    "registerUrl": "",
+    "operator": "Palm Court Grill at the Historic Davenport",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Spokane"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 10 South Post Street, Spokane, WA 99201"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Current restaurant and customary public approach only. Historic hotel meeting rooms are not assumed open."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 03); photo gate cleared on evidence (§7)."
      }
     ]
    }

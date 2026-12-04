@@ -877,6 +877,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AR-eureka-springs-crescent-crystal-dining-room",
+   "Slug": "AR-eureka-springs-crescent-crystal-dining-room",
+   "Entry": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room — A hilltop hotel whose public rooms outlasted its original use",
+   "Town": "Eureka Springs",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-eureka-springs-crescent-crystal-dining-room",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AR-jacksonport-steamboat-workers",
    "Slug": "AR-jacksonport-steamboat-workers",
    "Entry": "Jacksonport State Park, White River port",
@@ -1205,6 +1220,21 @@
    "Eligibility": "ARCHIVAL-ONLY",
    "Gap": "no lawful ground photo — not a field task",
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
+  },
+  {
+   "Entry ID": "HT-CA-coronado-hotel-del-veranda",
+   "Slug": "CA-coronado-hotel-del-veranda",
+   "Entry": "HT-RES-CA-coronado-hotel-del-veranda — A seaside hotel's outdoor public room",
+   "Town": "Coronado",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-coronado-hotel-del-veranda",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
   },
   {
    "Entry ID": "HT-CA-delano-filipino-farmworker-history",
@@ -1760,6 +1790,21 @@
    "Eligibility": "ARCHIVAL-ONLY",
    "Gap": "no lawful ground photo — not a field task",
    "Access decision": "The separate reading room, collection or interpretive venue does not provide a public view of the depicted historic ground."
+  },
+  {
+   "Entry ID": "HT-CO-estes-park-stanley-cascades",
+   "Slug": "CO-estes-park-stanley-cascades",
+   "Entry": "HT-RES-CO-estes-park-stanley-cascades — A hotel that turned an Estes Park hillside into a resort address",
+   "Town": "Estes Park",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-estes-park-stanley-cascades",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
   },
   {
    "Entry ID": "HT-CO-sand-creek-reflection",
@@ -7117,6 +7162,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MS-clarksdale-abes-bar-b-q",
+   "Slug": "MS-clarksdale-abes-bar-b-q",
+   "Entry": "HT-RES-MS-clarksdale-abes-bar-b-q — A barbecue business that moved with Clarksdale traffic",
+   "Town": "Clarksdale",
+   "State": "Mississippi",
+   "Entry URL": "https://onoldground.com/sites/MS-clarksdale-abes-bar-b-q",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MS-ida-b-wells-barnett-holly-springs",
    "Slug": "MS-ida-b-wells-barnett-holly-springs",
    "Entry": "Ida B. Wells-Barnett, Holly Springs and the work of putting facts in print",
@@ -8212,12 +8272,42 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MO-kansas-city-union-station-harveys",
+   "Slug": "MO-kansas-city-union-station-harveys",
+   "Entry": "HT-RES-MO-kansas-city-union-station-harveys — Eating in the Grand Hall of a working railroad landmark",
+   "Town": "Kansas City",
+   "State": "Missouri",
+   "Entry URL": "https://onoldground.com/sites/MO-kansas-city-union-station-harveys",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MO-missouri-state-penitentiary",
    "Slug": "MO-missouri-state-penitentiary",
    "Entry": "HT-RES-MO-missouri-state-penitentiary — The stone front on Lafayette Street",
    "Town": "Jefferson City",
    "State": "Missouri",
    "Entry URL": "https://onoldground.com/sites/MO-missouri-state-penitentiary",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-MO-st-louis-union-station-station-grille",
+   "Slug": "MO-st-louis-union-station-station-grille",
+   "Entry": "HT-RES-MO-st-louis-union-station-station-grille — A former railroad terminal still serving travelers",
+   "Town": "St. Louis",
+   "State": "Missouri",
+   "Entry URL": "https://onoldground.com/sites/MO-st-louis-union-station-station-grille",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -8854,6 +8944,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-MT-livingston-murray-hotel-second-street-bistro",
+   "Slug": "MT-livingston-murray-hotel-second-street-bistro",
+   "Entry": "HT-RES-MT-livingston-murray-hotel-second-street-bistro — A railroad hotel block where a traveler could get a meal",
+   "Town": "Livingston",
+   "State": "Montana",
+   "Entry URL": "https://onoldground.com/sites/MT-livingston-murray-hotel-second-street-bistro",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -9770,6 +9875,21 @@
    "Eligibility": "ARCHIVAL-ONLY",
    "Gap": "no lawful ground photo — not a field task",
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
+  },
+  {
+   "Entry ID": "HT-NH-bretton-woods-mount-washington-hotel-1902",
+   "Slug": "NH-bretton-woods-mount-washington-hotel-1902",
+   "Entry": "HT-RES-NH-bretton-woods-mount-washington-hotel-1902 — The dining room of a White Mountains grand hotel",
+   "Town": "Bretton Woods",
+   "State": "New Hampshire",
+   "Entry URL": "https://onoldground.com/sites/NH-bretton-woods-mount-washington-hotel-1902",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
   },
   {
    "Entry ID": "HT-NH-canterbury-shaker-village",
@@ -14302,6 +14422,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-WA-spokane-davenport-palm-court-grill",
+   "Slug": "WA-spokane-davenport-palm-court-grill",
+   "Entry": "HT-RES-WA-spokane-davenport-palm-court-grill — The Spokane restaurant that grew into a hotel",
+   "Town": "Spokane",
+   "State": "Washington",
+   "Entry URL": "https://onoldground.com/sites/WA-spokane-davenport-palm-court-grill",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-WA-tacoma-chinese-reconciliation",
    "Slug": "WA-tacoma-chinese-reconciliation",
    "Entry": "HT-RES-WA-tacoma-chinese-reconciliation — A community expelled, a city asked to remember",
@@ -15083,6 +15218,6 @@
   }
  ],
  "counts": {
-  "items": 1005
+  "items": 1014
  }
 }
