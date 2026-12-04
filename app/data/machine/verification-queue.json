@@ -11897,6 +11897,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-eureka-springs-crescent-crystal-dining-room",
+   "slug": "AR-eureka-springs-crescent-crystal-dining-room",
+   "name": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room — A hilltop hotel whose public rooms outlasted its original use",
+   "town": "Eureka Springs",
+   "state": "AR",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AR-eureka-springs-crescent-crystal-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AZ-tombstone-crystal-palace-saloon",
    "slug": "AZ-tombstone-crystal-palace-saloon",
    "name": "HT-RES-AZ-tombstone-crystal-palace-saloon — A Tombstone corner rebuilt to serve more than one trade",
@@ -11905,6 +11917,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-AZ-tombstone-crystal-palace-saloon.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-coronado-hotel-del-veranda",
+   "slug": "CA-coronado-hotel-del-veranda",
+   "name": "HT-RES-CA-coronado-hotel-del-veranda — A seaside hotel's outdoor public room",
+   "town": "Coronado",
+   "state": "CA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-coronado-hotel-del-veranda.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11941,6 +11965,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CO-denver-buckhorn-exchange.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-estes-park-stanley-cascades",
+   "slug": "CO-estes-park-stanley-cascades",
+   "name": "HT-RES-CO-estes-park-stanley-cascades — A hotel that turned an Estes Park hillside into a resort address",
+   "town": "Estes Park",
+   "state": "CO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-estes-park-stanley-cascades.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12041,6 +12077,66 @@
    "attempts": []
   },
   {
+   "id": "vq_MO-kansas-city-union-station-harveys",
+   "slug": "MO-kansas-city-union-station-harveys",
+   "name": "HT-RES-MO-kansas-city-union-station-harveys — Eating in the Grand Hall of a working railroad landmark",
+   "town": "Kansas City",
+   "state": "MO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-kansas-city-union-station-harveys.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-st-louis-union-station-station-grille",
+   "slug": "MO-st-louis-union-station-station-grille",
+   "name": "HT-RES-MO-st-louis-union-station-station-grille — A former railroad terminal still serving travelers",
+   "town": "St. Louis",
+   "state": "MO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-st-louis-union-station-station-grille.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-clarksdale-abes-bar-b-q",
+   "slug": "MS-clarksdale-abes-bar-b-q",
+   "name": "HT-RES-MS-clarksdale-abes-bar-b-q — A barbecue business that moved with Clarksdale traffic",
+   "town": "Clarksdale",
+   "state": "MS",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-clarksdale-abes-bar-b-q.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-livingston-murray-hotel-second-street-bistro",
+   "slug": "MT-livingston-murray-hotel-second-street-bistro",
+   "name": "HT-RES-MT-livingston-murray-hotel-second-street-bistro — A railroad hotel block where a traveler could get a meal",
+   "town": "Livingston",
+   "state": "MT",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MT-livingston-murray-hotel-second-street-bistro.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NH-bretton-woods-mount-washington-hotel-1902",
+   "slug": "NH-bretton-woods-mount-washington-hotel-1902",
+   "name": "HT-RES-NH-bretton-woods-mount-washington-hotel-1902 — The dining room of a White Mountains grand hotel",
+   "town": "Bretton Woods",
+   "state": "NH",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NH-bretton-woods-mount-washington-hotel-1902.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NM-cimarron-st-james-hotel-lamberts",
    "slug": "NM-cimarron-st-james-hotel-lamberts",
    "name": "HT-RES-NM-cimarron-st-james-hotel-lamberts — The Old Town stop that survived Cimarron's shift north",
@@ -12111,11 +12207,23 @@
    "corpusFile": "HT-RES-VA-alexandria-gadsbys-tavern.md",
    "queueState": "queued",
    "attempts": []
+  },
+  {
+   "id": "vq_WA-spokane-davenport-palm-court-grill",
+   "slug": "WA-spokane-davenport-palm-court-grill",
+   "name": "HT-RES-WA-spokane-davenport-palm-court-grill — The Spokane restaurant that grew into a hotel",
+   "town": "Spokane",
+   "state": "WA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WA-spokane-davenport-palm-court-grill.md",
+   "queueState": "queued",
+   "attempts": []
   }
  ],
  "counts": {
-  "items": 1009,
-  "dated": 686,
+  "items": 1018,
+  "dated": 695,
   "unrecorded": 323
  }
 }
