@@ -11895,11 +11895,107 @@
    "corpusFile": "HT-RES-WI-villa-louis.md",
    "queueState": "queued",
    "attempts": []
+  },
+  {
+   "id": "vq_CA-san-francisco-tadich-grill",
+   "slug": "CA-san-francisco-tadich-grill",
+   "name": "HT-RES-CA-san-francisco-tadich-grill — A waterfront food stand's lineage, carried inland to California Street",
+   "town": "San Francisco",
+   "state": "CA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-san-francisco-tadich-grill.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-denver-buckhorn-exchange",
+   "slug": "CO-denver-buckhorn-exchange",
+   "name": "HT-RES-CO-denver-buckhorn-exchange — An 1893 saloon in an 1886 brick block beside Denver's old railroad yards",
+   "town": "Denver",
+   "state": "CO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-denver-buckhorn-exchange.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-savannah-habersham-house-olde-pink-house",
+   "slug": "GA-savannah-habersham-house-olde-pink-house",
+   "name": "HT-RES-GA-savannah-habersham-house-olde-pink-house — A Habersham residence turned bank, now a dining room on Reynolds Square",
+   "town": "Savannah",
+   "state": "GA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-GA-savannah-habersham-house-olde-pink-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-savannah-pirates-house",
+   "slug": "GA-savannah-pirates-house",
+   "name": "HT-RES-GA-savannah-pirates-house — An inn at Trustees' Garden, altered in plain sight",
+   "town": "Savannah",
+   "state": "GA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-GA-savannah-pirates-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_LA-new-orleans-antoines",
+   "slug": "LA-new-orleans-antoines",
+   "name": "HT-RES-LA-new-orleans-antoines — An 1840 founding carried to Saint Louis Street in 1868, still a family dining room",
+   "town": "New Orleans",
+   "state": "LA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-LA-new-orleans-antoines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MA-boston-union-oyster-house",
+   "slug": "MA-boston-union-oyster-house",
+   "name": "HT-RES-MA-boston-union-oyster-house — A shopfront that became an oyster counter in 1826",
+   "town": "Boston",
+   "state": "MA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MA-boston-union-oyster-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NY-new-york-fraunces-tavern",
+   "slug": "NY-new-york-fraunces-tavern",
+   "name": "HT-RES-NY-new-york-fraunces-tavern — The Pearl Street tavern corner, before and after the 1907 restoration",
+   "town": "New York",
+   "state": "NY",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NY-new-york-fraunces-tavern.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_VA-alexandria-gadsbys-tavern",
+   "slug": "VA-alexandria-gadsbys-tavern",
+   "name": "HT-RES-VA-alexandria-gadsbys-tavern — Two brick buildings — about 1785 and 1792 — behind one tavern name",
+   "town": "Alexandria",
+   "state": "VA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-VA-alexandria-gadsbys-tavern.md",
+   "queueState": "queued",
+   "attempts": []
   }
  ],
  "counts": {
-  "items": 991,
-  "dated": 668,
+  "items": 999,
+  "dated": 676,
   "unrecorded": 323
  }
 }

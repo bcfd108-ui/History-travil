@@ -222,6 +222,18 @@ const reviewedLoc = new Map([
   ["WI-swiss-historical-village", [
     "https://www.loc.gov/item/2016631212/", noKnown,
   ]],
+  ["GA-savannah-habersham-house-olde-pink-house", [
+    "https://www.loc.gov/item/2017886332/", noKnown,
+  ]],
+  ["MA-boston-union-oyster-house", [
+    "https://www.loc.gov/pictures/item/ma0923.photos.076194p/", federal,
+  ]],
+  ["NY-new-york-fraunces-tavern", [
+    "https://www.loc.gov/item/2016796263/", noKnown,
+  ]],
+  ["VA-alexandria-gadsbys-tavern", [
+    "https://www.dhr.virginia.gov/historic-registers/100-0029/", federal,
+  ]],
 ]);
 const centraliaSource = "https://commons.wikimedia.org/wiki/File:A421,_Centralia,_Pennsylvania,_USA,_Route_61,_abandoned_section_above_coal_mine_fire,_2016.jpg";
 
