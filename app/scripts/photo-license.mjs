@@ -3,6 +3,15 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["CA-furnace-creek-inn-death-valley-dining-room", [
+    "https://www.loc.gov/item/2017659872/", noKnown,
+  ]],
+  ["CA-riverside-mission-inn-restaurant", [
+    "https://www.loc.gov/resource/det.4a24224/", noKnown,
+  ]],
+  ["MI-mackinac-island-grand-hotel-main-dining-room", [
+    "https://www.loc.gov/resource/det.4a18485/", noKnown,
+  ]],
   ["NJ-waterloo-village", [
     "https://www.loc.gov/item/2016801589/", noKnown,
   ]],
