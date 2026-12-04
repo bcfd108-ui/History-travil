@@ -11933,6 +11933,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-tucson-hotel-congress-cup-cafe",
+   "slug": "AZ-tucson-hotel-congress-cup-cafe",
+   "name": "HT-RES-AZ-tucson-hotel-congress-cup-cafe — A café off the lobby of a railroad-era hotel",
+   "town": "Tucson",
+   "state": "AZ",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AZ-tucson-hotel-congress-cup-cafe.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CA-coronado-hotel-del-veranda",
    "slug": "CA-coronado-hotel-del-veranda",
    "name": "HT-RES-CA-coronado-hotel-del-veranda — A seaside hotel's outdoor public room",
@@ -11941,6 +11953,30 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CA-coronado-hotel-del-veranda.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-furnace-creek-inn-death-valley-dining-room",
+   "slug": "CA-furnace-creek-inn-death-valley-dining-room",
+   "name": "HT-RES-CA-furnace-creek-inn-death-valley-dining-room — An early desert hotel dining room preserved in stereo",
+   "town": "Death Valley National Park",
+   "state": "CA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-furnace-creek-inn-death-valley-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-riverside-mission-inn-restaurant",
+   "slug": "CA-riverside-mission-inn-restaurant",
+   "name": "HT-RES-CA-riverside-mission-inn-restaurant — A restaurant in a hotel built as successive courts and wings",
+   "town": "Riverside",
+   "state": "CA",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-riverside-mission-inn-restaurant.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11977,6 +12013,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CA-yosemite-village-ahwahnee-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-colorado-springs-broadmoor-lake-terrace",
+   "slug": "CO-colorado-springs-broadmoor-lake-terrace",
+   "name": "HT-RES-CO-colorado-springs-broadmoor-lake-terrace — An early Colorado resort that looked onto its own lake",
+   "town": "Colorado Springs",
+   "state": "CO",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-colorado-springs-broadmoor-lake-terrace.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12149,6 +12197,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MI-mackinac-island-grand-hotel-main-dining-room",
+   "slug": "MI-mackinac-island-grand-hotel-main-dining-room",
+   "name": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room — A porch and a dining room on an island resort",
+   "town": "Mackinac Island",
+   "state": "MI",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MN-taylors-falls-the-drive-in",
    "slug": "MN-taylors-falls-the-drive-in",
    "name": "HT-RES-MN-taylors-falls-the-drive-in — A river-town drive-in with a repeatable summer season",
@@ -12209,6 +12269,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-glacier-lake-mcdonald-russells-fireside",
+   "slug": "MT-glacier-lake-mcdonald-russells-fireside",
+   "name": "HT-RES-MT-glacier-lake-mcdonald-russells-fireside — A dining room in a lodge that changed how visitors arrived",
+   "town": "West Glacier",
+   "state": "MT",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MT-glacier-lake-mcdonald-russells-fireside.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-livingston-murray-hotel-second-street-bistro",
    "slug": "MT-livingston-murray-hotel-second-street-bistro",
    "name": "HT-RES-MT-livingston-murray-hotel-second-street-bistro — A railroad hotel block where a traveler could get a meal",
@@ -12241,6 +12313,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NM-cimarron-st-james-hotel-lamberts.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NY-new-york-chelsea-market-lobster-place",
+   "slug": "NY-new-york-chelsea-market-lobster-place",
+   "name": "HT-RES-NY-new-york-chelsea-market-lobster-place — A public eating counter in a former biscuit factory",
+   "town": "New York",
+   "state": "NY",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NY-new-york-chelsea-market-lobster-place.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12293,6 +12377,18 @@
    "attempts": []
   },
   {
+   "id": "vq_SD-deadwood-bullock-hotel-bullys",
+   "slug": "SD-deadwood-bullock-hotel-bullys",
+   "name": "HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage",
+   "town": "Deadwood",
+   "state": "SD",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-SD-deadwood-bullock-hotel-bullys.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TX-austin-driskill-1886-cafe",
    "slug": "TX-austin-driskill-1886-cafe",
    "name": "HT-RES-TX-austin-driskill-1886-cafe — A hotel café beneath the old cattle-country stonework",
@@ -12301,6 +12397,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-TX-austin-driskill-1886-cafe.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TX-marathon-gage-hotel-12-gage",
+   "slug": "TX-marathon-gage-hotel-12-gage",
+   "name": "HT-RES-TX-marathon-gage-hotel-12-gage — A ranching headquarters that also faced the highway",
+   "town": "Marathon",
+   "state": "TX",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-TX-marathon-gage-hotel-12-gage.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12351,11 +12459,23 @@
    "corpusFile": "HT-RES-WV-helvetia-the-hutte.md",
    "queueState": "queued",
    "attempts": []
+  },
+  {
+   "id": "vq_WY-yellowstone-old-faithful-inn-dining-room",
+   "slug": "WY-yellowstone-old-faithful-inn-dining-room",
+   "name": "HT-RES-WY-yellowstone-old-faithful-inn-dining-room — A dining room reached through a lodge built around a stone hearth",
+   "town": "Yellowstone National Park",
+   "state": "WY",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WY-yellowstone-old-faithful-inn-dining-room.md",
+   "queueState": "queued",
+   "attempts": []
   }
  ],
  "counts": {
-  "items": 1029,
-  "dated": 706,
+  "items": 1039,
+  "dated": 716,
   "unrecorded": 323
  }
 }

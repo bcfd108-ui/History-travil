@@ -1,6 +1,6 @@
 {
- "commit": "7345003e33ce241cfd9dce4f724b0a2e0285b739",
- "catalogCount": 1029,
+ "commit": "4bbeca2b4de739696724dfa1a228d36c09eb6bd3",
+ "catalogCount": 1039,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -1516,6 +1516,54 @@
      {
       "key": "Release state",
       "value": "local research draft; no upload, contact, purchase, route activation or rights clearance."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-tucson-hotel-congress-cup-cafe",
+   "slug": "AZ-tucson-hotel-congress-cup-cafe",
+   "title": "HT-RES-AZ-tucson-hotel-congress-cup-cafe — A café off the lobby of a railroad-era hotel",
+   "town": "Tucson",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 32.22198,
+    "lon": -110.96698
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-AZ-tucson-hotel-congress-cup-cafe — A café off the lobby of a railroad-era hotel",
+   "stableName": "Cup Café at Hotel Congress",
+   "address": "311 East Congress Street, Tucson, AZ 85701",
+   "locator": {
+    "stableName": "Cup Café at Hotel Congress",
+    "address": "311 East Congress Street, Tucson, AZ 85701",
+    "latitude": "32.22198",
+    "longitude": "-110.96698",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 311 East Congress Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-49395",
+    "registerUrl": "",
+    "operator": "Cup Café at Hotel Congress",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tucson"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 311 East Congress Street, Tucson, AZ 85701"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public café and posted approach. The hotel's club, guest floors and private events are outside the stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -4395,6 +4443,54 @@
    }
   },
   {
+   "id": "HT-CA-furnace-creek-inn-death-valley-dining-room",
+   "slug": "CA-furnace-creek-inn-death-valley-dining-room",
+   "title": "HT-RES-CA-furnace-creek-inn-death-valley-dining-room — An early desert hotel dining room preserved in stereo",
+   "town": "Death Valley National Park",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 36.45094,
+    "lon": -116.85216
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CA-furnace-creek-inn-death-valley-dining-room — An early desert hotel dining room preserved in stereo",
+   "stableName": "The Inn at Death Valley Dining Room",
+   "address": "The Inn at Death Valley, California Highway 190, Death Valley National Park, CA 92328",
+   "locator": {
+    "stableName": "The Inn at Death Valley Dining Room",
+    "address": "The Inn at Death Valley, California Highway 190, Death Valley National Park, CA 92328",
+    "latitude": "36.45094",
+    "longitude": "-116.85216",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the Inn at Death Valley on California Highway 190.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-stereo-1s10285",
+    "registerUrl": "",
+    "operator": "The Inn at Death Valley Dining Room",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Furnace Creek"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, The Inn at Death Valley, California Highway 190, Death Valley National Park, CA 92328"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Use the Inn Dining Room under its reservation policy. Other properties at the Oasis are not this stop."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-manzanar-reflection",
    "slug": "CA-manzanar-reflection",
    "title": "HT-RES-CA-manzanar-reflection — Making a place for the record",
@@ -4435,6 +4531,54 @@
      {
       "key": "Status",
       "value": "LOCAL DRAFT; not field-checked, uploaded, published, route-activated or QC-approved"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-riverside-mission-inn-restaurant",
+   "slug": "CA-riverside-mission-inn-restaurant",
+   "title": "HT-RES-CA-riverside-mission-inn-restaurant — A restaurant in a hotel built as successive courts and wings",
+   "town": "Riverside",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 33.98337,
+    "lon": -117.37295
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CA-riverside-mission-inn-restaurant — A restaurant in a hotel built as successive courts and wings",
+   "stableName": "The Mission Inn Restaurant",
+   "address": "3649 Mission Inn Avenue, Riverside, CA 92501",
+   "locator": {
+    "stableName": "The Mission Inn Restaurant",
+    "address": "3649 Mission Inn Avenue, Riverside, CA 92501",
+    "latitude": "33.98337",
+    "longitude": "-117.37295",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 3649 Mission Inn Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-det-4a24224",
+    "registerUrl": "",
+    "operator": "The Mission Inn Restaurant",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Riverside"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 3649 Mission Inn Avenue, Riverside, CA 92501"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Use the signed public restaurant and patio when service is offered. Guest wings are separate."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7). Posted hours blank — pull from the operator page at landing."
      }
     ]
    }
@@ -6089,6 +6233,54 @@
      {
       "key": "Status",
       "value": "local draft; remote reading usable, physical visit conditional, media permissions unresolved. No upload, outreach, appointment or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-colorado-springs-broadmoor-lake-terrace",
+   "slug": "CO-colorado-springs-broadmoor-lake-terrace",
+   "title": "HT-RES-CO-colorado-springs-broadmoor-lake-terrace — An early Colorado resort that looked onto its own lake",
+   "town": "Colorado Springs",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 38.79064,
+    "lon": -104.85247
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-CO-colorado-springs-broadmoor-lake-terrace — An early Colorado resort that looked onto its own lake",
+   "stableName": "Lake Terrace Dining Room at The Broadmoor",
+   "address": "1 Lake Avenue, Colorado Springs, CO 80906",
+   "locator": {
+    "stableName": "Lake Terrace Dining Room at The Broadmoor",
+    "address": "1 Lake Avenue, Colorado Springs, CO 80906",
+    "latitude": "38.79064",
+    "longitude": "-104.85247",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 1 Lake Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-48680",
+    "registerUrl": "",
+    "operator": "Lake Terrace Dining Room at The Broadmoor",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Colorado Springs"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 1 Lake Avenue, Colorado Springs, CO 80906"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Use the main building's public approach and Lake Terrace during service."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -21231,6 +21423,54 @@
    }
   },
   {
+   "id": "HT-MI-mackinac-island-grand-hotel-main-dining-room",
+   "slug": "MI-mackinac-island-grand-hotel-main-dining-room",
+   "title": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room — A porch and a dining room on an island resort",
+   "town": "Mackinac Island",
+   "state": "Michigan",
+   "stateCode": "MI",
+   "coordinates": {
+    "lat": 45.84966,
+    "lon": -84.60614
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MI-mackinac-island-grand-hotel-main-dining-room — A porch and a dining room on an island resort",
+   "stableName": "Grand Hotel Main Dining Room",
+   "address": "286 Grand Avenue, Mackinac Island, MI 49757",
+   "locator": {
+    "stableName": "Grand Hotel Main Dining Room",
+    "address": "286 Grand Avenue, Mackinac Island, MI 49757",
+    "latitude": "45.84966",
+    "longitude": "-84.60614",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 286 Grand Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-det-4a18485",
+    "registerUrl": "",
+    "operator": "Grand Hotel Main Dining Room",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mackinac Island"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 286 Grand Avenue, Mackinac Island, MI 49757"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public dining only under the operator's admission and season rules. Guest-only floors excluded."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MI-port-oneida",
    "slug": "MI-port-oneida",
    "title": "HT-RES-MI-port-oneida — A whole farming neighborhood, kept",
@@ -31992,6 +32232,54 @@
    }
   },
   {
+   "id": "HT-MT-glacier-lake-mcdonald-russells-fireside",
+   "slug": "MT-glacier-lake-mcdonald-russells-fireside",
+   "title": "HT-RES-MT-glacier-lake-mcdonald-russells-fireside — A dining room in a lodge that changed how visitors arrived",
+   "town": "West Glacier",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": {
+    "lat": 48.61779,
+    "lon": -113.87885
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-MT-glacier-lake-mcdonald-russells-fireside — A dining room in a lodge that changed how visitors arrived",
+   "stableName": "Russell's Fireside Dining Room at Lake McDonald Lodge",
+   "address": "Lake McDonald Lodge, Going-to-the-Sun Road, West Glacier, MT 59936",
+   "locator": {
+    "stableName": "Russell's Fireside Dining Room at Lake McDonald Lodge",
+    "address": "Lake McDonald Lodge, Going-to-the-Sun Road, West Glacier, MT 59936",
+    "latitude": "48.61779",
+    "longitude": "-113.87885",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is Lake McDonald Lodge on Going-to-the-Sun Road.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-71336",
+    "registerUrl": "",
+    "operator": "Russell's Fireside Dining Room at Lake McDonald Lodge",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Glacier National Park"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, Lake McDonald Lodge, Going-to-the-Sun Road, West Glacier, MT 59936"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Use the public approach and restaurant. Park road access and lodge operating dates may differ."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-helena-black-community",
    "slug": "MT-helena-black-community",
    "title": "HT-RES-MT-helena-black-community — Printing a claim to the city",
@@ -37825,6 +38113,54 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NY-new-york-chelsea-market-lobster-place",
+   "slug": "NY-new-york-chelsea-market-lobster-place",
+   "title": "HT-RES-NY-new-york-chelsea-market-lobster-place — A public eating counter in a former biscuit factory",
+   "town": "New York",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": {
+    "lat": 40.74235,
+    "lon": -74.00603
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-NY-new-york-chelsea-market-lobster-place — A public eating counter in a former biscuit factory",
+   "stableName": "Lobster Place Seafood Hall at Chelsea Market",
+   "address": "75 Ninth Avenue, New York, NY 10011",
+   "locator": {
+    "stableName": "Lobster Place Seafood Hall at Chelsea Market",
+    "address": "75 Ninth Avenue, New York, NY 10011",
+    "latitude": "40.74235",
+    "longitude": "-74.00603",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 75 Ninth Avenue address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-52969",
+    "registerUrl": "",
+    "operator": "Lobster Place Seafood Hall at Chelsea Market",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New York"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 75 Ninth Avenue, New York, NY 10011"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public market and the venue's customer service area only."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -44388,6 +44724,54 @@
    }
   },
   {
+   "id": "HT-SD-deadwood-bullock-hotel-bullys",
+   "slug": "SD-deadwood-bullock-hotel-bullys",
+   "title": "HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage",
+   "town": "Deadwood",
+   "state": "South Dakota",
+   "stateCode": "SD",
+   "coordinates": {
+    "lat": 44.37671,
+    "lon": -103.72964
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage",
+   "stableName": "Bully's at the Bullock Hotel",
+   "address": "633 Main Street, Deadwood, SD 57732",
+   "locator": {
+    "stableName": "Bully's at the Bullock Hotel",
+    "address": "633 Main Street, Deadwood, SD 57732",
+    "latitude": "44.37671",
+    "longitude": "-103.72964",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 633 Main Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-15971",
+    "registerUrl": "",
+    "operator": "Bully's at the Bullock Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Deadwood"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 633 Main Street, Deadwood, SD 57732"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public restaurant during the published meal service. Seth's Cellar follows separate access and hours."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-SD-huron-suffrage-organizers",
    "slug": "SD-huron-suffrage-organizers",
    "title": "Huron suffrage organizers",
@@ -46756,6 +47140,54 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 04); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TX-marathon-gage-hotel-12-gage",
+   "slug": "TX-marathon-gage-hotel-12-gage",
+   "title": "HT-RES-TX-marathon-gage-hotel-12-gage — A ranching headquarters that also faced the highway",
+   "town": "Marathon",
+   "state": "Texas",
+   "stateCode": "TX",
+   "coordinates": {
+    "lat": 30.20659,
+    "lon": -103.24706
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-TX-marathon-gage-hotel-12-gage — A ranching headquarters that also faced the highway",
+   "stableName": "12 Gage Restaurant at the Gage Hotel",
+   "address": "102 NW 1st Street, Marathon, TX 79842",
+   "locator": {
+    "stableName": "12 Gage Restaurant at the Gage Hotel",
+    "address": "102 NW 1st Street, Marathon, TX 79842",
+    "latitude": "30.20659",
+    "longitude": "-103.24706",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the 102 NW 1st Street address.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "LC-DIG-highsm-27031",
+    "registerUrl": "",
+    "operator": "12 Gage Restaurant at the Gage Hotel",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Marathon"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Posted restaurant entrance, 102 NW 1st Street, Marathon, TX 79842"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public restaurant dining and its posted approach. No access to guest space implied."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
      }
     ]
    }
@@ -52658,6 +53090,54 @@
      {
       "key": "Status",
       "value": "research draft; prisons-asylums-tours-001; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WY-yellowstone-old-faithful-inn-dining-room",
+   "slug": "WY-yellowstone-old-faithful-inn-dining-room",
+   "title": "HT-RES-WY-yellowstone-old-faithful-inn-dining-room — A dining room reached through a lodge built around a stone hearth",
+   "town": "Yellowstone National Park",
+   "state": "Wyoming",
+   "stateCode": "WY",
+   "coordinates": {
+    "lat": 44.45979,
+    "lon": -110.83005
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "HT-RES-WY-yellowstone-old-faithful-inn-dining-room — A dining room reached through a lodge built around a stone hearth",
+   "stableName": "Old Faithful Inn Dining Room",
+   "address": "Old Faithful Inn, signed entrance in the Old Faithful developed area, Yellowstone National Park, WY",
+   "locator": {
+    "stableName": "Old Faithful Inn Dining Room",
+    "address": "Old Faithful Inn, signed entrance in the Old Faithful developed area, Yellowstone National Park, WY",
+    "latitude": "44.45979",
+    "longitude": "-110.83005",
+    "coordinateSource": "Street-address geocode, full-address match, desk-filled by Dash at QC, December 3, 2026 (the dossier §10 coordinate fields were blank at build). Point is the Old Faithful Inn in the Old Faithful developed area.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "nps-56BAC088-155D-451F-67770ADA808F85E2",
+    "registerUrl": "",
+    "operator": "Old Faithful Inn Dining Room",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Yellowstone National Park"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old Faithful Inn, signed entrance in the Old Faithful developed area, Yellowstone National Park, WY"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Visit the public restaurant in season. Do not assume a lodging reservation is a dining reservation."
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 05); photo gate cleared on evidence (§7)."
      }
     ]
    }
