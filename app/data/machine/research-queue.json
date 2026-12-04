@@ -153691,7 +153691,7 @@
   {
    "id": "lq_7e4c6430afd7a442",
    "projectedSlug": "md-middleton-tavern",
-   "targetSlug": null,
+   "targetSlug": "MD-annapolis-middleton-tavern",
    "name": "Middleton Tavern",
    "town": "Annapolis",
    "county": "Maryland",
@@ -153707,8 +153707,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 61,
-   "queued": 6919
+   "published": 62,
+   "queued": 6918
   },
   "byState": {
    "AK": 121,
