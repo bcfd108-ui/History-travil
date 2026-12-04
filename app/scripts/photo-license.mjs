@@ -3,6 +3,9 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["RI-pawtucket-modern-diner", [
+    "https://www.loc.gov/item/2017702224/", noKnown,
+  ]],
   ["CA-furnace-creek-inn-death-valley-dining-room", [
     "https://www.loc.gov/item/2017659872/", noKnown,
   ]],
