@@ -11897,6 +11897,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AK-seward-zudys-cafe-depot",
+   "slug": "AK-seward-zudys-cafe-depot",
+   "name": "HT-RES-AK-seward-zudys-cafe-depot — The 1917 depot that moved to meet the docks",
+   "town": "Seward",
+   "state": "AK",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AK-seward-zudys-cafe-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-athens-washington-street-diner",
    "slug": "AL-athens-washington-street-diner",
    "name": "HT-RES-AL-athens-washington-street-diner — One storefront, two kinds of work",
@@ -11933,6 +11945,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-marianna-jones-bar-b-q-diner",
+   "slug": "AR-marianna-jones-bar-b-q-diner",
+   "name": "HT-RES-AR-marianna-jones-bar-b-q-diner — A longstanding Black family restaurant history in the Arkansas Delta",
+   "town": "Marianna",
+   "state": "AR",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AR-marianna-jones-bar-b-q-diner.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AZ-seligman-delgadillos-snow-cap",
    "slug": "AZ-seligman-delgadillos-snow-cap",
    "name": "HT-RES-AZ-seligman-delgadillos-snow-cap — A railroad worker's roadside restaurant",
@@ -11965,6 +11989,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-AZ-tucson-hotel-congress-cup-cafe.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AZ-winslow-turquoise-room",
+   "slug": "AZ-winslow-turquoise-room",
+   "name": "HT-RES-AZ-winslow-turquoise-room — La Posada's dining room, restored to service in a railroad hotel",
+   "town": "Winslow",
+   "state": "AZ",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AZ-winslow-turquoise-room.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12113,6 +12149,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CT-essex-griswold-inn",
+   "slug": "CT-essex-griswold-inn",
+   "name": "HT-RES-CT-essex-griswold-inn — An inn tradition of 1776 in a building of 1801",
+   "town": "Essex",
+   "state": "CT",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CT-essex-griswold-inn.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_GA-atlanta-the-varsity",
    "slug": "GA-atlanta-the-varsity",
    "name": "HT-RES-GA-atlanta-the-varsity — A small North Avenue restaurant that grew around cars",
@@ -12181,6 +12229,30 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-IL-springfield-maldaners.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-story-story-inn",
+   "slug": "IN-story-story-inn",
+   "name": "HT-RES-IN-story-story-inn — Dining in the 1916 Wheeler-Hedrick General Store",
+   "town": "Nashville",
+   "state": "IN",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IN-story-story-inn.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-beaumont-beaumont-hotel-cafe",
+   "slug": "KS-beaumont-beaumont-hotel-cafe",
+   "name": "HT-RES-KS-beaumont-beaumont-hotel-cafe — An 1879 railroad hotel rebuilt in 1953 for fly-in guests",
+   "town": "Beaumont",
+   "state": "KS",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KS-beaumont-beaumont-hotel-cafe.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12485,6 +12557,30 @@
    "attempts": []
   },
   {
+   "id": "vq_OK-oklahoma-city-cattlemens-steakhouse",
+   "slug": "OK-oklahoma-city-cattlemens-steakhouse",
+   "name": "HT-RES-OK-oklahoma-city-cattlemens-steakhouse — Two names on one Stockyards City frontage",
+   "town": "Oklahoma City",
+   "state": "OK",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OK-oklahoma-city-cattlemens-steakhouse.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-astoria-fort-george-public-house",
+   "slug": "OR-astoria-fort-george-public-house",
+   "name": "HT-RES-OR-astoria-fort-george-public-house — The 1924 automobile showroom and garage on Duane Street",
+   "town": "Astoria",
+   "state": "OR",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OR-astoria-fort-george-public-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_OR-baker-city-geiser-palm-court",
    "slug": "OR-baker-city-geiser-palm-court",
    "name": "HT-RES-OR-baker-city-geiser-palm-court — The corner hotel that Baker City got back",
@@ -12689,6 +12785,18 @@
    "attempts": []
   },
   {
+   "id": "vq_WI-madison-great-dane-fess-hotel",
+   "slug": "WI-madison-great-dane-fess-hotel",
+   "name": "HT-RES-WI-madison-great-dane-fess-hotel — Two hotel facades, 1883 and 1901, on East Doty Street",
+   "town": "Madison",
+   "state": "WI",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WI-madison-great-dane-fess-hotel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WV-helvetia-the-hutte",
    "slug": "WV-helvetia-the-hutte",
    "name": "HT-RES-WV-helvetia-the-hutte — A village restaurant built out of a cultural revival",
@@ -12697,6 +12805,18 @@
    "verifiedOn": "2026-12-03",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WV-helvetia-the-hutte.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-riverton-depot-restaurant",
+   "slug": "WY-riverton-depot-restaurant",
+   "name": "HT-RES-WY-riverton-depot-restaurant — The long red depot south of Main Street",
+   "town": "Riverton",
+   "state": "WY",
+   "verifiedOn": "2026-12-03",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WY-riverton-depot-restaurant.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12714,8 +12834,8 @@
   }
  ],
  "counts": {
-  "items": 1059,
-  "dated": 736,
+  "items": 1069,
+  "dated": 746,
   "unrecorded": 323
  }
 }
