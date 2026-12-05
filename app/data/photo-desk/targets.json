@@ -1,6 +1,6 @@
 {
- "commit": "593069fdd41dd9afee40acf44cbeb8e255fbeff2",
- "catalogCount": 1076,
+ "commit": "1c9d92371606e92f5b232f3ace3dd49de0d9b0b5",
+ "catalogCount": 1085,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -9889,6 +9889,74 @@
      {
       "key": "Official manager/operator",
       "value": "Idaho Military Historical Society / Idaho Military Division (museum); Idaho Air & Army National Guard (secured installation)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-green-monarch-ridge",
+   "slug": "ID-green-monarch-ridge",
+   "title": "Green Monarch Ridge, the rock shoulder of the Missoula ice dam",
+   "town": "Hope vicinity",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": {
+    "lat": 48.25705,
+    "lon": -116.32512
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Green Monarch Ridge, the rock shoulder of the Missoula ice dam",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "48.25705",
+    "longitude": "-116.32512",
+    "coordinateSource": "HMdb marker 73493, converted from 48° 15.423′ N, 116° 19.507′ W, paired with the NPS description of the Route 200 pullout and the photographed panels. Marker-level visitor point, not a survey, ridge summit, current lake access or the photo’s camera position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-ID-green-monarch-ridge"
+     },
+     {
+      "key": "Public name",
+      "value": "Green Monarch Ridge glacial dam viewpoint"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "County",
+      "value": "Bonner"
+     },
+     {
+      "key": "Public access",
+      "value": "Signed Glacial Ice Dam interpretive pullout, Idaho State Route 200"
+     },
+     {
+      "key": "Public anchor type",
+      "value": "Public roadside interpretive viewpoint"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Observation from turnout. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Hope vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division ID); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -33647,6 +33715,70 @@
    }
   },
   {
+   "id": "HT-MT-missoula-strandlines",
+   "slug": "MT-missoula-strandlines",
+   "title": "The old shorelines above Missoula",
+   "town": "Missoula",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": {
+    "lat": 46.86242,
+    "lon": -113.98007
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "The old shorelines above Missoula",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "46.86242",
+    "longitude": "-113.98007",
+    "coordinateSource": "City of Missoula authoritative Trailheads layer, OBJECTID 201 / PR-TRHD-10167, output in WGS84. This is the mapped public trail entrance, not the landform, the NPS photo location, an accessible-route claim or the Kim Williams alternative.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-MT-missoula-strandlines"
+     },
+     {
+      "key": "Public name",
+      "value": "Glacial Lake Missoula strandlines at Mount Sentinel"
+     },
+     {
+      "key": "State",
+      "value": "Montana"
+     },
+     {
+      "key": "County",
+      "value": "Missoula"
+     },
+     {
+      "key": "Public anchor",
+      "value": "University of Montana M Trailhead"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Designated public trail or valley-floor viewing. Respect posted restrictions. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Missoula"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division MT); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MT-travelers-rest-bitterroot",
    "slug": "MT-travelers-rest-bitterroot",
    "title": "Travelers’ Rest: a homeland crossroads, not history's starting line",
@@ -33769,6 +33901,66 @@
      {
       "key": "Official manager / operator",
       "value": "Arthur County (library and current courthouse) [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NE-ashfall-fossil-beds",
+   "slug": "NE-ashfall-fossil-beds",
+   "title": "Ashfall Fossil Beds, an ancient Nebraska waterhole still in the ground",
+   "town": "Royal",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": {
+    "lat": 42.421683,
+    "lon": -98.1562905
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Ashfall Fossil Beds, an ancient Nebraska waterhole still in the ground",
+   "stableName": "",
+   "address": "86930 517th Avenue, Royal, NE 68773",
+   "locator": {
+    "stableName": "",
+    "address": "86930 517th Avenue, Royal, NE 68773",
+    "latitude": "42.421683",
+    "longitude": "-98.1562905",
+    "coordinateSource": "Destination coordinates in the Nebraska State Museum’s official “Get Directions” link, matched to the published park address. County cross-checked at the pin using the U.S. Census geocoder. Park destination only, not a surveyed fossil location or a guarantee of admission when seasonally closed.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-NE-ashfall-fossil-beds"
+     },
+     {
+      "key": "Public name",
+      "value": "Ashfall Fossil Beds State Historical Park"
+     },
+     {
+      "key": "State",
+      "value": "Nebraska"
+     },
+     {
+      "key": "County",
+      "value": "Antelope"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Seasonal public park, boardwalk viewing, no hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Royal vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division NE); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -43024,6 +43216,74 @@
    }
   },
   {
+   "id": "HT-OR-bellevue-erratic",
+   "slug": "OR-bellevue-erratic",
+   "title": "Bellevue Erratic, a rock the Ice Age floods carried into the Willamette Valley",
+   "town": "McMinnville vicinity",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": {
+    "lat": 45.137566,
+    "lon": -123.290823
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Bellevue Erratic, a rock the Ice Age floods carried into the Willamette Valley",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "45.137566",
+    "longitude": "-123.290823",
+    "coordinateSource": "Official Oregon State Parks park ID 96 profile, embedded state park record and its directions link. Public trailhead vicinity at road level, not the boulder or a surveyed boundary.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-OR-bellevue-erratic"
+     },
+     {
+      "key": "Public name",
+      "value": "Bellevue Erratic at Erratic Rock State Natural Site"
+     },
+     {
+      "key": "State",
+      "value": "Oregon"
+     },
+     {
+      "key": "County",
+      "value": "Yamhill"
+     },
+     {
+      "key": "Public access",
+      "value": "Signed Erratic Rock State Natural Site approach, SW Oldsville Road"
+     },
+     {
+      "key": "Public anchor type",
+      "value": "State natural site trailhead and signed path"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public trail, no hunt or route activation in this draft"
+     },
+     {
+      "key": "Town",
+      "value": "McMinnville vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division OR); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-OR-cape-blanco-ranching",
    "slug": "OR-cape-blanco-ranching",
    "title": "Cape Blanco ranching: the house that survived, the work that did not",
@@ -43229,6 +43489,70 @@
      {
       "key": "Governing CFR/spec",
       "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OR-crown-point-promontory",
+   "slug": "OR-crown-point-promontory",
+   "title": "Crown Point, where lava filled a canyon and became a cliff",
+   "town": "Corbett vicinity",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": {
+    "lat": 45.533408,
+    "lon": -122.260906
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Crown Point, where lava filled a canyon and became a cliff",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "45.533408",
+    "longitude": "-122.260906",
+    "coordinateSource": "Oregon State Parks park ID 119, directions link and embedded park record agree. State scenic viewpoint visitor arrival pin, not the Crown Point cliff, the Vista House doorway, a rock exposure or the exact point where the photo was taken.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-OR-crown-point-promontory"
+     },
+     {
+      "key": "Public name",
+      "value": "Crown Point promontory from Portland Women’s Forum"
+     },
+     {
+      "key": "State",
+      "value": "Oregon"
+     },
+     {
+      "key": "County",
+      "value": "Multnomah"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Portland Women’s Forum State Scenic Viewpoint"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Designated public viewpoint. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Corbett vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division OR); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -45712,6 +46036,78 @@
      {
       "key": "Official manager/operator",
       "value": "Dacotah Prairie Museum [1,2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-SD-big-badlands-overlook",
+   "slug": "SD-big-badlands-overlook",
+   "title": "Big Badlands Overlook, where South Dakota’s layered wall breaks into gullies",
+   "town": "Northeast Entrance area, Badlands Loop Road",
+   "state": "South Dakota",
+   "stateCode": "SD",
+   "coordinates": {
+    "lat": 43.7847836,
+    "lon": -101.9000785
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Big Badlands Overlook, where South Dakota’s layered wall breaks into gullies",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "43.7847836",
+    "longitude": "-101.9000785",
+    "coordinateSource": "Approximate mapped viewpoint, OSM node 421989767. Name and public access independently established by NPS. County cross-checked at the point with the U.S. Census Geocoder.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-SD-big-badlands-overlook"
+     },
+     {
+      "key": "Public name",
+      "value": "Big Badlands Overlook, Badlands National Park"
+     },
+     {
+      "key": "State",
+      "value": "South Dakota"
+     },
+     {
+      "key": "County",
+      "value": "Jackson"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public park overlook, entrance pass required, subject to access conditions. No off-platform travel or hunt activation."
+     },
+     {
+      "key": "Photo file",
+      "value": "SD-big-badlands-NPS.jpg"
+     },
+     {
+      "key": "Photo SHA-256",
+      "value": "2d87526af8029a6a8ed26a89800966092068c94c57952e8a409d8ccaad0b2dfb"
+     },
+     {
+      "key": "Publication",
+      "value": "Draft. No match under screened live aliases. Pending-record deduplication at final assembly."
+     },
+     {
+      "key": "Town",
+      "value": "Northeast Entrance area, Badlands Loop Road"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division SD); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -52739,6 +53135,134 @@
    }
   },
   {
+   "id": "HT-WA-mount-st-helens-hummocks",
+   "slug": "WA-mount-st-helens-hummocks",
+   "title": "Mount St. Helens Hummocks, pieces of a mountain on the valley floor",
+   "town": "Toutle vicinity, SR 504",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": {
+    "lat": 46.2869,
+    "lon": -122.2717
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Mount St. Helens Hummocks, pieces of a mountain on the valley floor",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "46.2869",
+    "longitude": "-122.2717",
+    "coordinateSource": "USGS field guide stop 5, cross-checked against the Washington Trails Association pin and Forest Service named access. Trailhead parking vicinity, not camera location, crater, Johnston Ridge Observatory or the full deposit. County checked at the pin using the U.S. Census geocoder.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WA-mount-st-helens-hummocks"
+     },
+     {
+      "key": "Public name",
+      "value": "Mount St. Helens debris-avalanche hummocks"
+     },
+     {
+      "key": "State",
+      "value": "Washington"
+     },
+     {
+      "key": "County",
+      "value": "Cowlitz at trailhead"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Hummocks Trailhead and signed loop"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Designated public trail. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Toutle vicinity, SR 504"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division WA); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WA-potholes-coulee",
+   "slug": "WA-potholes-coulee",
+   "title": "Potholes Coulee, two abandoned waterfalls and the rock between them",
+   "town": "Quincy vicinity",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": {
+    "lat": 47.1601,
+    "lon": -119.98063
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Potholes Coulee, two abandoned waterfalls and the rock between them",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "47.16010",
+    "longitude": "-119.98063",
+    "coordinateSource": "WDFW Quincy Lakes Wildlife Area Unit’s official Ancient Lakes Trailhead directions link, 47.160104127700, −119.980634932500. Designated lower parking and traveler access, not an upper gate, rim edge, lake center, cataract position or NPS camera point.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WA-potholes-coulee"
+     },
+     {
+      "key": "Public name",
+      "value": "Potholes Coulee from the Lower Ancient Lakes Trailhead"
+     },
+     {
+      "key": "State",
+      "value": "Washington"
+     },
+     {
+      "key": "County",
+      "value": "Grant"
+     },
+     {
+      "key": "Public anchor",
+      "value": "WDFW Ancient Lakes Trailhead on Babcock Bench"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Designated approach, no hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Quincy vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division WA); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WA-roslyn",
    "slug": "WA-roslyn",
    "title": "Roslyn: coal work, household work and a community beyond the mine",
@@ -52985,6 +53509,70 @@
      {
       "key": "Official manager/operator",
       "value": "National Park Service [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WA-wallula-gap",
+   "slug": "WA-wallula-gap",
+   "title": "Wallula Gap, the outlet too narrow for an Ice Age flood",
+   "town": "Wallula Junction vicinity",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": {
+    "lat": 46.0426,
+    "lon": -118.9404
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Wallula Gap, the outlet too narrow for an Ice Age flood",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "46.0426",
+    "longitude": "-118.9404",
+    "coordinateSource": "Washington Trails Association Twin Sisters Rock trailhead point, cross-checked against the Visit Walla Walla milepost 4.1 and named public approach. Access point only, not a viewpoint on private land, the landmark’s geometric center or the NPS photograph’s camera position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WA-wallula-gap"
+     },
+     {
+      "key": "Public name",
+      "value": "Wallula Gap from Twin Sisters Rock"
+     },
+     {
+      "key": "State",
+      "value": "Washington"
+     },
+     {
+      "key": "County",
+      "value": "Walla Walla (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Twin Sisters Rock signed parking pullout, US 730"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Main public path and lawful viewpoint only. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Wallula Junction vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Division WA); photo gate cleared on the Geology Wave 01 supplement packet evidence (§7) at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
