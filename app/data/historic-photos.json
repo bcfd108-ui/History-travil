@@ -12640,5 +12640,80 @@
    "modificationNote": "Converted from the NPS-served JPEG to WebP (quality 85) for web delivery; no crop or content change.",
    "year": null
   }
+ ],
+ "CO-great-sand-dunes-dunefield": [
+  {
+   "src": "/photos/co-great-sand-dunes-dunefield-18d53f9cea.webp",
+   "imageUrl": "https://npgallery.nps.gov/GetAsset/bfad0ff7-10ce-458a-b02d-56b8cfee10a8/original.jpg",
+   "credit": "NPS Photo / Mackenzie Reed",
+   "license": "Public Domain Dedication",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/bfad0ff7-10ce-458a-b02d-56b8cfee10a8",
+   "sourceName": "National Park Service / NPGallery",
+   "caption": "Two visitors cross the Great Sand Dunes below the snowy Sangre de Cristo Mountains in a 2017 National Park Service photograph.",
+   "alt": "Small figures cross broad tan dunes with snow-covered mountains and clouds beyond.",
+   "width": 5312,
+   "height": 3206,
+   "sha256": "18d53f9cea3240871d234bbf8c424f16b0512aa58c47b33067c44cb0ea99c77a",
+   "rowId": "ab5dc889f81c",
+   "targetSlug": "CO-great-sand-dunes-dunefield",
+   "targetId": "HT-CO-great-sand-dunes-dunefield",
+   "eraRole": "now",
+   "groundReview": "PASS - NPGallery photograph shows the Great Sand Dunes dunefield below the Sangre de Cristo Mountains; visitors give scale. Documentary park view, not claimed as the view from the visitor center patio anchor.",
+   "rightsReview": "PASS - NPS agency-authored image, item-level public domain status in the NPGallery holding record (Public Domain Dedication).",
+   "medium": "photograph",
+   "modificationNote": "Converted from the NPS-served JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": 2017
+  }
+ ],
+ "KY-slade-natural-bridge": [
+  {
+   "src": "/photos/ky-slade-natural-bridge-5f9cf8833d.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Natural_Bridge_%28Kentucky%29.jpg",
+   "credit": "J654567",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Natural_Bridge_(Kentucky).jpg",
+   "sourceName": "Author\u2019s own upload on Wikimedia Commons",
+   "caption": "The sandstone span of Natural Bridge at Slade stands above its opening in this 2009 photograph.",
+   "alt": "A broad sandstone arch spans a forested opening on the Natural Bridge ridge near Slade, Kentucky.",
+   "width": 1760,
+   "height": 1320,
+   "sha256": "5f9cf8833df526244b5609eb02d742205df796d5bb74c3e2009e96664f76326c",
+   "rowId": "faf080e1f611",
+   "targetSlug": "KY-slade-natural-bridge",
+   "targetId": "HT-KY-slade-natural-bridge",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows the sandstone span and its opening on the forested ridge at Natural Bridge State Resort Park near Slade.",
+   "rightsReview": "PASS - Author-uploaded own work on Wikimedia Commons under CC BY-SA 3.0; credit and license retained, share-alike noted on the adaptation.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change. This WebP adaptation is offered under the same CC BY-SA 3.0 license.",
+   "year": 2009
+  }
+ ],
+ "NM-valley-of-fires-carrizozo": [
+  {
+   "src": "/photos/nm-valley-of-fires-carrizozo-3a82a83a10.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Carrizozo_Malpais_-_Flickr_-_aspidoscelis_%283%29.jpg",
+   "credit": "Patrick Alexander",
+   "license": "CC0 1.0",
+   "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carrizozo_Malpais_-_Flickr_-_aspidoscelis_(3).jpg",
+   "sourceName": "Wikimedia Commons",
+   "caption": "Plants grow between fractured lava at the east edge of Carrizozo Malpais, Valley of Fires Recreation Area. Photo: Patrick Alexander.",
+   "alt": "Black broken lava and shrubs in the foreground below a pale rise and a fence.",
+   "width": 3600,
+   "height": 2400,
+   "sha256": "3a82a83a107b9fd08c24647d0e92a4008bef712487400bc153158a8c1fb4ca5f",
+   "rowId": "080c28945607",
+   "targetSlug": "NM-valley-of-fires-carrizozo",
+   "targetId": "HT-NM-valley-of-fires-carrizozo",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows dark fractured lava with plants colonizing the cracks and older higher ground beyond, at the east edge of the Carrizozo Malpais.",
+   "rightsReview": "PASS - CC0 1.0 public domain dedication by the photographer; author credit retained voluntarily.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": 2014
+  }
  ]
 }
