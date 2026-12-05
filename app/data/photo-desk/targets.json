@@ -1,6 +1,6 @@
 {
- "commit": "5ad7502799673f7e6ef814448cae5f034ab6b5f5",
- "catalogCount": 1099,
+ "commit": "cea588f0da4ee0b0f1f8ee4deedd65126d143409",
+ "catalogCount": 1102,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -6495,6 +6495,70 @@
      {
       "key": "Permanent rule",
       "value": "**a historic road or district pin is not a public entrance.** No inferred orchard pin, worker housing locator, private business approach or active-facility route supplied."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-great-sand-dunes-dunefield",
+   "slug": "CO-great-sand-dunes-dunefield",
+   "title": "Great Sand Dunes, where a mountain valley recycles its sand",
+   "town": "Mosca vicinity",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 37.73313,
+    "lon": -105.51263
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Great Sand Dunes, where a mountain valley recycles its sand",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.733130",
+    "longitude": "-105.512630",
+    "coordinateSource": "NPS historical Visitor Center Patio record, checked against the current park visitor center and U.S. Census County geocoder. Developed public facility point, not parking, summit or camera location.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-CO-great-sand-dunes-dunefield"
+     },
+     {
+      "key": "Public name",
+      "value": "Great Sand Dunes, visitor center view"
+     },
+     {
+      "key": "State",
+      "value": "Colorado"
+     },
+     {
+      "key": "County",
+      "value": "Alamosa County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Great Sand Dunes National Park Visitor Center, 11999 State Highway 150, Mosca, CO 81146"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public developed visitor facility, open hours and park fees/conditions apply. No hunt or required ascent."
+     },
+     {
+      "key": "Town",
+      "value": "Mosca vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; NPS public-domain photograph."
      }
     ]
    }
@@ -18833,6 +18897,70 @@
      {
       "key": "Search lead",
       "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 71000348"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-slade-natural-bridge",
+   "slug": "KY-slade-natural-bridge",
+   "title": "Natural Bridge at Slade, a sandstone opening left in a narrow ridge",
+   "town": "Slade vicinity",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": {
+    "lat": 37.773183,
+    "lon": -83.685581
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Natural Bridge at Slade, a sandstone opening left in a narrow ridge",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.773183",
+    "longitude": "-83.685581",
+    "coordinateSource": "Kentucky Geological Survey Kentucky Arch Trail destination point at the arch, western longitude corroborated with the published Slade road and arch-location records. Use the Original Trail from designated park parking, not this pin for routing or parking. The partly closed Balanced Rock Trail is not the scoped approach.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-KY-slade-natural-bridge"
+     },
+     {
+      "key": "Public name",
+      "value": "Natural Bridge at Slade, Natural Bridge State Resort Park"
+     },
+     {
+      "key": "State",
+      "value": "Kentucky"
+     },
+     {
+      "key": "County",
+      "value": "Powell County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Natural Bridge State Resort Park, 2135 Natural Bridge Road, Slade, KY 40376"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public trail approach when open (Original Trail). No off-trail route or hunt."
+     },
+     {
+      "key": "Town",
+      "value": "Slade vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; CC BY-SA 3.0 photograph by J654567 (2009)."
      }
     ]
    }
@@ -39440,6 +39568,70 @@
      {
       "key": "Release state",
       "value": "LOCAL DRAFT; reproduced firsthand statement and primary-document lead identified, original inspection, exhibit match, winter exceptions and rights still open. No upload, contact or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NM-valley-of-fires-carrizozo",
+   "slug": "NM-valley-of-fires-carrizozo",
+   "title": "Valley of Fires: The Island the Lava Went Around",
+   "town": "Carrizozo vicinity",
+   "state": "New Mexico",
+   "stateCode": "NM",
+   "coordinates": {
+    "lat": 33.6848,
+    "lon": -105.92001
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Valley of Fires: The Island the Lava Went Around",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "33.68480",
+    "longitude": "-105.92001",
+    "coordinateSource": "Published BLM geographic locator for Valley of Fires Recreation Area; identifies the public visit destination west of Carrizozo, Lincoln County. Not a surveyed parking stall, walk start, vent location or the 2014 image position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-NM-valley-of-fires-carrizozo"
+     },
+     {
+      "key": "Public name",
+      "value": "Valley of Fires Recreation Area"
+     },
+     {
+      "key": "State",
+      "value": "New Mexico"
+     },
+     {
+      "key": "County",
+      "value": "Lincoln County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Valley of Fires Recreation Area, U.S. 380 west of Carrizozo, NM"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public BLM recreation area; use the entrance marked on U.S. 380 and follow on-site signs to designated parking or the overlook; Malpais Nature Trail first section. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Carrizozo vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; CC0 photograph by Patrick Alexander (2014). Distinct from the El Malpais entry near Grants and the Nevada namesake."
      }
     ]
    }
