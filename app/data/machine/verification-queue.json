@@ -12833,6 +12833,30 @@
    "attempts": []
   },
   {
+   "id": "vq_CA-pinnacles-prewett-point",
+   "slug": "CA-pinnacles-prewett-point",
+   "name": "Prewett Point Trail: The Volcano on the Wrong Side of California",
+   "town": "Soledad vicinity",
+   "state": "CA",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CA-pinnacles-prewett-point.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-florissant-big-stump",
+   "slug": "CO-florissant-big-stump",
+   "name": "Florissant Big Stump: The Tree That Stayed in Colorado",
+   "town": "Florissant",
+   "state": "CO",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-florissant-big-stump.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-green-monarch-ridge",
    "slug": "ID-green-monarch-ridge",
    "name": "Green Monarch Ridge, the rock shoulder of the Missoula ice dam",
@@ -12841,6 +12865,66 @@
    "verifiedOn": "2026-12-04",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-ID-green-monarch-ridge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-shoshone-falls",
+   "slug": "ID-shoshone-falls",
+   "name": "Shoshone Falls: A Waterfall With More Than One Waterline",
+   "town": "Twin Falls",
+   "state": "ID",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-ID-shoshone-falls.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-cave-in-rock",
+   "slug": "IL-cave-in-rock",
+   "name": "Cave-in-Rock: An Opening in the Ohio River Bluff",
+   "town": "Cave-in-Rock vicinity",
+   "state": "IL",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-cave-in-rock.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-rock-city-park",
+   "slug": "KS-rock-city-park",
+   "name": "Rock City: Kansas Boulders That Formed in Place",
+   "town": "Minneapolis vicinity",
+   "state": "KS",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KS-rock-city-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-cedar-sink",
+   "slug": "KY-cedar-sink",
+   "name": "Cedar Sink: A Stream with the Roof Taken Off",
+   "town": "Brownsville vicinity",
+   "state": "KY",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KY-cedar-sink.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MI-miners-castle",
+   "slug": "MI-miners-castle",
+   "name": "Miners Castle: The Turret That Fell",
+   "town": "Munising vicinity",
+   "state": "MI",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-miners-castle.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12893,6 +12977,18 @@
    "attempts": []
   },
   {
+   "id": "vq_NE-toadstool-geologic-park",
+   "slug": "NE-toadstool-geologic-park",
+   "name": "Toadstool Geologic Park: A Roof Too Heavy for Its Stem",
+   "town": "Crawford vicinity",
+   "state": "NE",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NE-toadstool-geologic-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NM-capulin-volcano",
    "slug": "NM-capulin-volcano",
    "name": "HT-RES-NM-capulin-volcano — A mountain built around its own opening",
@@ -12913,6 +13009,18 @@
    "verifiedOn": "2026-12-04",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NM-el-malpais-sandstone-bluffs.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NY-kaaterskill-falls",
+   "slug": "NY-kaaterskill-falls",
+   "name": "Kaaterskill Falls: The Ledge Between Two Drops",
+   "town": "Haines Falls vicinity",
+   "state": "NY",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NY-kaaterskill-falls.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12941,6 +13049,18 @@
    "attempts": []
   },
   {
+   "id": "vq_OR-painted-hills-overlook",
+   "slug": "OR-painted-hills-overlook",
+   "name": "Painted Hills Overlook: A Hillside Made of Old Ground",
+   "town": "Mitchell vicinity",
+   "state": "OR",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OR-painted-hills-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_SD-big-badlands-overlook",
    "slug": "SD-big-badlands-overlook",
    "name": "Big Badlands Overlook, where South Dakota’s layered wall breaks into gullies",
@@ -12961,6 +13081,30 @@
    "verifiedOn": "2026-12-04",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-SD-yellow-mounds-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_UT-bryce-natural-bridge",
+   "slug": "UT-bryce-natural-bridge",
+   "name": "Natural Bridge Overlook: The Hole Above the Creek",
+   "town": "Bryce Canyon City vicinity",
+   "state": "UT",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-UT-bryce-natural-bridge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WA-drumheller-channels",
+   "slug": "WA-drumheller-channels",
+   "name": "Drumheller Channels: A Small Creek in a Flood’s Country",
+   "town": "Othello vicinity",
+   "state": "WA",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WA-drumheller-channels.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13001,6 +13145,18 @@
    "attempts": []
   },
   {
+   "id": "vq_WV-grandview-main-overlook",
+   "slug": "WV-grandview-main-overlook",
+   "name": "Grandview Main Overlook: Where the Gorge Put the Railroad",
+   "town": "Beaver",
+   "state": "WV",
+   "verifiedOn": "2026-12-04",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WV-grandview-main-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WV-hawks-nest-tunnel-disaster",
    "slug": "WV-hawks-nest-tunnel-disaster",
    "name": "HT-RES-WV-hawks-nest-tunnel-disaster — The men who carried the cost of the tunnel through Gauley Mountain",
@@ -13026,8 +13182,8 @@
   }
  ],
  "counts": {
-  "items": 1085,
-  "dated": 762,
+  "items": 1098,
+  "dated": 775,
   "unrecorded": 323
  }
 }
