@@ -12187,6 +12187,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-OH-old-mans-cave-gorge",
+   "Slug": "OH-old-mans-cave-gorge",
+   "Entry": "Old Man’s Cave Gorge, where a stream cut into Ohio’s sandstone",
+   "Town": "Logan vicinity",
+   "State": "Ohio",
+   "Entry URL": "https://onoldground.com/sites/OH-old-mans-cave-gorge",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-OK-aline-sod-house-household-work",
    "Slug": "OK-aline-sod-house-household-work",
    "Entry": "Aline — the room that counted as proof",
@@ -12349,6 +12364,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-OK-gloss-mountains",
+   "Slug": "OK-gloss-mountains",
+   "Entry": "Gloss Mountains, where gypsum caps Oklahoma’s red mesas",
+   "Town": "Orienta vicinity",
+   "State": "Oklahoma",
+   "Entry URL": "https://onoldground.com/sites/OK-gloss-mountains",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -16478,6 +16508,6 @@
   }
  ],
  "counts": {
-  "items": 1098
+  "items": 1100
  }
 }
