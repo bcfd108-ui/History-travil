@@ -233,6 +233,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CO-great-sand-dunes-dunefield",
+   "slug": "CO-great-sand-dunes-dunefield",
+   "name": "Great Sand Dunes, where a mountain valley recycles its sand",
+   "town": "Mosca vicinity",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-great-sand-dunes-dunefield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CO-la-junta-harvey-house-workers",
    "slug": "CO-la-junta-harvey-house-workers",
    "name": "La Junta Harvey House workers: the people behind a passenger's welcome",
@@ -1057,6 +1069,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KY-louisville-water-company-pumping-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-slade-natural-bridge",
+   "slug": "KY-slade-natural-bridge",
+   "name": "Natural Bridge at Slade, a sandstone opening left in a narrow ridge",
+   "town": "Slade vicinity",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-slade-natural-bridge.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2917,6 +2941,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NJ-morris-canal.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-valley-of-fires-carrizozo",
+   "slug": "NM-valley-of-fires-carrizozo",
+   "name": "Valley of Fires: The Island the Lava Went Around",
+   "town": "Carrizozo vicinity",
+   "state": "NM",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NM-valley-of-fires-carrizozo.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13194,8 +13230,8 @@
   }
  ],
  "counts": {
-  "items": 1099,
+  "items": 1102,
   "dated": 775,
-  "unrecorded": 324
+  "unrecorded": 327
  }
 }
