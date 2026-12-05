@@ -1,6 +1,6 @@
 {
- "commit": "cea588f0da4ee0b0f1f8ee4deedd65126d143409",
- "catalogCount": 1102,
+ "commit": "ccc226fc149687816e5c005472e1710b6d75971c",
+ "catalogCount": 1104,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -42544,6 +42544,70 @@
    }
   },
   {
+   "id": "HT-OH-old-mans-cave-gorge",
+   "slug": "OH-old-mans-cave-gorge",
+   "title": "Old Man’s Cave Gorge, where a stream cut into Ohio’s sandstone",
+   "town": "Logan vicinity",
+   "state": "Ohio",
+   "stateCode": "OH",
+   "coordinates": {
+    "lat": 39.437176,
+    "lon": -82.539667
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Old Man’s Cave Gorge, where a stream cut into Ohio’s sandstone",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "39.437176",
+    "longitude": "-82.539667",
+    "coordinateSource": "Local published trail-start point cross-checked against the Ohio DNR visitor center and parking approach map. Approximate developed visitor area, not a survey, falls pin or camera location.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-OH-old-mans-cave-gorge"
+     },
+     {
+      "key": "Public name",
+      "value": "Old Man's Cave Gorge, Hocking Hills State Park"
+     },
+     {
+      "key": "State",
+      "value": "Ohio"
+     },
+     {
+      "key": "County",
+      "value": "Hocking County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Hocking Hills State Park visitor center, 19988 OH-664, Logan, OH 43138"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Authorized public marked approach, local conditions and one-way directions control. No hunt or water access."
+     },
+     {
+      "key": "Town",
+      "value": "Logan vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; Ohio DOT public-domain photograph via FHWA America's Byways (item 82020), year not recorded."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-OK-aline-sod-house-household-work",
    "slug": "OK-aline-sod-house-household-work",
    "title": "Aline — the room that counted as proof",
@@ -43105,6 +43169,70 @@
      {
       "key": "Official manager/operator",
       "value": "Oklahoma Historical Society [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OK-gloss-mountains",
+   "slug": "OK-gloss-mountains",
+   "title": "Gloss Mountains, where gypsum caps Oklahoma’s red mesas",
+   "town": "Orienta vicinity",
+   "state": "Oklahoma",
+   "stateCode": "OK",
+   "coordinates": {
+    "lat": 36.367393,
+    "lon": -98.579979
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Gloss Mountains, where gypsum caps Oklahoma’s red mesas",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "36.367393",
+    "longitude": "-98.579979",
+    "coordinateSource": "Oklahoma Tourism and Recreation Department official directions-map marker. Park destination vicinity, not an exact entrance, parking stall, access route or photo position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-OK-gloss-mountains"
+     },
+     {
+      "key": "Public name",
+      "value": "Gloss Mountain State Park"
+     },
+     {
+      "key": "State",
+      "value": "Oklahoma"
+     },
+     {
+      "key": "County",
+      "value": "Major County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Gloss Mountain State Park, signed entrance off U.S. 412 northwest of Fairview, OK 73737"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Developed public park area only. Vehicle and daylight restrictions printed in the dossier. No hunt."
+     },
+     {
+      "key": "Town",
+      "value": "Orienta vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; author public-domain photograph (Okiefromokla, 2005)."
      }
     ]
    }
