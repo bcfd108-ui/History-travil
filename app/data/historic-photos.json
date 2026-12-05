@@ -12865,5 +12865,80 @@
    "modificationNote": "Converted from the USGS-served JPEG to WebP (quality 85) for web delivery; no crop or content change.",
    "year": 2004
   }
+ ],
+ "MO-elephant-rocks-graniteville": [
+  {
+   "src": "/photos/mo-elephant-rocks-graniteville-f94acedd4f.webp",
+   "imageUrl": "https://live.staticflickr.com/8629/16200893090_048d13ac7d_b.jpg",
+   "credit": "Gerald R. Massie, courtesy of Missouri State Archives",
+   "license": "Public domain",
+   "licenseUrl": "https://www.flickr.com/photos/missouristatearchives/16200893090/",
+   "sourceUrl": "https://www.flickr.com/photos/missouristatearchives/16200893090/",
+   "sourceName": "Missouri State Archives",
+   "caption": "A man reaches toward a rounded granite boulder at Elephant Rocks. Photo by Gerald R. Massie, courtesy of Missouri State Archives, undated.",
+   "alt": "A black-and-white photograph shows a person standing below a tall, rounded granite boulder between two other blocks.",
+   "width": 1024,
+   "height": 769,
+   "sha256": "f94acedd4fbc09f790a20c7216f40e9bc86990a936bdf6e031b426a7a09dce51",
+   "rowId": "79e79053d883",
+   "targetSlug": "MO-elephant-rocks-graniteville",
+   "targetId": "HT-MO-elephant-rocks-graniteville",
+   "eraRole": "then",
+   "groundReview": "PASS - The black-and-white photograph shows a person below a tall rounded granite boulder between other blocks at Elephant Rocks, matching the archive item.",
+   "rightsReview": "PASS - Missouri State Archives item text states public domain; courtesy credit to the Archives retained.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": null
+  }
+ ],
+ "NY-watkins-glen-cavern-cascade": [
+  {
+   "src": "/photos/ny-watkins-glen-cavern-cascade-c763007506.webp",
+   "imageUrl": "https://images.nypl.org/index.php?id=G91F165_041ZF&t=w",
+   "credit": "George F. Gates, The New York Public Library, Miriam and Ira D. Wallach Division of Art, Prints and Photographs",
+   "license": "Public domain",
+   "licenseUrl": "https://old-digitalcollections.nypl.org/items/510d47e1-df38-a3d9-e040-e00a18064a99",
+   "sourceUrl": "https://old-digitalcollections.nypl.org/items/510d47e1-df38-a3d9-e040-e00a18064a99",
+   "sourceName": "New York Public Library Digital Collections",
+   "caption": "Ice coats a stairway at Cavern Cascade in this George F. Gates stereograph from a Watkins Glen series marked 1882.",
+   "alt": "Two sepia views on a red mount show a railing, stairs and heavy ice beside Cavern Cascade.",
+   "width": 759,
+   "height": 491,
+   "sha256": "c763007506178492e1e4c2ddd5014004cf31b77bf945073f5c4f05ebf07da63c",
+   "rowId": "17a4e5d7fac9",
+   "targetSlug": "NY-watkins-glen-cavern-cascade",
+   "targetId": "HT-NY-watkins-glen-cavern-cascade",
+   "eraRole": "then",
+   "groundReview": "PASS - The stereograph shows the railing, stairs and heavy ice beside Cavern Cascade, matching the NYPL title; it is presented as historic site documentation, not current access advice.",
+   "rightsReview": "PASS - NYPL item marked free to use without restriction (public domain); full collection credit retained.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the NYPL-served JPEG to WebP (quality 85) for web delivery; the full stereo mount is retained, no crop or content change.",
+   "year": null
+  }
+ ],
+ "ME-cadillac-mountain-granite-summit": [
+  {
+   "src": "/photos/me-cadillac-mountain-granite-summit-0f8b74737b.webp",
+   "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/DSC00461.JPG",
+   "credit": "Alex Demas, U.S. Geological Survey",
+   "license": "Public domain",
+   "licenseUrl": "https://www.usgs.gov/media/images/cadillac-mountain-summit",
+   "sourceUrl": "https://www.usgs.gov/media/images/cadillac-mountain-summit",
+   "sourceName": "U.S. Geological Survey",
+   "caption": "Exposed granite and low vegetation on Cadillac Mountain's summit, overlooking the coast of Mount Desert Island.",
+   "alt": "Broad gray and pink granite slabs and low shrubs lead toward hazy coastal islands under a cloudy sky.",
+   "width": 4896,
+   "height": 3672,
+   "sha256": "0f8b74737be039b434212362847c49eb636573f0e6baeaa706ca83b51438c963",
+   "rowId": "3c51f0fd03de",
+   "targetSlug": "ME-cadillac-mountain-granite-summit",
+   "targetId": "HT-ME-cadillac-mountain-granite-summit",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows exposed summit granite, coastal horizon and low vegetation on Cadillac Mountain, matching the USGS item.",
+   "rightsReview": "PASS - U.S. Geological Survey work, explicitly public domain in the holding record.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the USGS-served JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": null
+  }
  ]
 }
