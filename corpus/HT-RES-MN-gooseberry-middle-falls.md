@@ -2,37 +2,53 @@
 
 ## 1. Place and identity
 
-Middle Falls is the broad step in the Gooseberry River below the Highway 61 bridge in Gooseberry Falls State Park, Lake County. The park's short Waterfalls Walk pairs it with Upper Falls; Lower Falls is farther downstream. This entry is for Middle Falls, not Fifth Falls upstream or the lakeshore picnic area. Use the present visitor center and MnDOT wayside as the arrival point. The front photograph shows Middle Falls itself, not the entrance, and the catalog pin leads to public arrival rather than to the photographer’s position.
+Below the Highway 61 bridge, the Gooseberry River drops over a broad ledge. That's Middle Falls, in Gooseberry Falls State Park in Lake County. The short Waterfalls Walk pairs it with Upper Falls. Lower Falls is farther downriver. Fifth Falls upstream and the lakeshore picnic area are different stops.
+
+Arrive at the visitor center and MnDOT wayside. The pin takes you there, not to the spot where the photograph of Middle Falls was taken.
 
 ## 2. The rock the river could not take all at once
 
-Stand at the public viewing area and look at the side of the waterfall before you look at the water. Where the sheet thins, the rock behind it looks less like a smooth slab and more like the edge of a stack. At the edges of the drop, one shelf stays nearly dry while the river pours over the next. The step is the reason to stop here: the volcanic rock was already old before the water cut the valley we see.
+At Middle Falls, look at the ledge beside the water. One shelf stays nearly dry while the river pours over the next. You can see the edge of a stack of rock, not a single smooth wall. The rock was already old before the river cut this valley.
 
-That rock began as lava when the middle of the ancestral North American continent started pulling apart. The opening extended far beyond this corner of Minnesota. In the Lake Superior country, lava came to the surface and spread; flow followed flow, leaving dark basalt where the molten rock cooled. The Geological Society of Minnesota's park marker connects the exposed beds to the Midcontinent Rift, about 1.1 billion years old. The rift did not go on to separate the continent into two pieces, but it left an immense belt of volcanic rocks. A single walk at Gooseberry sees only a tiny part of it.
+About 1.1 billion years ago, the middle of the ancestral North American continent started to pull apart. In the Lake Superior country, lava reached the surface and spread in flows, one after another. They cooled into dark basalt. The Geological Society of Minnesota's park marker ties the rocks here to the Midcontinent Rift. It didn't split the continent in two, but left a great belt of volcanic rock. You're looking at a small part of it.
 
-A lava flow need not be uniform. Gas bubbles can leave small cavities; some cavities later fill with minerals, producing the structures geologists call amygdules. Joints and boundaries give water different places to get purchase. This is not a story about a modern river somehow slicing every kind of rock at the same rate. Watch how the water takes the edge: some of it drops cleanly, some breaks into smaller runs around points that still stand. The park interprets the Upper, Middle and Lower Falls as expressions of three lava flows. What is visible from here makes that explanation concrete without requiring a close look at an individual mineral or a descent to the river.
+Bubbles can leave holes in lava. Some later fill with minerals. Geologists call those fillings amygdules. Cracks and the boundaries between layers give water different places to wear at the rock. Watch the edge of the fall: the river drops cleanly in some spots and breaks into smaller streams around others. The park reads Upper, Middle and Lower Falls as expressions of three lava flows. You don't need to scramble down to see the difference.
 
-The other half of the story is much younger. Ice and meltwater reshaped the region, and the river continued working through the exposed basalt. The park’s interpretive walk directs attention beyond the present channel to the larger valley that carried water in the past. A summer visitor sees that older valley even when the water runs relatively low between its banks. A spring visit can make the contrast look smaller as more of the ledges disappear under runoff. Neither view is a permanent waterline. Even the amber color in James St. John’s photograph is a surface clue of a different kind: the photographer attributes it to plant tannins in the water, not to molten rock, a discharge or the color of the basalt.
+Ice and meltwater reshaped the ground much later, and the river kept working through the basalt. The park's interpretive walk points out the larger valley beyond the present channel. At low summer water those two things can look distinct. Spring runoff can hide more of the ledges. Neither is a permanent waterline.
 
-People made a second set of edges here. Federal relief crews in the 1930s built roads, walks and park structures so travelers could stop at the falls instead of simply crossing the river. The Civilian Conservation Corps used the conspicuous retaining wall beside the gorge to hold a road-side terrace in place. The park calls it the Castle Wall. From below, you can distinguish deliberately set masonry from rock still in the ground. One made a stable stopping place for cars and people; the other controls where a stream falls. The two have been read together ever since, but they belong to completely different time scales.
+In James St. John's photograph, the water is amber. He attributes that color to plant tannins, not to the rock, molten lava or a discharge.
+
+People made another set of edges here. Federal relief crews built roads, walks and park structures in the 1930s. Beside the gorge, the Civilian Conservation Corps built the retaining wall the park calls the Castle Wall to hold a roadside terrace in place. From below, compare the masonry people set with the rock still in the ground. One holds a stopping place for travelers. The other shapes the fall.
 
 ## 3. Then and now
 
-**Then:** Basalt accumulated during the Midcontinent Rift. Later ice, meltwater and river erosion exposed the layers and cut the gorge. By the time road travel made the North Shore accessible to more visitors, the river already had its sequence of drops. Civilian Conservation Corps work began in the 1930s; state park designation followed in 1937. The National Register nomination records large-scale construction by 1935 and identifies Company 2710 among the crews. The walls, paths and park buildings express a choice: build around the waterfall and make it visible to people arriving by road.
+**Then:** Basalt accumulated during the Midcontinent Rift. Later ice, meltwater and river erosion exposed the layers and cut the gorge. By the time road travel made the North Shore accessible to more visitors, the river already had its sequence of drops. Civilian Conservation Corps work began in the 1930s; state park designation followed in 1937.
 
-**Now:** Park trails still separate the act of looking from the immediate hazards of a working river. The current visitor center and highway wayside are the starting point, not the older structures listed in the historic inventory. Middle Falls is seen in the same gorge from public paths. The surrounding stonework helps read the Depression-era park, but it should not be mistaken for the geology or treated as part of an abandoned site open for exploration. The June 2015 picture documents one day; snowfall, ice and variations in runoff can alter the apparent width and shape of the falling water.
+The National Register nomination records large-scale construction by 1935 and identifies Company 2710 among the crews. The walls, paths and park buildings express a choice: build around the waterfall and make it visible to people arriving by road.
+
+**Now:** Park trails still separate the act of looking from the immediate hazards of a working river. The current visitor center and highway wayside are the starting point, not the older structures listed in the historic inventory. Middle Falls is seen in the same gorge from public paths.
+
+The surrounding stonework helps read the Depression-era park, but it should not be mistaken for the geology or treated as part of an abandoned site open for exploration. The June 2015 picture documents one day; snowfall, ice and variations in runoff can alter the apparent width and shape of the falling water.
 
 ## 4. What to look for
 
-Start with the broad rock edge under the water, then follow its line outward to the exposed bank. The continuous pieces are easier to pick out there than under whitewater. Look downstream for the way the gorge keeps stepping toward Lake Superior. On the approach, compare a natural break in the basalt with the more even courses of the Castle Wall. You can get the contrast from the marked paths. No observation in this entry depends on walking out onto wet rock, reading a hidden inscription or getting beneath the falls.
+Start with the broad rock edge under the water, then follow its line outward to the exposed bank. The continuous pieces are easier to pick out there than under whitewater. Look downstream for the way the gorge keeps stepping toward Lake Superior.
+
+On the approach, compare a natural break in the basalt with the more even courses of the Castle Wall. You can get the contrast from the marked paths. No observation in this entry depends on walking out onto wet rock, reading a hidden inscription or getting beneath the falls.
 
 ## 5. Getting there and lawful access
 
-Use the signed Gooseberry Falls State Park visitor center / MnDOT wayside, at the Highway 61 crossing northeast of Two Harbors. The DNR summer guide identifies the visitor center / DOT wayside parking lot as an exception to the park vehicle-permit rule. Do not carry that exception over to the campground or lake picnic area. From the visitor center, follow the signed Waterfalls Walk toward Middle Falls; the DNR describes a shorter accessible route to Middle and Upper Falls, with stairs on an alternate approach. Use the designated route and check current park notices for closures, ice or detours. The longer Falls View Loop is a different outing and does not have the same accessibility description. Do not use the highway shoulder, the closed side of a barrier or the streambed as an alternate viewing place.
+Use the signed Gooseberry Falls State Park visitor center / MnDOT wayside, at the Highway 61 crossing northeast of Two Harbors. The DNR summer guide identifies the visitor center / DOT wayside parking lot as an exception to the park vehicle-permit rule. Do not carry that exception over to the campground or lake picnic area.
+
+From the visitor center, follow the signed Waterfalls Walk toward Middle Falls; the DNR describes a shorter accessible route to Middle and Upper Falls, with stairs on an alternate approach. Use the designated route and check current park notices for closures, ice or detours.
+
+The longer Falls View Loop is a different outing and does not have the same accessibility description. Do not use the highway shoulder, the closed side of a barrier or the streambed as an alternate viewing place.
 
 ## 6. Orientation and what this stop is not
 
-The trailhead sits beside a modern highway facility, not at the brink of the waterfall. The phrase “Gooseberry Falls” can mean the park or more than one waterfall; the Middle Falls label defines the subject of this record. The shoreline Picnic Flow Area takes a different approach and is outside this entry. The historic wayside stonework provides context, not a second catalog allocation. No place name in this entry implies that Middle Falls lies inside the City of Two Harbors; that city is the park’s postal and nearby service reference.
+The trailhead sits beside a modern highway facility, not at the brink of the waterfall. The phrase “Gooseberry Falls” can mean the park or more than one waterfall; the Middle Falls label defines the subject of this record. The shoreline Picnic Flow Area takes a different approach and is outside this entry.
+
+The historic wayside stonework provides context, not a second catalog allocation. No place name in this entry implies that Middle Falls lies inside the City of Two Harbors; that city is the park’s postal and nearby service reference.
 
 ## 7. Photograph and provenance
 
@@ -47,7 +63,9 @@ Primary display candidate: James St. John, *Gooseberry Falls – Main Falls (Mid
 
 ## 9. Gaps and cautions
 
-The surfaces and barriers can change with seasonal maintenance and ice; the published accessible route is not a site inspection or a forecast. No exact flow boundary is marked from the photograph alone. The nominated historic district and today’s parking facility have different bounds. The original image records June conditions, not water depth or access in any other month. The entry does not assign exact dates to the cutting of the present ledge.
+The surfaces and barriers can change with seasonal maintenance and ice; the published accessible route is not a site inspection or a forecast. No exact flow boundary is marked from the photograph alone. The nominated historic district and today’s parking facility have different bounds.
+
+The original image records June conditions, not water depth or access in any other month. The entry does not assign exact dates to the cutting of the present ledge.
 
 ## 10. Structured locator
 

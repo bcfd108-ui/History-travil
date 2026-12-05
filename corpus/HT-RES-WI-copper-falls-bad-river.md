@@ -3,31 +3,51 @@ Copper Falls State Park | Mellen vicinity, Ashland County, Wisconsin | Private g
 
 ## 1. Place and identification
 
-Copper Falls is the drop on the Bad River, not the nearby Brownstone Falls where Tyler Forks joins it. Both belong to the same Wisconsin state park near Mellen and both are seen from the Doughboys Nature Trail, which makes it easy for photographs and directions to blur them. Keep the names separate: this entry follows the Bad River through the main Copper Falls exposure, with the neighboring falls as a comparison. The public starting point is the pavilion parking area inside the state park, not the falls themselves. [1–4]
+From the Doughboys Nature Trail you can see two waterfalls, but they're not the same drop. Copper Falls is on the Bad River. Nearby Brownstone Falls is where Tyler Forks joins it. This stop follows the Bad River through Copper Falls and uses the other drop for comparison.
+
+Start at the public pavilion parking area at Copper Falls State Park near Mellen. The pin is for that starting point, not the waterfall.
+
+[1–4]
 
 ## 2. The story
 
-The river has cut deep enough to show why the water falls where it does. In the Wisconsin Geological and Natural History Survey field guide, geologist M. G. Mudrey Jr. describes Copper Falls where the Bad River cuts through a resistant ridge of ancient Keweenawan lava flows. The rock existed before the present river and before the waterfall. The falls are where moving water crosses that resistant part of the older landscape, not where an old volcano once stood spouting molten rock. From an overlook, follow the line of the water back up against the walls. What seems at first like a white ribbon against dark forest becomes a way to read the profile of the rock. [3,4]
+From the overlook, follow the white water back to the dark rock it crosses. In the Wisconsin Geological and Natural History Survey field guide, M. G. Mudrey Jr. places Copper Falls where the Bad River cuts through a resistant ridge of old Keweenawan lava flows. The lava cooled long before this river and waterfall. The drop marks a hard part of the ridge, not the site of a volcano.
 
-The next waterfall makes the distinction more useful. Downstream from Copper Falls, Tyler Forks joins the Bad River near Brownstone Falls. The geological survey puts the Brownstone drop at a contact between basalt to the south and rhyolite to the north. Farther downstream is an exposure of Copper Harbor conglomerate in the lower gorge at Devils Gate. A conglomerate is rock made of pieces of older rock joined in a finer material. It preserves quite a different process from lava solidifying in place. The three names do not mean three views of the same single ledge. Along this short segment, the river and its neighbor reveal a progression from a resistant volcanic ridge to another rock contact and to sedimentary rock exposed downstream. [3,4]
+Downstream, Tyler Forks joins the Bad River near Brownstone Falls. There the drop sits at a boundary between basalt to the south and rhyolite to the north. Farther down at Devils Gate, the gorge exposes Copper Harbor conglomerate. Its pieces of older rock are bound together in finer material. That's different from lava cooling in place. These are three named places, not three views of one ledge.
 
-The name can also mislead. The survey traces it to a small copper prospect near the concession building. The Ashland Mining Company started work in August 1864 and closed it in February 1866, prospecting for copper in a quartz vein in diabase. The account notes possible later reopening, without making the nineteenth-century effort a story of successful production. The cataract itself is not a mine feature, and there is no basis for reading every brown or reddish streak in the gorge as copper. Nor does a research note about the prospect make it a public stop. The waterfalls can be understood without leaving the developed route or looking for a working whose present condition was not established. [2,4]
+The copper in the name came from a small prospect near the concession building. The Ashland Mining Company opened it in August 1864 and closed it in February 1866. The company looked for copper in a quartz vein in diabase. The survey notes a possible later reopening, but it doesn't show that the mining effort succeeded. Reddish stains aren't evidence of copper, and the account doesn't establish a public route to the old working.
 
-The challenge later became getting people close enough to understand the gorge without sending them down its walls. The state acquired land to establish the park in 1929, including the confluence and falls. Its 1935 master plan had to fit a developed park around severe runoff, steep banks and ravines. The National Register nomination describes a plan for bridges, retaining walls and guardrails. Civilian Conservation Corps company D-692 arrived in November 1935. Its documented work included a lodge, trails, stairways, fencing and footbridges. These are not decorations pasted on a landscape. They address the same steep terrain the river has been cutting: where visitors can stand, how they cross, and what it takes to keep a path from eroding or ending at an abrupt drop. [2,5,6]
+The state acquired land for the park in 1929, including the falls and confluence. By 1935, the master plan had to fit visitor access around runoff, steep slopes, and ravines. The National Register nomination shows the need for bridges, retaining walls and guardrails. Civilian Conservation Corps company D-692 arrived in November 1935. Its work included the lodge, trails, stairs, fencing and footbridges.
 
-There is a useful difference between the evidence on the two sides of a railing. The ground beyond shows a river course and exposed bedrock. The viewpoint you stand on reflects choices about how to admit people to that landscape. Look back from the falls toward the developed route before leaving. Someone had to choose a path high enough to stay out of the channel, where to bridge a ravine, and where a person could stop without crossing a slide-prone bank. Not every rail, bridge or path now in use is original, but the reason to manage where people walk is as legible now as it was when the park was laid out. [2,5,6]
+On your way back, look at the route from the falls. The rock beyond the rail tells you where the river cut. The trail and crossings tell you where people found room to walk and stop without going down the walls. Not every bridge, rail or trail you see today dates to the original work.
+
+[2–6]
 
 ## 3. Then and now
 
-The lava predates both the river gorge and the park. The nineteenth-century copper prospect is one documented human episode, not the beginning of the falls. The land purchase, park plan and 1930s work record a subsequent period when the state built public access around the gorge. Those records date landscape work and structures, not erosion. The white water visible in the adopted 2012 photo is another moment altogether, and cannot date a flood or tell a present-day visitor how much water will be passing over the ledge. [2,4–7]
+The lava predates both the river gorge and the park. The nineteenth-century copper prospect is one documented human episode, not the beginning of the falls. The land purchase, park plan and 1930s work record a subsequent period when the state built public access around the gorge. Those records date landscape work and structures, not erosion.
 
-Today the Wisconsin DNR describes a 1.7-mile Doughboys loop past the separate falls and cascades, with a shorter crushed-granite segment to an overlook. Portions of the larger loop can close in winter. The viewpoint lets visitors see a specific result of a much older geologic sequence without making an excursion down to the water. The photographed falls, modern approach and historic park district overlap, but they are not interchangeable records. [1,2,5,7]
+The white water visible in the adopted 2012 photo is another moment altogether, and cannot date a flood or tell a present-day visitor how much water will be passing over the ledge.
+
+Today the Wisconsin DNR describes a 1.7-mile Doughboys loop past the separate falls and cascades, with a shorter crushed-granite segment to an overlook. Portions of the larger loop can close in winter. The viewpoint lets visitors see a specific result of a much older geologic sequence without making an excursion down to the water.
+
+The photographed falls, modern approach and historic park district overlap, but they are not interchangeable records.
+
+[1–2, 4–7]
 
 ## 4. Public access
 
-Go to Copper Falls State Park, 36764 Copper Falls Road, Mellen, Wisconsin. Follow the park road to the designated pavilion or picnic parking by the start of the Doughboys Nature Trail. A shorter viewing visit is possible; the DNR describes a half-mile universally recommended segment from its designated access road trailhead, listing a Copper Falls overlook and the bridge by the Tyler Forks cascades. The catalog point is the general pavilion parking, not the separate accessible drop-off. Follow the posted signs, and check current surface and access conditions rather than assuming the full loop is suitable for every visitor. [1,2,8,9]
+Go to Copper Falls State Park, 36764 Copper Falls Road, Mellen, Wisconsin. Follow the park road to the designated pavilion or picnic parking by the start of the Doughboys Nature Trail.
 
-Pets are not permitted on the Doughboys Nature Trail. Do not leave the developed path to reach the river or approach an old prospect. Parts of the loop can be icy and closed in winter, so a closure is not an invitation to substitute a riverbank route. The pass or admission arrangement is set by the park. [1,2,9]
+A shorter viewing visit is possible; the DNR describes a half-mile universally recommended segment from its designated access road trailhead, listing a Copper Falls overlook and the bridge by the Tyler Forks cascades. The catalog point is the general pavilion parking, not the separate accessible drop-off.
+
+Follow the posted signs, and check current surface and access conditions rather than assuming the full loop is suitable for every visitor.
+
+Pets are not permitted on the Doughboys Nature Trail. Do not leave the developed path to reach the river or approach an old prospect. Parts of the loop can be icy and closed in winter, so a closure is not an invitation to substitute a riverbank route.
+
+The pass or admission arrangement is set by the park.
+
+[1–2, 8–9]
 
 ## 5. Location record
 
@@ -45,7 +65,9 @@ Adopted exact view: *Copper Falls Copper Falls State Park August 2012*, photogra
 
 ## 8. Evidence limits
 
-The sources describe the bedrock and the developed trail, not the current flow speed, snow conditions or risk at a specific ledge. No present mine condition, right to collect, or public right to descend the gorge is asserted. The regional geological guide is not a forward-facing navigation map. Follow current signage. [1,2,4]
+The sources describe the bedrock and the developed trail, not the current flow speed, snow conditions or risk at a specific ledge. No present mine condition, right to collect, or public right to descend the gorge is asserted. The regional geological guide is not a forward-facing navigation map. Follow current signage.
+
+[1–2, 4]
 
 ## 9. Sources
 

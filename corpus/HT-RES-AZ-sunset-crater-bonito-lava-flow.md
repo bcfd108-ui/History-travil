@@ -4,33 +4,51 @@ Research draft · On Old Ground · Arizona · Coconino County
 
 ## 1. Trip gate
 
-Orient at the Sunset Crater Volcano Visitor Center, 6082 Sunset Crater Road, Flagstaff, Arizona. The map pin is the National Park Service's visitor-center coordinate, not a point on the lava. Continue on the paved park road to the signed Lava Flow Trail parking and picnic area, about 1.5 road miles farther. The short Bonito Vista Trail offers a paved route to a view of the flow. A paved upper portion of Lava Flow Trail offers a second choice. Check the NPS conditions page for road and trail closures before driving. Use the current signed paved approach and only designated paths. This stop does not require the longer unpaved section, getting onto lava blocks off trail, or climbing Sunset Crater. [1–5]
+Start at the Sunset Crater Volcano Visitor Center, 6082 Sunset Crater Road, Flagstaff, Arizona. That's the NPS map point, not the flow. The signed Lava Flow Trail lot and picnic area are about 1.5 miles farther along the paved park road.
+
+You can see the flow from the short, paved Bonito Vista Trail or from the paved upper part of Lava Flow Trail. Check NPS road and trail closures before driving. Stay on the signed paved approach and designated paths. You don't have to take the longer unpaved section, step onto the lava off trail or climb Sunset Crater.
+
+[1–5]
 
 ## 2. Story
 
-At Bonito Vista the flow can look like a heap of dark rock that someone dumped and abandoned. What matters is that many of the pieces came from the moving lava's own crust. Looking across the field, the pieces sit on, against and above one another. Some edges hold shapes that do not look like boulders rolled down from a distant hill. This is a place where the motion and cooling of lava made much of the roughness. [3, 6, 7]
+At Bonito Vista, the dark rock looks like it was broken and dumped there. Much of that rubble is the cooled skin of the lava itself. The flow made the rough ground as it moved.
 
-The eruption began late in the eleventh century, around 1085 CE in the USGS synthesis. It opened along a fissure in the San Francisco volcanic field. Activity concentrated at a vent, where ejected material accumulated into the cinder cone. Lava also moved outward over the surrounding ground. The cone and the flow are evidence of the same eruption, but not the same product. The cone accumulated from material thrown out around the vent. The broad Bonito field is where lava advanced and hardened outside it. The visitor can compare those landforms without climbing the cone or placing a foot on the flow. [6, 7]
+The eruption began around 1085 CE, according to USGS. It opened along a fissure in the San Francisco volcanic field. Ejected material gathered around a vent and built the cinder cone. Lava also ran out across the ground and hardened into the Bonito field. From the trail you can compare the cone and flow without stepping on either.
 
-The older ground controlled where lava could move. The flow spread into low ground and advanced around obstacles, while its upper surface lost heat first. In places movement continued beneath a partially cooled surface, which could stretch, break or be pushed into ridges. Geologists use two Hawaiian-derived terms, ʻaʻā and pāhoehoe, for contrasting appearances of basaltic lavas. The first is often clinkery and blocky. The second can retain smoother, ropy surfaces. Both are reported at the monument. The NPS Geodiversity Atlas also identifies features within the trail area that include squeezed-up lava, small vents and fragments carried away from the cone by the flow. A jagged skyline on its own cannot diagnose each of those features. [3, 6, 7]
+The lava followed low ground and went around obstacles. Its surface cooled first, but in places it kept moving underneath. The skin could stretch, break up, or bunch into ridges. Geologists use the Hawaiian terms ʻaʻā for often rough, blocky lava and pāhoehoe for lava that can keep smoother, ropy surfaces. Both occur at this monument.
 
-The scale is clearer if you look beyond the first block. The trees and openings in the USGS photograph show a surface with cracks and small pockets alongside larger walls. A century or two of photographs would still be a very short record compared with the entire life of the flow. Patches of vegetation today do not mean the original rock is soil or that the eruption was recent in living memory. They make the distribution of rough rock and protected pockets easier to see. [6–8]
+The NPS Geodiversity Atlas identifies squeezed-up lava, small vents, and pieces of cone carried away in the flow. A jagged skyline alone won't tell you which is which. Look past the first line of blocks, or look closely at the USGS photograph, for cracks and small pockets between the larger walls.
 
-The NPS records that the national monument was established in 1930 to protect volcanic formations. It also places the site in a larger landscape traditionally associated with tribal nations. The eruption affected people already living in the region, but no individual settlement, family movement or claimed cultural response is inferred from the view alone. If extending the visit to Wupatki, treat that as a different park and historical stop, not as another name for the lava field. [6, 7, 9, 10]
+The greenery makes those pockets easier to notice. It doesn't tell you the rock was soil or that the eruption was recent in living memory. Even a century or two of photographs would cover only a short part of the flow's history.
+
+The national monument was established in 1930 to protect the volcanic landforms. The eruption affected people already living in a region traditionally associated with tribal nations. You can't infer a particular family's movement, the fate of a settlement, or a cultural response from this view alone. Wupatki is a separate stop, not another name for the flow.
+
+[3, 6–10]
 
 ## 3. Then and now
 
-**Then.** An eruption in the San Francisco volcanic field built a cone, spread cinders and sent basaltic lava across nearby ground. Bonito preserves the outward flow component of that event. The main volcanic episode is not the 1930 date printed in the monument history. [6, 7, 9]
+**Then.** An eruption in the San Francisco volcanic field built a cone, spread cinders and sent basaltic lava across nearby ground. Bonito preserves the outward flow component of that event. The main volcanic episode is not the 1930 date printed in the monument history.
 
-**Now.** Open parts of the signed park trail network allow observation of the flow from paved routes. Weather, repair work and closures can change what is reachable on a given day. The visitor-center pin is a reliable orientation reference, not a claim that the clearest lava view is outside its door. [1–5]
+**Now.** Open parts of the signed park trail network allow observation of the flow from paved routes. Weather, repair work and closures can change what is reachable on a given day. The visitor-center pin is a reliable orientation reference, not a claim that the clearest lava view is outside its door.
+
+[1–7, 9]
 
 ## 4. Surviving features and access
 
-Stand on the designated Bonito Vista route for a broad view of the dark, broken lava. Park interpretation identifies shorter and longer alternatives, including the paved upper part of Lava Flow Trail and a longer section with rougher surfaces. The NPS describes the Bonito Vista route as approximately 0.3 miles round trip and the paved upper Lava Flow loop as about a quarter mile. Use the park map and signs to distinguish the two. Do not read the entire one-mile Lava Flow Trail as paved. Protected rocks are to be viewed from designated routes. [2–6]
+Stand on the designated Bonito Vista route for a broad view of the dark, broken lava. Park interpretation identifies shorter and longer alternatives, including the paved upper part of Lava Flow Trail and a longer section with rougher surfaces.
+
+The NPS describes the Bonito Vista route as approximately 0.3 miles round trip and the paved upper Lava Flow loop as about a quarter mile. Use the park map and signs to distinguish the two. Do not read the entire one-mile Lava Flow Trail as paved. Protected rocks are to be viewed from designated routes.
+
+[2–6]
 
 ## 5. Public progression
 
-Start at the NPS orientation point, then drive to signed Lava Flow Trail parking. On the paved Bonito Vista Trail, look for the boundary between cinders and large brown-black lava blocks. From an established view, trace how the flow appears to occupy the foreground below the surrounding rise. If the paved upper Lava Flow loop is open, use it to compare a nearer surface with that broad view. Return on the official route. Do not seek the first-photo camera point. [1–4, 6–8]
+Start at the NPS orientation point, then drive to signed Lava Flow Trail parking. On the paved Bonito Vista Trail, look for the boundary between cinders and large brown-black lava blocks. From an established view, trace how the flow appears to occupy the foreground below the surrounding rise.
+
+If the paved upper Lava Flow loop is open, use it to compare a nearer surface with that broad view. Return on the official route. Do not seek the first-photo camera point.
+
+[1–4, 6–8]
 
 ## 6. Gaps and conflicts
 
@@ -52,7 +70,9 @@ Start at the NPS orientation point, then drive to signed Lava Flow Trail parking
 
 ## 8. Optional observations
 
-From the trail, look for a transition from fine cinders to larger jagged blocks. The depth of any visible opening is unknown. Compare darker and lighter sections first by shape and surface, not by guessing at different rock types. The USGS photo is a desk alternative for this observation and does not trigger a hunt. [3, 6–8]
+From the trail, look for a transition from fine cinders to larger jagged blocks. The depth of any visible opening is unknown. Compare darker and lighter sections first by shape and surface, not by guessing at different rock types. The USGS photo is a desk alternative for this observation and does not trigger a hunt.
+
+[3, 6–8]
 
 ## 9. Sources
 

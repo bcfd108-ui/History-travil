@@ -4,33 +4,49 @@ Research draft · On Old Ground · Minnesota · Chisago County
 
 ## 1. Trip gate
 
-Start at the signed Minnesota Interstate State Park visitor-center parking near the U.S. 8/MN 95 approach in Taylors Falls. The walk begins outdoors near the visitor center and leads into the signed Glacial Potholes Area. The entry pin is a geological marker beyond the building. It is not a driveway destination or the general park pin at the separate south unit. Buy or display the applicable Minnesota state-park vehicle permit. Check Minnesota DNR alerts and posted conditions before leaving the lot. Use only open paths and the established viewing areas. This entry does not require descending into potholes, crossing a barrier, or going onto river rocks. It is entirely on the Minnesota bank. [1–4]
+Start at the signed Minnesota Interstate State Park visitor-center lot near U.S. 8 and MN 95 in Taylors Falls. The walk starts outside the building and leads into the signed Glacial Potholes Area. The map pin is a marker beyond the center, not a driving destination or the pin for the separate south unit.
+
+Buy or display the applicable Minnesota state-park vehicle permit. Check Minnesota DNR alerts and posted conditions. The whole stop is on the Minnesota bank. Use open paths and established viewpoints. There's no need to go down into a hole, cross a barrier or step onto river rocks.
+
+[1–4]
 
 ## 2. Story
 
-A pothole is usually a place where something has broken. Here it is a place where something wore away. Some of the cavities are round enough to look drilled. They are not roadside damage, and the river no longer needs to run through them for the walls to hold the shape of the water that once moved there. The first piece of evidence is the curve, worn into solid rock rather than simply marked out by a ring of loose stones. [1–4]
+Some of these holes look as if someone drilled them. Look for the curve in the solid rock, not a ring of loose stones. The river doesn't run through the holes now, but the walls still show how the water moved before the channel cut deeper.
 
-The dark basalt came first, through volcanic activity along the Midcontinent Rift about 1.1 billion years ago. Lava hardened into bedrock that is still visible around the visitor center. That is the age of the material, not the age of the cavities. For much of the interval between the two, neither the potholes nor the modern St. Croix channel existed in its present form. At the end of the last Ice Age, meltwater leaving glacial Lake Duluth passed through the ancestral St. Croix drainage. Its volume carried sediment and cut through bedrock as the Dalles developed. [2, 4, 5]
+The dark rock around the visitor center began as lava about 1.1 billion years ago, along the Midcontinent Rift. That's the age of the basalt, not of the potholes. Near the end of the last Ice Age, water leaving glacial Lake Duluth ran through the ancestral St. Croix drainage. It carried sediment and cut into the bedrock as the Dalles developed.
 
-A strong current can do more than scour straight downstream. Where the flow was diverted around obstructions or irregularities, it could turn against itself and concentrate abrasion. Sand and small stones moved against the same surfaces, wearing circular hollows deeper. The cavity itself could then help maintain a rotating current. Abrasive tools in moving water did the work. DNR's interpretation explains the process at the site. The fact that some holes cross or break into one another shows why the result is not a field of perfect cylinders. [2, 4, 5]
+Current doesn't always run straight. Where water turned around irregularities, it could keep sand and stones moving against the same rock. As a hollow grew deeper, its shape could help keep the water rotating. Some holes met and broke into one another. That's one reason they aren't all neat cylinders.
 
-A second line of evidence is the position of the trail above today's St. Croix. Look down into a pothole, then look down again from a designated river overlook. The same rock surface that once interacted with powerful flow is now above the river as a terrace-like part of the gorge landscape. The river's subsequent incision left abandoned cavities at elevations the current channel does not occupy. A puddle in the bottom can be modern water, not a sealed sample of glacial meltwater. Fallen leaves and vegetation can also disguise the bottom, so neither an apparent floor nor a dark opening tells you its original depth. [2–5]
+Look down into a pothole. Then, from a designated overlook, look down at the St. Croix. The river cut farther into the gorge and left some of the old cavities above today's channel. A puddle down there can be modern water. Leaves and plants can hide the bottom, so a dark opening won't tell you how deep the hole was.
 
-Minnesota established Interstate State Park in 1895. The name points to a state-line landscape, but legal access and public facilities depend on which side of the river you are visiting. Minnesota DNR's management and interpretation and the National Park Service's Lower St. Croix materials provide separate ways into the story. On this stop the named marker and the visible rock are the evidence. A cross-river hike adds nothing essential. [1, 3, 5, 6]
+Minnesota established Interstate State Park in 1895. Minnesota DNR and the National Park Service tell parts of the story from different vantage points, but the park's name doesn't make access or facilities the same on both banks. The marker and basalt on the Minnesota side are enough for this stop.
+
+[1–6]
 
 ## 3. Then and now
 
-**Then.** A late-Ice-Age river carried far more meltwater and sediment than the flow a visitor sees from the modern paths. Abrasion shaped local holes in basalt while broader incision opened the gorge. The original volcanic episode, the glacial drainage and the incision are separate events. [2, 4, 5]
+**Then.** A late-Ice-Age river carried far more meltwater and sediment than the flow a visitor sees from the modern paths. Abrasion shaped local holes in basalt while broader incision opened the gorge. The original volcanic episode, the glacial drainage and the incision are separate events.
 
-**Now.** Some cavities are open to view from paths. Others are partly obscured by water, sediment or vegetation. The St. Croix occupies a lower channel nearby. Today's most useful comparison is therefore between what the shapes preserve and where the river runs, not between the volume of water in a pothole and today's river discharge. [1, 2, 4]
+**Now.** Some cavities are open to view from paths. Others are partly obscured by water, sediment or vegetation. The St. Croix occupies a lower channel nearby. Today's most useful comparison is therefore between what the shapes preserve and where the river runs, not between the volume of water in a pothole and today's river discharge.
+
+[1–2, 4–5]
 
 ## 4. Surviving features and access
 
-The field stop is the Minnesota Glacial Potholes Area around the interpretive marker, with bedrock, hollows and views of the gorge. DNR maps the area as roughly half a mile one way, with asphalt, gravel, bare rock and some stairs. Do not assume continuous step-free access from the paved start. The visitor center is a useful landmark even if the building is closed. The dry-weather trail map is not a statement of day-of conditions. Observe closures and keep back from unprotected edges. [1–3]
+The field stop is the Minnesota Glacial Potholes Area around the interpretive marker, with bedrock, hollows and views of the gorge. DNR maps the area as roughly half a mile one way, with asphalt, gravel, bare rock and some stairs. Don't assume continuous step-free access from the paved start.
+
+The visitor center is a useful landmark even if the building is closed. The dry-weather trail map is not a statement of day-of conditions. Observe closures and keep back from unprotected edges.
+
+[1–3]
 
 ## 5. Public progression
 
-Read the orientation near the north lot, then take the open signed way to the outdoor marker. From a permitted stopping point, compare a rounded inner wall with a nearby jagged fracture. If the designated river view is open, compare the level of the rock where you are standing with the present channel. Return by the same signed approach. One good view of a pothole and one good view of the gorge are enough. The older DNR self-guided transcript is useful to read ahead of time, but on-site signs govern the actual path. [1–4]
+Read the orientation near the north lot, then take the open signed way to the outdoor marker. From a permitted stopping point, compare a rounded inner wall with a nearby jagged fracture. If the designated river view is open, compare the level of the rock where you are standing with the present channel.
+
+Return by the same signed approach. One good view of a pothole and one good view of the gorge are enough. The older DNR self-guided transcript is useful to read ahead of time, but on-site signs govern the actual path.
+
+[1–4]
 
 ## 6. Gaps and conflicts
 
@@ -51,7 +67,11 @@ Read the orientation near the north lot, then take the open signed way to the ou
 
 ## 8. Optional observations
 
-Compare a rounded interior with the angular jointing of a nearby exposed face. If today's river is visible, sketch the relation between trail, rock hollow and waterline. Which visible evidence records a former current, and which simply shows where water collects now? This is a desk or field observation only. There is no photograph-required hunt or instruction to get a matching camera angle. [1, 2, 4]
+Compare a rounded interior with the angular jointing of a nearby exposed face. If today's river is visible, sketch the relation between trail, rock hollow and waterline. Which visible evidence records a former current, and which simply shows where water collects now? This is a desk or field observation only.
+
+There is no photograph-required hunt or instruction to get a matching camera angle.
+
+[1–2, 4]
 
 ## 9. Sources
 

@@ -4,31 +4,49 @@ Research draft · On Old Ground · Ohio · Hocking County
 
 ## 1. Trip gate
 
-Use the Hocking Hills State Park visitor center and public parking on OH 664 at **19988 OH-664, Logan, OH 43138**. Follow the signed one-way gorge trail from Upper Falls when open, using the exits marked by Ohio Department of Natural Resources. The park rates Old Man's Cave a moderate hike of about a mile. The trail has stone steps and uneven surfaces. The park advises staying on marked trails and notes that winter ice is common. A desk visit or a stop at the visitor center is the alternative if trail conditions are unsuitable. Do not enter pools or leave the trail for a closer frame. [1–4]
+Use the Hocking Hills State Park visitor center and public lot at **19988 OH-664, Logan, OH 43138**. When it's open, take the signed one-way gorge trail from Upper Falls and use the marked exits.
+
+The park calls this a moderate hike of about a mile. Expect stone steps and uneven ground. Winter ice is common. If the trail isn't suitable, stop at the visitor center or make it a desk visit. Stay on the marked trail and out of the pools, even if you want a closer photograph.
+
+[1–4]
 
 ## 2. Story
 
-At Upper Falls, water leaves a bed of layered sandstone, drops and enters the pool below. That small step is one part of a longer cut. Farther down the gorge, the route goes past a broad recess in the wall known as Old Man’s Cave. The recess and the waterfall belong to the same general story of water and sandstone, but they are different shapes. The falling water marks a change in elevation along the stream. The cave is a sheltered opening eroded back into the cliff. It is not a long underground passage. [1, 2, 5]
+At Upper Falls, follow the water over the sandstone ledge and into the pool. Farther down the gorge, the cliff pulls back into a broad shelter called Old Man's Cave. The ledge is a drop in the streambed. The cave is a recess in the wall, not a passage deep underground. Same gorge, two different shapes to look for.
 
-The Black Hand Sandstone formed far earlier. Studies of the Lower Mississippian rock identify beds of sand and gravel, including cross-bedding formed as moving water shifted sediment. In the older interpretation, some of the sandstone was assigned to distributary channels. USGS-indexed work argues that much of the unit is better read as sediment deposited in a braided-stream system filling an ancient incised valley. That debate is about where the sand was originally deposited and buried, not how the present gorge looks. It would be a mistake to treat the modern narrow channel as the very same river. [5–7]
+Much earlier, in the Lower Mississippian, moving water laid down the sand and gravel that became the Black Hand Sandstone. Some beds preserve the slanting layers left as water shifted sediment. One interpretation put some of those deposits in distributary channels. Later work indexed by USGS argues that braided streams filled an older, cut-down valley. That debate is about the ancient deposits. The present stream isn't the same river.
 
-Several properties of the rock shape the visible cut. Different beds and portions of the sandstone have different resistance. Water and weathering can work along joints, edges and weak areas. Where rock is removed more readily beneath a harder interval, the wall can retreat inward while a roof remains. Ohio DNR identifies a relatively softer middle part of the local sandstone in which recesses such as Old Man’s Cave developed. Other parts of the gorge expose potholes and rock steps where water and moving sediment abraded the bed. The shapes are evidence of differential erosion, not of a separate rock type for every overhang. [1, 5–7]
+Different parts of the sandstone wear at different rates. Water and weathering can work into joints and weaker beds. Remove a softer layer beneath a hard one and the wall can recede while a roof remains. Ohio DNR identifies a softer middle interval here, where recesses such as Old Man's Cave developed. Moving water and sediment also wore rock steps and potholes into the gorge floor.
 
-The water and the bridge make the adopted first photograph easy to recognize. They also separate two kinds of evidence. Stream cut and exposed bedrock belong to the geological story. The bridge and trail improvements belong to the story of public use. Ohio DNR documents Civilian Conservation Corps tunnel and step construction in the Old Man’s Cave area during 1934–1937. The cited record is for those works, not proof of a construction date for the bridge in the frame. [3, 5, 8]
+The bridge in the photograph belongs to a different part of the story. Water cut the gorge. People built ways to see it. Ohio DNR documents Civilian Conservation Corps tunnels and steps here in 1934–1937. That doesn't date the bridge in the picture.
+
+[1–3, 5–8]
 
 ## 3. Then and now
 
-Then, sediment accumulated, was buried and hardened before much later weathering and stream erosion cut the present relief. These stages cannot be collapsed into a single age for the gorge. The sandstone is hundreds of millions of years old, but the present slopes, steps and recesses are younger landforms. [1, 5–7]
+Then, sediment accumulated, was buried and hardened before much later weathering and stream erosion cut the present relief. These stages cannot be collapsed into a single age for the gorge. The sandstone is hundreds of millions of years old, but the present slopes, steps and recesses are younger landforms.
 
-Now, the park allows the rock sequence and gorge shapes to be read from a marked public route. Upper Falls is the exact location shown in the documentary image. It helps set the gorge in context. It does not show the recess itself, and the caption does not use the name of the gorge to make that claim. A different time of year may bring a different flow or surface condition. [1–3, 8]
+Now, the park allows the rock sequence and gorge shapes to be read from a marked public route. Upper Falls is the exact location shown in the documentary image. It helps set the gorge in context.
+
+It doesn't show the recess itself, and the caption does not use the name of the gorge to make that claim. A different time of year may bring a different flow or surface condition.
+
+[1–3, 5–8]
 
 ## 4. Surviving features and access
 
-From the authorized trail, compare the layered cliff faces, stepped stream profile and exposed rock at the falls with the more horizontally extended cave recess. The route passes multiple features close together. Upper Falls, the recess and Lower Falls should not be collapsed into one pin or one photograph. The park visitor center and lot are the approach. The coordinates are scoped to that developed public area rather than to a pool, a cliff edge, an exact doorway or the historic viewpoint. [1–5, 8, 9]
+From the authorized trail, compare the layered cliff faces, stepped stream profile and exposed rock at the falls with the more horizontally extended cave recess. The route passes multiple features close together. Upper Falls, the recess and Lower Falls should not be collapsed into one pin or one photograph.
+
+The park visitor center and lot are the approach. The coordinates are scoped to that developed public area rather than to a pool, a cliff edge, an exact doorway or the historic viewpoint.
+
+[1–5, 8–9]
 
 ## 5. Public progression
 
-Start at the visitor center lot. Use the signed route to Upper Falls only when open, then follow the one-way direction and posted exits. At a permitted stopping point, distinguish the rock ledge from the stone bridge above. Farther along, compare the rock recess with the shape of the waterfall step. Both are products of change after deposition. Do not reverse direction to repeat the view or leave the trail for a camera angle. [1–5, 8]
+Start at the visitor center lot. Use the signed route to Upper Falls only when open, then follow the one-way direction and posted exits. At a permitted stopping point, distinguish the rock ledge from the stone bridge above. Farther along, compare the rock recess with the shape of the waterfall step.
+
+Both are products of change after deposition. Do not reverse direction to repeat the view or leave the trail for a camera angle.
+
+[1–5, 8]
 
 ## 6. Gaps and conflicts
 
@@ -49,7 +67,9 @@ Start at the visitor center lot. Use the signed route to Upper Falls only when o
 
 ## 8. Optional observations
 
-Look at the step under the waterfall and ask what changes when hard and soft layers differ in resistance. Then look at the upper bridge. The two visible shapes may both involve stone, but only one was built to cross the gorge. Consider which facts the photo alone establishes about each. [1, 5, 8]
+Look at the step under the waterfall and ask what changes when hard and soft layers differ in resistance. Then look at the upper bridge. The two visible shapes may both involve stone, but only one was built to cross the gorge. Consider which facts the photo alone establishes about each.
+
+[1, 5, 8]
 
 ## 9. Sources
 

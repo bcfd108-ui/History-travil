@@ -4,31 +4,51 @@ Research draft · On Old Ground · Missouri · Iron County
 
 ## 1. Trip gate
 
-Use the signed public entrance to Elephant Rocks State Park, 7406 Highway 21, Belleview, Missouri, near Graniteville. Park in the designated state-park lot and use the signed Braille Trail to view the rounded rocks. The catalog anchor is the Missouri Department of Conservation's published Elephant Rocks Natural Area point, inside the public park. It is an orientation point for the feature, not a driveway or parking coordinate. The state park map and entrance signs control the approach. Optional engine-house ruins are on a separate named branch. The main stop does not require climbing boulders, squeezing through gaps, entering a quarry or leaving a designated path. Check the posted park hours and advisories. [1–4]
+Use the signed entrance to Elephant Rocks State Park, 7406 Highway 21, Belleview, Missouri, near Graniteville. Park in the designated lot and take the signed Braille Trail. The pin marks the Missouri Department of Conservation's point for the natural area inside the park. For driving, use the park map and entrance signs.
+
+The engine-house ruins are on a separate signed branch. You don't need to climb boulders, squeeze through gaps, enter a quarry or leave the path to see the formations. Check the posted hours and park advisories before you go.
+
+[1–4]
 
 ## 2. Story
 
-Start with the stone under your feet, then look up. The great rounded boulders and parts of the broad surface beneath them are made of the same Graniteville Granite. Their similarity is a clue that these are not stray rocks set down by a river or dragged in by a glacier. The Missouri Geological Survey describes the group as residual corestones, the resistant interiors of rock blocks that weathered where they formed. The remaining pile and associated bedrock rise are what geologists call a tor. [1, 5, 6]
+Look down at the stone under your feet. Then look at the nearest boulder. The same Graniteville Granite makes up the huge rounded blocks and parts of the surface they sit on. The Missouri Geological Survey identifies the boulders as hard centers of rock that weathered in place, not stones carried here by a glacier or river. Geologists call those rounded blocks corestones. The whole rocky rise is a tor.
 
-Around 1.5 billion years ago magma cooled underground and crystallized into this granite. Its visible crystals are a consequence of that underground cooling, not a frost or water deposit. Its pink color owes much to feldspar. The much later weathering began along the joints that subdivided the granite. Weathering could work into a corner from three faces, an edge from two, and the center of a face from only one. That geometry gave initially angular blocks a path to a rounded shape. The outer material broke down while harder central pieces remained. When erosion removed the decomposed material, the rounded corestones were left exposed. The age of the granite does not date the rounding or the first exposure of any individual rock. [1, 5, 6]
+About 1.5 billion years ago, magma cooled underground. That's where the visible crystals formed. Feldspar gives much of the granite its pink color. The rounding came much later. Weathering worked along cracks, into each block. It could reach a corner from three sides, an edge from two, and the middle of a face from only one.
 
-That sequence explains why the formations keep both curved skins and abrupt fractures. Curves show the shape a block acquired as weathering worked inward. A relatively straight division may instead follow a joint. Look as well at flatter sheets and the narrow open spaces that separate some blocks. A visitor does not have to decide which small feature was made in which stage to see that the rock did not harden as a line of giant ovals. [3, 5, 6]
+The outside weathered away faster than the hard interior. As erosion removed the weakened material, the round cores came into view. The age of the granite doesn't tell us when any one of these blocks rounded or emerged.
 
-Graniteville's quarry history gives the same material a second set of lines. Missouri Department of Conservation dates local quarrying to the 1840s and connects the stone to St. Louis paving and parts of Eads Bridge. Cut quarry surfaces and the nearby engine-house remnant belong to the history of extracting and moving stone. The rounded park corestones are natural formations. The quarried products and cuts should not be read as the mechanism that made the elephants. In 1967 John Stafford, a retired geologist from St. Joseph Lead Company, gave land for the park. The state designated the seven-acre natural area in 1978. The park and the smaller natural area have different boundaries. [1–3, 5, 7]
+Look for a smooth curve beside a sharp break or a narrow gap. The round surface records the gradual wear. A straighter break may follow a joint. You don't have to identify every crack to see that the blocks didn't cool as giant ovals.
+
+Quarrying at Graniteville left a different kind of surface. Local quarrying dates to the 1840s, and the Missouri Department of Conservation connects this granite to paving in St. Louis and parts of Eads Bridge. Cut rock and the engine-house remnant tell you how the stone was worked and moved. That work didn't make the elephants.
+
+John Stafford, a retired geologist from St. Joseph Lead Company, gave land for the park in 1967. Missouri designated the seven-acre natural area in 1978. Its boundary is smaller than the park's.
+
+[1–3, 5–7]
 
 ## 3. Then and now
 
-**Then.** Subsurface magma solidified into granite. Long after solidification, weathering attacked joint-bounded blocks and erosion removed softer material. Quarries later worked some of the local granite for uses well beyond Iron County. These three events follow one another, but they are not the same kind of change. [1, 5–7]
+**Then.** Subsurface magma solidified into granite. Long after solidification, weathering attacked joint-bounded blocks and erosion removed softer material. Quarries later worked some of the local granite for uses well beyond Iron County. These three events follow one another, but they are not the same kind of change.
 
-**Now.** Designated trails make intact boulders and nearby industrial remnants readable as separate evidence. The first photograph documents the scale of a boulder relative to a person. It is not evidence that the rock was ice-transported, that the pictured person is a quarry worker, or that a present-day visitor should repeat his pose. [2–4, 8]
+**Now.** Designated trails make intact boulders and nearby industrial remnants readable as separate evidence. The first photograph documents the scale of a boulder relative to a person. It isn't evidence that the rock was ice-transported, that the pictured person is a quarry worker, or that a present-day visitor should repeat his pose.
+
+[1–8]
 
 ## 4. Surviving features and access
 
-The state map shows the Braille Trail as a roughly 0.9-mile loop. The park also describes it as approximately a mile. Interpretive stops and resting points are part of its layout. The park publishes pinch widths and grades, so the asphalt should not be described as uniformly flat or universally passable. Use the park's separate accessibility information for route details. If the signed Engine House Ruins Trail is open, it offers a separate industrial comparison. This is a path-based visit to the rocks, not a climbing route. [2–4]
+The state map shows the Braille Trail as a roughly 0.9-mile loop. The park also describes it as approximately a mile. Interpretive stops and resting points are part of its layout. The park publishes pinch widths and grades, so the asphalt should not be described as uniformly flat or universally passable.
+
+Use the park's separate accessibility information for route details. If the signed Engine House Ruins Trail is open, it offers a separate industrial comparison. This is a path-based visit to the rocks, not a climbing route.
+
+[2–4]
 
 ## 5. Public progression
 
-Read the site map or orientation kiosk at the lot, then follow the signed Braille Trail. Compare one shaded, rounded boulder surface with a sharply jointed opening nearby. If the industrial spur is open, compare a deliberately shaped granite surface or the engine-house ruins with the naturally rounded rocks. Return to the lot by the designated route. Do not treat every surface seen from the park as publicly enterable. [2–6]
+Read the site map or orientation kiosk at the lot, then follow the signed Braille Trail. Compare one shaded, rounded boulder surface with a sharply jointed opening nearby. If the industrial spur is open, compare a deliberately shaped granite surface or the engine-house ruins with the naturally rounded rocks.
+
+Return to the lot by the designated route. Do not treat every surface seen from the park as publicly enterable.
+
+[2–6]
 
 ## 6. Gaps and conflicts
 
@@ -47,7 +67,11 @@ Read the site map or orientation kiosk at the lot, then follow the signed Braill
 
 ## 8. Optional observations
 
-From the path, find a rock where a rounded top meets a more angular side. Make a simple sketch of how weathering would advance into an imaginary square block along its corners. If reading at home, use the scale in Massie's photo and the field guide's shape diagrams without estimating exact dimensions from an uncalibrated photograph. [5, 6, 8]
+From the path, find a rock where a rounded top meets a more angular side. Make a simple sketch of how weathering would advance into an imaginary square block along its corners.
+
+If reading at home, use the scale in Massie's photo and the field guide's shape diagrams without estimating exact dimensions from an uncalibrated photograph.
+
+[5–6, 8]
 
 ## 9. Sources
 

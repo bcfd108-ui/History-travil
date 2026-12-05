@@ -4,31 +4,51 @@ Research draft · On Old Ground · Colorado · Alamosa County at public anchor
 
 ## 1. Trip gate
 
-Use the signed Great Sand Dunes Visitor Center on the paved CO 150 approach from the San Luis Valley. The visitor center is the public entrance for this entry, and its back patio is the mapped point. Use the center's designated public areas while open. The dune field can also be approached from the separate main Dunes Parking Area if conditions and access allow. A dune ascent, creek crossing and four-wheel-drive trip are not needed for this dossier. Check NPS hours, fees and conditions for the day. The park entrance does not use timed reservations under the current NPS plan-your-visit guidance. [1–4]
+Start at the signed Great Sand Dunes Visitor Center on paved CO 150 from the San Luis Valley. The mapped point is on the back patio. Use the center's designated public areas when they're open.
+
+You can get closer from the separate main Dunes Parking Area if access and conditions allow. You don't need to climb a dune, cross the creek, or take a four-wheel-drive road for this stop.
+
+Check NPS hours, fees and conditions before you go. Under the current NPS guidance, park entrance doesn't require a timed reservation.
+
+[1–4]
 
 ## 2. Story
 
-Look across the light ridges to the darker mountains behind them. The mountains help explain why the sand piles up here, but the closest mountains are not the only source. NPS traces much of the sand to rocks from the San Juan Mountains across the broad San Luis Valley. Sediment also arrives from the Sangre de Cristo range next to the dunes. Streams, lakes and wind moved those particles from their original rocks into a system that still sorts and recycles them. [5–8]
+Before you trace the dunes to the mountains right behind them, look across the valley. Much of the sand started across the San Luis Valley in the San Juan Mountains. Some also came from the Sangre de Cristo range beside the dunes. Streams, lakes and wind carried and sorted the grains, and they're still moving them today.
 
-As sediments accumulated in the basin, water redistributed fine and coarse particles. Exposed sediment supplied windblown sand. Winds from the valley carry grains toward the bend in the Sangre de Cristo range. Winds can also blow out from the mountains, notably during storms. The different directions help keep sand moving and building upward near the mountain front rather than simply sweeping it all across the range. This does not mean each ridge is stationary. The larger sand body can persist while its surface changes. [5–8]
+Look at the bend in the mountains behind the sand. Winds crossing the valley carry exposed grains toward it. Winds can also blow back out of the mountains, especially in storms. The opposing winds help the sand build near the mountain front. The field can stay in roughly the same place even as the ridges move.
 
-Water completes a loop that would be easy to miss in a photograph of bare sand. The NPS describes Medano and Sand creeks moving sand off margins of the field and back toward the valley. When sediment dries and lies exposed, winds can pick it up again. USGS describes a broad balance between wind transport toward the mountains and water transport away from them. That is a model of a system, not a claim that the same amount moves in each direction each day. [6–8]
+Medano and Sand creeks carry sand away from the edges and back toward the valley. When that sediment dries, wind can pick it up again. It's a broad balance, not a daily exchange of equal amounts.
 
-Within the field, wind can strip grains from a gentler slope, carry them up to a crest, and deposit them where flow slows. Grains sliding down a steeper face make new layers of loose sand. Wind may reverse, storm water may cut or smooth a margin, and shallow ripples can be erased or rebuilt before a photograph taken on another day. The striking ridge tops are therefore neither solid bedrock nor permanent surveyed landmarks. [5–8]
+Watch a ridge in profile. Wind can lift grains along the gentler side and drop them as the flow slows. Sand can then slide down the steeper face and form another loose layer. A reversal in the wind or a rush of storm water can erase details you saw yesterday. The crests aren't bedrock or permanent survey points.
+
+[5–8]
 
 ## 3. Then and now
 
-The NPS relates the dunes to a long history of mountain uplift, valley sediment and changing water bodies. Those processes explain where much of the material came from. They are distinct from the present cycles that rework the surface. It would be misleading to assign all visible dunes a single formation date. [5, 6]
+The NPS relates the dunes to a long history of mountain uplift, valley sediment and changing water bodies. Those processes explain where much of the material came from. They are distinct from the present cycles that rework the surface. It would be misleading to assign all visible dunes a single formation date.
 
-Mackenzie Reed's 2017 NPS photograph shows two visitors as small marks in a far larger field. Snow on the distant range places the dunes in a mountain setting. It does not date the dunes or establish today's weather. The mountains behind the sand are part of what gives the view its scale, and part of how the geology works. [5, 9]
+Mackenzie Reed's 2017 NPS photograph shows two visitors as small marks in a far larger field. Snow on the distant range places the dunes in a mountain setting. It doesn't date the dunes or establish today's weather.
+
+The mountains behind the sand are part of what gives the view its scale, and part of how the geology works.
+
+[5–6, 9]
 
 ## 4. Surviving features and access
 
-From the visitor center area the visitor can compare the dune field with the mountain front and consult the park's geology exhibits. The dune margin is a separate optional public destination reached from the designated dunes area parking. Heat, wind, lightning, snow and changing creek conditions can affect the sandy ground very differently from the developed center. Do not infer that a permitted parking area establishes a particular day's walking conditions. No private road or backcountry approach forms part of this visit. [1–4, 10]
+From the visitor center area you can compare the dune field with the mountain front and consult the park's geology exhibits. The dune margin is a separate optional public destination reached from the designated dunes area parking.
+
+Heat, wind, lightning, snow and changing creek conditions can affect the sandy ground very differently from the developed center. Don't infer that a permitted parking area establishes a particular day's walking conditions. No private road or backcountry approach forms part of this visit.
+
+[1–4, 10]
 
 ## 5. Public progression
 
-Begin at the visitor center exhibits to identify the San Luis Valley, the two mountain ranges and the dunes. Then compare the ridge profile of the sand with the backdrop of the mountain front from the developed area. Look for one steep face and one gentler slope. Wind direction is one clue, but the two slopes alone do not prove a full wind history. Use the NPS sand-system map to place the recycling streams rather than identifying a partly hidden channel from memory. End the visit there if walking conditions do not suit. [1, 5–8]
+Begin at the visitor center exhibits to identify the San Luis Valley, the two mountain ranges and the dunes. Then compare the ridge profile of the sand with the backdrop of the mountain front from the developed area. Look for one steep face and one gentler slope.
+
+Wind direction is one clue, but the two slopes alone do not prove a full wind history. Use the NPS sand-system map to place the recycling streams rather than identifying a partly hidden channel from memory. End the visit there if walking conditions do not suit.
+
+[1, 5–8]
 
 ## 6. Gaps and conflicts
 
@@ -48,7 +68,9 @@ Begin at the visitor center exhibits to identify the San Luis Valley, the two mo
 
 ## 8. Optional observations
 
-Separate three scales of change in the image. A footprint lasts less time than a ridge, and the ridge changes on a different timescale from the mountain front. Ask which process shaped each and which changes a single photo cannot establish. Repeat the comparison without collecting sand or leaving the designated developed area. [5–9]
+Separate three scales of change in the image. A footprint lasts less time than a ridge, and the ridge changes on a different timescale from the mountain front. Ask which process shaped each and which changes a single photo cannot establish. Repeat the comparison without collecting sand or leaving the designated developed area.
+
+[5–9]
 
 ## 9. Sources
 
