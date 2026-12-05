@@ -12940,5 +12940,55 @@
    "modificationNote": "Converted from the USGS-served JPEG to WebP (quality 85) for web delivery; no crop or content change.",
    "year": null
   }
+ ],
+ "ID-craters-of-the-moon-apollo-field-school": [
+  {
+   "src": "/photos/id-craters-of-the-moon-apollo-field-school-c7eb6673cd.webp",
+   "imageUrl": "https://www.nps.gov/crmo/learn/historyculture/images/Cernan-Engle-and-geologist.jpg",
+   "credit": "NASA photo, via National Park Service",
+   "license": "Public domain",
+   "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+   "sourceUrl": "https://www.nps.gov/crmo/learn/historyculture/space-exploration-research-and-astronaut-training.htm",
+   "sourceName": "National Park Service",
+   "caption": "Eugene Cernan, Joe Engle and geologist Ted Foss at Broken Top during Apollo field training at Craters of the Moon, Idaho, in 1969. NASA photo via National Park Service.",
+   "alt": "Three men stand on uneven volcanic rock. One gestures toward the slope while the others look on.",
+   "width": 1600,
+   "height": 1259,
+   "sha256": "c7eb6673cd578f46f9d37d2f17c75f72b096643634af27a72544f7e42abb6ec5",
+   "rowId": "60e08b2d5696",
+   "targetSlug": "ID-craters-of-the-moon-apollo-field-school",
+   "targetId": "HT-ID-craters-of-the-moon-apollo-field-school",
+   "eraRole": "then",
+   "groundReview": "PASS - The National Park Service identifies Broken Top and names Eugene Cernan, Joe Engle and geologist Ted Foss in the frame. All stand on dark, broken volcanic rock.",
+   "rightsReview": "PASS - NASA government photograph explicitly credited NASA by its federal holding page. NASA media usage policy supports historic editorial use here, without endorsement or promotional likeness use. No third-party credit identified.",
+   "medium": "photograph",
+   "modificationNote": "Converted the agency-served JPEG to WebP (quality 85) and resized to 1600 pixels on the long edge. No crop or content change.",
+   "year": 1969
+  }
+ ],
+ "OR-silver-falls-ccc": [
+  {
+   "src": "/photos/or-silver-falls-ccc-cd27297af3.webp",
+   "imageUrl": "https://live.staticflickr.com/65535/55582610028_c72113bec8_b.jpg",
+   "credit": "Rick Obst, CC BY 4.0",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+   "sourceUrl": "https://www.flickr.com/photos/discoveroregon/55582610028/",
+   "sourceName": "Flickr / Rick Obst",
+   "caption": "South Falls Lodge at Silver Falls State Park, Oregon, photographed by Rick Obst on October 7, 2026. CC BY 4.0.",
+   "alt": "A timber-and-stone lodge with a broad porch and a steep gable stands in a clearing surrounded by trees.",
+   "width": 1024,
+   "height": 769,
+   "sha256": "cd27297af327a6476746abee4c8582435268baf0fadf280cf0c6e2941f768c4b",
+   "rowId": "2d5deff9db24",
+   "targetSlug": "OR-silver-falls-ccc",
+   "targetId": "HT-OR-silver-falls-ccc",
+   "eraRole": "now",
+   "groundReview": "PASS - Rick Obst's original item names South Falls Lodge in Silver Falls State Park. The photo shows the front porch and timber-and-stone elevation of that visitor building, not a waterfall or the separately named log lodge.",
+   "rightsReview": "PASS - Photographer\u2019s original Flickr item links directly to CC BY 4.0. Photographer credit, source link, license, and change notice retained. Earlier archival leads remain uncleared and unused.",
+   "medium": "photograph",
+   "modificationNote": "Converted the creator-served JPEG to WebP (quality 85) without cropping or resizing.",
+   "year": 2026
+  }
  ]
 }

@@ -3,41 +3,71 @@ Alger County, Michigan | Pictured Rocks National Lakeshore | Private rebuilt dra
 
 ## 1. Place and identification
 
-At Miners Castle, sandstone projects into Lake Superior from a wooded bank. A rounded rock turret stands above the water near the end of the point. The public place to see it is the upper viewing area at the end of Miners Castle Road, northeast of Munising. The formation itself is not a destination to walk onto. This entry is about that single rock point and what can be read in its outline. It is not an entry for Miners Falls or Miners Beach, both of which have separate approaches. [1,6]
+At Miners Castle, sandstone projects into Lake Superior from a wooded bank. A rounded rock turret stands above the water near the end of the point. The public place to see it is the upper viewing area at the end of Miners Castle Road, northeast of Munising. The formation itself is not a destination to walk onto.
 
-The name refers to a real shape in the rock. It also names a unit of sandstone in the geologic literature. The former is a landmark; the latter can be traced through other exposures. The National Park Service's inventory identifies Miners Castle as the type locality where that member of the Munising Formation was defined. A recognizable outline and a precise name in a rock column are two different records of the same place. [1,3]
+This entry is about that single rock point and what can be read in its outline. It isn't an entry for Miners Falls or Miners Beach, both of which have separate approaches.
+
+The name refers to a real shape in the rock. It also names a unit of sandstone in the geologic literature. The former is a landmark; the latter can be traced through other exposures. The National Park Service's inventory identifies Miners Castle as the type locality where that member of the Munising Formation was defined.
+
+A recognizable outline and a precise name in a rock column are two different records of the same place.
+
+[1, 3, 6]
 
 ## 2. The story
 
-On the morning of April 13, 2006, people fishing near the cliff made a call to the park. The northeast turret had collapsed. The park reported the next day that most of the rock had gone into Lake Superior and that nobody was injured. The distinctive double-turret shape seen in older pictures had become a single turret. It did not take a change in the lake level large enough to see from town, or a change to a geologic map. A piece of the cliff finally broke free. [2]
+Miners Castle used to have two turrets. On April 13, 2006, people fishing near the cliff called the park after the northeastern one collapsed. The park reported the next day that most of it fell into Lake Superior and nobody was hurt. An old photograph with two turrets and a new one with one are both telling you the truth about their own day.
 
-That date anchors the modern story, but the cliff records earlier changes on a much longer scale. The rocks along this part of the lakeshore have different ages and properties. The park identifies the Jacobsville below, the Munising in the middle and the Au Train above in its broad account of the escarpment. At Miners Castle the upper member of the Munising Formation is the rock unit named for the place. It overlies the Chapel Rock Member. These names explain which pieces of a sedimentary sequence geologists are comparing. They do not establish that every boundary in the full lakeshore sequence can be seen from the upper railing on any given day. [1,3,4]
+Across this part of the lakeshore, the park describes the Jacobsville below, Munising in the middle and Au Train above. The upper member of the Munising Formation is named for Miners Castle and sits over the Chapel Rock Member. Those names help compare different beds. It doesn't follow that you can pick every contact out from the upper railing.
 
-A sand bed laid down long ago does not have to stay in the shape in which it was deposited. It can harden into sandstone, be exposed as the surrounding rock wears away, and become part of a cliff. The sandstone involved in the 2006 rockfall was described by the park, citing USGS research, as poorly cemented and cross-bedded. Water and ice can work into weaknesses in rock, and the park notes a pattern of other local falls in the same unit. Those facts offer a good explanation for why this stretch is subject to sudden change. They do not tell us which drop of water, individual winter cycle, or storm set the precise moment of the 2006 fall. [2,4]
+Sand hardened into sandstone and was exposed as other material wore away. For the 2006 rockfall, the park cites USGS research describing poorly cemented, cross-bedded sandstone. Water and ice can work into weaknesses, and other local falls occurred in the same rock unit. None of that tells us what set off the collapse that morning.
 
-People were paying attention to this stretch of shore long before European mineral prospecting. The park describes its significance to Anishinaabe people, including the Ojibwe. The name Miners Castle is attributed to Alexander Henry's party exploring for minerals in 1771. The place name is not a record of a productive mine, and its date is not a claim about first human knowledge. Later commercial boat riders came to see the escarpment from below. The modern paved upper approach is a way to see one formation without getting onto the water. [1]
+The shore matters to Anishinaabe people, including the Ojibwe. The park attributes the name to Alexander Henry's party, which came looking for minerals in 1771. The name doesn't establish a productive mine or mark the start of human knowledge here. Later, people came by commercial boat to see the cliffs. The paved upper approach lets you stop without going out on the lake.
+
+[1–4]
 
 ## 3. Then and now
 
-Look at a properly identified two-turret view from before the collapse, and then look at the agency's after image or the rock in front of you. The trees and light may differ, but the substantial change is a rock mass that is no longer there. The park's published before-and-after pair is stronger evidence for the change than trying to place an undated postcard by its colors or how it was printed. A visitor who knows only the modern outline is not seeing a different Miners Castle. It is the same landmark in a later state. [2,5]
+Look at a properly identified two-turret view from before the collapse, and then look at the agency's after image or the rock in front of you. The trees and light may differ, but the substantial change is a rock mass that is no longer there.
 
-The photo chosen for this entry is from the public upper platform and shows the single-turret form. The agency credited it as its own photograph but did not give a capture date on the place page. April 2006 dates the documented loss, not the photograph. Joshing about when a castle was built misses what visitors are looking at: there was no mason and no parapet. The rock and the lake account for its resemblance to architecture. [1,2]
+The park's published before-and-after pair is stronger evidence for the change than trying to place an undated postcard by its colors or how it was printed. A visitor who knows only the modern outline is not seeing a different Miners Castle. It is the same landmark in a later state.
+
+The photo chosen for this entry is from the public upper platform and shows the single-turret form. The agency credited it as its own photograph but did not give a capture date on the place page. April 2006 dates the documented loss, not the photograph.
+
+Joshing about when a castle was built misses what visitors are looking at: there was no mason and no parapet. The rock and the lake account for its resemblance to architecture.
+
+[1–2, 5]
 
 ## 4. What to notice from the upper view
 
-Start with the profile above the lake. Follow the edge of the tree cover out to the rock turret, and then trace the cliff back into the mainland. Below the trees, compare the larger bands running across the cliff with shorter diagonal-looking marks you may see within a band. The larger bands can help you see the layering; they do not have to correspond one-for-one to the named units. Light, fractures and shadows can mimic bedding at this distance. You can see the product of erosion without pretending to identify each stratum from a photograph. [3,4]
+Start with the profile above the lake. Follow the edge of the tree cover out to the rock turret, and then trace the cliff back into the mainland. Below the trees, compare the larger bands running across the cliff with shorter diagonal-looking marks you may see within a band.
 
-Now move your eye down to where the rock meets the lake. With the whole point in view, the turret is only part of a cliff that also includes recesses, ledges and a battered margin. That relationship, visible from behind the guardrail, is the useful lesson. A rock that looks permanent in a frame is already part of a shoreline that changes.
+The larger bands can help you see the layering; they do not have to correspond one-for-one to the named units. Light, fractures and shadows can mimic bedding at this distance. You can see the product of erosion without pretending to identify each stratum from a photograph.
+
+Now move your eye down to where the rock meets the lake. With the whole point in view, the turret is only part of a cliff that also includes recesses, ledges and a battered margin. That relationship, visible from behind the guardrail, is the useful lesson.
+
+A rock that looks permanent in a frame is already part of a shoreline that changes.
+
+[3–4]
 
 ## 5. Visiting and access
 
-From Alger County Road H-58, Miners Castle Road (H-11) leads to the signed visitor parking area. From there, the park describes a short paved wheelchair-accessible route to upper overlooks. Its lower overlook is a different branch with a grade and stairs. The upper view is the visit intended here, and none of the approach requires the lower branch, the beach, a trail traverse, or a boat. Visitor contact station hours and whether the public outdoor approach is usable are separate questions. [1,5]
+From Alger County Road H-58, Miners Castle Road (H-11) leads to the signed visitor parking area. From there, the park describes a short paved wheelchair-accessible route to upper overlooks. Its lower overlook is a different branch with a grade and stairs.
 
-**Seasonal road access:** Do not plan a regular-car visit via the winter closure. The NPS winter route documents apply December 1 through March 31 to designated unplowed roads, including this approach. Check the park's posted alerts for later thaw, damage, or closures, rather than assuming an April reopening. The compendium closes the Miners Castle rock feature above the high-water mark; look from the designated public overlooks, not the formation or the cliff edge. The park has entrance fees; consult the park for current terms. [5,6]
+The upper view is the visit intended here, and none of the approach requires the lower branch, the beach, a trail traverse, or a boat. Visitor contact station hours and whether the public outdoor approach is usable are separate questions.
+
+**Seasonal road access:** Do not plan a regular-car visit via the winter closure. The NPS winter route documents apply December 1 through March 31 to designated unplowed roads, including this approach. Check the park's posted alerts for later thaw, damage, or closures, rather than assuming an April reopening.
+
+The compendium closes the Miners Castle rock feature above the high-water mark; look from the designated public overlooks, not the formation or the cliff edge. The park has entrance fees; consult the park for current terms.
+
+[1, 5–6]
 
 ## 6. Photograph
 
-**First photograph:** National Park Service, “Miners Castle as seen from the upper viewing platform.” The place page credits the agency. The original delivery JPEG is 1,600 × 900. It shows the wooded shore, the projecting rock point and Lake Superior. Capture year is unknown. This is neither a reconstruction nor the historical pair used to explain the change. [1,2]
+**First photograph:** National Park Service, “Miners Castle as seen from the upper viewing platform.” The place page credits the agency. The original delivery JPEG is 1,600 × 900. It shows the wooded shore, the projecting rock point and Lake Superior. Capture year is unknown.
+
+This is neither a reconstruction nor the historical pair used to explain the change.
+
+[1–2]
 
 ## 7. Evidence limits
 

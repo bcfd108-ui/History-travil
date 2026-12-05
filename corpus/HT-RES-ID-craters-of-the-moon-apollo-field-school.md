@@ -1,20 +1,30 @@
-**1. Trip gate — Robert Limbert Visitor Center reported open by NPS on November 10. Drive to the signed entrance on US 20/26/93. Loop Road vehicle access is seasonal and weather-dependent. November 18 passage to Broken Top unconfirmed. Visitor center is the November stop. [1–3]**
-
 # Craters of the Moon · The Apollo geology field trip
 
 History Travel · Idaho · Draft for Dash QC · Desk review 18 November 2026
 
+## 1. Trip gate
+
+Start at the signed entrance on U.S. 20/26/93 and stop at the Robert Limbert Visitor Center. NPS reported it open on November 10 in the original visit check. That didn't confirm road access to Broken Top on November 18, and it doesn't tell you what's open today.
+
+The Loop Road is seasonal and depends on the weather. Check with the park before attempting the drive to Broken Top. If the road or trail isn't open, the story works from the visitor center with the training photograph and field schedule.
+
+[1–3]
+
 ## 2. The story
 
-On August 22, 1969, four pilots came to Idaho to learn to read rock. Alan Shepard and Edgar Mitchell would walk on the Moon as members of Apollo 14. Eugene Cernan and Joe Engle were training as backups. A photograph the park identifies as Broken Top shows two astronauts beside geologist Ted Foss. Nobody is wearing a spacesuit. The equipment that mattered here included a geologist who could ask what happened first and a landscape where a pilot could work out an answer. [4, 5, 6]
+On August 22, 1969, four pilots came to Idaho to learn to read rock. Alan Shepard and Edgar Mitchell would walk on the Moon with Apollo 14. Eugene Cernan and Joe Engle were training as backups. In the photograph at Broken Top, Cernan and Engle are with geologist Ted Foss. Nobody is wearing a spacesuit.
 
-The science-training schedule is unusually specific about the assignment. On August 22 the party flew over the country, then examined exposed flows in the monument. They compared the ages of a cinder cone and the lava around it, looked at where flow fronts ended, and inspected collapse pits and fresh glassy surfaces. Butte Crater was seen **from the air**. On August 23 the party went on to the Wapi area, stopping at King’s Bowl and at places where silt had drained into fissures. A traveler standing at Broken Top sees one part of a trip that crossed several volcanic landscapes. [5, 6]
+First they flew over the area, then they stopped at exposed lava flows. They compared a cinder cone with the lava around it, followed flow fronts, inspected collapse pits and looked at glassy surfaces. They saw Butte Crater from the air. The next day took them to the Wapi area, including King's Bowl and fissures into which silt had drained. Broken Top was one stop, not the whole field trip.
 
-The point was to recognize a worthwhile sample when time, carrying capacity and the view from a helmet were limited. The lunar answer survives on the radio. In the Apollo 14 mission transcript, Mission Control asked about a pale boulder, Shepard distinguished it from rock immediately around them, then said, “But I definitely feel it’s worthwhile sampling.” The phrase is Shepard talking on the Moon in 1971. It is not dialogue from the Idaho photograph. What the two records give a visitor is the exercise and a later occasion when the judgment mattered. [4, 5, 7]
+The point was to learn what to bring home when you had limited time, room and visibility. On the Moon in 1971, Mission Control asked about a pale boulder. Shepard explained how it differed from the rock around it: “But I definitely feel it’s worthwhile sampling.” That's the mission transcript, not a line spoken at Broken Top. Put the photograph beside the transcript and you can hear what the practice was for.
+
+[4–7]
 
 ## 3. Then / now
 
-Then, a field trip linked ground observation with aerial reconnaissance. Now the National Park Service provides a public visitor center and a 1.8-mile Broken Top Loop when accessible. The modern walk interprets the landforms. No evidence in the training schedule establishes that its present tread follows the pilots’ footsteps. The NPS entrance coordinate identifies a modern gateway. [2, 3, 5, 8]
+Then, a field trip linked ground observation with aerial reconnaissance. Now the National Park Service provides a public visitor center and a 1.8-mile Broken Top Loop when accessible. The modern walk interprets the landforms. No evidence in the training schedule establishes that its present tread follows the pilots’ footsteps. The NPS entrance coordinate identifies a modern gateway.
+
+[2–3, 5, 8]
 
 ## 4. What’s still there
 
@@ -30,15 +40,21 @@ Then, a field trip linked ground observation with aerial reconnaissance. Now the
 
 ## 6. Honest gaps and conflicting dates
 
-NPS dates arrival at Arco to August 22. NASA’s schedule gives August 22–23 for the Idaho exercise. One date is arrival and one a two-day field trip. The phrase “Apollo 14 astronauts” on the park page includes two backups. NASA captions identify who trained in which role. Cernan later landed with Apollo 17. Engle flew the Space Shuttle. [4–6]
+NPS dates arrival at Arco to August 22. NASA’s schedule gives August 22–23 for the Idaho exercise. One date is arrival and one a two-day field trip. The phrase “Apollo 14 astronauts” on the park page includes two backups. NASA captions identify who trained in which role. Cernan later landed with Apollo 17.
 
-The park’s hours page says the road typically operates into late November. Its basic information page says it usually closes by mid-November. The November 10 condition report confirms facilities and contains no day-specific vehicle clearance to Broken Top for November 18. Its notices permanently close Buffalo, Boy Scout and Beauty caves. There is no cave leg in this stop. [1, 2, 11]
+Engle flew the Space Shuttle.
+
+The park’s hours page says the road typically operates into late November. Its basic information page says it usually closes by mid-November. The November 10 condition report confirms facilities and contains no day-specific vehicle clearance to Broken Top for November 18. Its notices permanently close Buffalo, Boy Scout and Beauty caves.
+
+There is no cave leg in this stop.
+
+[1–2, 4–6, 11]
 
 ## 7. Photo record
 
-**NASA field photograph, Broken Top, 1969**, reproduced by NPS. NPS identifies Cernan, Engle and Foss. The frame shows three people on loose dark material, a near ridge and distant hills. It offers no identified pair of durable skyline points or bearing from which to locate the photographer. No Photo Point. NASA’s two Idaho field-trip images also identify prime and backup participants but do not identify both camera stations. [4, 6]
+**First photograph, 1969:** NASA's field photograph as reproduced by the National Park Service. The park places it at Broken Top and identifies Eugene Cernan, Joe Engle and geologist Ted Foss. Three people stand on dark, loose volcanic material, with a ridge and distant hills behind them. That's location evidence for Broken Top, not enough to recover the camera position or give visitors a waypoint. NASA's other Idaho field-trip images identify prime and backup participants without establishing both camera stations. NASA credit retained, editorial use, United States public-domain government photograph. [4, 6, 12–13]
 
-**NASA/JSC S71-29184**, a lunar breccia photographed after the mission. NPS reproduces it on the same page. It is an image of returned material, not a photograph of the Idaho outcrop or proof that the specimen is displayed at this visitor center. No Photo Point. [4]
+**Lunar comparison, not the first photograph:** NASA/JSC S71-29184 shows lunar breccia photographed after the mission. It doesn't show the Idaho outcrop or establish what the visitor center displays. Neither image establishes a Photo Point. [4]
 
 ## 8. Candidate finds
 
@@ -60,15 +76,17 @@ The park’s hours page says the road typically operates into late November. Its
 9. https://www.nps.gov/crmo/planyourvisit/visitor-center.htm?fullweb=1
 10. https://www.nps.gov/crmo/learn/management/superintendent-s-compendium.htm
 11. https://www.nps.gov/crmo/planyourvisit/basicinfo.htm
+12. https://www.nasa.gov/nasa-brand-center/images-and-media/
+13. https://www.nps.gov/crmo/learn/historyculture/images/Cernan-Engle-and-geologist.jpg
 
 ## 10. Locator record
 
 | Field | Value |
 |---|---|
 | Stable site name | Craters of the Moon National Monument and Preserve · Apollo training at Broken Top [3, 4] |
-| Latitude | 43° 27.711'N |
-| Longitude | 113° 33.791'W |
-| Coordinate source | NPS Directions & Transportation [3] |
+| Latitude | 43.46185 |
+| Longitude | -113.5631833 |
+| Coordinate source | NPS Directions & Transportation [3], converted from 43° 27.711'N, 113° 33.791'W to decimal degrees |
 | Coordinate scope | NPS monument entrance, not the astronaut field station [3, 4] |
 | National Register reference |  |
 | HMdb marker ID |  |

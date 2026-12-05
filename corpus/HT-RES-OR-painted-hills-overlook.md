@@ -3,43 +3,69 @@ John Day Fossil Beds National Monument | Mitchell vicinity, Wheeler County, Oreg
 
 ## 1. Place and identification
 
-At the Painted Hills Overlook, near Mitchell, Oregon, a short trail looks across open ground to slopes striped in red, yellow, tan and darker colors. The public destination is the overlook trail in the Painted Hills Unit of John Day Fossil Beds National Monument. The colored hills are the subject, not terrain to walk onto. This is a separate stop from Painted Cove, Leaf Hill, Red Scar Knoll and the climb up Carroll Rim. They offer different views or evidence and do not share one trailhead. [1,2]
+At the Painted Hills Overlook, near Mitchell, Oregon, a short trail looks across open ground to slopes striped in red, yellow, tan and darker colors. The public destination is the overlook trail in the Painted Hills Unit of John Day Fossil Beds National Monument. The colored hills are the subject, not terrain to walk onto.
+
+This is a separate stop from Painted Cove, Leaf Hill, Red Scar Knoll and the climb up Carroll Rim. They offer different views or evidence and do not share one trailhead.
 
 The photo shows the broad view treated in this entry. The map marker is at the developed overlook lot, where a person can start the walk. A short distance from the car does not make the route paved or level all the way.
 
+[1–2]
+
 ## 2. The story
 
-What looks like color laid on the sides of the hills is color in the material of the hills. The National Park Service's geological inventory identifies old soils, called paleosols, interspersed with other rocks in the lower John Day Formation. In a buried landscape a soil is not just the loose stuff resting on bedrock. It forms as parent material weathers under conditions at the surface. That ground can then be buried, preserved and uncovered long after its climate and vegetation have changed. At the Painted Hills the slope is the exposed edge of a sequence of old surfaces and deposits, not just a particularly colorful modern surface. [3,4]
+The color isn't painted onto the hills. It's in the exposed layers. Some of those layers are fossil soils, or paleosols, in the lower John Day Formation. Each soil was at the surface before it was buried. They began as material that weathered at the surface. Other deposits covered them, and erosion exposed them again. You're looking at the edges of old ground surfaces, with other deposits in between.
 
-Volcanic material is part of that story. In the regional inventory, some layers are ash-derived deposits; elsewhere in the same formation soils developed in material worked and weathered over time. Those are not interchangeable facts. An ash layer can record a relatively brief event, while a soil can record the slower workings of climate on a landscape. A geologist comparing layers and identifying them in the field can use both kinds of evidence. The visitor does not have to measure a section to get the main point: some of what now looks like solid old ground once lay exposed to weather and supported a different environment from the bare slope we see. [3,4]
+Some beds came from volcanic ash. Other beds preserve soils that formed over time in weathered material. An ash layer can record a relatively brief event. A soil can record the slower effects of a climate. Both tell geologists something, but they're not interchangeable.
 
-The survey describes alternating red and yellow fossil soils as evidence that conditions changed. The park describes deeply reddened examples as weathered soils formed under moist conditions. There are also darker bands associated with different material, including manganese concentrations or petrified wood in some documented settings. That is a reason to pay attention to the sequence, not an instruction to translate every color into a single mineral or a single temperature. Moisture today changes how a hill looks in a photograph. Ancient moisture helped make some of the soils. Both matter, but on vastly different clocks. [2–4]
+The survey reads alternating red and yellow soils as evidence of changing conditions. The park describes deeply red soils that weathered under moist conditions. Some darker bands include manganese concentrations or petrified wood. Don't turn each stripe into a color key for one mineral or temperature. Rain can change how the hills look today. Ancient moisture helped make some of the soils.
 
-Another record, separate from the color itself, is the Bridge Creek Flora. The park identifies leaf fossils preserved in fine sediment from old lakes in the Painted Hills Unit. A leaf arriving in quiet sediment can leave evidence that a bare slope can't provide by its color alone. Do not assume that every bright band in the view is a fossil bed, or that a black stripe is a seam of plants. The soils, volcanic beds and fossil-bearing lake sediments are parts of the larger landscape record; they do not all have to occur across one exposed face or form in the same event. [2,3]
+In the same unit, fine sediment from old lakes holds leaves of the Bridge Creek Flora. A leaf can tell you something that the color of a hillside can't. It doesn't follow that every bright band is a fossil bed or every dark line is made of plants. The old soils, ash and lake beds needn't all appear in one hillside or date to one event.
 
-Oregon's Painted Hills State Park was one of three state park properties named in the federal monument legislation. Congress authorized the national monument in 1974; the National Park Service records its establishment in 1975. That distinction is useful at the viewpoint. The hills were recognizable before they had their current park boundaries, but keeping intact the sequence of rocks, as well as particular fossils, is part of why the public land matters. The colors earn the first look. Learning what can be lost by disturbing even a small patch gives a reason to stay on the trail. [5,6]
+The Painted Hills were one of three Oregon state park properties named in the federal monument law. Congress authorized the monument in 1974, and NPS records its establishment in 1975. Protecting the order of the layers matters as much as protecting any one fossil. The trail gives you the view without disturbing either.
+
+[2–6]
 
 ## 3. Then and now
 
-The oldest scenes in this account cannot be photographed: soils forming on old land surfaces and leaves settling in lakes. The current hills are exposed, eroded sections through that record. Their shapes now are not the hills those plants grew on. Read the exposed bands as a way to see into former landscapes, not as proof that the ancient ground was a series of identical small striped cones. [2–4]
+The oldest scenes in this account cannot be photographed: soils forming on old land surfaces and leaves settling in lakes. The current hills are exposed, eroded sections through that record. Their shapes now are not the hills those plants grew on.
 
-The approachable landscape has also changed in a human time frame. State park land became part of a federal monument with several units spread across the region. The park now describes the overlook trail as following an old road. The existing footpath gives us a sequence of viewpoints without sending visitors onto fragile ground. The agency photograph represents a modern view from this setting, with no verified capture year. It is not a picture of the state park on the day it was transferred, or a reliable forecast of how the hills will look in different weather. [1,5,6]
+Read the exposed bands as a way to see into former landscapes, not as proof that the ancient ground was a series of identical small striped cones.
+
+The approachable landscape has also changed in a human time frame. State park land became part of a federal monument with several units spread across the region. The park now describes the overlook trail as following an old road. The existing footpath gives us a sequence of viewpoints without sending visitors onto fragile ground.
+
+The agency photograph represents a modern view from this setting, with no verified capture year. It isn't a picture of the state park on the day it was transferred, or a reliable forecast of how the hills will look in different weather.
+
+[1–6]
 
 ## 4. What to notice from the trail
 
-Look first for a red or pale band you can follow with your eyes around a bend in a slope. What may look like a brushstroke from one spot can continue into a different shape from another. Where a surface drops out of view, the color may seem to stop; that doesn't mean the bed ends at the point where you lost sight of it. Try following the layers through a view of the whole slope rather than ranking the brightest patches.
+Look first for a red or pale band you can follow with your eyes around a bend in a slope. What may look like a brushstroke from one spot can continue into a different shape from another.
 
-Look again at a darker line with lighter layers above and below. Several geological processes can make something dark, and shadow can make a light bed look darker. A good observation is as simple as noting whether the boundary stays visible along the slope. It is not a guessed mineral identification. If weather and light alter what you can see, the record in the ground has not changed between photographs. [2,3]
+Where a surface drops out of view, the color may seem to stop; that doesn't mean the bed ends at the point where you lost sight of it. Try following the layers through a view of the whole slope rather than ranking the brightest patches.
+
+Look again at a darker line with lighter layers above and below. Several geological processes can make something dark, and shadow can make a light bed look darker. A good observation is as simple as noting whether the boundary stays visible along the slope. It isn't a guessed mineral identification.
+
+If weather and light alter what you can see, the record in the ground has not changed between photographs.
+
+[2–3]
 
 ## 5. Visiting and access
 
-Follow the National Park Service directions to the **Painted Hills Overlook** lot in the Painted Hills Unit. The park’s signed access uses Burnt Ranch Road from US 26, then Bear Creek Road and the overlook spur. The overlook path is approximately **0.5 mile round trip**, on dirt, with an uphill component and places to sit. The park flags rocks, wind and mud after rain or snow. No paved or consistently step-free path to the far viewpoint is promised here. Park in the named lot and check condition notices if weather is poor; the park directs RVs and trailers to the overlook lot rather than the smaller turnarounds beyond it. [1,7]
+Follow the National Park Service directions to the **Painted Hills Overlook** lot in the Painted Hills Unit. The park’s signed access uses Burnt Ranch Road from US 26, then Bear Creek Road and the overlook spur. The overlook path is approximately **0.5 mile round trip**, on dirt, with an uphill component and places to sit.
+
+The park flags rocks, wind and mud after rain or snow. No paved or consistently step-free path to the far viewpoint is promised here. Park in the named lot and check condition notices if weather is poor; the park directs RVs and trailers to the overlook lot rather than the smaller turnarounds beyond it.
 
 Keep to established paths. The park prohibits walking on the hills, and the point of this stop is to see them without adding footprints or disturbing fossils. No rock or soil sample is needed. In an unexpected road closure, don't drive beyond a gate or substitute an unsigned track.
 
+[1, 7]
+
 ## 6. Photograph
 
-**First photograph:** National Park Service, *Painted Hills Overlook*, exact image from its overlook trail page. It shows the banded hills with shrubs in the foreground under open sky. The park credits it as an NPS photo; federal agency photograph, public domain in the United States. The JPEG is 1,300 × 731. The capture year is unknown. This is not the separate NPS picture looking down from Carroll Rim. [1]
+**First photograph:** National Park Service, *Painted Hills Overlook*, exact image from its overlook trail page. It shows the banded hills with shrubs in the foreground under open sky. The park credits it as an NPS photo; federal agency photograph, public domain in the United States. The JPEG is 1,300 × 731. The capture year is unknown.
+
+This isn't the separate NPS picture looking down from Carroll Rim.
+
+[1]
 
 ## 7. Evidence limits
 

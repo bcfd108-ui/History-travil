@@ -53,15 +53,15 @@
     "WI": 15,
     "WY": 31
   },
-  "withCoordinates": 258,
+  "withCoordinates": 259,
   "coordinateKinds": {
-    "locatorFields": 248,
+    "locatorFields": 249,
     "printedPair": 10
   },
   "withAnyLocatorId": 787,
   "withNrhp": 451,
   "withHmdb": 111,
-  "blankCoordinates": 853,
+  "blankCoordinates": 852,
   "reflection": 296,
   "view": 815,
   "reflectionSignals": {
@@ -71,7 +71,7 @@
     "gate": 76
   },
   "formatVariants": {
-    "boldSection1": 305,
+    "boldSection1": 304,
     "altLocatorScheme": 14
   },
   "sec8ApparatusSeen": 378,
