@@ -12765,5 +12765,105 @@
    "modificationNote": "Converted from the agency JPEG to WebP (quality 85) for web delivery; no crop or content change.",
    "year": null
   }
+ ],
+ "WI-copper-falls-bad-river": [
+  {
+   "src": "/photos/wi-copper-falls-bad-river-360aca2b6e.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Copper_Falls_Copper_Falls_State_Park_August_2012.jpg",
+   "credit": "Royalbroil",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Copper_Falls_Copper_Falls_State_Park_August_2012.jpg",
+   "sourceName": "Wikimedia Commons",
+   "caption": "The Bad River spills over the rock at Copper Falls, Wisconsin, on August 9, 2012. Royalbroil, CC BY-SA 3.0.",
+   "alt": "Foaming water splits around dark boulders and plunges into a pool between rock walls.",
+   "width": 3888,
+   "height": 2592,
+   "sha256": "360aca2b6e42a52088311fec1d036789a955926e1032a3e33dd9bac5073a765b",
+   "rowId": "bd7369d9d324",
+   "targetSlug": "WI-copper-falls-bad-river",
+   "targetId": "HT-WI-copper-falls-bad-river",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows multiple streams of foaming water over the dark rock face at Copper Falls, matching the creator\u2019s own-work record.",
+   "rightsReview": "PASS - Author-uploaded own work on Wikimedia Commons under CC BY-SA 3.0; credit and license retained, share-alike noted on the adaptation.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change. This WebP adaptation is offered under the same CC BY-SA 3.0 license.",
+   "year": 2012
+  }
+ ],
+ "MN-gooseberry-middle-falls": [
+  {
+   "src": "/photos/mn-gooseberry-middle-falls-548963e2d2.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Gooseberry_Falls_-_Main_Falls_%28Middle_Falls%29_%28Gooseberry_River%2C_North_Shore_of_Lake_Superior%2C_Minnesota%2C_USA%29_5_%2822479440156%29.jpg",
+   "credit": "James St. John",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gooseberry_Falls_-_Main_Falls_(Middle_Falls)_(Gooseberry_River,_North_Shore_of_Lake_Superior,_Minnesota,_USA)_5_(22479440156).jpg",
+   "sourceName": "Wikimedia Commons",
+   "caption": "Middle Falls on Minnesota\u2019s Gooseberry River, June 8, 2015. James St. John, CC BY 2.0.",
+   "alt": "A wide curtain of amber water drops over a dark, layered basalt ledge.",
+   "width": 4000,
+   "height": 3000,
+   "sha256": "548963e2d26d671fb5ce51dd95a17252772dc30629ee0f29c5274f85eb088ec1",
+   "rowId": "0f257e8c0a92",
+   "targetSlug": "MN-gooseberry-middle-falls",
+   "targetId": "HT-MN-gooseberry-middle-falls",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows the wide curtain of amber water over the dark layered basalt ledge at Middle Falls, matching the holding record; original decoded and visually checked in Fred\u2019s packet.",
+   "rightsReview": "PASS - CC BY 2.0 with attribution retained; Commons mirror records an independent Flickr license review.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": 2015
+  }
+ ],
+ "MN-interstate-glacial-potholes": [
+  {
+   "src": "/photos/mn-interstate-glacial-potholes-bd62532447.webp",
+   "imageUrl": "https://live.staticflickr.com/4293/36011060502_64a83b2204_b.jpg",
+   "credit": "Sharon Mollerus, Flickr, CC BY 2.0",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+   "sourceUrl": "https://www.flickr.com/photos/clairity/36011060502/",
+   "sourceName": "Flickr \u2014 Sharon Mollerus",
+   "caption": "Rounded basalt walls enclose a water-filled glacial pothole on the Minnesota side of Interstate State Park.",
+   "alt": "A rounded rock hollow with curved basalt walls and a green surface of standing water.",
+   "width": 1024,
+   "height": 683,
+   "sha256": "bd625324474ac3ade050a7cdf219e5bc96700361ce8cf9d18f8270f63958f457",
+   "rowId": "c8f6eebf570d",
+   "targetSlug": "MN-interstate-glacial-potholes",
+   "targetId": "HT-MN-interstate-glacial-potholes",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows a rounded basalt hollow with curved walls and standing water, matching the named glacial potholes at Interstate State Park.",
+   "rightsReview": "PASS - CC BY 2.0 on the photographer\u2019s Flickr item; credit and license retained.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": 2017
+  }
+ ],
+ "AZ-sunset-crater-bonito-lava-flow": [
+  {
+   "src": "/photos/az-sunset-crater-bonito-lava-flow-238a53c580.webp",
+   "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/Sunset%20Crater5.jpg",
+   "credit": "U.S. Geological Survey, Public Domain",
+   "license": "Public domain",
+   "licenseUrl": "https://www.usgs.gov/media/images/sunset-crater-bonito-lava-flow-0",
+   "sourceUrl": "https://www.usgs.gov/media/images/sunset-crater-bonito-lava-flow-0",
+   "sourceName": "U.S. Geological Survey",
+   "caption": "Broken basalt and scattered trees on the Bonito Lava Flow at Sunset Crater Volcano National Monument.",
+   "alt": "A broad slope of dark, angular lava blocks and low ledges dotted with green trees.",
+   "width": 800,
+   "height": 600,
+   "sha256": "238a53c580ab99e9b3828103091f010669615e17287f68c7d69c0b8eb3864a5e",
+   "rowId": "edde9923554b",
+   "targetSlug": "AZ-sunset-crater-bonito-lava-flow",
+   "targetId": "HT-AZ-sunset-crater-bonito-lava-flow",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows the shattered lava field, ledges and scattered trees of the Bonito Lava Flow, matching the USGS item title. Exact camera position is not claimed.",
+   "rightsReview": "PASS - U.S. Geological Survey work, public domain.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the USGS-served JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": 2004
+  }
  ]
 }
