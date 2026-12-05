@@ -607,6 +607,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AZ-sunset-crater-bonito-lava-flow",
+   "Slug": "AZ-sunset-crater-bonito-lava-flow",
+   "Entry": "Sunset Crater Volcano, the Bonito Lava Flow",
+   "Town": "Flagstaff vicinity",
+   "State": "Arizona",
+   "Entry URL": "https://onoldground.com/sites/AZ-sunset-crater-bonito-lava-flow",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AZ-tohono-oodham-public-history",
    "Slug": "AZ-tohono-oodham-public-history",
    "Entry": "Tohono O’odham public history: learning without claiming access",
@@ -6517,6 +6532,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MN-gooseberry-middle-falls",
+   "Slug": "MN-gooseberry-middle-falls",
+   "Entry": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
+   "Town": "Two Harbors vicinity",
+   "State": "Minnesota",
+   "Entry URL": "https://onoldground.com/sites/MN-gooseberry-middle-falls",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MN-grand-marais-lighthouse-keepers",
    "Slug": "MN-grand-marais-lighthouse-keepers",
    "Entry": "Grand Marais — A light to come in by",
@@ -6604,6 +6634,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-MN-interstate-glacial-potholes",
+   "Slug": "MN-interstate-glacial-potholes",
+   "Entry": "Interstate State Park, glacial potholes above the St. Croix",
+   "Town": "Taylors Falls",
+   "State": "Minnesota",
+   "Entry URL": "https://onoldground.com/sites/MN-interstate-glacial-potholes",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -15832,6 +15877,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-WI-copper-falls-bad-river",
+   "Slug": "WI-copper-falls-bad-river",
+   "Entry": "Copper Falls: Where the Bad River Cuts Through Lava",
+   "Town": "Mellen vicinity",
+   "State": "Wisconsin",
+   "Entry URL": "https://onoldground.com/sites/WI-copper-falls-bad-river",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-WI-aztalan",
    "Slug": "WI-aztalan",
    "Entry": "HT-RES-WI-aztalan — A walled Mississippian town on the Crawfish River, misnamed for the Aztecs",
@@ -16508,6 +16568,6 @@
   }
  ],
  "counts": {
-  "items": 1100
+  "items": 1104
  }
 }
