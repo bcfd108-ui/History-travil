@@ -1,6 +1,6 @@
 {
- "commit": "1c9d92371606e92f5b232f3ace3dd49de0d9b0b5",
- "catalogCount": 1085,
+ "commit": "539dafcca418185e697c8db955004b3417dd94eb",
+ "catalogCount": 1098,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -5383,6 +5383,66 @@
    }
   },
   {
+   "id": "HT-CA-pinnacles-prewett-point",
+   "slug": "CA-pinnacles-prewett-point",
+   "title": "Prewett Point Trail: The Volcano on the Wrong Side of California",
+   "town": "Soledad vicinity",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": {
+    "lat": 36.47841324556595,
+    "lon": -121.22629953059595
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Prewett Point Trail: The Volcano on the Wrong Side of California",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "36.47841324556595",
+    "longitude": "-121.22629953059595",
+    "coordinateSource": "NPS Getting Around parking-area listing, field named West Visitor Contact Station Parking (dossier §10). This is the lot, not the trail endpoint, a camera position, the High Peaks, or a trace of the San Andreas Fault. The west entrance does not connect inside the park to the east side.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-CA-pinnacles-prewett-point"
+     },
+     {
+      "key": "Public name",
+      "value": "Prewett Point Trail"
+     },
+     {
+      "key": "State",
+      "value": "California"
+     },
+     {
+      "key": "Public anchor",
+      "value": "West Visitor Contact Station parking, Pinnacles National Park (west approach from Soledad)"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public federal park; car to the named lot, then the signed short trail when open. Park entrance rules apply; no cave entry or off-trail approach is needed."
+     },
+     {
+      "key": "Town",
+      "value": "Soledad vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-richmond-wartime-workers",
    "slug": "CA-richmond-wartime-workers",
    "title": "Richmond wartime workers: the clerk outside the familiar picture",
@@ -6229,6 +6289,70 @@
      {
       "key": "Governing CFR/spec",
       "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-florissant-big-stump",
+   "slug": "CO-florissant-big-stump",
+   "title": "Florissant Big Stump: The Tree That Stayed in Colorado",
+   "town": "Florissant",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": {
+    "lat": 38.91360534916559,
+    "lon": -105.28280317783356
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Florissant Big Stump: The Tree That Stayed in Colorado",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "38.91360534916559",
+    "longitude": "-105.28280317783356",
+    "coordinateSource": "NPS public vehicle arrival point (dossier §5). The point represents parking, not the fossil shelter; the Big Stump stands on the Petrified Forest Loop.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-CO-florissant-big-stump"
+     },
+     {
+      "key": "Public name",
+      "value": "Florissant Big Stump"
+     },
+     {
+      "key": "State",
+      "value": "Colorado"
+     },
+     {
+      "key": "County",
+      "value": "Teller County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Florissant Fossil Beds National Monument visitor center parking"
+     },
+     {
+      "key": "Visit posture",
+      "value": "On foot from the visitor center on the Petrified Forest Loop; view the stump from behind the railing."
+     },
+     {
+      "key": "Town",
+      "value": "Florissant"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -12732,6 +12856,70 @@
    }
   },
   {
+   "id": "HT-ID-shoshone-falls",
+   "slug": "ID-shoshone-falls",
+   "title": "Shoshone Falls: A Waterfall With More Than One Waterline",
+   "town": "Twin Falls",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": {
+    "lat": 42.5929008,
+    "lon": -114.4004631
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Shoshone Falls: A Waterfall With More Than One Waterline",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "42.5929008",
+    "longitude": "-114.4004631",
+    "coordinateSource": "Idaho Fish and Game park anchor (Shoshone Falls Park, site 072) (dossier §10). A public park anchor, not a survey of a parking stall, the point where the water drops, or the 1923 airplane position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-ID-shoshone-falls"
+     },
+     {
+      "key": "Public name",
+      "value": "Shoshone Falls"
+     },
+     {
+      "key": "State",
+      "value": "Idaho"
+     },
+     {
+      "key": "County",
+      "value": "Twin Falls County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Shoshone Falls Park, 4155 Shoshone Falls Grade Road, Twin Falls"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Park only in designated city parking and follow the signed developed viewpoints; return by the same public approach."
+     },
+     {
+      "key": "Town",
+      "value": "Twin Falls"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-ID-spalding-mission",
    "slug": "ID-spalding-mission",
    "title": "Spalding Mission, where the Northwest's first press printed in the Nez Perce language",
@@ -13388,6 +13576,70 @@
      {
       "key": "Official manager or operator",
       "value": "Black Metropolis National Heritage Area Commission (coordinating entity); streetscape is City of Chicago public ground [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IL-cave-in-rock",
+   "slug": "IL-cave-in-rock",
+   "title": "Cave-in-Rock: An Opening in the Ohio River Bluff",
+   "town": "Cave-in-Rock vicinity",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": {
+    "lat": 37.46846,
+    "lon": -88.15936
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Cave-in-Rock: An Opening in the Ohio River Bluff",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.46846",
+    "longitude": "-88.15936",
+    "coordinateSource": "Approximate visitor anchor inside the paved upper lot; lot shape and its connection to the stairs agree with the official facility map (dossier §10). Not the cave mouth, the village or ferry, the lodge, or the camera point; the historical reference point is the cave opening in the river bluff below the lot.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-IL-cave-in-rock"
+     },
+     {
+      "key": "Public name",
+      "value": "Cave-in-Rock"
+     },
+     {
+      "key": "State",
+      "value": "Illinois"
+     },
+     {
+      "key": "County",
+      "value": "Hardin County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Paved upper cave-approach lot, Cave-in-Rock State Park"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Out and back by the signed state-park approach only, if open."
+     },
+     {
+      "key": "Town",
+      "value": "Cave-in-Rock vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -17585,6 +17837,70 @@
    }
   },
   {
+   "id": "HT-KS-rock-city-park",
+   "slug": "KS-rock-city-park",
+   "title": "Rock City: Kansas Boulders That Formed in Place",
+   "town": "Minneapolis vicinity",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": {
+    "lat": 39.08948,
+    "lon": -97.7332
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Rock City: Kansas Boulders That Formed in Place",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "39.08948",
+    "longitude": "-97.73320",
+    "coordinateSource": "Documented welcome-marker approach point on the drive north of Ivy Road, inside the named park boundary (dossier §5/§10). Public approach reference only — not a surveyed parking bay, the photographic position, or the center of the rock field.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-KS-rock-city-park"
+     },
+     {
+      "key": "Public name",
+      "value": "Rock City Park"
+     },
+     {
+      "key": "State",
+      "value": "Kansas"
+     },
+     {
+      "key": "County",
+      "value": "Ottawa County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Visitor entrance, 1051 Ivy Road, Rock City Park"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Posted visitor access and parking; short walk on the park grounds to the concretions."
+     },
+     {
+      "key": "Town",
+      "value": "Minneapolis vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-KS-abilene-rock-island-depot",
    "slug": "KS-abilene-rock-island-depot",
    "title": "Rock Island Depot, Abilene, the 1887 combination depot that outlived its railroad",
@@ -17873,6 +18189,70 @@
      {
       "key": "Release state",
       "value": "local draft; no publication, hunt or route activation"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-cedar-sink",
+   "slug": "KY-cedar-sink",
+   "title": "Cedar Sink: A Stream with the Roof Taken Off",
+   "town": "Brownsville vicinity",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": {
+    "lat": 37.15572,
+    "lon": -86.16041
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Cedar Sink: A Stream with the Roof Taken Off",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.15572",
+    "longitude": "-86.16041",
+    "coordinateSource": "Parking point selected inside the mapped Cedar Sink Trailhead lot — the FHWA inventory names the access (MACA route 0919) and the mapped lot footprint supports the point (dossier §5). Not a survey coordinate for the sink or its water.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-KY-cedar-sink"
+     },
+     {
+      "key": "Public name",
+      "value": "Cedar Sink"
+     },
+     {
+      "key": "State",
+      "value": "Kentucky"
+     },
+     {
+      "key": "County",
+      "value": "Edmonson County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cedar Sink Trailhead parking, Mammoth Cave National Park (MACA route 0919, off Cedar Sink Road)"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Signed path and stairs from the named trailhead; the visitor route does not lead into a Mammoth Cave tour."
+     },
+     {
+      "key": "Town",
+      "value": "Brownsville vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -22294,6 +22674,70 @@
      {
       "key": "Status",
       "value": "research draft; Michigan seed catalog; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MI-miners-castle",
+   "slug": "MI-miners-castle",
+   "title": "Miners Castle: The Turret That Fell",
+   "town": "Munising vicinity",
+   "state": "Michigan",
+   "stateCode": "MI",
+   "coordinates": {
+    "lat": 46.493682,
+    "lon": -86.550531
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Miners Castle: The Turret That Fell",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "46.493682",
+    "longitude": "-86.550531",
+    "coordinateSource": "National Park Service meeting pin for the wooden pavilion at the Miners Castle visitor area (dossier §10). Not the turret, a parking stall, or a route down the cliff.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-MI-miners-castle"
+     },
+     {
+      "key": "Public name",
+      "value": "Miners Castle"
+     },
+     {
+      "key": "State",
+      "value": "Michigan"
+     },
+     {
+      "key": "County",
+      "value": "Alger County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Miners Castle visitor area pavilion, end of Miners Castle Road (H-11), Pictured Rocks National Lakeshore"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Signed public parking at the end of H-11 when the road is open; paved route from the visitor area to the public upper viewpoint."
+     },
+     {
+      "key": "Town",
+      "value": "Munising vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -35248,6 +35692,66 @@
    }
   },
   {
+   "id": "HT-NE-toadstool-geologic-park",
+   "slug": "NE-toadstool-geologic-park",
+   "title": "Toadstool Geologic Park: A Roof Too Heavy for Its Stem",
+   "town": "Crawford vicinity",
+   "state": "Nebraska",
+   "stateCode": "NE",
+   "coordinates": {
+    "lat": 42.85805556,
+    "lon": -103.5838889
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Toadstool Geologic Park: A Roof Too Heavy for Its Stem",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "42.85805556",
+    "longitude": "-103.5838889",
+    "coordinateSource": "Signed public arrival anchor from the United States Forest Service (dossier §5). The point represents the recreation site, not a surveyed parking space or an individual fossil.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-NE-toadstool-geologic-park"
+     },
+     {
+      "key": "Public name",
+      "value": "Toadstool Geologic Park"
+     },
+     {
+      "key": "State",
+      "value": "Nebraska"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Toadstool Geologic Park signed recreation site and day-use parking, Oglala National Grassland"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Drive to the day-use area and interpretive kiosk, with an optional walk into the badlands; unsuitable road conditions can prevent even the no-hike stop."
+     },
+     {
+      "key": "Town",
+      "value": "Crawford vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-NV-boulder-city-dam-workers",
    "slug": "NV-boulder-city-dam-workers",
    "title": "Boulder City dam workers: the household behind the job",
@@ -39644,6 +40148,70 @@
      {
       "key": "Status",
       "value": "research draft; published with its gaps printed; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NY-kaaterskill-falls",
+   "slug": "NY-kaaterskill-falls",
+   "title": "Kaaterskill Falls: The Ledge Between Two Drops",
+   "town": "Haines Falls vicinity",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": {
+    "lat": 42.19575,
+    "lon": -74.063433
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Kaaterskill Falls: The Ledge Between Two Drops",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "42.19575",
+    "longitude": "-74.063433",
+    "coordinateSource": "Approximate visitor anchor inside the named Laurel House Road public lot (dossier §10). Not the creek, the crest, the platform, or a claimed camera position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-NY-kaaterskill-falls"
+     },
+     {
+      "key": "Public name",
+      "value": "Kaaterskill Falls"
+     },
+     {
+      "key": "State",
+      "value": "New York"
+     },
+     {
+      "key": "County",
+      "value": "Greene County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Laurel House Road public lot, Town of Hunter, Kaaterskill Wild Forest"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Follow the signed firm-gravel branch to the public upper observation platform and return to the lot by that route; if notices close the approach, do not substitute a scramble or a road shoulder."
+     },
+     {
+      "key": "Town",
+      "value": "Haines Falls vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -44410,6 +44978,70 @@
      {
       "key": "Release state",
       "value": "local draft for QC; current-mode archive-only; no upload, outreach, approval or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OR-painted-hills-overlook",
+   "slug": "OR-painted-hills-overlook",
+   "title": "Painted Hills Overlook: A Hillside Made of Old Ground",
+   "town": "Mitchell vicinity",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": {
+    "lat": 44.65016,
+    "lon": -120.26728
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Painted Hills Overlook: A Hillside Made of Old Ground",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "44.65016",
+    "longitude": "-120.26728",
+    "coordinateSource": "Approximate position in the named Painted Hills Overlook public parking loop, matched to the NPS approach and site map (dossier §10). Not the Carroll Rim pullout, a trail-end marker, the camera point, or a place to step onto a hill.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-OR-painted-hills-overlook"
+     },
+     {
+      "key": "Public name",
+      "value": "Painted Hills Overlook"
+     },
+     {
+      "key": "State",
+      "value": "Oregon"
+     },
+     {
+      "key": "County",
+      "value": "Wheeler County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Painted Hills Overlook public parking loop, Painted Hills Unit, John Day Fossil Beds National Monument"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Walk the signed overlook route and return to the same lot."
+     },
+     {
+      "key": "Town",
+      "value": "Mitchell vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
@@ -50672,6 +51304,70 @@
    }
   },
   {
+   "id": "HT-UT-bryce-natural-bridge",
+   "slug": "UT-bryce-natural-bridge",
+   "title": "Natural Bridge Overlook: The Hole Above the Creek",
+   "town": "Bryce Canyon City vicinity",
+   "state": "Utah",
+   "stateCode": "UT",
+   "coordinates": {
+    "lat": 37.532111825,
+    "lon": -112.260041394
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Natural Bridge Overlook: The Hole Above the Creek",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.532111825",
+    "longitude": "-112.260041394",
+    "coordinateSource": "NPS map pin for the Natural Bridge turnout (dossier §5). Visitor arrival anchor only — not the arch, a calculated midpoint of the span, or the camera position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-UT-bryce-natural-bridge"
+     },
+     {
+      "key": "Public name",
+      "value": "Natural Bridge Overlook"
+     },
+     {
+      "key": "State",
+      "value": "Utah"
+     },
+     {
+      "key": "County",
+      "value": "Garfield County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Natural Bridge turnout on the Southern Scenic Drive, Bryce Canyon National Park"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Paved road overlook with a short walk from the car; keep to the public stop."
+     },
+     {
+      "key": "Town",
+      "value": "Bryce Canyon City vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-UT-ogden-union-station",
    "slug": "UT-ogden-union-station",
    "title": "Ogden Union Station, the 1924 station on the burned station's foundation",
@@ -52251,6 +52947,66 @@
    }
   },
   {
+   "id": "HT-WA-drumheller-channels",
+   "slug": "WA-drumheller-channels",
+   "title": "Drumheller Channels: A Small Creek in a Flood’s Country",
+   "town": "Othello vicinity",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": {
+    "lat": 46.93678,
+    "lon": -119.24465
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Drumheller Channels: A Small Creek in a Flood’s Country",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "46.93678",
+    "longitude": "-119.24465",
+    "coordinateSource": "Interior point verified in mapped parking polygon 44887628 (OpenStreetMap), tied to the USFWS route map and WTA’s named trailhead (dossier §10). Not the separate McManamon Road overlook, a site boundary, or a camera coordinate.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WA-drumheller-channels"
+     },
+     {
+      "key": "Public name",
+      "value": "Drumheller Channels"
+     },
+     {
+      "key": "State",
+      "value": "Washington"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Shared Crab Creek / Rimrock Trailhead designated parking, west of South Morgan Lake Road, Columbia National Wildlife Refuge"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Drive to the public refuge lot when open; view the setting from the designated stop and nearby marked trail. No long hike, creek crossing, or roadside parking required."
+     },
+     {
+      "key": "Town",
+      "value": "Othello vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-WA-fort-vancouver",
    "slug": "WA-fort-vancouver",
    "title": "Fort Vancouver: the households beyond the stockade",
@@ -53610,6 +54366,70 @@
      {
       "key": "Governing CFR/spec",
       "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WV-grandview-main-overlook",
+   "slug": "WV-grandview-main-overlook",
+   "title": "Grandview Main Overlook: Where the Gorge Put the Railroad",
+   "town": "Beaver",
+   "state": "West Virginia",
+   "stateCode": "WV",
+   "coordinates": {
+    "lat": 37.83017,
+    "lon": -81.06312
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Grandview Main Overlook: Where the Gorge Put the Railroad",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.83017",
+    "longitude": "-81.06312",
+    "coordinateSource": "Official visitor arrival anchor (dossier §5). Arrival coordinates refer to the visitor center area, not the precise railing, the railroad, or the river below.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WV-grandview-main-overlook"
+     },
+     {
+      "key": "Public name",
+      "value": "Grandview Main Overlook"
+     },
+     {
+      "key": "State",
+      "value": "West Virginia"
+     },
+     {
+      "key": "County",
+      "value": "Raleigh County (public anchor)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Grandview Visitor Center area parking, New River Gorge National Park & Preserve"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Short walk from the main parking area to the established overlook deck."
+     },
+     {
+      "key": "Town",
+      "value": "Beaver"
+     },
+     {
+      "key": "Status",
+      "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
      }
     ]
    }
