@@ -4,33 +4,47 @@ Research draft · On Old Ground · Washington · Walla Walla County at visitor a
 
 ## 1. Trip gate
 
-The public approach is the Twin Sisters Rock trail off US 730, about two miles south of Wallula Junction, near highway milepost 4.1. Use the small parking pullout and the main signed trail. The trail climbs a short but exposed slope to the basalt pillars and a view into the gap. Adjacent land is private. Do not follow side paths beyond the public route. The National Park Service lists the landmark itself as not open to the public, and the Washington Trails Association separately identifies a different approach named Wallula Gap Overlook as inaccessible to hikers. Neither is the visitor anchor for this entry. Twin Sisters references describe no toilets or drinking water at the trailhead. [1–4]
+The public approach is the Twin Sisters Rock trail off US 730, about two miles south of Wallula Junction, near highway milepost 4.1. Use the small parking pullout and the main signed trail. The trail climbs a short but exposed slope to the basalt pillars and a view into the gap.
+
+Adjacent land is private. Do not follow side paths beyond the public route. The National Park Service lists the landmark itself as not open to the public, and the Washington Trails Association separately identifies a different approach named Wallula Gap Overlook as inaccessible to hikers. Neither is the visitor anchor for this entry.
+
+Twin Sisters references describe no toilets or drinking water at the trailhead. [1–4]
 
 ## 2. Story
 
-From the Twin Sisters path, the Columbia looks broad. Yet the biggest water to arrive here found the opening too small. This is the central fact of Wallula Gap. “Narrow” here is relative to the amount of water and the breadth of the basin upstream. The opening through the Horse Heaven Hills is large enough to carry the Columbia and the water it has received from the Snake River in ordinary conditions. During the major Ice Age floods, enough water arrived in a short interval to overwhelm that same outlet. Water continued to pass through while the level behind it rose. [1, 5–7]
+The Columbia looks broad from the Twin Sisters path. The gap through the Horse Heaven Hills was still too narrow for some of the Ice Age floods. Water kept going through while faster arrivals raised the level behind it. An opening that handles the modern Columbia and the Snake's contribution could not pass all that water at once.
 
-The walls and the gap have an older history than the floods. Thick volcanic basalt flows had accumulated across the region. Folding raised the Horse Heaven Hills as an anticline, meaning an arch in the rock layers. The Columbia eventually cut a route across that ridge. The late Ice Age floods did not have to find a completely new outlet across the hills. They used and reshaped an existing water gap. The layered basalt in the photograph is evidence of the rock framework and erosion, not a stack of separate flood deposits. [1, 5, 6]
+The gap wasn't new. Basalt had spread in thick flows, and folding had arched the layers into the Horse Heaven Hills. The Columbia cut across that ridge. The floods took the route already there and reshaped it. The basalt layers in the photo aren't layers of flood sediment.
 
-Downstream flow through a constriction can be immense and still lag behind the water arriving upstream. In the largest floods, water backed out into parts of the Pasco Basin and into tributary valleys. Geologists commonly call this temporary flood pond Lake Lewis. Its water level fell as the flow draining the basin caught up with the supply. It was not Glacial Lake Missoula: that lake was impounded upstream by ice in the Clark Fork system and supplied many of the floods, whereas Lake Lewis formed downstream in response to floodwater meeting an outlet too small to pass it all at once. It was also not the modern Columbia reach seen from the trail. [1, 5–7]
+Behind the bottleneck, water spread into the Pasco Basin and adjoining valleys. Geologists call that temporary water Lake Lewis. Lake Missoula, held back by ice on the Clark Fork, helped supply the floods. Lake Lewis was downstream and formed while floodwater waited on an outlet. It wasn't either the original ice-dammed lake or the stretch of Columbia you see today.
 
-The strongest clues to that temporary lake are scattered around the lowlands and valley margins rather than restricted to the gap walls. Backflooding left deposits in the Walla Walla and other valleys. Fine sediment could settle where ponded water slowed. Ice carrying rocks could float into places far from the main current. Gravel, rock fragments and flood elevations together give geologists constraints that a single modern view cannot. The gaps between recorded elevations and the buried details of the channel still require interpretation. [5–7]
+The clues aren't all in the gap. Sediment settled where the backed-up water slowed in places such as the Walla Walla Valley. Floating ice could carry rocks out of the main current. Deposits and their elevations help show how far the water reached. A look across the modern river can't settle every height or buried channel detail.
 
-In 1992, Jim O’Connor and Victor Baker reconstructed an approximate peak discharge of 10 million cubic meters per second, with an uncertainty of 2.5 million either way, at Wallula Gap. This was an estimate derived from field evidence and hydraulic reconstruction, not a gauged flow. It illustrates the scale of the largest event studied. It should not be treated as the typical discharge of every flood or converted into a fixed rate for however long Lake Lewis existed. The regional synthesis likewise distinguishes a range of stages, routes and deposits. [6, 7]
+In 1992 Jim O’Connor and Victor Baker reconstructed a peak flow here of about 10 million cubic meters per second, plus or minus 2.5 million. That was an estimate from field evidence and hydraulics, not a gauge reading. It isn't a typical flow for every flood or a rate that stayed fixed for the life of Lake Lewis.
+
+[1, 5–7] [1, 5, 6] [5–7] [6, 7]
 
 ## 3. Then and now
 
-Then, water used and eroded a bedrock opening while temporarily spreading across broad, lower terrain upstream. When the water dropped, the gap remained open and the deposits remained behind. The separated basalt towers of Twin Sisters stand within this larger landscape and make its erosional remnants easy to point out without treating the towers as a different catalog site. [1, 2, 5]
+Then, water used and eroded a bedrock opening while temporarily spreading across broad, lower terrain upstream. When the water dropped, the gap remained open and the deposits remained behind.
 
-Now, the Columbia flows through the water gap, and US 730 passes along the east side. From the public trail the contrast between the river, the confining walls and the high ground is still visible. Looking at the form of the outlet helps explain the temporary lake, even when there is no direct sign of its level at the spot where you stand. [1–4]
+The separated basalt towers of Twin Sisters stand within this larger landscape and make its erosional remnants easy to point out without treating the towers as a different catalog site. [1, 2, 5]
+
+Now, the Columbia flows through the water gap, and US 730 passes along the east side. From the public trail the contrast between the river, the confining walls and the high ground is still visible.
+
+Looking at the form of the outlet helps explain the temporary lake, even when there is no direct sign of its level at the spot where you stand. [1–4]
 
 ## 4. Surviving features and access
 
-The visit includes the designated pullout and main trail, not either rim as a general destination. The prominent features are the twin pillars, stretches of layered wall and the river running between them. The NPS photograph shows the river opening between dark walls. It depicts the gap itself and is not labeled as the exact view from the Twin Sisters trail. Do not use a photograph that shows only the adjacent pillars as evidence for the geometry of the whole gap. [1–5]
+The visit includes the designated pullout and main trail, not either rim as a general destination. The prominent features are the twin pillars, stretches of layered wall and the river running between them. The NPS photograph shows the river opening between dark walls.
+
+It depicts the gap itself and is not labeled as the exact view from the Twin Sisters trail. Do not use a photograph that shows only the adjacent pillars as evidence for the geometry of the whole gap. [1–5]
 
 ## 5. Public progression
 
-Start at the interpretive sign and follow the established route to a lawful viewpoint. Look upriver and across the narrowing before focusing on the pillars. Pick out the two bedrock walls and the lower path between them. Imagine an increasing flow arriving from the broad basin upstream. At first the river grows higher; once incoming water exceeds what the outlet can discharge, the basin starts storing more water. End by separating the visible modern river from that reconstructed flood stage. [1–3, 5, 6]
+Start at the interpretive sign and follow the established route to a lawful viewpoint. Look upriver and across the narrowing before focusing on the pillars. Pick out the two bedrock walls and the lower path between them. Imagine an increasing flow arriving from the broad basin upstream.
+
+At first the river grows higher; once incoming water exceeds what the outlet can discharge, the basin starts storing more water. End by separating the visible modern river from that reconstructed flood stage. [1–3, 5, 6]
 
 ## 6. Gaps and conflicts
 
@@ -51,7 +65,9 @@ Start at the interpretive sign and follow the established route to a lawful view
 
 ## 8. Optional observations
 
-Trace the difference between where floodwater flowed fastest and where it had room to spread and slow. Would the best evidence of the temporary lake be in the deep opening, or behind it in a tributary valley? The site is a good example of why a single geological event leaves different clues at different distances from the main channel. [5–7]
+Trace the difference between where floodwater flowed fastest and where it had room to spread and slow. Would the best evidence of the temporary lake be in the deep opening, or behind it in a tributary valley?
+
+The site is a good example of why a single geological event leaves different clues at different distances from the main channel. [5–7]
 
 ## 9. Sources
 

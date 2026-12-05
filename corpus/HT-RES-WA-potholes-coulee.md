@@ -4,33 +4,45 @@ Research draft · On Old Ground · Washington · Grant County
 
 ## 1. Trip gate
 
-Use the Washington Department of Fish and Wildlife’s Ancient Lakes Trailhead at the end of Ancient Lakes Road on Babcock Bench, southwest of Quincy. This is the lower approach to Potholes Coulee. It is not the gate on the upper Quincy Lakes road and not an access point for Potholes Reservoir. WDFW identifies the trailhead and maps its parking approach. Use the designated road and parking area, with a Discover Pass or applicable WDFW Vehicle Access Pass. For this entry, follow the established lower approach toward the north alcove. The visit does not require scrambling over the rock rib, crossing the rim, or attempting to reach both basins. Check current WDFW alerts and road conditions before driving. The unit’s separately listed Vantage Road rockfall affects Frenchman Coulee, not the trailhead selected here. [1–4]
+Use the Washington Department of Fish and Wildlife’s Ancient Lakes Trailhead at the end of Ancient Lakes Road on Babcock Bench, southwest of Quincy. This is the lower approach to Potholes Coulee. It is not the gate on the upper Quincy Lakes road and not an access point for Potholes Reservoir.
+
+WDFW identifies the trailhead and maps its parking approach. Use the designated road and parking area, with a Discover Pass or applicable WDFW Vehicle Access Pass. For this entry, follow the established lower approach toward the north alcove.
+
+The visit does not require scrambling over the rock rib, crossing the rim, or attempting to reach both basins. Check current WDFW alerts and road conditions before driving. The unit’s separately listed Vantage Road rockfall affects Frenchman Coulee, not the trailhead selected here. [1–4]
 
 ## 2. Story
 
-Potholes Coulee is easier to make sense of when you think first about what is missing. Two rounded alcoves have been excavated into the western edge of the Quincy Basin, with a blade of rock between them. The northern alcove contains Ancient Lakes. Dusty Lake lies beneath the southern one. The lakes draw the eye, but the cliffs that enclose them and the floor beneath them are the main geological evidence. They preserve a double cataract, a pair of excavated waterfall heads in the basalt. [1, 5, 6]
+At Potholes Coulee, look for two curved walls where the ground has been cut away. Ancient Lakes sit in the northern alcove and Dusty Lake below the southern one. A blade of rock separates them. Water still sits in the coulee, but the walls are the evidence of two waterfalls that once cut back into basalt.
 
-The rock itself is older than that carving. Miocene lava flows of the Columbia River Basalt Group accumulated one over another. Later deformation helped organize the high and low ground that the floods encountered. The bench and its rock wall are not a single feature made all at once. The pre-existing ridge controlled where water could get across the western margin of the basin, while joints and changes between flows gave it surfaces along which to remove rock. That is why it helps to look for both solid layers and the places where entire layers appear to have been cut away. [5–7]
+The basalt is older than the alcoves. Miocene eruptions laid one Columbia River Basalt Group flow over another. Later deformation shaped the high and low ground. When Ice Age floods reached the western edge of the Quincy Basin, the ridge helped decide where they could get across it. Joints and boundaries gave the water places to work.
 
-Vast flows entering the Quincy Basin during the late Ice Age sought exits. Potholes was one of the western routes toward the Columbia. Water falling over a basalt brink concentrated energy below it. Blocks could be pried out along joints and removed, and the failure of the face moved the brink back toward the source. This is what recessional cataract means: the rock edge retreats against the direction the water flows. A depression below the headwall can persist after the fall has ceased. Potholes Coulee preserves the shapes of that process in both arms, but no one standing at a present-day lake sees an intact Ice Age waterfall. [1, 5–7]
+Falling water could pry blocks loose beneath the brink. As rock fell away, the brink moved upstream even as the water went downhill. That's what a recessional cataract does. A hollow beneath it can outlast the waterfall. Neither present lake is evidence that its Ice Age fall is still running.
 
-Much of the landscape is erosional, but not all of it. Detailed mapping in the coulee identifies gravel bars and large bedforms in addition to exposed benches and headwalls. As floodwater left one restriction or entered a wider space, it could slow enough to deposit debris. Later windblown sediment, talus and slope movement partly covered those deposits. The result is a record of both removal and accumulation. A flat surface might be a ledge cut in basalt, or it might sit on sediment deposited by a later part of the same system. The field mapping matters because shape alone does not always settle the difference. [5, 6]
+The flood didn't only take rock away. Where water slowed, it left sediment. Mapping has found gravel bars and large bedforms along with exposed bedrock. Windblown sediment, loose rock and later slope movement cover parts of that record. From the trail, a flat patch might be a ledge cut into the basalt or a deposit left behind.
 
-In the early twentieth century, J Harlen Bretz examined an apparently abandoned pair of cataracts plotted as “The Potholes” on the Quincy topographic sheet. His 1923 article describes the two rock basins at the foot of the cataracts and gives a profile in figure 7. The form did not fit the work of the small amounts of water an observer could see flowing there. These sorts of observations helped make the case for large-scale flood erosion. Bretz’s observation of the form and later work on how often, when and by what route Lake Missoula drained are related questions, not the same discovery. [1, 5, 7]
+J Harlen Bretz described the paired cataracts in 1923. His figure 7 shows basins that had carried vastly greater flows than those people could see in his day. That helped him make the case for large floods. How often Lake Missoula drained, and which routes its water took, are different questions.
+
+[1, 5, 6] [5–7] [1, 5–7] [5, 6] [1, 5, 7]
 
 ## 3. Then and now
 
 Then, the floods eroded the basalt and also carried and left sediment in the coulee. The depressions that could hold lakes are old, but they do not guarantee that modern water is an uninterrupted remnant of one flood. [1, 5–7]
 
-Now, landscape hydrology includes seepage and return flow associated with the Columbia Basin Project. The NPS distinguishes the lakes at the base of the cataracts from upper lakes such as Burke, Stan Coffin, Quincy and Evergreen, which receive irrigation water. WDFW describes irrigation seepage filling potholes within the wildlife area. A field guide records an episode of irrigation wastewater entering the northern arm after delivery of water to Western Quincy Basin began in 1952. The modern ecology is part of that later history. It is not evidence that the high-discharge cataract is still operating. [1, 2, 5]
+Now, landscape hydrology includes seepage and return flow associated with the Columbia Basin Project. The NPS distinguishes the lakes at the base of the cataracts from upper lakes such as Burke, Stan Coffin, Quincy and Evergreen, which receive irrigation water. WDFW describes irrigation seepage filling potholes within the wildlife area.
+
+A field guide records an episode of irrigation wastewater entering the northern arm after delivery of water to Western Quincy Basin began in 1952. The modern ecology is part of that later history. It is not evidence that the high-discharge cataract is still operating. [1, 2, 5]
 
 ## 4. Surviving features and access
 
-From the lower approach, the approach itself is on Babcock Bench. The practical aim is to observe the northern arm and its steep flanks from the established trail. Ancient Lakes are useful visual markers for the north alcove. Dusty Lake belongs to the south arm, not to a separate named entry. The first photo captures one part of the coulee with cliff, broken slopes and standing water. Its item record does not specify its exact vantage or identify each individual pool. It does not show both full alcoves in one unobstructed plan view. [1–3, 5]
+From the lower approach, the approach itself is on Babcock Bench. The practical aim is to observe the northern arm and its steep flanks from the established trail. Ancient Lakes are useful visual markers for the north alcove. Dusty Lake belongs to the south arm, not to a separate named entry.
+
+The first photo captures one part of the coulee with cliff, broken slopes and standing water. Its item record does not specify its exact vantage or identify each individual pool. It doesn't show both full alcoves in one unobstructed plan view. [1–3, 5]
 
 ## 5. Public progression
 
-Start at the WDFW-mapped lower trailhead. At the north-arm approach, look along the curve of the wall and then down to the floor. Compare stacked rock layers with the softer-looking apron of broken rock below. Use the upper edge of the headwall to picture where falling water had to go, and the enclosed floor to consider where turbulence and later standing water could collect. Return by the established public route. A full view of the other alcove is not needed to understand the shared rock divider. [1–3, 5]
+Start at the WDFW-mapped lower trailhead. At the north-arm approach, look along the curve of the wall and then down to the floor. Compare stacked rock layers with the softer-looking apron of broken rock below.
+
+Use the upper edge of the headwall to picture where falling water had to go, and the enclosed floor to consider where turbulence and later standing water could collect. Return by the established public route. A full view of the other alcove is not needed to understand the shared rock divider. [1–3, 5]
 
 ## 6. Gaps and conflicts
 
@@ -51,7 +63,9 @@ Start at the WDFW-mapped lower trailhead. At the north-arm approach, look along 
 
 ## 8. Optional observations
 
-Find the border between level rock layers and the sloping rubble below them. Treat a photograph of the lake as the start of a question: was the space for the lake cut out, or was the lake created when water later entered an already existing space? Compare a cross-section from the Bretz paper with the field guide map of the two arms. [5–7]
+Find the border between level rock layers and the sloping rubble below them. Treat a photograph of the lake as the start of a question: was the space for the lake cut out, or was the lake created when water later entered an already existing space?
+
+Compare a cross-section from the Bretz paper with the field guide map of the two arms. [5–7]
 
 ## 9. Sources
 

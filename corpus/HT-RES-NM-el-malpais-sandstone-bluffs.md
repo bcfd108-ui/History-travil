@@ -4,23 +4,33 @@ Division NM • Research draft • Checked December 4, 2026
 At the end of a gravel road south of Grants, a pale ledge looks out across the dark ground of El Malpais. If all you notice is the color, you have missed the best part. The ledge is old sedimentary rock; much of the dark ground below is the result of comparatively recent eruptions. You can stand in one place and see what happens when young lava takes the low ground beside a cliff it did not make. [1–4]
 
 ## 1. Trip gate
-This is the National Park Service's Sandstone Bluffs Overlook in El Malpais National Monument, on the east side of the volcanic landscape. The park maps access by a 1.5-mile gravel spur off New Mexico Highway 117. Use the designated parking and overlook area when the road and stop are open. The park's directions and current conditions are separate from the map pin. Do not treat the pin as a turn from the highway or as a route across the basalt. The park describes unguarded drop-offs and prohibits rock climbing; a view back from the edge is enough to read the contrast. This is not the Lava Falls hike or the east trailhead of the Zuni-Acoma Trail. [1, 2, 5, 6]
+This is the National Park Service's Sandstone Bluffs Overlook in El Malpais National Monument, on the east side of the volcanic landscape. The park maps access by a 1.5-mile gravel spur off New Mexico Highway 117. Use the designated parking and overlook area when the road and stop are open.
+
+The park's directions and current conditions are separate from the map pin. Do not treat the pin as a turn from the highway or as a route across the basalt. The park describes unguarded drop-offs and prohibits rock climbing; a view back from the edge is enough to read the contrast.
+
+This isn't the Lava Falls hike or the east trailhead of the Zuni-Acoma Trail. [1, 2, 5, 6]
 
 ## 2. The story
-Start close to your feet. The park identifies Dakota Sandstone at the overlook. That name records a material and a place in a geologic sequence; it does not mean every light-colored rock visible across the monument is Dakota. Sedimentary rock is built from material deposited first, then buried and consolidated. Dakota strata in the region belong to a much older landscape than the basalt spread out below. The cliff face and fractures are the result of subsequent exposure and erosion. Nothing about their straight or angular edges requires hot material to have burst from the ledge. [1, 3]
+Start with the rock under the overlook. The park identifies it as Dakota Sandstone. Sand and other sediment were deposited, buried and hardened long before basalt spread across the lower ground. The exposed cliff and its angular fractures came later. They aren't evidence that lava shot out of this ledge, or that every pale rock in the view is Dakota.
 
-Now look low across the valley. The surface beyond the cliff includes basalt produced by the Zuni-Bandera volcanic field. Instead of falling from a cliff or arriving as grains on a beach, that material was molten when it moved into the landscape. The US Geological Survey describes many separate vents and flows in the volcanic field over a long period. The USGS puts the youngest eruption, the one that produced the McCartys flow, at roughly 3,000 years ago. The overlook is not the vent, and the dark landscape is not a single flow of uniform age all the way to the horizon. [3, 4, 7]
+Look down from the sandstone to the dark country. Molten rock from the Zuni-Bandera volcanic field spread there from many vents over a long time. USGS dates the youngest eruption, which produced the McCartys flow, to roughly 3,000 years ago. The overlook isn't a vent, and the field isn't one uniformly old flow.
 
-The difference in height is as useful as the difference in color. Lava can fill hollows, skirt obstructions and follow a low route. A high place in its way may stay above the flow, while a neighboring low place becomes part of the new basalt floor. In parts of El Malpais, older ground protrudes as islands surrounded by lava. These are called *kīpukas*. They are evidence that the advancing flow met pre-existing relief. An island with vegetation might draw the eye, but a tree-covered patch by itself does not establish whether it is older land, a sheltered part of the flow, or merely a place where plants have since taken hold. Map evidence, not color alone, makes that distinction. [3, 7]
+Lava follows low ground, fills hollows and can go around higher ground. At El Malpais some patches of older land stand inside a sea of lava. These islands are called *kīpukas*. Trees alone don't tell you whether a patch is old ground, sheltered flow surface or a place plants later colonized. The maps make that difference clearer.
 
-The basalt also changed shape as it cooled. The surface can solidify while lava continues to move beneath it. More lava entering beneath a crust can raise that crust rather than spilling immediately over it; field researchers call the process inflation. El Malpais is useful to scientists studying how such features form on Earth and how analogous surfaces can be interpreted on other worlds. From this stop you can recognize that the valley floor is not uniform without pretending to identify every small ridge, depression or flow margin in a distant view. Some of those details are better studied on mapped ground elsewhere. [4, 7]
+Sometimes the surface hardened while lava kept moving beneath it. Added lava could lift the crust rather than spill out immediately. Geologists call that inflation. El Malpais helps researchers understand such forms on Earth and similar surfaces on other worlds. The overlook shows that the floor isn't uniform, not enough to name every distant ridge.
 
-The cliff gives the relationship away. A pale surface stands high in the foreground. A different material fills a large area below it. Earlier sediment was turned into rock; erosion exposed that rock; volcanic events then spread younger rock across the low country. The mountain visible to the north is another landmark, not proof that every black flow started there. Stand far enough back to see the top of the bluff and the ground beyond in one frame. That is the observation this stop does better than a close look at an isolated piece of basalt. [1–4]
+Keep the pale bluff and the dark lowland in one view. Sediment hardened to rock, erosion uncovered it, and younger lava moved through the lower ground. The mountain to the north is a landmark, not proof that all the black flows came from it.
+
+[1, 3] [3, 4, 7] [3, 7] [4, 7] [1–4]
 
 ## 3. Then / now
-**Then:** sediment accumulated and became rock long before the young basalt was emplaced. The terrain already had high and low places when lava moved through it. McCartys is the youngest mapped flow of this larger volcanic field; older eruptions also left basalt in the area. Looking across it is not looking down at the synchronized product of one eruption. [3, 4, 7]
+**Then:** sediment accumulated and became rock long before the young basalt was emplaced. The terrain already had high and low places when lava moved through it. McCartys is the youngest mapped flow of this larger volcanic field; older eruptions also left basalt in the area.
 
-**Now:** a pale rocky rim stands above dark areas interrupted by patches of trees and other vegetation. The latter may partly mask the rock in daylight. The elevation difference lets visitors see a broad part of the lava landscape without walking on the rough flow surface. The gravel access and parking are modern provisions, not traces of lava or of earlier travel. [1, 2, 5, 8]
+Looking across it is not looking down at the synchronized product of one eruption. [3, 4, 7]
+
+**Now:** a pale rocky rim stands above dark areas interrupted by patches of trees and other vegetation. The latter may partly mask the rock in daylight. The elevation difference lets visitors see a broad part of the lava landscape without walking on the rough flow surface.
+
+The gravel access and parking are modern provisions, not traces of lava or of earlier travel. [1, 2, 5, 8]
 
 ## 4. What remains
 - Dakota Sandstone at the public overlook, with ledges, joints and uneven exposures. The cap is not made of solidified McCartys lava.
@@ -49,7 +59,9 @@ The eruption age is rounded and refers to McCartys, not to each visible flow or 
 - SHA-256: **a157def0f3e9d401b2fbb243834f90b6c5587a8b9b7122f16e3365adfcc4e82e** — the packet source file (1600 × 900), hash verified against the Geology Wave 01 Part 1 packet manifest (SHA256SUMS) at Dash QC, December 4, 2026.
 
 ## 8. Look for this
-Look for one sheltered bend where the edge of the foreground cliff and the broad, dark terrain below show up together. Which one is the older rock? Which occupies low ground next to it? If you are tempted to interpret the black expanse as directly beneath the sandstone in stratigraphic order, test that thought. The younger lava is lower in elevation in this view because it spread into low ground beside the older ledge. Topographic height is not the same as geological age. [1, 3, 4]
+Look for one sheltered bend where the edge of the foreground cliff and the broad, dark terrain below show up together. Which one is the older rock? Which occupies low ground next to it?
+
+If you are tempted to interpret the black expanse as directly beneath the sandstone in stratigraphic order, test that thought. The younger lava is lower in elevation in this view because it spread into low ground beside the older ledge. Topographic height is not the same as geological age. [1, 3, 4]
 
 ## 9. Source trail
 1. [National Park Service: Sandstone Bluffs Overlook](https://www.nps.gov/places/elma-sandstone-bluffs-overlook.htm), visitor point, Dakota Sandstone and credited photo.

@@ -4,35 +4,53 @@ Research draft · On Old Ground · Montana · Missoula County
 
 ## 1. Trip gate
 
-Begin at the City of Missoula’s mapped M Trailhead on the east side of the University of Montana campus. This is the public approach to Mount Sentinel, not a pin dropped on the summit or one of the old shorelines. The university describes the hike to the M as steep, with thirteen switchbacks. Climbing is optional. The National Park Service also directs visitors to the city’s Kim Williams Nature Trail, a river-level alternative for observing the hillsides and the mouth of Hellgate Canyon without climbing either mountain. Mount Jumbo is part of the same geological story, but much of it closes seasonally for wildlife. This entry does not direct visitors onto Jumbo or rely on an exception to a closure. [1–5]
+Begin at the City of Missoula’s mapped M Trailhead on the east side of the University of Montana campus. This is the public approach to Mount Sentinel, not a pin dropped on the summit or one of the old shorelines. The university describes the hike to the M as steep, with thirteen switchbacks.
+
+Climbing is optional. The National Park Service also directs visitors to the city’s Kim Williams Nature Trail, a river-level alternative for observing the hillsides and the mouth of Hellgate Canyon without climbing either mountain. Mount Jumbo is part of the same geological story, but much of it closes seasonally for wildlife.
+
+This entry does not direct visitors onto Jumbo or rely on an exception to a closure. [1–5]
 
 ## 2. Story
 
-At first the lines look like paths. In the right light they continue almost level across the face of Mount Sentinel, one above the next. Similar marks cross Mount Jumbo north of the river. Together they record an inland lake, but they sit hundreds of feet above the modern Clark Fork. That difference in elevation is the first clue that an ordinary change in river level is not enough to explain them. These are old shorelines around the Missoula basin. [1, 6]
+At first the lines on Mount Sentinel look like paths. In the right light they run nearly level, one above the next. Look across the river for the same pattern on Mount Jumbo. These are old shorelines, hundreds of feet above the Clark Fork.
 
-The water that made them was held back far downstream. An advancing lobe of the Cordilleran Ice Sheet obstructed the Clark Fork drainage in northern Idaho. Water accumulated upstream into the lower parts of connected western Montana valleys. For the Missoula area that meant not only a lake where the river now runs, but a lake over land now occupied by streets and buildings. The cause of the impoundment is best read at the dam area near Lake Pend Oreille. The evidence of its height and changing shore environment is a different story, read here on the foreground hills of Missoula. [1, 6, 7]
+The dam was far downstream. A lobe of the Cordilleran Ice Sheet blocked the Clark Fork drainage in northern Idaho. Water rose into the connected valleys of western Montana, over ground that now holds Missoula streets and buildings. Near Lake Pend Oreille you can read what held the water back. Here you can see how high it stood and how its edge moved.
 
-A strandline is a remnant of a shoreline. At a level where water persists, waves can wear at a narrow band on a slope and create a ledge, sometimes accompanied by reworked material. When the water level shifts and persists again, another band may form. The University of Montana trails in this view climb by a human engineering pattern: they zig and reverse. The old benches mostly follow the contours. A single straight line is not sufficient evidence by itself. Look for multiple bands, continuity at similar levels and how the lines cross the slope in comparison with the climbing paths and small gullies. [1, 2, 6]
+At a steady level, waves can work on the same narrow band long enough to cut a ledge or leave reworked material. At another steady level, they can do it again. Compare those nearly level shelves with the university trails that zigzag uphill. One straight line isn't much evidence. Several continuing at similar heights are a better clue.
 
-Geologists agree that the lake did not remain at one level. They ask a harder question about what a given shoreline records. NPS describes a proposed association with repeated refilling and drainage, and a widespread interpretation that many benches represent winter periods of relatively steady level during lake rise. The two ideas concern different scales of the lake’s life. The lake could drain repeatedly without every visible bench marking a separate catastrophic release. Some stands might make stronger marks than others and some later erosion could erase a bench. Counting the stripes from a photograph is not a way to count the floods. [1, 7]
+The lake couldn't stay at one level forever. NPS describes repeated refilling and drainage, and the possibility that many benches mark relatively steady winter levels as water rose. A bench isn't a tally mark for a separate flood. Some stands would have left more evidence than others, and later erosion can take evidence away.
 
-The same distinction applies to age and elevation. A regional flood date does not directly date the shoreline next to your boot. A shoreline elevation above sea level is not the water depth at that spot, and the depth where the stadium stands would be different from the depth against the dam. The archived U.S. Geological Survey view identifies wave-cut benches on what its caption calls Sentinel Mountain. Its figure is useful for reading the pattern across the entire slope. Read it alongside the current landscape, rather than treating either as a bank-full picture of every stage of the old lake. [6–8]
+The USGS photograph calls the slope Sentinel Mountain and identifies the wave-cut benches. Compare its wider view with the lines on the hill now. A regional flood date doesn't date a particular bench. Its height above sea level is also not the depth that stood over the stadium or against the dam.
+
+[1, 6] [1, 6, 7] [1, 2, 6] [1, 7] [6–8]
 
 ## 3. Then and now
 
-Then, during the late Ice Age, the Clark Fork carried water toward an ice obstruction that sometimes forced water to pond across the basin. Wave action cut shoreline benches during stands at different elevations. When the obstruction failed, floodwater went downstream. The lines remained after the lake withdrew. The modern river did not inherit the same surface elevation as the lake. [1, 6, 7]
+Then, during the late Ice Age, the Clark Fork carried water toward an ice obstruction that sometimes forced water to pond across the basin. Wave action cut shoreline benches during stands at different elevations. When the obstruction failed, floodwater went downstream. The lines remained after the lake withdrew.
 
-Now, the concrete M and switchback trail provide a visual scale on Sentinel, while the white L locates the opposite hillside on Jumbo. The university says its M Trail dates to 1908 and the present concrete M to 1968. These comparatively recent markers are useful visual references, not part of the flood evidence. Farther down, the city river trail follows an old railroad corridor. That later ground use is incidental to the geology and is not a substitute history of the Milwaukee Road. [2, 4]
+The modern river did not inherit the same surface elevation as the lake. [1, 6, 7]
+
+Now, the concrete M and switchback trail provide a visual scale on Sentinel, while the white L locates the opposite hillside on Jumbo. The university says its M Trail dates to 1908 and the present concrete M to 1968. These comparatively recent markers are useful visual references, not part of the flood evidence.
+
+Farther down, the city river trail follows an old railroad corridor. That later ground use is incidental to the geology and is not a substitute history of the Milwaukee Road. [2, 4]
 
 ## 4. Surviving features and access
 
-The main features are horizontal to nearly horizontal benches noticeable on grassy slopes, particularly where light or light snow makes them stand out. Mount Sentinel is the visitor anchor and the first photo subject. Mount Jumbo is a second visible example of the same ancient lake around the same basin, not a second dossier. A winter visitor can look from lawful public ground without entering Jumbo’s closure areas. Public access does not confer permission to leave the established trail or approach closed terrain. [1–5]
+The main features are horizontal to nearly horizontal benches noticeable on grassy slopes, particularly where light or light snow makes them stand out. Mount Sentinel is the visitor anchor and the first photo subject.
 
-The adopted NPS image has a recognizable campus building in the foreground and Mount Sentinel behind it. The agency identifies the strandlines on the hill itself. Several faint bands can be distinguished from the zigzagging trail, especially when comparing them with the wider slope shown in the USGS figure. The adopted image is not presented as a photo from the M Trailhead or as an inventory of every visible line. [1, 6, 9]
+Mount Jumbo is a second visible example of the same ancient lake around the same basin, not a second dossier. A winter visitor can look from lawful public ground without entering Jumbo’s closure areas. Public access does not confer permission to leave the established trail or approach closed terrain. [1–5]
+
+The adopted NPS image has a recognizable campus building in the foreground and Mount Sentinel behind it. The agency identifies the strandlines on the hill itself. Several faint bands can be distinguished from the zigzagging trail, especially when comparing them with the wider slope shown in the USGS figure.
+
+The adopted image is not presented as a photo from the M Trailhead or as an inventory of every visible line. [1, 6, 9]
 
 ## 5. Public progression
 
-At the public approach, first locate the M and put the human trail aside as a visual reference. Scan across sections of open slope for long bands that continue at a similar level. If the light is flat or the grass makes them hard to see, compare notes with the USGS figure rather than inventing a line in the field. Then look down-valley toward the current river level and consider where the old shoreline would lie relative to today’s streets. If using the river-level option, stay on the city trail and use the view of the opposite slopes instead of assuming a summit hike is necessary. [1–4, 6]
+At the public approach, first locate the M and put the human trail aside as a visual reference. Scan across sections of open slope for long bands that continue at a similar level.
+
+If the light is flat or the grass makes them hard to see, compare notes with the USGS figure rather than inventing a line in the field. Then look down-valley toward the current river level and consider where the old shoreline would lie relative to today’s streets.
+
+If using the river-level option, stay on the city trail and use the view of the opposite slopes instead of assuming a summit hike is necessary. [1–4, 6]
 
 ## 6. Gaps and conflicts
 
@@ -53,7 +71,9 @@ At the public approach, first locate the M and put the human trail aside as a vi
 
 ## 8. Optional observations
 
-Can you find a band that stays level where the constructed path reverses direction? Next consider what you would need to compare points on opposite hillsides at the same absolute elevation. The shared lake provides a reason for comparing elevations across the valley, but perspective in a photograph can make different levels appear aligned. Treat the view as a way to ask a geologic question, not as a survey result. [1, 6]
+Can you find a band that stays level where the constructed path reverses direction? Next consider what you would need to compare points on opposite hillsides at the same absolute elevation.
+
+The shared lake provides a reason for comparing elevations across the valley, but perspective in a photograph can make different levels appear aligned. Treat the view as a way to ask a geologic question, not as a survey result. [1, 6]
 
 ## 9. Sources
 

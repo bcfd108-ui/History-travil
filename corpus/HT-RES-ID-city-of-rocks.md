@@ -2,24 +2,28 @@
 ICS Division ID • OP1 • R01 • Research checked 2026-11-19 UTC • Draft feedstock for QC only. No upload, publication, activation, outreach or field visit.
 
 ## 1. Trip gate
-**WINTER-CONDITIONAL, NOT CLEARED FOR A THROUGH-DRIVE.** NPS and IDPR were checked for current advisories. IDPR's dated November 2026–mid-April 2027 bulletin gives visitor-center hours Tuesday–Saturday 8:00–4:30, closed Sunday/Monday/holidays. Bath Rock water is shut off for the season; water is available at the visitor center. The bulletin advises approaching via **Almo**, not Oakley in winter, because roads can close for snow. It also flags November 20 power outages 8–9 a.m. and 4–5 p.m. in Almo/surrounding communities. These are retrieved notices, not a direct observation of a road. [1]
+**WINTER-CONDITIONAL, NOT CLEARED FOR A THROUGH-DRIVE.** NPS and IDPR were checked for current advisories. IDPR's dated November 2026–mid-April 2027 bulletin gives visitor-center hours Tuesday–Saturday 8:00–4:30, closed Sunday/Monday/holidays. Bath Rock water is shut off for the season; water is available at the visitor center.
 
-NPS says many roads are unmaintained and may be impassable late November–May. Its conditions page specifically warns about drifting and Emery Pass usually being impassable through winter. The fetched weather widget did not provide a current reading or route-by-route status; no individual trail was certified clear. Check manager bulletins, Idaho511 and forecast immediately before departure; cancel interior stops if surfaces, closures or daylight prevent a safe return. [2–3]
+The bulletin advises approaching via **Almo**, not Oakley in winter, because roads can close for snow. It also flags November 20 power outages 8–9 a.m. and 4–5 p.m. in Almo/surrounding communities. These are retrieved notices, not a direct observation of a road. [1]
+
+NPS says many roads are unmaintained and may be impassable late November–May. Its conditions page specifically warns about drifting and Emery Pass usually being impassable through winter. The fetched weather widget did not provide a current reading or route-by-route status; no individual trail was certified clear.
+
+Check manager bulletins, Idaho511 and forecast immediately before departure; cancel interior stops if surfaces, closures or daylight prevent a safe return. [2–3]
 
 The reserve's year-round opening does not promise vehicle access. Suggested visit length below assumes dry, open public approaches. Bring drinking water rather than relying on seasonal taps; no closed-road bypass or improvised snowy trail. This draft is not a winter driving clearance.
 
 ## 2. The story
-**Original interpretive framing:** The emigrants called the rocks a city because familiar buildings gave them a way to describe an unfamiliar landscape. But naming a place is not discovering an empty place. This visit should begin with homeland and end with the physical traces of travelers whose own imagined destinations lay elsewhere.
+The emigrants called the rocks a city. Buildings gave them a way to describe the shapes. But giving the place a new name didn't make it empty ground.
 
-NPS identifies the area as part of Shoshone homelands and describes Shoshone and Bannock use of pinyon nuts and other resources. Its archaeological account includes earlier occupation and Fremont-style ceramics. These are agency interpretations, not quotations from Tribal narrators, and do not turn every rock into a documented ceremonial site. [4]
+NPS identifies it as Shoshone homeland and describes Shoshone and Bannock use of pinyon nuts and other resources. Agency archaeology records earlier occupation and Fremont-style ceramics. That doesn't make every rock a documented ceremonial place or turn an agency summary into Tribal testimony.
 
-**The Tribe's published voice:** the Shoshone-Bannock Tribes' own history explains seasonal hunting, fishing and plant gathering across broad ancestral lands. Its contemporary account emphasizes protecting resources “for future generations.” That three-word excerpt comes from the Tribe's climate statement, not a City of Rocks oral history. The same Tribal publication describes present sovereign governments and community institutions. Tribal history belongs in the present tense as well as the past. No site-specific Tribal story, ritual or traditional name has been invented for this entry. [5]
+The Shoshone-Bannock Tribes' published history describes seasonal hunting, fishing and plant gathering across ancestral lands, and describes sovereign governments and community institutions today. Their climate statement calls for protecting resources “for future generations.” That phrase is from the statement, not a City of Rocks oral history. The homeland story is present as well as past.
 
-**Primary emigrant excerpt, agency transcription:** Margaret Frink wrote on July 17, 1850, “a sublime, strange, and wonderful scene”. Her passage describes the rocky landscape as buildings and notes the rejoining Salt Lake route. NPS publishes the transcription; the original manuscript/page has not been independently collated in this pass. Her impression is evidence of her perception, not an objective claim about Indigenous absence or a precise land survey. [6]
+On July 17, 1850, Margaret Frink called this “a sublime, strange, and wonderful scene” in the transcription NPS publishes. She likened the rocks to buildings and noted where the Salt Lake route rejoined. Her words tell us how the rocks looked to her. They aren't a survey or evidence of who first knew this ground.
 
-The site's historical network includes Twin Sisters, Pinnacle Pass, the Salt Lake Cutoff junction, and the later Kelton–Boise stage-station remnants at Emigrant Canyon Spring. Those are different components and periods, not one preserved wagon encampment. [7]
+Twin Sisters, Pinnacle Pass, the Salt Lake Cutoff junction and the later Kelton–Boise station remnants at Emigrant Canyon Spring tell stories from different places and times. The NPS landscape inventory connects tracks, inscriptions, and views. A name on one rock is part of the record, but so are the routes around the rocks and the ground those travelers crossed.
 
-The NPS Cultural Landscape Inventory identifies trail remnants, inscriptions and views as surviving California Trail-era characteristics. Their value lies in the relationship between route, water, rock and movement, not only an isolated signature. [8]
+[4] [5] [6] [7] [8]
 
 ## 3. Then / now
 - **Then:** travelers described a city of forms and compared rocks to familiar architecture. **Now:** a visitor can compare those metaphors with the landscape without assuming a precise diary viewpoint. [6]
@@ -47,7 +51,9 @@ Planning sequence, not a verified continuous winter route; allow roughly 60–90
 
 **Third, Register Rock or Camp Rock, whichever public approach is cleared:** read current interpretation first, then observe from the designated visitor surface. No need to complete both. Compare the extensive landscape with a small surviving human mark. [9]
 
-**End with the strongest story moment:** step back, without leaving the public path, and hold together the landscape, Tribal continuity and the emigrant's desire to be remembered. The present visitor's contribution is restraint: a record in the app, not another mark on the rock. This conclusion is our editorial recommendation, not a claimed Indigenous teaching.
+**End with the strongest story moment:** step back, without leaving the public path, and hold together the landscape, Tribal continuity and the emigrant's desire to be remembered. The present visitor's contribution is restraint: a record in the app, not another mark on the rock.
+
+This conclusion is our editorial recommendation, not a claimed Indigenous teaching.
 
 Optional Twin Sisters/route-junction interpretation belongs only in a later manager-cleared circuit; it is not required for this winter-ready short version. Return the way confirmed open, never through Emery Pass merely to complete a loop. [3,7]
 
@@ -61,13 +67,13 @@ Optional Twin Sisters/route-junction interpretation belongs only in a later mana
 - No originating Tribal oral-history recording, manuscript folio for Frink, safe current photo point, or verified NRHP database number has been obtained here. Leave fields blank rather than borrow identifiers from similarly named places.
 
 ## 7. Photo record
-**Archival candidate A — rights restricted, not cleared for app publication:** “City of Rocks [2],” Kyle Laughlin photograph collection, University of Idaho, **PG 99-035-071**, digital item **lumber1408**. Catalog date: undated. Rights: in copyright, educational use permitted; other reproduction requires rights review. The indexed catalog was read, but a later direct fetch missed cache; the image itself was not inspected in this pass. Do not pair it with a guessed rock or modern bearing. [13]
+**First photograph, modern reserve view:** U.S. Geological Survey, *City of Rocks*. The source identifies a view near the Upper North Fork Circle Creek Trailhead and marks the item Public Domain. The downloaded photograph shows rounded and jointed granite outcrops above shrubs and more distant hills. November 26, 2005 is the item date, not a separately verified capture date. No camera position or repeat-photo route is assigned. [14]
 
-**Agency candidate B — modern reference, not emigrant-era image:** USGS “City of Rocks,” page dated November 26, 2005, describes a view near Upper North Fork Circle Creek Trailhead by the western boundary. Page explicitly states public domain. Numeric accession ID: [blank]. Image/download inspection and exact view matching remain pending. [14]
+**Rights-held archive candidate, not reproduced:** “City of Rocks [2],” Kyle Laughlin photograph collection, University of Idaho, PG 99-035-071, digital item lumber1408. Undated, in copyright, educational use permitted; other reuse not cleared. Image not inspected. [13]
 
-**Historic-map/context record:** NPS Cultural Landscape Inventory, reference **2186840**, certified revision October 2009, documents landscape relationships; not a new field survey. [8]
+**Landscape context:** NPS Cultural Landscape Inventory 2186840, certified revision October 2009. It relates the routes and features. It isn't a new field survey. [8]
 
-**Photo Point (APPROXIMATE): not assigned.** None of these records establishes a safe, repeatable public standing point for this trip. Latitude: [blank]. Longitude: [blank]. Scope: [blank]. The first field photograph must record date, public standing location, direction and obstructions, without touching cultural resources or including identifiable visitors. Do not synthesize a “now” image.
+No Photo Point. The reserve's public arrival locator is not a camera point or winter clearance.
 
 ## 8. Candidate finds
 All candidates **DISABLED pending field QC**. Keys deliberately blank. No timers rewarding unsafe access.

@@ -4,33 +4,47 @@ Research draft · On Old Ground · Oregon · Multnomah County
 
 ## 1. Trip gate
 
-Go to Portland Women’s Forum State Scenic Viewpoint on the Historic Columbia River Highway near Corbett. The Oregon State Parks stop looks across to Crown Point and gives a clearer view of the cliff profile than standing on the cliff top does. Use the public parking and designated viewing area. Oregon State Parks lists the viewpoint as accessible. This stop does not require a walk along the highway, a descent down the slope, or entrance to Vista House. Highway access and weather can change. Check the current park and road information rather than relying on the dates of past roadwork notices. [1–3]
+Go to Portland Women’s Forum State Scenic Viewpoint on the Historic Columbia River Highway near Corbett. The Oregon State Parks stop looks across to Crown Point and gives a clearer view of the cliff profile than standing on the cliff top does. Use the public parking and designated viewing area.
+
+Oregon State Parks lists the viewpoint as accessible. This stop does not require a walk along the highway, a descent down the slope, or entrance to Vista House. Highway access and weather can change. Check the current park and road information rather than relying on the dates of past roadwork notices. [1–3]
 
 ## 2. Story
 
-The small building on Crown Point makes the larger rock shape easier to find. Look just below it. The cliff projects toward the river, with its face exposed across the intervening slope. The central geological surprise is that some of the rock making this high promontory accumulated in a low place: the canyon of an ancestral Columbia River. Much later, erosion cut around and exposed the resistant fill. What now stands high did not begin as an isolated pinnacle. [2, 4–6]
+Find the Vista House first, then look below it. The cliff projecting over the Columbia is made partly of rock that once filled a low place: an older river canyon. Erosion took away enough of the surrounding ground to leave that resistant fill standing high.
 
-This happened long before the Missoula Floods. In the Miocene, extensive outpourings of basalt spread across the Pacific Northwest. They did not encounter a perfectly flat surface. Where one major flow reached the ancestral river valley near modern Crown Point, the landscape guided it into the existing channel. Geological maps identify the fill here with the Priest Rapids Member of the Wanapum Basalt in the Columbia River Basalt Group. USGS describes a particularly thick section near the axis of the former channel at Crown Point. The thickness of the fill is a measure of how much material accumulated. It is not the height of today’s observation area above the river. [4–6]
+In the Miocene, millions of years ahead of the Missoula Floods, basalt traveled over uneven country. Near modern Crown Point, a large flow followed the old Columbia valley. Geologists assign it to the Priest Rapids Member of the Wanapum Basalt. USGS maps a thick section toward the middle of the old channel. That thickness measures fill, not the height from the modern river to the viewpoint.
 
-The lower part makes the encounter between hot rock and water tangible. Lava meeting water can chill rapidly and break into angular glassy particles. Geologists call the fragmented material hyaloclastite. Some of it was later moved and layered by water before more coherent lava accumulated over it. The Washington geological field guide describes a relatively thick fragmental, altered basal zone and a much thicker part above it that solidified and developed different joint patterns. The USGS map publication distinguishes more orderly columns in one zone and irregular fractures in another. These patterns show cooling and deposition in the ancient channel. They do not require the later Ice Age floods to have been there when the lava cooled. [4, 5]
+At the bottom, lava meeting water could cool suddenly and shatter into sharp, glassy pieces called hyaloclastite. Water reworked and layered some of that material. Solid lava then covered it. The field studies describe a thick broken zone below and thicker, coherent basalt above, with changes in jointing from ordered columns to irregular fractures. You don't need Ice Age water to explain cooling in the old canyon.
 
-The river did not keep its Miocene channel position and profile indefinitely. Subsequent valley development, uplift and erosion cut a gorge across the volcanic landscape. In the late Pleistocene, the large floods moving down the Columbia added severe erosion, removing more vulnerable material and exposing resistant basalt at places such as Crown Point. The flood story helps explain the prominence of the present cliff. It does not explain the origin of the basalt itself or assign the entire Columbia River Gorge to one event. [2, 4, 6, 7]
+The Columbia didn't hold to that Miocene route forever. Uplift and erosion developed the gorge. Late Ice Age floods removed more vulnerable rock and helped expose the resistant bluff. That makes the cliff easier to see. It doesn't explain where the lava came from or make the gorge the work of one flood.
 
-There are two kinds of evidence here. What the visitor can see from the public viewpoint is the relative resistance of the projecting mass, its exposed faces and the way the modern river runs below it. What the geological study adds is where the earlier channel lay, how its fill was formed and how rocks of different texture are arranged. That distinction is worth keeping. The upper line of trees, the cliff base and the top of the visible outcrop are not reliable substitute markers for measured geological unit boundaries. The site reads best as an exposed cross section, not a set of lines traced from a single photograph. [2, 4–7]
+From the public viewpoint you can read a projecting cliff and a river far below. Geological mapping adds the position of the old channel and the structure of the fill. A treeline or the edge of a shadow isn't a measured boundary between the rock units.
+
+[2, 4–6] [4–6] [4, 5] [2, 4, 6, 7] [2, 4–7]
 
 ## 3. Then and now
 
-Then, an older river channel was cut and later filled by volcanic and reworked fragmental material. Solidified basalt remained resistant as the valley changed. Later floodwater occupied and scoured the much younger gorge. The point is a record of both an infill event and the removal of surrounding material, separated by millions of years. [2, 4–7]
+Then, an older river channel was cut and later filled by volcanic and reworked fragmental material. Solidified basalt remained resistant as the valley changed. Later floodwater occupied and scoured the much younger gorge.
 
-Now, the Historic Columbia River Highway and Vista House provide human scale on the crest. Oregon State Parks dates the building’s opening to 1918. That history helps a visitor identify the right cliff in the view, but the geology entry’s physical story is the projecting rock mass, not the architecture of the building. Across the intervening draw, the Women’s Forum viewpoint is the public anchor that makes the shape visible. [1–3]
+The point is a record of both an infill event and the removal of surrounding material, separated by millions of years. [2, 4–7]
+
+Now, the Historic Columbia River Highway and Vista House provide human scale on the crest. Oregon State Parks dates the building’s opening to 1918. That history helps a visitor identify the right cliff in the view, but the geology entry’s physical story is the projecting rock mass, not the architecture of the building.
+
+Across the intervening draw, the Women’s Forum viewpoint is the public anchor that makes the shape visible. [1–3]
 
 ## 4. Surviving features and access
 
-Look for the exposed faces and the buttress-like profile of Crown Point to the right of the river view. On a clear day, Vista House is a small locator above the wooded face. The USFS photograph distributed by USGS shows the point in that wider setting, not simply the building or a view with the photographer standing on top of the promontory. Most of the fine detail about volcanic textures is too distant to verify from the viewpoint. Do not cross barriers to seek a closer exposure. [1, 2, 4, 8]
+Look for the exposed faces and the buttress-like profile of Crown Point to the right of the river view. On a clear day, Vista House is a small locator above the wooded face.
+
+The USFS photograph distributed by USGS shows the point in that wider setting, not simply the building or a view with the photographer standing on top of the promontory. Most of the fine detail about volcanic textures is too distant to verify from the viewpoint.
+
+Do not cross barriers to seek a closer exposure. [1, 2, 4, 8]
 
 ## 5. Public progression
 
-At the designated Women’s Forum viewpoint, locate the small building first. Shift your eye down to the projecting mass below it and then toward the river. Imagine a section of the ancient channel filled with new material rather than an empty valley carved into the present rock face. Then return to the actual landscape and trace where the current river is, not where you assume the old river must have been. Use the geological field section as context for interpreting the view. This sequence does not require a second stop. [1, 2, 4–6]
+At the designated Women’s Forum viewpoint, locate the small building first. Shift your eye down to the projecting mass below it and then toward the river. Imagine a section of the ancient channel filled with new material rather than an empty valley carved into the present rock face.
+
+Then return to the actual landscape and trace where the current river is, not where you assume the old river must have been. Use the geological field section as context for interpreting the view. This sequence does not require a second stop. [1, 2, 4–6]
 
 ## 6. Gaps and conflicts
 
@@ -51,7 +65,9 @@ At the designated Women’s Forum viewpoint, locate the small building first. Sh
 
 ## 8. Optional observations
 
-Imagine the lower river valley filled with lava and debris, then the surrounding material removed over time. What tells you today’s highest feature was once on the route of an older river? The view gives you the shape to explain. The geology map and measured sections supply the evidence for that explanation. The old channel is inferred from the geometry and nature of the fill, not from whether the present river looks aligned with the cliff. [4–6]
+Imagine the lower river valley filled with lava and debris, then the surrounding material removed over time. What tells you today’s highest feature was once on the route of an older river? The view gives you the shape to explain. The geology map and measured sections supply the evidence for that explanation.
+
+The old channel is inferred from the geometry and nature of the fill, not from whether the present river looks aligned with the cliff. [4–6]
 
 ## 9. Sources
 

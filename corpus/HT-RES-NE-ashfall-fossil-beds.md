@@ -4,33 +4,45 @@ Research draft · On Old Ground · Nebraska · Antelope County
 
 ## 1. Trip gate
 
-Use the seasonal public entrance to Ashfall Fossil Beds State Historical Park at 86930 517th Avenue, Royal. The Nebraska State Museum says the park is closed for winter and expects a spring 2027 return. Confirm the dated opening before driving. During the visiting season, use the Visitor Center and the designated boardwalk inside the Hubbard Rhino Barn. The park entry permit and museum admission are separate items on the operator’s visit guidance. This is an active dig. Do not enter excavation areas or collect material. The operator also links a virtual visit while the site is closed. [1–3]
+Use the seasonal public entrance to Ashfall Fossil Beds State Historical Park at 86930 517th Avenue, Royal. The Nebraska State Museum says the park is closed for winter and expects a spring 2027 return. Confirm the dated opening before driving.
+
+During the visiting season, use the Visitor Center and the designated boardwalk inside the Hubbard Rhino Barn. The park entry permit and museum admission are separate items on the operator’s visit guidance. This is an active dig. Do not enter excavation areas or collect material.
+
+The operator also links a virtual visit while the site is closed. [1–3]
 
 ## 2. Story
 
-The red number in the photograph sits on the ribs of a rhinoceros that is still in the ash where it was uncovered. Its position matters as much as the bones. Nearby bones are not arranged to fill a museum case. They are exposed within a burial deposit that preserves relationships between animals, the sediment around them and other fossils above and below. At Ashfall, the geological event supplied both a cause of mortality and an unusual way of preserving the evidence. [1, 4–6]
+The red number in the photograph sits on a rhinoceros's ribs. The bones are still where excavators found them in the ash. At Ashfall, where the bones lie is part of the evidence. The deposit kept bones, nearby animals and the sediment around them together.
 
-Roughly twelve million years ago, the setting was a waterhole on the Miocene plains. Its animals were different from the animals found in Nebraska now. Among the best-known fossils are barrel-bodied rhinoceroses such as Teleoceras, along with horses, camels, birds and smaller vertebrates. The location contains a concentration of well-preserved remains, not a complete list of creatures that lived over the entire region. A waterhole draws particular animals, and the timing of death, the chance of burial and what has been excavated each shape the sample. [4–7]
+Around twelve million years ago this was a waterhole on the Miocene plains. Barrel-bodied rhinoceroses such as Teleoceras came here, along with horses, camels, birds and smaller animals. A waterhole draws some species and not others. Burial and excavation also shape what survives. This isn't a list of everything that lived in Nebraska.
 
-The source of the ash was far away. A large explosive eruption in the region of today’s southwestern Idaho spread fine particles across the continent. The Nebraska State Museum describes sharp fragments of volcanic glass. Ash fell into the waterhole and onto the surrounding landscape. After deposition it could be moved again by wind or local water and concentrated in low ground. That is why the thickness around the fossils cannot be read as the depth of fresh ash that initially fell evenly across all of northeastern Nebraska. [4–7]
+The ash came from a large eruption in what is now southwestern Idaho. Fine particles, including sharp pieces of volcanic glass, fell onto the waterhole and the surrounding ground. Wind and water could move the ash again and collect it in lows. The layer around the fossils can't be read as the original thickness of fallout across the region.
 
-The animals did not all have to die at the same instant. In the researchers’ reconstruction, smaller animals occur lower in the deposit and many larger mammals survived long enough to accumulate near the waterhole. Bone changes found in some large animals have been interpreted as evidence of serious respiratory effects after exposure to ash. That is not direct proof of what every individual experienced. It does help distinguish this record from a single blast killing all the animals simultaneously. As more ash accumulated, it enclosed many skeletons before they scattered. The way skeletal elements remain together is one reason visitors can study whole animals rather than disconnected fragments. [4–7]
+The animals didn't all have to die together. Smaller animals lie lower in the deposit. Many large mammals appear to have lived long enough to accumulate around the waterhole. Changes in some bones point to serious breathing problems after exposure to ash, not proof of how every individual died. As more ash covered them, skeletons could stay in place instead of scattering.
 
-Dating the layer is not the same as assigning a date to every bone. Smith and colleagues obtained a U–Pb zircon age of 11.86 ± 0.13 million years from the Ashfall ash sample. The result is consistent with eruptions from the Bruneau–Jarbidge volcanic field in southwestern Idaho, associated with the Yellowstone hotspot system. Several correlated eruptions overlap the uncertainty of that sample. The NPS interpretation gives about 11.93 million years for the event. This dossier uses “roughly 12 million years” in the narrative and reports the published lab value here rather than using either number to settle an exact eruption correlation. [4, 7]
+Smith and colleagues dated zircon from the ash to 11.86 ± 0.13 million years. NPS gives about 11.93 million years. The dated ash fits eruptions of the Bruneau–Jarbidge field in southwestern Idaho, part of the Yellowstone hotspot system. More than one eruption fits the uncertainty. Roughly twelve million years is enough to place the waterhole in time without giving each bone or the eruption a false precision.
+
+[1, 4–6] [4–7] [4, 7]
 
 ## 3. Then and now
 
 Then, an ordinary place where animals could find water became a site of unusual burial. Its pale ash bed remained where readers of the ground could later distinguish it from other sediments. Not every feature preserved in the deposit formed during the same day or at the same rate. [4–7]
 
-Now, the museum and state park preserve part of the fossil bed beneath the Hubbard Rhino Barn. The state historical park opened to visitors in 1991 according to the museum’s site history. The building makes excavation and public interpretation possible without relocating the principal display. The boardwalk is a way of seeing the actual evidence, but the protected part is not the complete extent of the deposit. [1–3, 5]
+Now, the museum and state park preserve part of the fossil bed beneath the Hubbard Rhino Barn. The state historical park opened to visitors in 1991 according to the museum’s site history. The building makes excavation and public interpretation possible without relocating the principal display.
+
+The boardwalk is a way of seeing the actual evidence, but the protected part is not the complete extent of the deposit. [1–3, 5]
 
 ## 4. Surviving features and access
 
-In season, the Rhino Barn’s designated boardwalk provides the practical view into the fossil bed. Skeletons emerge from a pale matrix. Associated objects and excavation markers help orient visitors, but labels and annotations should be kept separate from facts established by the image itself. The adopted first photo shows an adult female Teleoceras and a calf close together in the opened bed. Their position is not proof that they were mother and offspring. The facility is a protection around the ground, not the subject on its own. [1–3, 6, 8]
+In season, the Rhino Barn’s designated boardwalk provides the practical view into the fossil bed. Skeletons emerge from a pale matrix. Associated objects and excavation markers help orient visitors, but labels and annotations should be kept separate from facts established by the image itself.
+
+The adopted first photo shows an adult female Teleoceras and a calf close together in the opened bed. Their position is not proof that they were mother and offspring. The facility is a protection around the ground, not the subject on its own. [1–3, 6, 8]
 
 ## 5. Public progression
 
-Begin with the Visitor Center’s explanation of the ash layer. In the Rhino Barn, compare the pale sediment with the much darker outlines and ribs of the skeletons visible from the boardwalk. Look for bones still connected in the animal’s outline. Then notice which relationships the photograph and the excavated surface actually establish, and which require additional field research. Return along the designated route without entering the dig or handling materials. Live digging is not assumed to be visible on every visit. [1–4, 6]
+Begin with the Visitor Center’s explanation of the ash layer. In the Rhino Barn, compare the pale sediment with the much darker outlines and ribs of the skeletons visible from the boardwalk. Look for bones still connected in the animal’s outline.
+
+Then notice which relationships the photograph and the excavated surface actually establish, and which require additional field research. Return along the designated route without entering the dig or handling materials. Live digging is not assumed to be visible on every visit. [1–4, 6]
 
 ## 6. Gaps and conflicts
 
@@ -51,7 +63,9 @@ Begin with the Visitor Center’s explanation of the ash layer. In the Rhino Bar
 
 ## 8. Optional observations
 
-Which claim does the photograph support most directly: that two animals lie near one another, that they died at the same time or that they were closely related? Compare the visual evidence for each. Then consider why researchers might want to preserve the sediment position of a fossil even after they know the animal’s identity. [4, 6–8]
+Which claim does the photograph support most directly: that two animals lie near one another, that they died at the same time or that they were closely related? Compare the visual evidence for each.
+
+Then consider why researchers might want to preserve the sediment position of a fossil even after they know the animal’s identity. [4, 6–8]
 
 ## 9. Sources
 
