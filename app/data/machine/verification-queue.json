@@ -3005,6 +3005,18 @@
    "attempts": []
   },
   {
+   "id": "vq_OH-old-mans-cave-gorge",
+   "slug": "OH-old-mans-cave-gorge",
+   "name": "Old Man’s Cave Gorge, where a stream cut into Ohio’s sandstone",
+   "town": "Logan vicinity",
+   "state": "OH",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OH-old-mans-cave-gorge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_OK-aline-sod-house-household-work",
    "slug": "OK-aline-sod-house-household-work",
    "name": "Aline — the room that counted as proof",
@@ -3073,6 +3085,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-OK-fort-towson-border-supply-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-gloss-mountains",
+   "slug": "OK-gloss-mountains",
+   "name": "Gloss Mountains, where gypsum caps Oklahoma’s red mesas",
+   "town": "Orienta vicinity",
+   "state": "OK",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OK-gloss-mountains.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13230,8 +13254,8 @@
   }
  ],
  "counts": {
-  "items": 1102,
+  "items": 1104,
   "dated": 775,
-  "unrecorded": 327
+  "unrecorded": 329
  }
 }
