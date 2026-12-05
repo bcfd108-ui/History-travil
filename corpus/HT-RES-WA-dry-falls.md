@@ -4,38 +4,64 @@ Dash QC handoff · On Old Ground · Washington · Grant County
 
 ## 1. Trip gate
 
-This is a **seasonal lower-park visit**, not a visit to the rim. The public anchor is the Umatilla Rock Trail kiosk and parking area, reached from the Sun Lakes-Dry Falls State Park entrance at **34875 Park Lake Road NE, Coulee City, WA 99115**, via Deep Lake Road and the signed lower road toward Perch and Dry Falls lakes, when those approaches are open. The park requires a Discover Pass for a day-use vehicle. Stay on the designated lower trail. The rim visitor center, its lot, restrooms and outdoor overlook are closed for renovation. State Parks lists a December 1 winter closure for the Dry Falls Lake gate and weather-dependent closure for the Deep Lake gate. Do not route around either gate or assume a public event on Deep Lake Road opens the separate Dry Falls Lake approach. Defer the ground visit unless State Parks confirms the chosen approach is open. [1–6]
+**This visit starts below the falls, and only when the lower park is open.** The rim visitor center, parking lot, restrooms and outdoor overlook are closed for renovation.
+
+The starting point is the Umatilla Rock Trail kiosk and parking area. Enter Sun Lakes-Dry Falls State Park at **34875 Park Lake Road NE, Coulee City, WA 99115**. Take Deep Lake Road, then the signed lower road toward Perch and Dry Falls lakes, only when those approaches are open.
+
+State Parks lists December 1 as the winter closure date for the Dry Falls Lake gate. The Deep Lake gate closes depending on weather. An event on Deep Lake Road doesn't mean the separate Dry Falls Lake approach is open.
+
+Wait until State Parks confirms your approach is open. Don't go around either gate. You'll need a Discover Pass for a day-use vehicle. Once there, stay on the designated lower trail.
+
+[1–6]
 
 ## 2. Story
 
-At the north end of the Lower Grand Coulee, a broad wall falls away into a succession of recesses and basins. At first it looks like an ordinary cliff. The clue is the shape of the foot of the cliff. A series of scallops marks places where moving water concentrated, cut into the wall and dug deep basins below. The giant waterfall is gone. Its outline and part of what it excavated remain. [7–10]
+The waterfall is gone. Look for where it used to hit.
 
-The rock is older than the falls. The Washington Geological Survey describes basalt flows emplaced about 16 million years ago as part of the Columbia River Basalt Group. The lava cooled and fractured, leaving joints that later water could exploit. The layers visible in the cliffs are not layers deposited by the Ice Age floods. They are older volcanic rock exposed where much younger erosion removed material. [7, 8]
+At the north end of the Lower Grand Coulee, follow the base of the cliff with your eyes. The wall curves inward again and again. Water once concentrated in those hollows, cutting into the wall and digging basins below. What you see now is the shape it left behind.
 
-Ice altered the routes that water could take across eastern Washington. The advancing Cordilleran ice sheet blocked or diverted drainage. Glacial Lake Missoula repeatedly emptied, and glacially controlled drainage also affected the Grand Coulee route. Large flows scoured the basalt. Turbulence at the foot of a fall could undercut a wall. As unsupported rock broke away, the ledge could shift upstream and leave the old basin farther down the channel. The cliffs and plunge pools tell how this reach changed. They are not a gauge from which a visitor can infer one exact flood discharge. [7–10]
+The basalt is much older than the waterfall. About 16 million years ago, lava from the Columbia River Basalt Group spread across this ground. As the lava cooled, it cracked. The bands you see in the wall are old lava, not layers left behind by the floods.
 
-Dates describe different questions. Washington Geological Survey's 2025 synthesis places the last active interval around 17,000 to 15,000 years ago. It also records competing evidence about when the cataract originally formed. Some clues point to an older glaciation, while exposure ages and physical modeling support younger interpretations. NPS and State Parks give approximate dimensions on the order of three and a half miles wide and 400 feet high for the large complex. Those are rounded measures for a group of cliffs and not dimensions for a single chute above the lower parking spot. [2, 7–10]
+Much later, the advancing Cordilleran ice sheet blocked or diverted drainage across eastern Washington. Glacial Lake Missoula emptied repeatedly, and ice also changed how water moved through Grand Coulee. Large flows scoured the basalt. Those old cracks gave the water places to work into.
+
+Picture water hammering the foot of the cliff. It could wear away the rock underneath until the ledge above broke. The brink could then move upstream, leaving the basin it had cut behind. The cliffs and pools help you see how the falls moved. They can't tell you the exact flow of any one flood.
+
+The last active stretch is better understood than the beginning. A 2025 Washington Geological Survey review puts that last interval around 17,000 to 15,000 years ago. Some evidence points to the falls forming in an older glaciation. Exposure dates and physical models support younger possibilities.
+
+Washington State Parks and the National Park Service give a rough scale of three and a half miles across and 400 feet high. That's for the whole group of cliffs, not a single drop above the lower parking area.
+
+[2, 7–10]
 
 ## 3. Then and now
 
-Then, floodwater exploited fractures, carried away dislodged material and cut channels around higher remnants. The large basins and the ridges between them are evidence of different parts of that process. When the enormous flows ceased using this reach, the continuous falls stopped. The smaller present bodies of water occupy some of the original lows. They are not direct surviving bodies of the glacial lake. [7–10]
+Then, floodwater worked into cracks, carried off pieces of rock and cut channels around higher ground. The basins and the ridges between them show different parts of that work. Once the great flows no longer came through this stretch, the waterfall went dry. Some of the hollows hold water today, but those pools aren't remnants of the glacial lake itself.
 
-Now, Umatilla Rock divides views of the basins below the cataract. The lower route lets a traveler compare the height and break in slope from below, rather than seeing everything from the rim. The rim photograph in this dossier is a reference view. It remains useful when its viewpoint cannot be used. The bare rock, water and shadow in that photograph belong to the present landscape, not a reconstruction of the flood. [1–3, 6–11]
+Now, Umatilla Rock divides the view of the basins. From the lower trail you can look up at the change in slope where the cliff breaks away. The photograph gives you a different view, from the rim. The rock, water and shadow in it show Dry Falls as it is now, not as it looked during a flood.
+
+[1–3, 6–11]
 
 ## 4. Surviving features and access
 
-The park below the visitor center has independent public access in season. State Parks specifically says the falls can be viewed from locations in that park, and Washington Trails Association documents the signed Umatilla Rock route past the base of Dry Falls via Monument Coulee. The anchor is the trail's kiosk and parking point. It does not promise an unobstructed panorama from the vehicle. The lower trail is a distinct visit, not a substitute route into the closed rim complex. No stair or cliff-edge shortcut, off-trail ascent, access to the lake surface or vehicle passage through a closed gate is part of this entry. [1–6]
+State Parks says you can see Dry Falls from parts of the lower park when it's open. The signed Umatilla Rock Trail passes the base of the falls by way of Monument Coulee. The kiosk and lot are where you start. Don't count on seeing the whole cliff from your car.
+
+This is a walk below Dry Falls, not a way into the closed rim area. It doesn't include a stair or cliff-edge shortcut, an off-trail climb, going onto the lake, or driving through a closed gate.
+
+[1–6]
 
 ## 5. Public progression
 
-When the manager confirms the road and trail are open, begin at the Umatilla Rock kiosk. From the signed lower trail, compare the relatively continuous upper level with the broken wall and the basins below. Look at how the rock blade separates adjacent low ground. Use the park map and the documentary photograph to learn which direction the larger recesses sit rather than trying to recreate the rim camera position. An exact match between the public path and the photograph is not required. If lower access is restricted, the visit stops at the desk comparison. [1, 4–8, 11]
+Once State Parks confirms the road and trail are open, start at the Umatilla Rock kiosk. From the signed trail, follow the upper edge of the cliff with your eyes. Then look down the broken wall to the basins. Look for the blade of rock that separates two stretches of low ground.
+
+Use the park map and the photograph to get your bearings. You don't need to stand where the photographer did. If you can't use the lower approach, make the same comparison at home.
+
+[1, 4–8, 11]
 
 ## 6. Gaps and conflicts
 
-- **Road access and renovation are separate.** The current winter schedule closes the Dry Falls Lake gate from December 1 and makes the Deep Lake gate weather-dependent. The project also closes the rim compound. A year-round park listing is not evidence that either route is available today. Do not derive a reopening date from an estimated end of construction. [1–6]
-- **Locator extent.** The point is the approximate public trailhead. It is not the cliff lip, an available winter parking point, the exact place the adopted photo was taken, or a claim that the entire lake edge is open. [4–6, 11, 13]
-- **Age and dimensions.** The time of the last principal flows is better constrained than the first development of the cataract. Rounded widths and heights vary with how the complex is defined. [7–10]
-- **Image ambiguity.** A separate USGS record titled *Dry Falls* depicts an active, tree-lined waterfall and supplies no evidence tying that image to this Washington feature. It is excluded. No exact camera coordinate or capture date is assigned to the adopted photograph. [11, 14]
+- **The closures are separate.** The rim is closed for construction. The winter schedule closes the Dry Falls Lake gate from December 1, and the Deep Lake gate depends on weather. A year-round park listing doesn't tell you whether either way in is open today. An estimated finish for construction isn't a reopening date. [1–6]
+- **What the pin shows.** It puts you at the approximate public trailhead, not at the cliff edge or the camera spot. It doesn't show where you can park in winter or say that the whole lake edge is open. [4–6, 11, 13]
+- **When the falls began and how big they were.** The last main flows are better dated than the first carving. The rounded width and height depend on which cliffs are included. [7–10]
+- **Which photograph is which.** A different USGS image called *Dry Falls* shows water flowing past trees. Its record doesn't tie it to this Washington site, so it isn't used. We don't have an exact camera location or capture date for the photograph we do use. [11, 14]
 
 ## 7. Historic photograph
 
@@ -49,7 +75,11 @@ When the manager confirms the road and trail are open, begin at the Umatilla Roc
 
 ## 8. Optional observations
 
-Find a recess where the curving wall meets a lower basin. What part of its geometry would be expected if a flow concentrated there? Then compare a second recess. Do not read one rounded basin as a separate dated flood event. The same comparison works by photograph while visitor access is restricted. [7–11]
+Pick one place where the cliff curves back above a basin. Where would you expect water to hit hardest? Now look at the next curve. What do the two have in common?
+
+One rounded basin doesn't mark one datable flood. You can make the same comparison with the photograph when the trail is closed.
+
+[7–11]
 
 ## 9. Sources
 
