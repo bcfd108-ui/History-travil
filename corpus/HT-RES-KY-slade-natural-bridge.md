@@ -4,31 +4,49 @@ Research draft · On Old Ground · Kentucky · Powell County
 
 ## 1. Trip gate
 
-Start at Natural Bridge State Resort Park, 2135 Natural Bridge Road, Slade. Use designated public parking and the signed **Original Trail** near the nature gift shop. The Kentucky Geological Survey's trail guide describes roughly three-quarters of a mile each way from that trailhead with a climb of more than 500 feet. It is not a flat walk, and parking is not at the arch coordinates. Follow the park's current signs and closures. The park lists Balanced Rock Trail as partly closed, so this entry does not use that trail. Access to the upper span or skylift is not necessary to see the subject. Leave restricted ground and unofficial shortcuts out of the visit. [1–4]
+At Natural Bridge State Resort Park, 2135 Natural Bridge Road in Slade, use designated public parking and look for the signed **Original Trail** near the nature gift shop. The Kentucky Geological Survey guide puts it at about three-quarters of a mile each way, with a climb of more than 500 feet. The pin at the arch isn't a place to park.
+
+Follow park signs and closures. The park lists part of Balanced Rock Trail as closed, so that's not the route here. You don't need the skylift, the top of the arch, or any unofficial shortcut to see the bridge.
+
+[1–4]
 
 ## 2. Story
 
-Seen from the side, the bridge is a strip of sandstone with daylight below it. The ridge did not begin as a bridge. Its rock was once part of a much larger accumulation of sand. The later valley and the opening are both absences, places where material was removed rather than delivered to the surface. The remaining rock connects two supports, preserving a small part of the ridge after the area around and under it changed. [5–7]
+Look at the bridge from the side and notice the daylight under it. Now look at the two ends. That span was once part of a sandstone ridge. The opening and the valley around it are places where rock is gone. The bridge is what stayed.
 
-Kentucky Geological Survey places the arch within a region where resistant sandstone caps narrow divides. Layers that were once part of a widespread sedimentary sequence survived differently from adjacent rock as streams deepened valleys and slopes narrowed. The caprock can make an upper ridge persist while erosion removes less resistant material below. At Slade, the survey also notes the relation between nearly vertical surfaces of the bridge and fractures. Such fractures give water pathways into the rock and provide faces along which weathered blocks can separate. [5–7]
+Resistant sandstone caps some of the narrow ridges here. As streams deepened the valleys, less resistant rock could wear away beneath those caps. The Kentucky Geological Survey also points out that fractures line up with nearly vertical surfaces on this bridge. Water gets into those cracks, and weathered blocks can separate along them.
 
-A joint is a fracture, not a missing tunnel. A passage can emerge as weathering and erosion exploit differences in the rock and widen weak zones. It can then grow even if the surrounding cliffs remain broadly recognizable. The exact portion supplied by each process is not established just by looking at the arch. The appropriate story is about the rock, its narrow setting, and the removal that left the span, not a named modern creek carving a tunnel beneath it on a known date. [5–7]
+A crack isn't already a tunnel. But water and weathering can widen weak spots while the rock around them holds. You can't tell from the arch alone how much each process did. The shape doesn't tell us that a named creek dug through at a known time.
 
-The cave-like view beneath the arch can tempt a reader to group it with nearby caves. The landform here is a sandstone arch and can be read from the exposed sandstone and its structure. That is different from the limestone dissolution story of much of Kentucky's karst. Cedar Sink at Mammoth Cave National Park is a separate feature at a different place in a different kind of rock. [1, 5–7]
+Under the span it can feel like a cave. The rock tells a different story. This is a sandstone arch, not a passage dissolved out of limestone. Cedar Sink at Mammoth Cave is a different place, in different rock.
+
+[1, 5–7]
 
 ## 3. Then and now
 
-The sandstone layers formed before the ridge and the free-standing opening existed. The ridge reflects regional valley incision, while the opening also records change at the scale of individual beds and fractures. Neither the age of the rock nor a survey measurement of the span dates the day it became a continuous arch. [5–7]
+The sandstone layers formed before the ridge and the free-standing opening existed. The ridge reflects regional valley incision, while the opening also records change at the scale of individual beds and fractures. Neither the age of the rock nor a survey measurement of the span dates the day it became a continuous arch.
 
-Today the opening remains visible from the park trail system. The color photograph in this dossier documents the actual span in 2009. It should be read alongside the survey's geology rather than used as evidence of present trail or lift conditions. The park reports a span of about 78 feet and about 65 feet of overall height. The Kentucky Arch Trail listing uses a different, smaller clearance figure for the opening. Overall height and clearance are not interchangeable. [1, 7, 8]
+Today the opening remains visible from the park trail system. The color photograph in this dossier documents the actual span in 2009. It should be read alongside the survey's geology rather than used as evidence of present trail or lift conditions.
+
+The park reports a span of about 78 feet and about 65 feet of overall height. The Kentucky Arch Trail listing uses a different, smaller clearance figure for the opening. Overall height and clearance are not interchangeable.
+
+[1, 5–8]
 
 ## 4. Surviving features and access
 
-The park's sandstone face, opening and adjacent supported rock are visible from the lawful natural-bridge trail corridor. The climb includes steep and uneven ground. Stop where the park permits, and do not use the arch edge or narrow passages as part of a required route. Kentucky also protects much of this ground as a state nature preserve. Its visitor rules, including restrictions on pets on most park trails, differ from rules in the surrounding Red River Gorge area. [1–5]
+The park's sandstone face, opening and adjacent supported rock are visible from the lawful natural-bridge trail corridor. The climb includes steep and uneven ground. Stop where the park permits, and do not use the arch edge or narrow passages as part of a required route.
+
+Kentucky also protects much of this ground as a state nature preserve. Its visitor rules, including restrictions on pets on most park trails, differ from rules in the surrounding Red River Gorge area.
+
+[1–5]
 
 ## 5. Public progression
 
-Begin at the Original Trail start named in the survey guide. Use the designated trail to approach the arch when open. From a permitted viewing spot, trace the lower curve against the open space and then notice the flatter courses of rock above it. Compare the curved opening with straighter fracture surfaces. Return by the authorized route. Neither the Balanced Rock closure nor any other posted limit can be worked around via this dossier. [1–7]
+Begin at the Original Trail start named in the survey guide. Use the designated trail to approach the arch when open. From a permitted viewing spot, trace the lower curve against the open space and then notice the flatter courses of rock above it. Compare the curved opening with straighter fracture surfaces.
+
+Return by the authorized route. Neither the Balanced Rock closure nor any other posted limit can be worked around via this dossier.
+
+[1–7]
 
 ## 6. Gaps and conflicts
 
@@ -49,7 +67,11 @@ Begin at the Original Trail start named in the survey guide. Use the designated 
 
 ## 8. Optional observations
 
-Ask which parts of the bridge look flat and which are curved. A relatively level sandstone bed and a curved erosion opening record different stages of change. Then compare the two ends of the span. A difference in their shapes can suggest what further observations would be worth making, but it does not specify how many years each side took to develop. [5–8]
+Ask which parts of the bridge look flat and which are curved. A relatively level sandstone bed and a curved erosion opening record different stages of change. Then compare the two ends of the span.
+
+A difference in their shapes can suggest what further observations would be worth making, but it does not specify how many years each side took to develop.
+
+[5–8]
 
 ## 9. Sources
 
