@@ -15247,6 +15247,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-WA-dry-falls",
+   "Slug": "WA-dry-falls",
+   "Entry": "Dry Falls, the waterfall that left its cliff behind",
+   "Town": "Coulee City",
+   "State": "Washington",
+   "Entry URL": "https://onoldground.com/sites/WA-dry-falls",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-WA-fort-vancouver",
    "Slug": "WA-fort-vancouver",
    "Entry": "Fort Vancouver: the households beyond the stockade",
@@ -16418,6 +16433,6 @@
   }
  ],
  "counts": {
-  "items": 1094
+  "items": 1095
  }
 }

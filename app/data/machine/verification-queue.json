@@ -3641,6 +3641,18 @@
    "attempts": []
   },
   {
+   "id": "vq_WA-dry-falls",
+   "slug": "WA-dry-falls",
+   "name": "Dry Falls, the waterfall that left its cliff behind",
+   "town": "Coulee City",
+   "state": "WA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WA-dry-falls.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WA-fort-walla-walla",
    "slug": "WA-fort-walla-walla",
    "name": "Fort Walla Walla · The garrison newspaper and the hospital ledger",
@@ -13182,8 +13194,8 @@
   }
  ],
  "counts": {
-  "items": 1098,
+  "items": 1099,
   "dated": 775,
-  "unrecorded": 323
+  "unrecorded": 324
  }
 }
