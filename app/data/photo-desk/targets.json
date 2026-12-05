@@ -1,6 +1,6 @@
 {
- "commit": "ccc226fc149687816e5c005472e1710b6d75971c",
- "catalogCount": 1104,
+ "commit": "932efbe23d44755b39196fab9b32d82278957c44",
+ "catalogCount": 1108,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -2066,6 +2066,70 @@
      {
       "key": "Governing CFR/spec",
       "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-sunset-crater-bonito-lava-flow",
+   "slug": "AZ-sunset-crater-bonito-lava-flow",
+   "title": "Sunset Crater Volcano, the Bonito Lava Flow",
+   "town": "Flagstaff vicinity",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": {
+    "lat": 35.369162,
+    "lon": -111.543507
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Sunset Crater Volcano, the Bonito Lava Flow",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "35.369162",
+    "longitude": "-111.543507",
+    "coordinateSource": "NPS published visitor-center point. Not a trailhead, photo pin, field centroid or city-center coordinate. Do not substitute it for the signed trail access (Lava Flow Trail parking and Bonito Vista Trail for viewing).",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-AZ-sunset-crater-bonito-lava-flow"
+     },
+     {
+      "key": "Public name",
+      "value": "Sunset Crater Volcano, the Bonito Lava Flow"
+     },
+     {
+      "key": "State",
+      "value": "Arizona"
+     },
+     {
+      "key": "County",
+      "value": "Coconino County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Sunset Crater Volcano Visitor Center, Flagstaff, AZ 86004"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Park-managed paved orientation and designated viewing trail, subject to posted access and fees. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Flagstaff vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; USGS public-domain photograph (2004)."
      }
     ]
    }
@@ -22871,6 +22935,70 @@
    }
   },
   {
+   "id": "HT-MN-gooseberry-middle-falls",
+   "slug": "MN-gooseberry-middle-falls",
+   "title": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
+   "town": "Two Harbors vicinity",
+   "state": "Minnesota",
+   "stateCode": "MN",
+   "coordinates": {
+    "lat": 47.140556,
+    "lon": -91.469684
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "47.140556",
+    "longitude": "-91.469684",
+    "coordinateSource": "MnDOT public visitor center / safety rest area locator, corroborated by the DNR Gateway Plaza trail map inset. Facility point, not a particular stall, river coordinate, historic district centroid, or viewpoint.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-MN-gooseberry-middle-falls"
+     },
+     {
+      "key": "Public name",
+      "value": "Gooseberry Falls State Park, Middle Falls"
+     },
+     {
+      "key": "State",
+      "value": "Minnesota"
+     },
+     {
+      "key": "County",
+      "value": "Lake County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Gooseberry Falls State Park visitor center and wayside, Highway 61, Two Harbors, MN 55616"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public parking at the wayside; short signed trail to Middle Falls. Check seasonal conditions and posted restrictions. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Two Harbors vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; CC BY 2.0 photograph by James St. John (2015)."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MN-grand-marais-lighthouse-keepers",
    "slug": "MN-grand-marais-lighthouse-keepers",
    "title": "Grand Marais — A light to come in by",
@@ -23178,6 +23306,70 @@
      {
       "key": "Official manager/operator",
       "value": "City of International Falls (park); Koochiching County Historical Society (museum); Boise White Paper LLC, Packaging Corporation of America (operating mill)"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MN-interstate-glacial-potholes",
+   "slug": "MN-interstate-glacial-potholes",
+   "title": "Interstate State Park, glacial potholes above the St. Croix",
+   "town": "Taylors Falls",
+   "state": "Minnesota",
+   "stateCode": "MN",
+   "coordinates": {
+    "lat": 45.399417,
+    "lon": -92.651556
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Interstate State Park, glacial potholes above the St. Croix",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "45.399417",
+    "longitude": "-92.651556",
+    "coordinateSource": "Geological Society of Minnesota field marker record, in decimal degrees as published. Pedestrian interpretive pin rather than driving destination. From signed north visitor-center parking, continue on the public trail.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-MN-interstate-glacial-potholes"
+     },
+     {
+      "key": "Public name",
+      "value": "Interstate State Park, glacial potholes above the St. Croix"
+     },
+     {
+      "key": "State",
+      "value": "Minnesota"
+     },
+     {
+      "key": "County",
+      "value": "Chisago County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Minnesota Interstate State Park, St. Croix Dalles geological marker beyond the north visitor center, Taylors Falls, MN 55084"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Walk to outdoor view from designated parking. Minnesota vehicle permit. No hunt activation. Wisconsin-side access is not part of the entry."
+     },
+     {
+      "key": "Town",
+      "value": "Taylors Falls"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; CC BY 2.0 photograph by Sharon Mollerus (2017)."
      }
     ]
    }
@@ -55048,6 +55240,70 @@
      {
       "key": "Status",
       "value": "research draft; prisons-asylums-tours-001; no route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WI-copper-falls-bad-river",
+   "slug": "WI-copper-falls-bad-river",
+   "title": "Copper Falls: Where the Bad River Cuts Through Lava",
+   "town": "Mellen vicinity",
+   "state": "Wisconsin",
+   "stateCode": "WI",
+   "coordinates": {
+    "lat": 46.3718,
+    "lon": -90.6429
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Copper Falls: Where the Bad River Cuts Through Lava",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "46.371800",
+    "longitude": "-90.642900",
+    "coordinateSource": "North Country Trail Association published Copper Falls Pavilion parking and trailhead point, matched to the Wisconsin DNR picnic area at the start of Doughboys Nature Trail. Parking/trailhead point, not the waterfall or the photographer's position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WI-copper-falls-bad-river"
+     },
+     {
+      "key": "Public name",
+      "value": "Copper Falls, Bad River"
+     },
+     {
+      "key": "State",
+      "value": "Wisconsin"
+     },
+     {
+      "key": "County",
+      "value": "Ashland County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Copper Falls State Park pavilion parking, 36764 Copper Falls Road, Mellen, WI 54546"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Public state park; start at the picnic area and follow signed trails. Park fees and conditions apply. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Mellen vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13. Fred research candidate R01; CC BY-SA 3.0 photograph by Royalbroil (2012)."
      }
     ]
    }

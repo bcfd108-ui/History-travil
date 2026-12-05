@@ -173,6 +173,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-sunset-crater-bonito-lava-flow",
+   "slug": "AZ-sunset-crater-bonito-lava-flow",
+   "name": "Sunset Crater Volcano, the Bonito Lava Flow",
+   "town": "Flagstaff vicinity",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-sunset-crater-bonito-lava-flow.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AZ-two-guns",
    "slug": "AZ-two-guns",
    "name": "Two Guns, the tourist trap that outlived its highway",
@@ -1357,6 +1369,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MD-chesapeake-and-ohio-canal.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-gooseberry-middle-falls",
+   "slug": "MN-gooseberry-middle-falls",
+   "name": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
+   "town": "Two Harbors vicinity",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-gooseberry-middle-falls.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-interstate-glacial-potholes",
+   "slug": "MN-interstate-glacial-potholes",
+   "name": "Interstate State Park, glacial potholes above the St. Croix",
+   "town": "Taylors Falls",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-interstate-glacial-potholes.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3769,6 +3805,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-WA-whitman-mission.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-copper-falls-bad-river",
+   "slug": "WI-copper-falls-bad-river",
+   "name": "Copper Falls: Where the Bad River Cuts Through Lava",
+   "town": "Mellen vicinity",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-copper-falls-bad-river.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13254,8 +13302,8 @@
   }
  ],
  "counts": {
-  "items": 1104,
+  "items": 1108,
   "dated": 775,
-  "unrecorded": 329
+  "unrecorded": 333
  }
 }
