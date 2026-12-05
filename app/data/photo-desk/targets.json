@@ -1,6 +1,6 @@
 {
- "commit": "539dafcca418185e697c8db955004b3417dd94eb",
- "catalogCount": 1098,
+ "commit": "5ad7502799673f7e6ef814448cae5f034ab6b5f5",
+ "catalogCount": 1099,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -53002,6 +53002,70 @@
      {
       "key": "Status",
       "value": "Desk-checked December 4, 2026 (Geology Wave 01 Next 13); photo gate cleared on the Fred packet evidence at Dash QC, December 4, 2026. No route or hunt activation from this page."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-WA-dry-falls",
+   "slug": "WA-dry-falls",
+   "title": "Dry Falls, the waterfall that left its cliff behind",
+   "town": "Coulee City",
+   "state": "Washington",
+   "stateCode": "WA",
+   "coordinates": {
+    "lat": 47.5909,
+    "lon": -119.3675
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Dry Falls, the waterfall that left its cliff behind",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "47.5909",
+    "longitude": "-119.3675",
+    "coordinateSource": "Washington Trails Association public Umatilla Rock Trail kiosk and parking point, cross-checked with the agency lower-park map and the U.S. Census Geocoder. Approximate seasonal starting point, not the rim, a winter parking recommendation, or an exact photo position.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-WA-dry-falls"
+     },
+     {
+      "key": "Public name",
+      "value": "Dry Falls, lower public approach via Umatilla Rock Trail"
+     },
+     {
+      "key": "State",
+      "value": "Washington"
+     },
+     {
+      "key": "County",
+      "value": "Grant County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Sun Lakes-Dry Falls State Park, Umatilla Rock Trail kiosk, 34875 Park Lake Road NE, Coulee City, WA 99115"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Documented seasonal public trail. Winter route not asserted. No access to the closed upper rim compound or passage through closed gates. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Coulee City vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13 (Dry Falls). Rim overlook closed for renovation; Dry Falls Lake gate under winter closure; seasonal approach via Umatilla Rock Trail."
      }
     ]
    }
