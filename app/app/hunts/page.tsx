@@ -4,7 +4,7 @@ import { HuntCardProgress } from "@/components/HuntProgress";
 import { HuntBadge } from "@/components/HuntBadge";
 import { huntStart } from "@/lib/hunt-start.mjs";
 
-export const metadata = { title: "Hunts — On Old Ground" };
+export const metadata = { title: "Hunts — On Old Ground", alternates: { canonical: "/hunts" } };
 
 // Every number on this page is computed from data/hunts.json and
 // data/sites.json at build time (lib/data.ts getResolvedHunts). Nothing is

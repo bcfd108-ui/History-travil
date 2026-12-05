@@ -8,7 +8,7 @@ import {
 } from "@/lib/data";
 import MapLibraryBrowser, { type SheetRow } from "@/components/MapLibraryBrowser";
 
-export const metadata = { title: "Historic maps — On Old Ground" };
+export const metadata = { title: "Historic maps — On Old Ground", alternates: { canonical: "/maps" } };
 
 // Every count here is computed from data/historic-map-library.json at
 // build time. No preface copy: the maps lead.

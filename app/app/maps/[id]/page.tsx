@@ -22,7 +22,10 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const s = getMapSheet(id);
-  return { title: s ? `${s.title}, ${s.date} — On Old Ground` : "Historic map — On Old Ground" };
+  return {
+    title: s ? `${s.title}, ${s.date} — On Old Ground` : "Historic map — On Old Ground",
+    ...(s ? { alternates: { canonical: `/maps/${encodeURIComponent(id)}` } } : {}),
+  };
 }
 
 function cleanTitle(t: string): string {

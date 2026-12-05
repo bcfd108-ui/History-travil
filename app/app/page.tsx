@@ -5,6 +5,8 @@ import { IndexLink, SearchBox, ThemeLinks } from "@/components/Browse";
 import SponsorBlock from "@/components/SponsorBlock";
 import { catalog, stateUrl } from "@/lib/browse";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   const rows = catalog(),
     states = getStates();

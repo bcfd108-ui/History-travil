@@ -10,7 +10,6 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: SITE_NAME,
   description: SITE_DESCRIPTION,
-  alternates: { canonical: "/" },
   other: { copyright: "© 2026 On Old Ground. All rights reserved." },
   openGraph: {
     type: "website",
