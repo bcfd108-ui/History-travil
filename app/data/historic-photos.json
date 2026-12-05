@@ -12715,5 +12715,55 @@
    "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change.",
    "year": 2014
   }
+ ],
+ "OK-gloss-mountains": [
+  {
+   "src": "/photos/ok-gloss-mountains-78d3240e45.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Gloss_Mountains.jpg",
+   "credit": "Okiefromokla",
+   "license": "Public Domain Dedication",
+   "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gloss_Mountains.jpg",
+   "sourceName": "Author original upload record, held by Wikimedia Commons",
+   "caption": "Pale caprock crowns red slopes at Oklahoma\u2019s Gloss Mountains, photographed from a mesa in the state park.",
+   "alt": "A red, gullied Oklahoma mesa with a flat pale rim above scattered green vegetation.",
+   "width": 2048,
+   "height": 1536,
+   "sha256": "78d3240e45156bd1bd7f3817147e52c8e829f28c0bb302503fc1bc40730aa007",
+   "rowId": "a7e6837c71b2",
+   "targetSlug": "OK-gloss-mountains",
+   "targetId": "HT-OK-gloss-mountains",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows the pale caprock and red gullied slopes of a Gloss Mountains mesa with the park road below, matching the holding record.",
+   "rightsReview": "PASS - Author-uploaded own work released under a public domain dedication; credit retained.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the source JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": 2005
+  }
+ ],
+ "OH-old-mans-cave-gorge": [
+  {
+   "src": "/photos/oh-old-mans-cave-gorge-ab94410604.webp",
+   "imageUrl": "https://fhwaapps.fhwa.dot.gov/bywaysp/uploads/asset_files/2598/82020_OH-1-Photo1-Old%20ManCaveUpperFalls.jpg",
+   "credit": "Ohio Department of Transportation, via FHWA America\u2019s Byways (photo 82020)",
+   "license": "Public domain",
+   "licenseUrl": "https://fhwaapps.fhwa.dot.gov/bywaysp/photos/82020",
+   "sourceUrl": "https://fhwaapps.fhwa.dot.gov/bywaysp/photos/82020",
+   "sourceName": "Federal Highway Administration, America\u2019s Byways",
+   "caption": "Upper Falls drops between weathered sandstone ledges below a stone bridge in Old Man\u2019s Cave Gorge.",
+   "alt": "A narrow waterfall drops into a green pool between layered sandstone ledges, with a stone arch bridge above.",
+   "width": 2848,
+   "height": 4272,
+   "sha256": "ab94410604fe5e9ab041a9c8d4e4d5d30f9f2e0e145754c76c9b9e839b218b44",
+   "rowId": "9f0ab6180646",
+   "targetSlug": "OH-old-mans-cave-gorge",
+   "targetId": "HT-OH-old-mans-cave-gorge",
+   "eraRole": "now",
+   "groundReview": "PASS - The photograph shows Upper Falls dropping between weathered sandstone ledges below the stone bridge in Old Man\u2019s Cave Gorge; it is not represented as a photo of the recess cave itself.",
+   "rightsReview": "PASS - U.S. state transportation agency photograph labeled public domain in the FHWA holding record.",
+   "medium": "photograph",
+   "modificationNote": "Converted from the agency JPEG to WebP (quality 85) for web delivery; no crop or content change.",
+   "year": null
+  }
  ]
 }
