@@ -2,35 +2,49 @@
 
 ## 1. The place
 
-Drumheller Channels, seen from the shared Crab Creek and Rimrock Trailhead in Columbia National Wildlife Refuge, near Othello, Washington. Here the Columbia Plateau opens into separated basalt heights and connected low ground. In some places the edges are sharply defined; in others the low country is partly hidden by grass, brush and water. The named public stop is the parking area on the west side of South Morgan Lake Road. It is not the separate McManamon Road overlook, the refuge office, a summit or a camera location.
+Drumheller Channels, seen from the shared Crab Creek and Rimrock Trailhead in Columbia National Wildlife Refuge, near Othello, Washington. Here the Columbia Plateau opens into separated basalt heights and connected low ground. In some places the edges are sharply defined; in others the low country is partly hidden by grass, brush and water.
 
-There are two kinds of floods in the story, separated by millions of years. The first kind laid down the rock, as great outpourings of lava. The second kind cut the rock and stripped material from above it, when floods of water crossed this part of Washington near the end of the ice age. The landscape here records both processes. They did not occur together.
+The named public stop is the parking area on the west side of South Morgan Lake Road. It is not the separate McManamon Road overlook, the refuge office, a summit or a camera location.
+
+There are two kinds of floods in the story, separated by millions of years. The first kind laid down the rock, as great outpourings of lava.
+
+The second kind cut the rock and stripped material from above it, when floods of water crossed this part of Washington near the end of the ice age. The landscape here records both processes. They did not occur together.
 
 ## 2. How the channels got here
 
-To get a sense of the old flow, start with the spaces between the heights. At first glance, it is easy to identify the grassy foreground or the stream course as the important part. But the low ground keeps opening between the higher pieces of rock, like lanes continuing behind islands. If this were simply a creek winding down a single narrow valley, one might expect the creek to account for the width and shape of its own channel. Here the proportions look wrong. The Fish and Wildlife Service makes that discrepancy explicit: the current Crab Creek uses the middle of a channel larger than it could have excavated.
+At Drumheller, look at the space around Crab Creek. A little creek runs through the middle of a much wider cut. Beyond it, low ground opens again and again between pieces of high rock. The Fish and Wildlife Service points to the mismatch: today's creek couldn't have dug a channel that size.
 
-The solid material came first. The Columbia River Basalt Group formed through a long series of eruptions, with lava spreading out in successive flows. Rocks of different flows can lie in broad, nearly horizontal sheets. When a body of basalt cools and contracts, it can break into a set of columns. Think of those cracks as weak lines that already existed in the rock before floodwater came through. The floods could expose column faces and remove broken pieces; they did not cool the lava or make the original contraction pattern. Nor does the presence of columns by itself tell you how deep floodwater was at a particular spot.
+The Columbia River basalts came first. Repeated lava flows spread in sheets. Some cooled and contracted into columns, leaving cracks. Later floods could uncover the column faces and tear out loose pieces. The water didn't make the original cracks, and the columns don't tell you the water's depth at one spot.
 
-During the late Pleistocene, ice temporarily blocked drainage to the east, impounding Glacial Lake Missoula. When its ice dam gave way, large volumes of water escaped. It was not necessarily a single flood that did all the work. The ice dam could form again and release more water. Ice in central Washington also obstructed routes north and west, sending large flows along and across the plateau through multiple outlets. At Drumheller the result was not one neat gorge but many connected routes across rock. Flow could divide around a high piece of basalt and rejoin on the other side, while turbulent water could move debris and scour the floors. Loose or fractured material moved more readily than the larger intact pieces that still stand.
+Ice dammed the drainage that held Glacial Lake Missoula, and water escaped when the dam failed. The ice could block the drainage again. Ice in central Washington also shut off some routes, sending large flows over the plateau through more than one outlet. There's no need to put all the cutting at Drumheller into one flood.
 
-In this setting, the surviving hills are part of the evidence for how the water moved. A cliff can be a margin of what remained; a basin can be a place from which a substantial volume of rock was removed. The NPS describes this as butte-and-basin scabland. The name is a useful visual instruction: alternate between looking up at a steep-sided remnant and looking down at the space it overlooks. The Fish and Wildlife Service also calls out the potholes in the scoured rock. Those are not all the same as the ponds a visitor can see today, and a photograph from the trailhead cannot depict every channel within the landmark.
+Look at a high remnant, then the low ground next to it. Water could divide around a block of basalt and join again behind it. Turbulence could tear out loose rock and scour the floor. That pattern of steep pieces left behind and linked basins is what NPS calls butte-and-basin scabland. Some rock hollows are potholes, but not every pond you see today is one. The first photo doesn't show every channel.
 
-The broader history of the Scabland interpretation is a good reason to keep looking at the shape rather than hunting for a single dramatic flood marker. Geologist J Harlen Bretz argued in the 1920s that the channel network and flood landforms could not be explained adequately by everyday river action. The Geological Society of America field guide distinguishes his argument for extraordinary flooding from Joseph Pardee’s work identifying Lake Missoula as a source. Evidence from several locations helped make the case. The giant ripples at Camas Prairie are a record of moving water laying down sediment. Here a major part of the record is what water took away. Both kinds of evidence matter, and neither is interchangeable with the other.
+In the 1920s, J Harlen Bretz argued that ordinary rivers couldn't account for this landscape. Joseph Pardee's work helped identify Lake Missoula as a source. At Camas Prairie, ripples show where moving water left sediment. At Drumheller much of the evidence is what water removed. It took both kinds of clues, from more than one place, to make the case.
 
 ## 3. Then and now
 
-Then, deep and fast temporary flows could spread, split and come back together across the basalt floor. A branch that carried floodwater did not need to retain a comparable river. When the water withdrew, rock shelves, uneven floors, basins and isolated steep remnants remained. It is not possible at this stop to assign each exposed wall or boulder to one particular flood. Regional studies identify a sequence of events, and later weathering and the effects of present drainage continue to change the surface.
+Then, deep and fast temporary flows could spread, split and come back together across the basalt floor. A branch that carried floodwater did not need to retain a comparable river. When the water withdrew, rock shelves, uneven floors, basins and isolated steep remnants remained.
 
-Now, much less water moves through the central channel. There are also marshes, lakes and vegetation within the refuge. They add contrast to the view and provide wildlife habitat, but their appearance cannot be read as a direct map of the glacial flood. Modern water management and seepage associated with the Columbia Basin Project influence some present wetlands. Look at the grounded features first: the edges of rises, the flat or irregular low areas, and the way open spaces seem to join. Notice present water separately from the much larger former routes.
+It is not possible at this stop to assign each exposed wall or boulder to one particular flood. Regional studies identify a sequence of events, and later weathering and the effects of present drainage continue to change the surface.
+
+Now, much less water moves through the central channel. There are also marshes, lakes and vegetation within the refuge. They add contrast to the view and provide wildlife habitat, but their appearance cannot be read as a direct map of the glacial flood.
+
+Modern water management and seepage associated with the Columbia Basin Project influence some present wetlands. Look at the grounded features first: the edges of rises, the flat or irregular low areas, and the way open spaces seem to join. Notice present water separately from the much larger former routes.
 
 ## 4. What can be seen from the stop
 
-The refuge describes prominent freestanding basalt columns on the east side of the road. You can look south from the signed public trailhead toward basalt rises without following the full Rimrock circuit. That view includes foreground that is much lower and more open than the rock heights. The trailhead is a place to orient yourself; it is not a promise that a regional flood network will be visible from one point. An overhead map can show continuity where a slope hides a gap. No crossing, scramble or off-trail inspection is needed for this visit.
+The refuge describes prominent freestanding basalt columns on the east side of the road. You can look south from the signed public trailhead toward basalt rises without following the full Rimrock circuit. That view includes foreground that is much lower and more open than the rock heights.
+
+The trailhead is a place to orient yourself; it is not a promise that a regional flood network will be visible from one point. An overhead map can show continuity where a slope hides a gap. No crossing, scramble or off-trail inspection is needed for this visit.
 
 ## 5. Access
 
-Use the named trailhead lot, not an improvised shoulder stop. The refuge’s route map places it 2.8 road miles north of the refuge office on Morgan Lake Road. Approach and opening depend on conditions and posted notices. The federal refuge normally opens at sunrise and closes at sunset and requires parking in designated areas. Treat the refuge as a place for observation. Leave rock, plants and artifacts where they are. The longer Rimrock Trail, separately described by the land managers, is optional and not the access requirement for this stop. This dossier does not establish a paved or step-free approach to every viewpoint.
+Use the named trailhead lot, not an improvised shoulder stop. The refuge’s route map places it 2.8 road miles north of the refuge office on Morgan Lake Road. Approach and opening depend on conditions and posted notices.
+
+The federal refuge normally opens at sunrise and closes at sunset and requires parking in designated areas. Treat the refuge as a place for observation. Leave rock, plants and artifacts where they are. The longer Rimrock Trail, separately described by the land managers, is optional and not the access requirement for this stop.
+
+This dossier does not establish a paved or step-free approach to every viewpoint.
 
 ## 6. First photograph
 

@@ -4,28 +4,30 @@ Local research draft • OR OP06 • checked 19 November 2026 • not approved o
 ## 1. Trip gate
 **This entry is Yaquina HEAD Lighthouse, not Yaquina BAY Lighthouse.** The primary public anchor is the BLM Yaquina Head Interpretive Center near Newport. Yaquina Bay is a separate Oregon State Parks site with its own building and timetable; its opening cannot establish Head access. [1][2]
 
-BLM publishes site hours of 8 a.m.–sunset and Interpretive Center hours of 10 a.m.–4 p.m. daily, with Thanksgiving and Christmas holiday closures. November 26 is therefore not a dependable visit date under that policy. Grounds opening and lighthouse interior availability are separate questions. Use the center first and only maintained, open public walking surfaces; BLM warns of unstable cliffs, slippery footing and dangerous winter winds/surf. No beach, cliff, tidepool or headland excursion is proposed here. [1]
+BLM publishes site hours of 8 a.m.–sunset and Interpretive Center hours of 10 a.m.–4 p.m. daily, with Thanksgiving and Christmas holiday closures. November 26 is therefore not a dependable visit date under that policy. Grounds opening and lighthouse interior availability are separate questions.
 
-**Tower ascent is NOT promised.** Recreation.gov's current restoration notice says tours cannot presently be reserved and may run first-come as weather/staffing permit. The Friends' hours page says currently available tours are ground-floor only during staircase restoration. BLM's tour page still recommends advance booking. Treat that as an unresolved timetable conflict, not permission to sell or promise a climb. Same-day confirmation at the Interpretive Center controls any interior add-on. [3][4][5]
+Use the center first and only maintained, open public walking surfaces; BLM warns of unstable cliffs, slippery footing and dangerous winter winds/surf. No beach, cliff, tidepool or headland excursion is proposed here. [1]
+
+**Tower ascent is NOT promised.** Recreation.gov's current restoration notice says tours cannot presently be reserved and may run first-come as weather/staffing permit. The Friends' hours page says currently available tours are ground-floor only during staircase restoration. BLM's tour page still recommends advance booking.
+
+Treat that as an unresolved timetable conflict, not permission to sell or promise a climb. Same-day confirmation at the Interpretive Center controls any interior add-on. [3][4][5]
 
 November mode is center-led, with optional lawful exterior viewing only if conditions and posted access permit. Open-season mode is the same until the restoration restriction is explicitly lifted. No live road, wind, gate or accessible-path audit was performed. If closed or unsafe, use the archival reading rather than another approach.
 
 **A historic road or district pin is not a public entrance.** The permanent approach is the designated BLM public visitor entrance from Lighthouse Drive, not a historic keeper path. No access to operational navigation equipment, staff areas, construction areas or cliffs is inferred.
 
 ## 2. The story
-**Original interpretive angle:** lighthouse history is often compressed into a tower and a storm. A station log instead gives us a workplace, with named people moving between routine duty, household tasks, town errands and observation. Its ordinariness is the discovery.
+The tower is what ships needed to see. To see the people who kept it going, open the 1894 keeper's log. It records work between the big moments, from ordering supplies to adding a shelf for flowerpots.
 
-A digitized transcription project titled *1871–1900 Yaquina Head Lighthouse Letter books*, under the project account `yaquinalights`, contains **1894 Keeper Logs**. The collection title does not accurately bound every displayed volume: later logs are also listed. It is a working transcription project, with review incomplete in portions of the collection, not a modern certified edition. [6]
+The transcribed log places the station at Cape Foulweather, Oregon. On April 16 the writer noted, “2nd asst Isaac L. Smith went to Newport on business.” Smith returned the following afternoon. That's the log writer's wording, not Smith speaking. The same page records routine work and a supply requisition.
 
-**Named keeper in the primary paper:** page 8, display ID **22367**, records **second assistant Isaac L. Smith** leaving for Newport on April 16, 1894 and returning the following afternoon. The transcribed station log labels its location Cape Foulweather, Oregon. It also records routine work and a supply requisition. This is a named worker traced in a station record, not a name inferred from a generic costume or photograph. The transcription was read directly in the returned HTML; the manuscript image request failed. [7]
+On April 2 a keeper put in a shelf in the parlor windows. On April 4 Smith went to Yaquina City on business. Those are small entries, but together they put the station back in the life of nearby towns. They tell us something about the work without inventing a diary or guessing how the keepers felt.
 
-A neighboring page's April 2 entry describes a keeper installing a flower-pot shelf in the parlor windows. The April 4 entry again names Smith on business in Yaquina City. These details connect the light station to household maintenance and nearby communities without inventing a wife's diary or a worker's private feelings. The page was inspected through indexed transcription, not through its manuscript image. [8]
+The online project is called *1871–1900 Yaquina Head Lighthouse Letter books* and includes later volumes as well. Some of the transcriptions are still under review. The April entries are from the transcription, not a manuscript image we could inspect or a certified edition.
 
-**Short original-record voice, explicitly as transcribed:** the April 16 entry says, **“2nd asst Isaac L. Smith went to Newport on business.”** This is the log's wording, not a personal quotation attributed to Smith as speaker. Its unidentified scribe must remain unidentified. [7]
+You can read the station's work from the center and safe public grounds. The log isn't a present-day manual and doesn't give visitors access to the equipment.
 
-**Original visitor narration:** The tower is what ships needed to see. The log is what lets us see the people. Town errands, supplies and small household improvements belonged to the same station life as watching the weather. Nothing in the record requires us to imagine a lonely hero every night. Instead, it asks us to notice repeated work and the people who kept returning to it.
-
-Do not turn an 1894 entry into present-day operating instructions. No lighting procedure, equipment intervention or operational access is described. A station's human history is accessible without entering the working apparatus.
+[6] [7] [8]
 
 ## 3. Then / now
 - **Then:** the 1894 station record names Smith and records ordinary movements and tasks. It does not establish his entire career, marriage, family composition or handwriting. [7][8]
@@ -63,14 +65,13 @@ An offered ground-floor tour is an optional staff-controlled addition, not the a
 - **Accessibility and weather:** no step-free interior promise, staircase clearance, same-day trail assessment or safe-wind threshold has been established.
 
 ## 7. Photo record
-**Primary-paper facsimile candidate:** 1894 Keeper Logs, page 8 of 26, FromThePage display **22367**, image filename exposed by the viewer **IMG_9602_opening.JPG**. [7]
-- Transcript inspected; image not inspected because retrieval failed.
-- Manuscript repository accession, photographer/digitizer and reuse rights: unresolved.
-- No reproduction of the facsimile cleared. **Publication HOLD.**
+**First photograph, modern exterior:** The Bureau of Land Management credits this image of Yaquina Head Lighthouse as a BLM photo in its *A beacon through time* feature. The tower stands against the dusk sky above the rocky headland. August 22, 2025 dates the article, not the exposure. This is Yaquina Head, not Yaquina Bay. It is a public-domain agency photograph under BLM's rights policy. [10–11]
 
-**BLM contemporary photograph leads:** tour page credits keeper supplies and lens images to **Bob Wick, Bureau of Land Management**. Individual photo accession, exact image item URL and explicit license were not recovered in this pass. Agency hosting/credit does not substitute for the item-level check. **HOLD.** [5]
+**Primary-paper facsimile candidate, not reproduced:** 1894 Keeper Logs, p. 8 of 26, FromThePage display 22367, viewer filename IMG_9602_opening.JPG. Transcription inspected; the manuscript image was not retrieved. Repository accession, photographer/digitizer and reuse rights remain unresolved. [7]
 
-**Photo Point (APPROXIMATE): not designated.** No cliff-edge composition, historic keeper route or current operational viewpoint is supplied. No image has been approved for use.
+**Other BLM leads, not reproduced:** The tour page credits keeper supplies and lens images to Bob Wick, BLM. Individual asset and usage details weren't established in this review. These leads are not this photograph. [5]
+
+No Photo Point, cliff-edge composition, historical keeper route or current operating vantage is designated.
 
 ## 8. Candidate finds
 - Candidate find key:
@@ -97,6 +98,11 @@ All blank. Reading and public interpretation only. No collecting, climbing, beac
 [7] https://fromthepage.com/yaquinalights/1871-1900-yaquina-head-lighthouse-letter-books/1894-keeper-logs/display/22367 — page 8 transcription read via retrieved HTML; named Smith entries and brief quotation. Linked facsimile retrieval failed; not visually inspected.
 
 [8] https://fromthepage.com/yaquinalights/1871-1900-yaquina-head-lighthouse-letter-books/1894-keeper-logs?page=2 — indexed transcription read, April 2–4 entries; no manuscript-image verification.
+
+[10] Bureau of Land Management, *A beacon through time: The history of Yaquina Head, Oregon's tallest lighthouse*, source of the first-photo identification and BLM credit:
+https://www.blm.gov/blog/2025-08-22/beacon-through-time-history-yaquina-head-oregons-tallest-lighthouse
+[11] Bureau of Land Management digital rights policy:
+https://www.blm.gov/info/notices/drctp-policy
 
 ## 10. Locator record
 - Stable entry name: Yaquina Head lightkeepers — Interpretive Center and conditional public lighthouse exterior.

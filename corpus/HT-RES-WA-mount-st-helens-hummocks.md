@@ -4,33 +4,45 @@ Research draft · On Old Ground · Washington · Cowlitz County at visitor ancho
 
 ## 1. Trip gate
 
-Start at the signed Hummocks Trailhead off State Route 504 near Coldwater Lake. The Forest Service lists the trailhead open and identifies Hummocks Trail #229 as the public route. The short loop crosses the part of the May 1980 deposit this entry is about. Follow signed trails and current posted rules. The route is not to Johnston Ridge Observatory, Loowit Viewpoint or through the highway closure. The bridge replacement is a separate project with an estimated 2027 completion, not a promise that the observatory will open on a given date. Check corridor access, weather and footing before traveling. [1–3]
+Start at the signed Hummocks Trailhead off State Route 504 near Coldwater Lake. The Forest Service lists the trailhead open and identifies Hummocks Trail #229 as the public route. The short loop crosses the part of the May 1980 deposit this entry is about. Follow signed trails and current posted rules.
+
+The route is not to Johnston Ridge Observatory, Loowit Viewpoint or through the highway closure. The bridge replacement is a separate project with an estimated 2027 completion, not a promise that the observatory will open on a given date. Check corridor access, weather and footing before traveling. [1–3]
 
 ## 2. Story
 
-A mountain can lose a flank in minutes. The hard part is picturing where that much rock goes. The low hills around the Hummocks Trail are part of the answer. Many consist of material carried from Mount St. Helens itself, transported in the debris avalanche of May 18, 1980. Elsewhere along the corridor there are deposits from other phases of the eruption. These particular mounds give visitors a way to read the collapse as a movement of solid rock and debris, distinct from the ash plume, the directed blast and the mudflows that followed. [2, 4–6]
+Where does the side of a mountain go when it collapses? Some of it is in the low hills around the Hummocks Trail. The debris avalanche on May 18, 1980 carried rock from Mount St. Helens into the North Fork Toutle valley. The mounds tell that part of the story, not the whole story of the blast, ash and later mudflows.
 
-Before May 18, magma rising into the volcano distorted the north flank. The growing deformation was a sign that conditions inside the volcano were changing. On May 18 an earthquake of about magnitude five accompanied the collapse of that unstable flank. As large blocks slid away, the abrupt release of pressure helped unleash a blast directed through the opening left by the landslide. Rock sliding downhill and hot material expanding explosively interacted, but they were not one interchangeable mechanism. The avalanche moved much of its mass down the North Fork Toutle valley. The blast expanded outward rapidly, affected a wider area and left its own evidence. A later, sustained explosive phase produced a high ash column. [4–6]
+Before May 18, rising magma pushed the north flank out of shape. An earthquake of about magnitude five accompanied the collapse. Sliding rock relieved pressure, and a blast escaped outward through the opening. The avalanche went down the valley. The blast affected a wider area. Later, sustained explosions sent up a high column of ash. The events interacted without being the same thing.
 
-Harry Glicken reconstructed the collapse by comparing the sequence in eyewitness photographs with the rocks left on the ground. His USGS report describes three major slide stages and an avalanche deposit of roughly 2.5 cubic kilometers. Some fragments of the old mountain arrived relatively intact. Geologists can recognize those blocks by comparing them with the sequence and type of material on the pre-eruption mountain. In other parts, rock was fragmented and mixed into a matrix. That contrast matters here. If the entire mountain had turned into a completely mixed slurry, it would be much harder to recognize what parts of the old volcano survived transport together. [4]
+Harry Glicken compared eyewitness photographs with rocks on the ground. The USGS report describes three main slide stages and roughly 2.5 cubic kilometers of avalanche deposit. Some pieces traveled together and can still be matched to the old mountain's layers. Other rock broke and mixed. The mound shapes are part of that contrast on a scale you can see from the path.
 
-Picture hard and weak material traveling side by side. One part can contain relatively coherent rock that stands in relief. Nearby material may disaggregate more and settle differently. The hills and low points make the deposit rough at the scale of a walking trail. They help explain why water in this landscape occupies hollows, follows newly available routes or collects behind accumulated debris. Subsequent runoff has also worked on the new valley, cutting channels and moving sediment. The map is still not simply the pre-1980 drainage network with a veneer placed on top. [2, 4, 6, 7]
+Debris changed where water could go. It collected in hollows or behind piles, and found different routes downhill. Rain and runoff have cut and moved sediment since. This isn't the old drainage network with a layer of new rock on top.
 
-The January 1984 USGS photograph offers a different time slice than the trail view today. In the foreground, pale and dark ridges enclose patches of water. Coldwater Lake lies in the distance. The photograph records a debris landscape only a few years after the eruption. It does not show the avalanche moving. It is valuable precisely because it shows the form of what remained before vegetation could obscure as much of the pattern. Read the photo and public trail together, without trying to match every hill or water body from an unspecified aerial camera position. [1, 8]
+The 1984 USGS photograph shows little bodies of water between pale and dark ridges, with Coldwater Lake beyond. It shows the ground a few years after the collapse, not the avalanche moving. Use it alongside the modern trail view. You don't need to match every mound from an aerial camera point we can't place.
+
+[2, 4–6] [4–6] [4] [2, 4, 6, 7] [1, 8]
 
 ## 3. Then and now
 
-Before the collapse, the summit and north flank were high above the valley, and the earlier creek network did not have this debris deposit in its way. On May 18, the removal and deposition happened in the same event: rock taken out of the cone became material covering the valley. Coldwater Lake is part of the changed drainage setting. [1, 4–7]
+Before the collapse, the summit and north flank were high above the valley, and the earlier creek network did not have this debris deposit in its way. On May 18, the removal and deposition happened in the same event: rock taken out of the cone became material covering the valley.
 
-Today the crater and the valley retain different kinds of evidence. The open sector of the crater is a place where material is missing. The hills beside the trail are where some of that material was left. Vegetation, ponds and eroding gullies now complicate the view. They are signs of what happened to the deposit afterward, not evidence that the earthquake, avalanche and blast never happened. [1, 2, 6–8]
+Coldwater Lake is part of the changed drainage setting. [1, 4–7]
+
+Today the crater and the valley retain different kinds of evidence. The open sector of the crater is a place where material is missing. The hills beside the trail are where some of that material was left. Vegetation, ponds and eroding gullies now complicate the view.
+
+They are signs of what happened to the deposit afterward, not evidence that the earthquake, avalanche and blast never happened. [1, 2, 6–8]
 
 ## 4. Surviving features and access
 
-The hummock field is the surviving subject. Observe low ridges and depressions from the signed loop. When visibility permits, the mountain provides a direction back toward the source. It is not necessary to climb any mound, access the riverbank or join the Boundary Trail to the closed ridge. The first photo is a broad documentary view of the hummocky deposit toward Coldwater Lake. It is not represented as the exact view from a trail junction or pullout. [1–3, 8]
+The hummock field is the surviving subject. Observe low ridges and depressions from the signed loop. When visibility permits, the mountain provides a direction back toward the source. It is not necessary to climb any mound, access the riverbank or join the Boundary Trail to the closed ridge.
+
+The first photo is a broad documentary view of the hummocky deposit toward Coldwater Lake. It is not represented as the exact view from a trail junction or pullout. [1–3, 8]
 
 ## 5. Public progression
 
-From the Hummocks Trailhead follow the marked loop where conditions permit. First compare the top and base of an isolated mound. Then look for the low places between the mounds and notice where water can collect. At an open view, relate the low deposit to the distant volcano. Use the historical aerial photo to compare the pattern, not to navigate. Return along the public loop, and do not cross a closed road, gate or trail. [1–3, 8]
+From the Hummocks Trailhead follow the marked loop where conditions permit. First compare the top and base of an isolated mound. Then look for the low places between the mounds and notice where water can collect. At an open view, relate the low deposit to the distant volcano.
+
+Use the historical aerial photo to compare the pattern, not to navigate. Return along the public loop, and do not cross a closed road, gate or trail. [1–3, 8]
 
 ## 6. Gaps and conflicts
 
@@ -49,7 +61,9 @@ From the Hummocks Trailhead follow the marked loop where conditions permit. Firs
 
 ## 8. Optional observations
 
-Try distinguishing a feature created by removal from one created by deposition. The crater and the hummocks are a useful pair. Consider how two places can belong to one event while showing opposite changes in the amount of material on the ground. Then identify changes in the current scene that would have taken time after deposition. [2, 4, 7, 8]
+Try distinguishing a feature created by removal from one created by deposition. The crater and the hummocks are a useful pair. Consider how two places can belong to one event while showing opposite changes in the amount of material on the ground.
+
+Then identify changes in the current scene that would have taken time after deposition. [2, 4, 7, 8]
 
 ## 9. Sources
 

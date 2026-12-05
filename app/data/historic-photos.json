@@ -12990,5 +12990,55 @@
    "modificationNote": "Converted the creator-served JPEG to WebP (quality 85) without cropping or resizing.",
    "year": 2026
   }
+ ],
+ "ID-city-of-rocks": [
+  {
+   "src": "/photos/id-city-of-rocks-4b33e92347.webp",
+   "imageUrl": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/thumbnails/image/cor00047.jpg",
+   "credit": "U.S. Geological Survey",
+   "license": "Public domain",
+   "licenseUrl": "https://www.usgs.gov/media/images/city-rocks",
+   "sourceUrl": "https://www.usgs.gov/media/images/city-rocks",
+   "sourceName": "U.S. Geological Survey",
+   "caption": "Granite outcrops and hills at City of Rocks National Reserve near the Upper North Fork Circle Creek Trailhead, Idaho. U.S. Geological Survey.",
+   "alt": "Rounded granite formations rise among shrubs below more distant hills.",
+   "width": 800,
+   "height": 600,
+   "sha256": "4b33e923476d4bae27666008db2e4045453f73b54b09bdb070dd327ca13798e3",
+   "rowId": "0a2547ff5e4b",
+   "targetSlug": "ID-city-of-rocks",
+   "targetId": "HT-ID-city-of-rocks",
+   "eraRole": "now",
+   "groundReview": "PASS - USGS names City of Rocks National Reserve and places its photo near the Upper North Fork Circle Creek Trailhead. Granite outcrops and surrounding terrain are visible. No exact camera point is claimed.",
+   "rightsReview": "PASS - USGS item explicitly marks this agency photograph Public Domain. No third-party restriction appears. Item dated November 26, 2005; capture date unverified.",
+   "medium": "photograph",
+   "modificationNote": "Converted the agency-served JPEG to WebP (quality 85) without cropping or resizing.",
+   "year": null
+  }
+ ],
+ "OR-yaquina-lightkeepers": [
+  {
+   "src": "/photos/or-yaquina-lightkeepers-054b6bade2.webp",
+   "imageUrl": "https://www.blm.gov/sites/default/files/images/2025-08/orwa-blog-yaquina.jpg",
+   "credit": "Bureau of Land Management",
+   "license": "Public domain",
+   "licenseUrl": "https://www.blm.gov/info/notices/drctp-policy",
+   "sourceUrl": "https://www.blm.gov/blog/2025-08-22/beacon-through-time-history-yaquina-head-oregons-tallest-lighthouse",
+   "sourceName": "Bureau of Land Management",
+   "caption": "Yaquina Head Lighthouse above the rocky headland at dusk, Newport, Oregon. Bureau of Land Management photo.",
+   "alt": "A lighthouse stands on a dark coastal headland above the ocean below a vivid dusk sky.",
+   "width": 1600,
+   "height": 1064,
+   "sha256": "054b6bade2e21834c98242404e0c7a384d6482fcc3aa34bb523de07c57a346ab",
+   "rowId": "c34fce7e6531",
+   "targetSlug": "OR-yaquina-lightkeepers",
+   "targetId": "HT-OR-yaquina-lightkeepers",
+   "eraRole": "now",
+   "groundReview": "PASS - The BLM holding page identifies the white tower as Yaquina Head Lighthouse on the basalt headland and gives item-specific BLM photo credit. The served original shows the same composition as the figure in the BLM article.",
+   "rightsReview": "PASS - The holding page explicitly credits this BLM photo and lists no third-party restriction. BLM policy identifies its public-domain content and marks limited-use exceptions. No agency emblem in the source JPEG. Article dated August 22, 2025; exposure date unverified.",
+   "medium": "photograph",
+   "modificationNote": "Converted the agency-served JPEG to WebP (quality 85) and resized to 1600 pixels on the long edge. No crop or content change.",
+   "year": null
+  }
  ]
 }
