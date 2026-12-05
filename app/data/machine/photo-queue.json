@@ -1882,6 +1882,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-CO-great-sand-dunes-dunefield",
+   "Slug": "CO-great-sand-dunes-dunefield",
+   "Entry": "Great Sand Dunes, where a mountain valley recycles its sand",
+   "Town": "Mosca vicinity",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-great-sand-dunes-dunefield",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-CO-amache-reflection",
    "Slug": "CO-amache-reflection",
    "Entry": "HT-RES-CO-amache-reflection — A school day inside confinement",
@@ -5344,6 +5359,21 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-slade-natural-bridge",
+   "Slug": "KY-slade-natural-bridge",
+   "Entry": "Natural Bridge at Slade, a sandstone opening left in a narrow ridge",
+   "Town": "Slade vicinity",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-slade-natural-bridge",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -11242,6 +11272,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-NM-valley-of-fires-carrizozo",
+   "Slug": "NM-valley-of-fires-carrizozo",
+   "Entry": "Valley of Fires: The Island the Lava Went Around",
+   "Town": "Carrizozo vicinity",
+   "State": "New Mexico",
+   "Entry URL": "https://onoldground.com/sites/NM-valley-of-fires-carrizozo",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-NM-zuni-public-history",
    "Slug": "NM-zuni-public-history",
    "Entry": "Zuni public history: correcting the record from within",
@@ -16433,6 +16478,6 @@
   }
  ],
  "counts": {
-  "items": 1095
+  "items": 1098
  }
 }
