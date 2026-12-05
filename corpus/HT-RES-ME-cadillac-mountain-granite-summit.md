@@ -4,31 +4,51 @@ Research draft · On Old Ground · Maine · Hancock County
 
 ## 1. Trip gate
 
-The public orientation point is the National Park Service's Cadillac Mountain Parking Area at the end of the paved Cadillac Summit Road in Acadia National Park. Follow park signs and only use the road if it is open. A park entrance pass and a seasonal vehicle reservation are separate things. NPS normally closes the road to vehicles December 1–April 14. The published 2026 reservation window has ended and is not a promise of 2027 dates. In winter, or if the road is closed, use the desk version of this entry unless a separate open walking approach is independently planned and confirmed from official conditions. This entry does not direct anyone to the gate or encourage a winter ascent. [1–5]
+The public orientation point is the National Park Service's Cadillac Mountain Parking Area at the end of the paved Cadillac Summit Road in Acadia National Park. Follow park signs and only use the road if it is open. A park entrance pass and a seasonal vehicle reservation are separate things.
+
+NPS normally closes the road to vehicles December 1–April 14. The published 2026 reservation window has ended and is not a promise of 2027 dates. In winter, or if the road is closed, use the desk version of this entry unless a separate open walking approach is independently planned and confirmed from official conditions.
+
+This entry does not direct anyone to the gate or encourage a winter ascent.
+
+[1–5]
 
 ## 2. Story
 
-At Cadillac's summit, the first geological feature is not the distant view. It is the stone showing through the thin cover at your feet. Large pinkish exposures have cracks, broad surfaces and patches of vegetation. Beyond them are the lower ridges and coast of Mount Desert Island. The summit is a place to bring the foreground and the distant landscape into one frame. An intrusive rock body explains the material. Erosion, including glaciation, helps explain why that material forms part of a bare summit in a coast of rounded hills and deep hollows. [6–8]
+Before you look out from Cadillac, look down. Broad pinkish flats of granite show through the thin cover and plants. Look past them to the rounded ridges and hollows of Mount Desert Island. The granite explains what the summit is made of. Erosion, including the work of ice, helps explain its shape.
 
-The Cadillac Mountain Granite began underground. About 420 million years ago molten material intruded into older rocks. It cooled slowly enough for its crystals to grow. Pinkish feldspar, quartz and darker minerals contribute to the visible grain of the rock. Cadillac Mountain Granite is one of several intrusive units in the region. Its differences from neighboring rock units help geologists reconstruct that period of magma movement. The park describes a shatter zone along its eastern margin, and later dark dikes cut older rocks. The summit visit does not promise that a visitor can identify or reach any given contact or dike. It gives a direct view of the granite itself. [6–8]
+The Cadillac Mountain Granite began underground around 420 million years ago. Molten material pushed into older rocks and cooled slowly enough for crystals to grow. The pinkish feldspar, quartz and dark grains are part of what you can see. Nearby intrusions differ. The park describes a shatter zone along the granite's eastern margin and later dark dikes cutting older rock. You don't need to find a contact or a dike to read the granite at the summit.
 
-The mountains are younger in form than the rocks are in age. Continental ice crossed Mount Desert Island during the last glacial period. Sediment caught beneath moving ice could abrade exposed rock. Ice could also remove blocks from fractured surfaces, so different sides of hills could respond differently. The resulting terrain includes rounded forms, scoured surfaces and deeper troughs. Retreating ice and changing relative sea level are part of the subsequent coastal story. A line on a particular slab may be a joint, surface staining, a scratch or a tool mark. The large landscape relationship is more dependable than declaring an isolated line a glacial striation without supporting evidence. [6–8]
+Ice crossed Mount Desert Island long after that rock hardened. Sediment beneath moving ice could grind old surfaces. Ice could also pull blocks from places where the rock was already fractured. It helped leave rounded heights, scoured surfaces and deeper troughs. The ice retreated, and relative sea level changed as well. A stripe on one slab might be a scratch, a stain, a joint or a tool mark. The broad landscape gives a better clue than one line you can't identify.
 
-For millennia this has been part of Wabanaki homeland. Public access up the mountain has also taken different forms, including the pre-park route and the twentieth-century motor road. NPS construction histories describe the early 1930s road and later summit circulation work. The curves and paved loop are human design around the rock and the view, not features of glacial erosion. The first photograph is a modern record of the exposed summit, without claiming that the image comes from a precisely known point on that trail. [5, 9, 10]
+This has been Wabanaki homeland for millennia. An older route led up the mountain before the park road. NPS records the road work of the early 1930s and later work on the summit approaches. The paved curves and loop are choices people made about how to reach the view. The modern USGS photograph shows the granite, but we don't know its exact camera point.
+
+[5–10]
 
 ## 3. Then and now
 
-**Then.** Molten material cooled beneath the surface during an ancient intrusive episode. Long afterward ice modified the landscape and later ice retreat and coastal changes exposed parts of the terrain to a much different environment. The modern summit road was built long after those geological events. [6–9]
+**Then.** Molten material cooled beneath the surface during an ancient intrusive episode. Long afterward ice modified the landscape and later ice retreat and coastal changes exposed parts of the terrain to a much different environment. The modern summit road was built long after those geological events.
 
-**Now.** A short summit loop puts the granite and coastal scenery within the same view when the summit is open. Concentrating visitors on the trail also leaves neighboring plants and fragile thin soils undisturbed. The USGS image shows patchy vegetation over visible granite and distant water, rather than being simply a photograph of the sunrise or the parking lot. [4, 5, 7, 10]
+**Now.** A short summit loop puts the granite and coastal scenery within the same view when the summit is open. Concentrating visitors on the trail also leaves neighboring plants and fragile thin soils undisturbed.
+
+The USGS image shows patchy vegetation over visible granite and distant water, rather than being simply a photograph of the sunrise or the parking lot.
+
+[4–10]
 
 ## 4. Surviving features and access
 
-From legal summit parking, use the short paved Cadillac Summit Loop Trail and the established viewpoints when open. NPS has separate parking and seasonal approach rules. The draft does not promise a particular space, open winter road, clear horizon, uniform grade, or services at the summit. The granite visible from the trail is enough for the stop. Delicate vegetation grows between exposures, so the field interpretation does not require stepping off route. [1–5]
+From legal summit parking, use the short paved Cadillac Summit Loop Trail and the established viewpoints when open. NPS has separate parking and seasonal approach rules. The draft does not promise a particular space, open winter road, clear horizon, uniform grade, or services at the summit. The granite visible from the trail is enough for the stop.
+
+Delicate vegetation grows between exposures, so the field interpretation does not require stepping off route.
+
+[1–5]
 
 ## 5. Public progression
 
-Read the summit waysides, then find an open stopping point to compare a pink granite patch near the trail with the rounded outline of farther terrain. On cloudy days, concentrate on rock grain and contrasting plant cover. On clear days, trace a low ridge and the adjacent water or hollow without assigning a specific geological origin to each island. Keep to the designated path. At home, the USGS photograph provides the same foreground-to-horizon reading. [4–8, 10]
+Read the summit waysides, then find an open stopping point to compare a pink granite patch near the trail with the rounded outline of farther terrain. On cloudy days, concentrate on rock grain and contrasting plant cover.
+
+On clear days, trace a low ridge and the adjacent water or hollow without assigning a specific geological origin to each island. Keep to the designated path. At home, the USGS photograph provides the same foreground-to-horizon reading.
+
+[4–8, 10]
 
 ## 6. Gaps and conflicts
 
@@ -49,7 +69,11 @@ Read the summit waysides, then find an open stopping point to compare a pink gra
 
 ## 8. Optional observations
 
-Compare a pale or pink patch with the darker minerals next to it. Then find an area where vegetation follows cracks or depressions. Do those small patterns follow the shape of the rock or interrupt it? Treat them as what is visible, and use the USGS and NPS geology pages to distinguish description from age or process. No hunt or matching photo is needed. [5–8, 10]
+Compare a pale or pink patch with the darker minerals next to it. Then find an area where vegetation follows cracks or depressions. Do those small patterns follow the shape of the rock or interrupt it? Treat them as what is visible, and use the USGS and NPS geology pages to distinguish description from age or process.
+
+No hunt or matching photo is needed.
+
+[5–8, 10]
 
 ## 9. Sources
 

@@ -3,31 +3,49 @@ Oglala National Grassland | Crawford approach, northwestern Nebraska | Private P
 
 ## 1. Place and identification
 
-At Toadstool Geologic Park, broad scraps of sandstone sit on narrower columns of softer material. The name describes a shape, not the kind of rock. The public starting point is the signed recreation site and campground in Oglala National Grassland, with a day-use parking area, an interpretive kiosk and a path into the badlands. It is managed by the U.S. Forest Service. It shares part of its geologic story with badlands in South Dakota, but this is a Nebraska stop. Hudson-Meng is a different destination, even though a connecting trail begins here. [1,2,3]
+At Toadstool Geologic Park, broad scraps of sandstone sit on narrower columns of softer material. The name describes a shape, not the kind of rock. The public starting point is the signed recreation site and campground in Oglala National Grassland, with a day-use parking area, an interpretive kiosk and a path into the badlands.
+
+It is managed by the U.S. Forest Service. It shares part of its geologic story with badlands in South Dakota, but this is a Nebraska stop. Hudson-Meng is a different destination, even though a connecting trail begins here.
+
+[1–3]
 
 ## 2. The story
 
-A cap rock can look like a broad stone someone placed on a narrow stem. The useful thing to notice is where the stem has lost material. A harder piece of sandstone sits above softer sediment. As weather works on the slope, the exposed softer material can retreat faster than the cap. The cap slows the wear immediately below it while the surrounding ground disappears. What survives in the open looks like an object sitting on top of the landscape. It is actually the small part the landscape left behind. [1,2,4]
+A toadstool looks like someone balanced a stone on a narrow stem. Look at the ground around it. Softer sediment wore away faster than the harder sandstone above. The cap slowed the wear right underneath it. The stem is the piece of the old slope that stayed.
 
-That protection only works for so long. The harder rock may hold a broad area in shade, but it depends on the support underneath it. The stem can narrow until its cap is no longer stable, and then the landscape has a fallen block instead of a toadstool. In another part of the slope, the same difference in resistance can form a ledge without forming a freestanding column. Walking through the site is a better way to understand this than studying one silhouette: the same kinds of material are exposed in different arrangements. A photograph records one such arrangement, not the present state of every formation. [1,2,4]
+The protection doesn't last. A stem can become too narrow to hold up its cap and leave a fallen block instead. On a neighboring slope, that same difference in the rock can leave a ledge rather than a free-standing column. A photograph shows one set of shapes on one day.
 
-Before the landscape wore down, it was building up. Sand and finer material accumulated in ancient settings different from the open grassland and bare slopes of today. The National Park Service describes the exposed rocks in the park as spanning roughly 38 to 24 million years ago. That is an age range for beds, not an age for the pedestal shapes looking back at you. The local geology material and mapped stratigraphic work are more useful than trying to date a slope from its color. Geologists distinguish packages of sediment in part by how they lie against or over one another, what they are made of and what is preserved in them. A visitor can see differences in bedding. Sorting those differences into the complete regional sequence takes more than a look from the trail. [2,4,5]
+Before these slopes wore down, sand and finer sediment accumulated in settings unlike today's grassland and badlands. NPS puts the age of the exposed rocks roughly between 38 and 24 million years. That's not the age of the pedestals. Geologists read the order, material and contents of beds. A visitor can see that the beds differ, but can't date them from color alone.
 
-There is a second kind of record here: not the rock that lasted, but traces of what stood on the ground when it was soft enough to take a mark. Ancient animals left tracks that could fill, harden and survive as layers were buried and later exposed. A track can carry information no isolated bone can give you, especially when several marks form a sequence. Think of the difference between finding a boot and seeing footprints cross a patch of mud. The first tells you what was there; the second can tell you that something moved through and perhaps indicate a direction. A set of marks still does not tell you with certainty what motivated any animal or what it was doing at every point. The trackways are evidence of passage, not a film of a chase. [1,2,4]
+Some old surfaces were soft enough to hold tracks. A footprint could fill in, harden, and survive burial until erosion exposed it. A sequence of tracks can tell you something a single bone can't, such as a possible direction of travel. It doesn't tell you why an animal moved or make a sequence of marks a record of a chase.
 
-The same erosion that makes the formations easy to see also exposes some of that ancient evidence to loss. That is why the short visit has value even without finding a conspicuous track. Follow the changes in slope and material, and let the site interpretation explain what researchers have documented. A hollow, scratch or broken edge is not automatically a fossil. Nothing needs to come home in your pocket for this stop to teach you how different old surfaces become visible. The Forest Service forbids collection here. [1,2]
+The same erosion that reveals these shapes can destroy the old evidence. You don't need to find a fossil to see the different layers and slopes. Let the site signs identify the documented tracks. An odd hollow isn't automatically a fossil, and the Forest Service doesn't allow collecting here.
+
+[1–2, 4–5]
 
 ## 3. Then and now
 
-In the distant past, sediments accumulated while animals crossed some of the ground now represented by stone. Much later, erosion cut surfaces into that stack of deposits. Today the visible caps, stems and bare gullies tell the story of removal just as the rock layers and tracks tell the older story of deposition and passage. Those are separate timescales. The existence of a rock tens of millions of years old does not mean the outline shown in a modern photograph lasted all that time. [1,2,4,5]
+In the distant past, sediments accumulated while animals crossed some of the ground now represented by stone. Much later, erosion cut surfaces into that stack of deposits. Today the visible caps, stems and bare gullies tell the story of removal just as the rock layers and tracks tell the older story of deposition and passage.
 
-There is also a much shorter history at the trailhead. The Forest Service-built sod house dates to 1984. It stands near the site of a homestead structure built in 1929, rather than preserving that original structure. According to the land manager, the original was occupied briefly and left no visible trace. The reconstruction shows a later human use of the ground and its materials. It is a useful companion to the older story precisely because the two can be told without confusing them: the rocks show natural deposits and erosion; the house illustrates a practical choice people made with available material. [1]
+Those are separate timescales. The existence of a rock tens of millions of years old does not mean the outline shown in a modern photograph lasted all that time.
+
+There is also a much shorter history at the trailhead. The Forest Service-built sod house dates to 1984. It stands near the site of a homestead structure built in 1929, rather than preserving that original structure. According to the land manager, the original was occupied briefly and left no visible trace.
+
+The reconstruction shows a later human use of the ground and its materials. It is a useful companion to the older story precisely because the two can be told without confusing them: the rocks show natural deposits and erosion; the house illustrates a practical choice people made with available material.
+
+[1–2, 4–5]
 
 ## 4. Public access
 
-Use the signed Toadstool Geologic Park approach documented by the Forest Service and the federal campground listing. The published directions describe travel from Crawford via Toadstool Road and the final 1.4 miles on Forest Service Road 902. The recreation-site pin is for arrival, not a suggestion to drive a straight line through grassland. Expect unpaved roads and check conditions first. Both federal agencies warn about wet or snowy approaches; the Forest Service recommends waiting for dry roads. A recreation site listed year-round is not necessarily reachable on the day of a storm. [1,2,3]
+Use the signed Toadstool Geologic Park approach documented by the Forest Service and the federal campground listing. The published directions describe travel from Crawford via Toadstool Road and the final 1.4 miles on Forest Service Road 902. The recreation-site pin is for arrival, not a suggestion to drive a straight line through grassland.
 
-Start at the kiosk. The walk is optional; the full marked interpretive loop is about a mile and is not wheelchair accessible according to the NPS. The Forest Service reports accessible vault toilets but no water. Its day-use listing supplies current pass details. Stay on the marked route; do not collect fossils or climb formations to reproduce a photograph. The path to Hudson-Meng is about three miles one way from this campground and is not part of the short stop. [1,2,3,6]
+Expect unpaved roads and check conditions first. Both federal agencies warn about wet or snowy approaches; the Forest Service recommends waiting for dry roads. A recreation site listed year-round is not necessarily reachable on the day of a storm.
+
+Start at the kiosk. The walk is optional; the full marked interpretive loop is about a mile and is not wheelchair accessible according to the NPS. The Forest Service reports accessible vault toilets but no water. Its day-use listing supplies current pass details.
+
+Stay on the marked route; do not collect fossils or climb formations to reproduce a photograph. The path to Hudson-Meng is about three miles one way from this campground and is not part of the short stop.
+
+[1–3, 6]
 
 ## 5. Location record
 
@@ -37,7 +55,11 @@ Start at the kiosk. The walk is optional; the full marked interpretive loop is a
 
 ## 6. Photograph and rights
 
-Use Brian Kell’s exact original JPEG, image no. 14 from July 6, 2005. The photographer identifies the subject as Toadstool Geologic Park on the file’s origin page and dedicated his own photograph to the public domain. The date is the stated capture date, not the later upload. Preserve the credit even though the photographer waived exclusive rights. The image represents conditions then, not proof that any individual formation remains unchanged or a route to stand at the original camera location. [7]
+Use Brian Kell’s exact original JPEG, image no. 14 from July 6, 2005. The photographer identifies the subject as Toadstool Geologic Park on the file’s origin page and dedicated his own photograph to the public domain. The date is the stated capture date, not the later upload. Preserve the credit even though the photographer waived exclusive rights.
+
+The image represents conditions then, not proof that any individual formation remains unchanged or a route to stand at the original camera location.
+
+[7]
 
 ## 7. Names, dates and limits
 

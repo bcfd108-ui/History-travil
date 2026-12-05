@@ -3,31 +3,51 @@ Florissant Fossil Beds National Monument | Florissant, Teller County, Colorado |
 
 ## 1. Place and identification
 
-The Big Stump is a fossil redwood stump about twelve feet in diameter, displayed where it stands at Florissant Fossil Beds National Monument. You reach it from the visitor center on the Petrified Forest Loop. The name is plain enough, but it is worth using the whole place name: this is the Colorado stump, not the Big Stump picnic area in California, and not a name for every fossil redwood at Florissant. The visitor center parking lot is the public arrival point. The stump is the subject down the trail, viewed from behind the railing. [1,2,3]
+The Big Stump is a fossil redwood stump about twelve feet in diameter, displayed where it stands at Florissant Fossil Beds National Monument. You reach it from the visitor center on the Petrified Forest Loop.
+
+The name is plain enough, but it is worth using the whole place name: this is the Colorado stump, not the Big Stump picnic area in California, and not a name for every fossil redwood at Florissant. The visitor center parking lot is the public arrival point.
+
+The stump is the subject down the trail, viewed from behind the railing.
+
+[1–3]
 
 ## 2. The story
 
-In 1893, someone tried to send part of a Colorado redwood to the Chicago world’s fair. At Florissant an effort to cut the Big Stump into pieces for transport failed. The park’s historical account says a saw broke and stuck during that attempt. Whether someone might otherwise have managed to get a piece onto a wagon is speculation. What matters for this place is what did happen: the fossil stayed, and we can still look at it in the valley that made it possible. A stump carried east would have shown people an extraordinary object. The stump still here makes that object easier to understand. [1,4,5]
+The Big Stump was supposed to go to Chicago. In 1893, an effort to saw it into pieces for the world's fair failed. The park says the saw broke and stuck. We don't know whether a piece would otherwise have made it onto a wagon. The stump stayed, and you can still see it in the valley where the tree grew.
 
-Go back well before there was anything to saw. In the late Eocene, roughly 34 million years ago, redwoods grew in the valley. The park describes a flow of volcanic mud that moved into the valley and buried the bases of trees. That burial is the first half of the explanation. It removed the lower trunk from many of the conditions in which ordinary exposed wood decays. It did not instantly make the trunks stone. Water moving through the buried material supplied dissolved minerals, and mineral deposition in the wood preserved features of the original structure. Petrified wood can tell scientists something about a tree because parts of its form and microscopic structure remain. This is not a cast made by pouring liquid stone into an empty hole. [5,6,7]
+Long before the saw gave out, redwoods grew here around 34 million years ago. A flow of volcanic mud buried their bases. That kept the lower trunks out of many of the conditions where exposed wood decays, but it didn't turn them into stone on the spot. Water moved through the buried material and deposited minerals within the wood. Parts of its shape and even microscopic structure survived. The stump isn't a cast poured into an empty hole.
 
-This site is also a reminder to ask which event preserved which fossil. The same monument contains fine leaf and insect impressions as well as great stumps. The redwood bases were buried by a mudflow. Delicate fossils found in fine layers accumulated in a later lake, in a different kind of setting that could preserve things far smaller than a trunk. You need both the stratigraphic sequence and the kind of fossil to tell those stories apart. The Big Stump does not stand on the visitor path because all of the valley was buried in one event and all its fossils formed in the same way. This is one part of a larger record of changes to the valley. [5,6,7,8]
+The fine leaf and insect fossils here tell a related but different story. A mudflow buried the tree bases. Delicate fossils accumulated in fine layers in a later lake. The type of fossil and its place in the sequence are what let scientists tell the events apart. Not every fossil in the valley came from one burial.
 
-Look around at the living trees before calling the setting a forest of redwoods. Modern Florissant has a different plant community and climate from the late Eocene environment reconstructed by the park. The fossil proves a redwood grew in the ancient valley; it does not prove one of the modern trees you pass is its present-day equivalent, nor give the total height of this particular fossil tree. The lower portion is what survived as the large object visitors can see. Sometimes the missing part of a fossil matters as much as the preserved part when deciding what can be said. [6,7,8]
+Look up at the living trees around the path. They belong to a different plant community and climate than those of the late Eocene redwoods. The stump shows a redwood once grew here. It doesn't tell us the height of this particular tree or make today's forest a match for the old one.
 
-The final part of the story was a decision about what to protect from further change. Long after the cutting attempt, commercial development threatened parts of the fossil-bearing ground. The park’s history describes citizens, scientists and lawyers working to protect it. Congress provided for Florissant Fossil Beds National Monument in 1969. That preservation did not freeze erosion or return the tree to the state it was in before somebody set a saw against it. It let visitors learn from the relationships that would have been much harder to recover if the fossils or their surroundings had been scattered. The lot and path are the modern tools for getting people to the evidence; the railing and rules are the tools for leaving it there. [4,9,10]
+Commercial development later threatened some of the fossil ground. Citizens, scientists and lawyers worked to protect it, and Congress provided for the monument in 1969. Protection didn't stop weathering. It kept the fossils in a setting that still helps explain them. The path gets you to the evidence. The railing helps leave it there.
+
+[1, 4–10]
 
 ## 3. Then and now
 
-There are three useful dates here, and they answer three different questions. About 34 million years ago dates the late Eocene record commonly described by the park. The 1893 fair dates the attempt to cut and send away the stump. August 20, 1969 dates establishment of the national monument. None is the capture date of the first photograph or a date for the first view on the current path. [1,4,7,9]
+There are three useful dates here, and they answer three different questions. About 34 million years ago dates the late Eocene record commonly described by the park. The 1893 fair dates the attempt to cut and send away the stump. August 20, 1969 dates establishment of the national monument.
 
-Then, the tree had living wood above ground; the ash-bearing volcanic material and later sediments belong to the process that created and preserved this fossil setting. Today the visitor sees a stout stump, weathered stone and a managed site, with the fossil supported and protected as the park interprets it. The stump is fully excavated enough to read its shape; that does not mean all the surrounding fossil material is exposed or available to remove. Use what remains to talk about the tree, but do not mistake the display for a cross-section of the whole ancient forest. [1,5,6,10]
+None is the capture date of the first photograph or a date for the first view on the current path.
+
+Then, the tree had living wood above ground; the ash-bearing volcanic material and later sediments belong to the process that created and preserved this fossil setting. Today the visitor sees a stout stump, weathered stone and a managed site, with the fossil supported and protected as the park interprets it.
+
+The stump is fully excavated enough to read its shape; that does not mean all the surrounding fossil material is exposed or available to remove. Use what remains to talk about the tree, but do not mistake the display for a cross-section of the whole ancient forest.
+
+[1, 4–7, 9–10]
 
 ## 4. Public access
 
-Go to the Florissant Fossil Beds National Monument visitor center near Florissant, south of U.S. 24. Use the parking lot and the signed Petrified Forest Loop. The current NPS hiking page describes a 1.1-mile self-guided loop passing Big Stump; a park bulletin rounds the whole route to a mile. Those figures describe the loop, not a one-way distance to the stump. Other stumps near the visitor center can be an option for a shorter look at the fossil forest, but do not count as a visit to this particular stump. Check entry hours, conditions and posted instructions. [2,3,10,11]
+Go to the Florissant Fossil Beds National Monument visitor center near Florissant, south of U.S. 24. Use the parking lot and the signed Petrified Forest Loop. The current NPS hiking page describes a 1.1-mile self-guided loop passing Big Stump; a park bulletin rounds the whole route to a mile.
 
-Follow the trail behind the railing and leave material where it is. Do not use the catalog pin as a direct instruction to drive to the fossil. The park is managed under its own hours, and access to the parking area should not be assumed outside the listed window. No fossil collecting is allowed. This visit can be a simple, short walk rather than a long hike across the surrounding monument, but surface and weather still matter. [2,3,10,11]
+Those figures describe the loop, not a one-way distance to the stump. Other stumps near the visitor center can be an option for a shorter look at the fossil forest, but do not count as a visit to this particular stump. Check entry hours, conditions and posted instructions.
+
+Follow the trail behind the railing and leave material where it is. Do not use the catalog pin as a direct instruction to drive to the fossil. The park is managed under its own hours, and access to the parking area should not be assumed outside the listed window. No fossil collecting is allowed.
+
+This visit can be a simple, short walk rather than a long hike across the surrounding monument, but surface and weather still matter.
+
+[2–3, 10–11]
 
 ## 5. Location record
 
@@ -37,7 +57,11 @@ Follow the trail behind the railing and leave material where it is. Do not use t
 
 ## 6. Photograph and rights
 
-Use the exact NPS place-page hero titled “The Big Stump,” credited **NPS Photo: Clara Peterson**. The photograph shows the broad petrified stump in its display setting. Keep the agency credit and do not assign the photograph a year from the article or publication date. Use the agency photograph as a federal public-domain image. Do not substitute the NPS craft illustration with a face drawn on it or a photograph of a cut sequoia elsewhere. [1]
+Use the exact NPS place-page hero titled “The Big Stump,” credited **NPS Photo: Clara Peterson**. The photograph shows the broad petrified stump in its display setting. Keep the agency credit and do not assign the photograph a year from the article or publication date. Use the agency photograph as a federal public-domain image.
+
+Do not substitute the NPS craft illustration with a face drawn on it or a photograph of a cut sequoia elsewhere.
+
+[1]
 
 ## 7. Names, dates and limits
 

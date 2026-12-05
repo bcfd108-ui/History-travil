@@ -2,35 +2,41 @@
 Division OR OP03 • Local research draft • Checked November 19, 2026 UTC • PUBLIC-WORKS HISTORY, NOT A WATERFALL ITINERARY
 
 ## 1. Trip gate
-**Public stop: South Falls Lodge in the South Falls Day-use Area.** Oregon Parks and Recreation Department identifies it as a visitor facility. Its park-wide address is **20024 Silver Falls Hwy SE, Sublimity, OR 97385**; the operator warns that the whole park shares that address. It is not an exact lodge-door pin. [1]
+**Public stop: South Falls Lodge in the South Falls Day-use Area.** Oregon Parks and Recreation Department identifies it as a visitor facility. Its park-wide address is **20024 Silver Falls Hwy SE, Sublimity, OR 97385**; the operator warns that the whole park shares that address. It isn't an exact lodge-door pin.
 
-Published **November–January day-use gates: 8 a.m.–5 p.m.** Lodge hours are separately listed as 9 a.m.–6 p.m.; the café's November–March hours are 10 a.m.–4 p.m. **Do not use the later lodge hour to override the locked day-use gate.** Plan only within the overlap, subject to postings. [1]
+Published **November–January day-use gates: 8 a.m.–5 p.m.** Lodge hours are separately listed as 9 a.m.–6 p.m.; the café's November–March hours are 10 a.m.–4 p.m. **Do not use the later lodge hour to override the locked day-use gate.** Plan only within the overlap, subject to postings.
 
-Winter rain, snow and ice can affect roads and walking surfaces; low lighting and a general opening schedule are not a safe-approach guarantee. **No waterfall trail is recommended here.** [1]
+Winter rain, snow and ice can affect roads and walking surfaces; low lighting and a general opening schedule are not a safe-approach guarantee. **No waterfall trail is recommended here.**
 
-A Fall 2026 update written by park manager **Jason Wagoner** reports replacement of rotting roofline log beams at the lodge, with one completed in September and others planned. That schedule is not proof all work has finished. Respect work barriers; if the public lodge approach is blocked or icy, use the archive version rather than walking around construction. [2]
+A Fall 2026 update written by park manager **Jason Wagoner** reports replacement of rotting roofline log beams at the lodge, with one completed in September and others planned. That schedule is not proof all work has finished.
 
-OPRD lists North Falls Meeting Hall/group camp closed for construction and the Youth Camp occupied by school groups, unavailable for public rental. Those are not substitute history stops. [1]
+Respect work barriers; if the public lodge approach is blocked or icy, use the archive version rather than walking around construction.
+
+OPRD lists North Falls Meeting Hall/group camp closed for construction and the Youth Camp occupied by school groups, unavailable for public rental. Those are not substitute history stops.
+
+[1–2]
 
 ## 2. The story
-The park's rustic appearance is the result of organized work, not evidence that the place was untouched. The useful story is how unemployment relief, design and material preparation became public places people still use.
+Start with the lodge furniture. Somebody had to choose the wood, dry it, draw the design and make the piece. The room may look as though it simply belongs in the woods. It took several kinds of labor under separate relief programs to get it there.
 
-**Samuel H. Boardman**, quoted by historian Zeb Larson, wrote: **“I had visited Timberline Lodge and became interested in the design of the furniture of the lobby.”** His recollection connects **Margery Hoffman Smith**, myrtlewood and Federal Art Project fabrication. This is a published quotation from an administrator's letter, not an independently collated original or enrollee testimony. [3, pp. 46–47, notes 68–71]
+Samuel H. Boardman remembered where he got the idea: “I had visited Timberline Lodge and became interested in the design of the furniture of the lobby.” Historian Zeb Larson quotes the administrator's letter. His account connects Margery Hoffman Smith, myrtlewood and the Federal Art Project. We have the published quotation, not the original letter or testimony from the people who did the fabrication.
 
-The furniture makes the project tangible: selecting material, drying it, designing it and making it required different kinds of labor. The museum-like tendency to credit only a superintendent or only “the CCC boys” loses those distinctions. Larson's separate encyclopedia account explicitly attributes the concession building to WPA workers and its myrtlewood furnishings to the Federal Arts Project. [4]
+Larson's encyclopedia account credits WPA workers for the concession building and the Federal Arts Project for its myrtlewood furnishings. The National Register nomination identifies J. Elwood Isted as the principal designer and draftsman. It also separates the log lodge from the larger concession building now commonly called South Falls Lodge. An old reference to “the lodge” isn't enough to identify which building it means.
 
-The original National Register nomination identifies **J. Elwood Isted** as principal designer/draftsman and records the ensemble's planning and construction. It distinguishes the log lodge from the larger concession building, now commonly called South Falls Lodge. A visitor should not assume that every reference to “lodge” identifies the same structure. [5]
+The Friends' history says CCC Company 611 arrived June 1, 1935. That's a public history, not a company roster or payroll. We know several people and programs involved. We haven't found a firsthand account from a named rank-and-file laborer.
 
-The Friends' history identifies **Company 611**, arriving June 1, 1935, as part of the CCC story. Its account is public interpretation, not a company roster or payroll. No named rank-and-file worker's firsthand testimony was recovered in this pass. The gap stays open rather than inventing a composite young man with a hammer. [6]
+[3, pp. 46–47, notes 68–71; 4–6]
 
 ## 3. Then / now
-**Then:** Conservation work, recreation construction and employment relief overlapped. CCC crews rehabilitated land and built facilities; WPA and art-project labor also contributed. These were distinct programs, not synonyms. [3–4]
+**Then:** Conservation work, recreation construction and employment relief overlapped. CCC crews rehabilitated land and built facilities; WPA and art-project labor also contributed. These were distinct programs, not synonyms.
 
-**Now:** The visitor lodge remains a public-use building, but repaired fabric should not be described as wholly original. Wagoner's 2026 beam-replacement report shows that preserving a rustic building requires continuing skilled work. [2]
+**Now:** The visitor lodge remains a public-use building, but repaired fabric should not be described as wholly original. Wagoner's 2026 beam-replacement report shows that preserving a rustic building requires continuing skilled work.
 
 The lodge can carry this story without a canyon descent. The strongest comparison is between a designed, maintained public room and the many workers whose contribution is often compressed into a single agency label.
 
 Nor does New Deal construction mark the beginning of human history here. This labor-focused entry does not authorize locating or interpreting Indigenous cultural places. A fuller Tribal account requires published Tribal sources, not extrapolation from an agency's abbreviated history.
+
+[2–4]
 
 ## 4. What's still there
 - **South Falls Lodge/public visitor room:** Operator-identified public stop, conditional on actual opening and safe designated access. [1]
@@ -63,15 +69,11 @@ If opening or winter approach fails, this sequence becomes an archival reading. 
 - **Modern conditions:** Gate/lodge hours conflict at the evening edge. Roof-repair completion, exact ice conditions and accessible door approach remain unverified. [1–2]
 
 ## 7. Photo record
-**OHS bb007808:** Lodge visitors, Larson pp. 46–47; photographer/date unestablished. [3]
+**First photograph, October 7, 2026:** Rick Obst's exterior of South Falls Lodge, published by the photographer under CC BY 4.0. The timbers, stonework and porch show the present visitor building. The image doesn't authenticate original fabric, document workplace conditions in the 1930s, or establish that the lodge door was open. Credit Rick Obst and keep the source and license. [9]
 
-**OHS bb007810:** June Drake, **1925–1934**, visitors behind South Falls; **no rephotography stop**. [3]
+**Archival references, not reproduced:** OHS bb007808 shows lodge visitors (Larson, pp. 46–47). The photographer and date weren't established. OHS bb007810 shows visitors behind South Falls in a June Drake photograph dated 1925–1934. That is not a rephotography stop. [3]
 
-The article carries ©2011 Oregon Historical Society; individual image rights were not independently cleared. No image reproduced here. Public display or publication is not a blanket reuse license. The visitor concept does not depend on obtaining a photograph.
-- Photo Point (APPROXIMATE):
-- Camera coordinates:
-- Reuse permission:
-- Field match: NOT VERIFIED
+The article carries a 2011 Oregon Historical Society copyright. The two archival image rights were not independently cleared, and public display is not reuse permission. Neither photograph is used as a display asset. No camera point, camera coordinates, field match, or waterfall route is assigned.
 
 ## 8. Candidate finds
 Observation-only possibilities, not activated hunts: an operator-labeled historic photograph; a labeled furnishing's material; a visible stone-and-timber junction seen from ordinary public visitor space. No guarantee that any label/object is currently present or accessible. No initials search, climbing, touching, artifact removal or off-path investigation.
@@ -89,15 +91,18 @@ Observation-only possibilities, not activated hunts: an operator-labeled histori
 6. Friends of Silver Falls historical interpretation, Company 611 and photograph display: https://friendsofsilverfalls.org/mission/history/
 7. Concessionaire's April 4, 2026 interpretive essay, secondary completion-date claim only: https://visitsilverfalls.com/2026/04/04/behind-every-waterfall-a-story-of-the-corps-the-ccc-at-silver-falls/
 8. Separate Silver Creek Youth Camp nomination, downloaded and read for camp chronology only; **not lodge identity or public camp access**: https://npgallery.nps.gov/GetAsset/5d8d495e-8581-417c-94d3-e47be092509b/
+9. Rick Obst, October 7, 2026 photo and CC BY 4.0, from the original photographer's item: https://www.flickr.com/photos/discoveroregon/55582610028/
+10. Trailhead coordinate cross-checked against Oregon State Parks' South Falls Day-use map: https://www.oregonhikers.org/field_guide/South_Falls_Lodge_Trailhead
+11. Oregon State Parks day-use approach and facility map: https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2F%2F2025-silver-falls---tenfalls-southdistrict.074640.pdf
 
 ## 10. Locator record
 - Stable name: Silver Falls State Park — South Falls Lodge public-works/CCC and WPA labor entry
 - State / county: Oregon / Marion
 - Operator park-wide address: 20024 Silver Falls Hwy SE, Sublimity, OR 97385; not an exact lodge entrance [1]
-- Latitude:
-- Longitude:
-- Coordinate source:
-- Coordinate scope: No coordinate adopted; forecast point and historical boundaries not treated as public entrances
+- Latitude: 44.87752
+- Longitude: -122.65513
+- Coordinate source: Oregon Hikers South Falls Lodge Trailhead point [10], checked against the Oregon State Parks South Falls Day-use map [11]
+- Coordinate scope: Approximate signed public day-use arrival near the main parking area, not a precise lodge door, historical camera location, or trail clearance
 - Exact public entrance coordinates:
 - NRHP identifier:
 - NRHP record name: Silver Falls State Park Concession Building Area [5]

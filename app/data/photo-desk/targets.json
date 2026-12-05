@@ -1,5 +1,5 @@
 {
- "commit": "c10bbeaf7918e877aaa536a34ebdd99bfb0792e2",
+ "commit": "352a2f3b5b029009406c69f0b21b7ffd287da143",
  "catalogCount": 1111,
  "entries": [
   {
@@ -9552,8 +9552,8 @@
    "state": "Idaho",
    "stateCode": "ID",
    "coordinates": {
-    "lat": 43,
-    "lon": 113
+    "lat": 43.46185,
+    "lon": -113.5631833
    },
    "coordinateKind": "locator latitude/longitude fields",
    "stopType": "view",
@@ -9563,9 +9563,9 @@
    "locator": {
     "stableName": "Craters of the Moon National Monument and Preserve · Apollo training at Broken Top [3, 4]",
     "address": "",
-    "latitude": "43° 27.711'N",
-    "longitude": "113° 33.791'W",
-    "coordinateSource": "NPS Directions & Transportation [3]",
+    "latitude": "43.46185",
+    "longitude": "-113.5631833",
+    "coordinateSource": "NPS Directions & Transportation [3], converted from 43° 27.711'N, 113° 33.791'W to decimal degrees",
     "nrhp": "",
     "hmdb": "",
     "ark": "",
@@ -45404,8 +45404,11 @@
    "town": "Sublimity",
    "state": "Oregon",
    "stateCode": "OR",
-   "coordinates": null,
-   "coordinateKind": "",
+   "coordinates": {
+    "lat": 44.87752,
+    "lon": -122.65513
+   },
+   "coordinateKind": "locator latitude/longitude fields",
    "stopType": "view",
    "subject": "HT-RES-OR-silver-falls-ccc — The labor inside the landscape",
    "stableName": "Silver Falls State Park — South Falls Lodge public-works/CCC and WPA labor entry",
@@ -45413,9 +45416,9 @@
    "locator": {
     "stableName": "Silver Falls State Park — South Falls Lodge public-works/CCC and WPA labor entry",
     "address": "20024 Silver Falls Hwy SE, Sublimity, OR 97385; not an exact lodge entrance [1]",
-    "latitude": "",
-    "longitude": "",
-    "coordinateSource": "",
+    "latitude": "44.87752",
+    "longitude": "-122.65513",
+    "coordinateSource": "Oregon Hikers South Falls Lodge Trailhead point [10], checked against the Oregon State Parks South Falls Day-use map [11]",
     "nrhp": "",
     "hmdb": "",
     "ark": "",
