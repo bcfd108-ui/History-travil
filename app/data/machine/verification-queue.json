@@ -1373,6 +1373,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ME-cadillac-mountain-granite-summit",
+   "slug": "ME-cadillac-mountain-granite-summit",
+   "name": "Cadillac Mountain, granite at the summit of Mount Desert Island",
+   "town": "Bar Harbor vicinity",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-cadillac-mountain-granite-summit.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MN-gooseberry-middle-falls",
    "slug": "MN-gooseberry-middle-falls",
    "name": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
@@ -1441,6 +1453,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MO-caruthersville-1937-flood-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-elephant-rocks-graniteville",
+   "slug": "MO-elephant-rocks-graniteville",
+   "name": "Elephant Rocks, the granite corestones of Graniteville",
+   "town": "Graniteville vicinity",
+   "state": "MO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MO-elephant-rocks-graniteville.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3037,6 +3061,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NY-old-croton-aqueduct.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NY-watkins-glen-cavern-cascade",
+   "slug": "NY-watkins-glen-cavern-cascade",
+   "name": "Watkins Glen, Cavern Cascade and the Glen Creek gorge",
+   "town": "Watkins Glen",
+   "state": "NY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NY-watkins-glen-cavern-cascade.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13302,8 +13338,8 @@
   }
  ],
  "counts": {
-  "items": 1108,
+  "items": 1111,
   "dated": 775,
-  "unrecorded": 333
+  "unrecorded": 336
  }
 }

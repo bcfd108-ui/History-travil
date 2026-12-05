@@ -1,6 +1,6 @@
 {
- "commit": "932efbe23d44755b39196fab9b32d82278957c44",
- "catalogCount": 1108,
+ "commit": "1a36e4f69df3b11673be759b5c085ede5b76e5ad",
+ "catalogCount": 1111,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -21169,6 +21169,70 @@
    }
   },
   {
+   "id": "HT-ME-cadillac-mountain-granite-summit",
+   "slug": "ME-cadillac-mountain-granite-summit",
+   "title": "Cadillac Mountain, granite at the summit of Mount Desert Island",
+   "town": "Bar Harbor vicinity",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": {
+    "lat": 44.352643,
+    "lon": -68.22461
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Cadillac Mountain, granite at the summit of Mount Desert Island",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "44.352643",
+    "longitude": "-68.224610",
+    "coordinateSource": "NPS Directions and Transportation, WGS84 decimal coordinates for Cadillac Mountain Parking Area. Not a road gate, geological center point or photographer location.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-ME-cadillac-mountain-granite-summit"
+     },
+     {
+      "key": "Public name",
+      "value": "Cadillac Mountain, granite at the summit of Mount Desert Island"
+     },
+     {
+      "key": "State",
+      "value": "Maine"
+     },
+     {
+      "key": "County",
+      "value": "Hancock County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cadillac Mountain Parking Area and signed summit loop viewpoints, Acadia National Park, Bar Harbor, ME 04609"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Seasonal drive-up with designated short loop. Vehicle reservation when required. Desk visit when road closed. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Bar Harbor vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13 (final three). Fred research candidate R01; USGS public-domain photograph by Alex Demas, capture year not established."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-ME-colonial-pemaquid",
    "slug": "ME-colonial-pemaquid",
    "title": "HT-RES-ME-colonial-pemaquid — Four Forts on One Point: The Town Beneath the Grass at Pemaquid",
@@ -31285,6 +31349,70 @@
    }
   },
   {
+   "id": "HT-MO-elephant-rocks-graniteville",
+   "slug": "MO-elephant-rocks-graniteville",
+   "title": "Elephant Rocks, the granite corestones of Graniteville",
+   "town": "Graniteville vicinity",
+   "state": "Missouri",
+   "stateCode": "MO",
+   "coordinates": {
+    "lat": 37.651789,
+    "lon": -90.6898
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Elephant Rocks, the granite corestones of Graniteville",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "37.651789",
+    "longitude": "-90.689800",
+    "coordinateSource": "Missouri Department of Conservation's Elephant Rocks Natural Area point. View feature from signed Braille Trail. Not the road entrance, a quarry pin or verified camera GPS.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-MO-elephant-rocks-graniteville"
+     },
+     {
+      "key": "Public name",
+      "value": "Elephant Rocks, the granite corestones of Graniteville"
+     },
+     {
+      "key": "State",
+      "value": "Missouri"
+     },
+     {
+      "key": "County",
+      "value": "Iron County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Elephant Rocks State Park, Braille Trail at public park parking, Graniteville, MO 63639"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Walk from the state-park lot during posted hours. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Graniteville vicinity"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13 (final three). Fred research candidate R01; Missouri State Archives public-domain photograph by Gerald R. Massie, undated."
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-MO-fort-osage-trading-house",
    "slug": "MO-fort-osage-trading-house",
    "title": "Fort Osage — A store behind the garrison",
@@ -40653,6 +40781,70 @@
      {
       "key": "Search lead",
       "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 74001324"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-NY-watkins-glen-cavern-cascade",
+   "slug": "NY-watkins-glen-cavern-cascade",
+   "title": "Watkins Glen, Cavern Cascade and the Glen Creek gorge",
+   "town": "Watkins Glen",
+   "state": "New York",
+   "stateCode": "NY",
+   "coordinates": {
+    "lat": 42.37592399,
+    "lon": -76.87109623
+   },
+   "coordinateKind": "locator latitude/longitude fields",
+   "stopType": "view",
+   "subject": "Watkins Glen, Cavern Cascade and the Glen Creek gorge",
+   "stableName": "",
+   "address": "",
+   "locator": {
+    "stableName": "",
+    "address": "",
+    "latitude": "42.37592399",
+    "longitude": "-76.87109623",
+    "coordinateSource": "Exact decimals from the state park Lower Entrance map link. Visitor access point, not a waterfall location or historic camera point.",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Entry ID",
+      "value": "HT-RES-NY-watkins-glen-cavern-cascade"
+     },
+     {
+      "key": "Public name",
+      "value": "Watkins Glen, Cavern Cascade and the Glen Creek gorge"
+     },
+     {
+      "key": "State",
+      "value": "New York"
+     },
+     {
+      "key": "County",
+      "value": "Schuyler County"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Watkins Glen State Park, signed Lower Entrance on North Franklin Street, Watkins Glen, NY 14891"
+     },
+     {
+      "key": "Visit posture",
+      "value": "Seasonal Gorge Trail from signed lower entrance. Winter desk visit only for Cavern Cascade. No hunt activation."
+     },
+     {
+      "key": "Town",
+      "value": "Watkins Glen"
+     },
+     {
+      "key": "Status",
+      "value": "Approved - Dash QC, Final 13 (final three). Fred research candidate R01; NYPL public-domain stereograph by George F. Gates, year not confirmed."
      }
     ]
    }

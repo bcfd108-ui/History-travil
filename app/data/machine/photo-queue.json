@@ -5992,6 +5992,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-ME-cadillac-mountain-granite-summit",
+   "Slug": "ME-cadillac-mountain-granite-summit",
+   "Entry": "Cadillac Mountain, granite at the summit of Mount Desert Island",
+   "Town": "Bar Harbor vicinity",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-cadillac-mountain-granite-summit",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-ME-colonial-pemaquid",
    "Slug": "ME-colonial-pemaquid",
    "Entry": "HT-RES-ME-colonial-pemaquid — Four Forts on One Point: The Town Beneath the Grass at Pemaquid",
@@ -8842,6 +8857,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MO-elephant-rocks-graniteville",
+   "Slug": "MO-elephant-rocks-graniteville",
+   "Entry": "Elephant Rocks, the granite corestones of Graniteville",
+   "Town": "Graniteville vicinity",
+   "State": "Missouri",
+   "Entry URL": "https://onoldground.com/sites/MO-elephant-rocks-graniteville",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MO-fort-osage-trading-house",
    "Slug": "MO-fort-osage-trading-house",
    "Entry": "Fort Osage — A store behind the garrison",
@@ -11578,6 +11608,21 @@
    "Town": "Ossining",
    "State": "New York",
    "Entry URL": "https://onoldground.com/sites/NY-old-croton-aqueduct",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-NY-watkins-glen-cavern-cascade",
+   "Slug": "NY-watkins-glen-cavern-cascade",
+   "Entry": "Watkins Glen, Cavern Cascade and the Glen Creek gorge",
+   "Town": "Watkins Glen",
+   "State": "New York",
+   "Entry URL": "https://onoldground.com/sites/NY-watkins-glen-cavern-cascade",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -16568,6 +16613,6 @@
   }
  ],
  "counts": {
-  "items": 1104
+  "items": 1107
  }
 }
