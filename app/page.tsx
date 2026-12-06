@@ -34,7 +34,7 @@ export default function Home() {
             {featured.map(({ site, photo }) => (
               <Link key={site.slug} className="photo-card" href={`/sites/${site.slug}`}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <Image src={photo!.src} alt={photo!.alt} width={photo!.width} height={photo!.height} sizes="(max-width: 520px) 90vw, 320px" />
+                <Image src={photo!.src} alt={photo!.alt} width={photo!.width} height={photo!.height} sizes="(max-width: 520px) 90vw, 320px" loading="lazy" decoding="async" />
                 <span className="photo-card-t">{site.title}</span>
                 <span className="photo-card-m">
                   {[site.town, site.state].filter(Boolean).join(" · ")}

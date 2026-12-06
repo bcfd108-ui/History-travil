@@ -1,6 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
+  // Hobby image-optimization quota is exhausted, so /_next/image returns 402.
+  // Serve the original files. Revert this if the project moves to Vercel Pro.
+  images: { unoptimized: true },
   // Let the post-deploy notifier identify which build served this sitemap,
   // including content-only releases with exactly the same URLs.
   async headers() {

@@ -79,7 +79,7 @@ export default function MapLibraryBrowser({ rows }: { rows: SheetRow[] }) {
                         {s.pending || !s.thumb ? (
                           <span className="sheet-thumb pending">Pending conversion</span>
                         ) : (
-                          <img className="sheet-thumb" src={s.thumb} alt="" loading="lazy" />
+                          <img className="sheet-thumb" src={s.thumb} alt="" loading="lazy" decoding="async" />
                         )}
                         <span className="st-date">{s.date}</span>
                         <span className="st-title">
