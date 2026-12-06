@@ -121,7 +121,7 @@ export default function SheetViewer({
           className="sv-stage"
           style={{ transform: `translate(${t.x}px, ${t.y}px) scale(${z})` }}
         >
-          <img src={useLarge && large ? large : src} alt={alt} draggable={false} />
+          <img src={useLarge && large ? large : src} alt={alt} draggable={false} loading="lazy" decoding="async" />
           {points.map((p) => (
             <span
               key={p.n}

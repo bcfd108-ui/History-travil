@@ -101,7 +101,7 @@ export default function Home() {
                 className="photo-card"
                 href={"/sites/" + site.slug}
               >
-                <Image src={photo!.src} alt={photo!.alt} width={photo!.width} height={photo!.height} sizes="(max-width: 520px) 90vw, 320px" />
+                <Image src={photo!.src} alt={photo!.alt} width={photo!.width} height={photo!.height} sizes="(max-width: 520px) 90vw, 320px" loading="lazy" decoding="async" />
                 <span className="photo-card-t">{getPublicTitle(site.slug).name}</span>
                 <span className="photo-card-c">{photo!.caption}</span>
                 <span className="photo-card-m">

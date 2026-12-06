@@ -30,7 +30,7 @@ function SponsorCard({
         aria-label={`${sponsor.name} — ${sponsor.linkText}`}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={sponsor.image.src} alt={sponsor.image.alt} loading="lazy" />
+        <img src={sponsor.image.src} alt={sponsor.image.alt} loading="lazy" decoding="async" />
       </a>
       <div className="sponsor-text">
         <p className="sponsor-label">{sponsor.label}</p>

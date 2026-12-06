@@ -41,7 +41,7 @@ function OneSheet({ tie, sheet }: { tie: MapTie; sheet: MapSheet }) {
     <figure className="historic-photo">
       {point ? (
         <span className="map-pin-frame">
-          <img src={sheet.image.src!} alt={alt} loading="lazy" />
+          <img src={sheet.image.src!} alt={alt} loading="lazy" decoding="async" />
           <span
             className="map-pin"
             style={{ left: `${point.x}%`, top: `${point.y}%` }}
@@ -50,7 +50,7 @@ function OneSheet({ tie, sheet }: { tie: MapTie; sheet: MapSheet }) {
           />
         </span>
       ) : (
-        <img src={sheet.image.src!} alt={alt} loading="lazy" />
+        <img src={sheet.image.src!} alt={alt} loading="lazy" decoding="async" />
       )}
       <figcaption>
         <span className="hp-caption">{caption}</span>

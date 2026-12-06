@@ -112,7 +112,7 @@ export function Entries({ rows, ctx, legacyTitles = false }: { rows: BrowseRow[]
         return (
           <li key={r.slug}>
             <a className="entry-link" href={entryUrl(r)}>
-              {lead && <Image className="entry-lead" src={lead.src} alt={lead.alt} width={lead.width} height={lead.height} sizes="(max-width: 520px) 45vw, 240px" />}
+              {lead && <Image className="entry-lead" src={lead.src} alt={lead.alt} width={lead.width} height={lead.height} sizes="(max-width: 520px) 45vw, 240px" loading="lazy" decoding="async" />}
               <strong>{legacyTitles ? r.title : getPublicTitle(r.slug).name}</strong>
               <span>
                 {[
