@@ -1,4 +1,5 @@
 // © 2026 On Old Ground — All rights reserved.
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { Crumbs } from "@/components/Browse";
@@ -61,6 +62,23 @@ export default async function HubPage({
       />
       <h1>{hub.title}</h1>
       {hub.hook && <p className="lede">{hub.hook}</p>}
+      {hub.tier === "clusters" &&
+        hub.slug === "lewiston-confluence-depot-main-normal-hill-1855-1917" && (
+          <figure style={{ margin: "1.5rem 0" }}>
+            <Image
+              src="/maps/lewiston-confluence-house-map-v1.png"
+              alt="Map of the Snake and Clearwater rivers meeting between Clarkston, Washington, and Lewiston, Idaho."
+              width={1868}
+              height={1542}
+              unoptimized
+              style={{ display: "block", width: "100%", height: "auto" }}
+            />
+            <figcaption className="small">
+              Lewiston Confluence · Map data ©{" "}
+              <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>
+            </figcaption>
+          </figure>
+        )}
       <Md text={hub.thread} />
       <h2>The entries on this ground</h2>
       <div className="rows">
