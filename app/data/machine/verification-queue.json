@@ -17,6 +17,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-calico-rock-river-and-rail-workers",
+   "slug": "AR-calico-rock-river-and-rail-workers",
+   "name": "The shop and the newspaper on Calico Rock’s Main Street",
+   "town": "",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-calico-rock-river-and-rail-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-camden-missouri-pacific-depot",
    "slug": "AR-camden-missouri-pacific-depot",
    "name": "Camden Missouri Pacific Depot, the Mediterranean station at Main and First",
@@ -55,12 +67,24 @@
   {
    "id": "vq_AR-eureka-springs-rail-and-hotel-workers",
    "slug": "AR-eureka-springs-rail-and-hotel-workers",
-   "name": "Eureka Springs railroad workers and historic depot",
-   "town": "Eureka Springs",
+   "name": "When thirteen coaches came to Eureka Springs",
+   "town": "",
    "state": "AR",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-eureka-springs-rail-and-hotel-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-fayetteville-black-education-workers",
+   "slug": "AR-fayetteville-black-education-workers",
+   "name": "From Henderson to Lincoln: going to school in Fayetteville",
+   "town": "",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-fayetteville-black-education-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -85,18 +109,6 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-helena-delta-freedom-and-river-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_AR-hope-railroad-and-farm-market",
-   "slug": "AR-hope-railroad-and-farm-market",
-   "name": "Hope Visitor Information Center and Missouri Pacific Railroad Depot",
-   "town": "Hope",
-   "state": "AR",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-AR-hope-railroad-and-farm-market.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -161,6 +173,42 @@
    "attempts": []
   },
   {
+   "id": "vq_AZ-clifton-morenci-worker-households",
+   "slug": "AZ-clifton-morenci-worker-households",
+   "name": "Clifton and Morenci: the work that went home",
+   "town": "Clifton",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-clifton-morenci-worker-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AZ-flagstaff-observatory-workers",
+   "slug": "AZ-flagstaff-observatory-workers",
+   "name": "Flagstaff observatory workers: Elizabeth Williams and the work before the discovery",
+   "town": "Flagstaff",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-flagstaff-observatory-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AZ-holbrook-roadside-workers",
+   "slug": "AZ-holbrook-roadside-workers",
+   "name": "Holbrook roadside workers: keeping the welcome alive",
+   "town": "Holbrook",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-holbrook-roadside-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AZ-painted-desert-inn",
    "slug": "AZ-painted-desert-inn",
    "name": "Painted Desert Inn, a CCC-built pueblo on the rim of the Painted Desert",
@@ -181,6 +229,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AZ-sunset-crater-bonito-lava-flow.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AZ-tubac-print-workers",
+   "slug": "AZ-tubac-print-workers",
+   "name": "The people who put Tubac in print",
+   "town": "Tubac",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-tubac-print-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -209,6 +269,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CA-delano-filipino-farmworker-history",
+   "slug": "CA-delano-filipino-farmworker-history",
+   "name": "Delano: what signing a paper meant",
+   "town": "Delano",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-delano-filipino-farmworker-history.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CA-grandma-prisbreys-bottle-village",
    "slug": "CA-grandma-prisbreys-bottle-village",
    "name": "Grandma Prisbrey's Bottle Village, a third of an acre one woman built out of the dump",
@@ -233,6 +305,30 @@
    "attempts": []
   },
   {
+   "id": "vq_CA-long-beach-oil-workers",
+   "slug": "CA-long-beach-oil-workers",
+   "name": "Long Beach oil workers: What the extra pay bought",
+   "town": "",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-long-beach-oil-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-san-diego-tuna-cannery-labor",
+   "slug": "CA-san-diego-tuna-cannery-labor",
+   "name": "After the cannery shift",
+   "town": "San Diego",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-san-diego-tuna-cannery-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CA-watts-towers",
    "slug": "CA-watts-towers",
    "name": "Watts Towers of Simon Rodia, seventeen sculptures one man built alone in his yard",
@@ -241,6 +337,66 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CA-watts-towers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-bents-old-fort-public-history",
+   "slug": "CO-bents-old-fort-public-history",
+   "name": "Bent’s Old Fort: Charlotte Green and the work behind the trade",
+   "town": "La Junta",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-bents-old-fort-public-history.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-durango-railroad-workers",
+   "slug": "CO-durango-railroad-workers",
+   "name": "The railroad was how Alva Lyons made a life in Durango",
+   "town": "Durango",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-durango-railroad-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-estes-park-ccc-history",
+   "slug": "CO-estes-park-ccc-history",
+   "name": "Estes Park CCC history: the landscape had a payroll",
+   "town": "Estes Park",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-estes-park-ccc-history.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-fort-collins-sugar-beet-workers",
+   "slug": "CO-fort-collins-sugar-beet-workers",
+   "name": "Fort Collins sugar beet workers: families behind the city's growth",
+   "town": "Fort Collins",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-fort-collins-sugar-beet-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-fort-garland-community-history",
+   "slug": "CO-fort-garland-community-history",
+   "name": "Fort Garland: a community story beyond the uniform",
+   "town": "Fort Garland",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-fort-garland-community-history.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -259,12 +415,36 @@
   {
    "id": "vq_CO-la-junta-harvey-house-workers",
    "slug": "CO-la-junta-harvey-house-workers",
-   "name": "La Junta Harvey House workers: the people behind a passenger's welcome",
+   "name": "La Junta’s Harvey House: the work before dinner",
    "town": "La Junta",
    "state": "CO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CO-la-junta-harvey-house-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-ludlow-worker-households",
+   "slug": "CO-ludlow-worker-households",
+   "name": "Ludlow worker households: A clothesline in the snow",
+   "town": "Trinidad",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-ludlow-worker-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-pueblo-steel-workers",
+   "slug": "CO-pueblo-steel-workers",
+   "name": "Going home from the steel mill in Pueblo",
+   "town": "Pueblo",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-pueblo-steel-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -283,12 +463,24 @@
   {
    "id": "vq_DE-eleutherian-mills",
    "slug": "DE-eleutherian-mills",
-   "name": "Eleutherian Mills, the du Pont black powder works on Brandywine Creek",
+   "name": "Eleutherian Mills: A school day on the Brandywine",
    "town": "Greenville",
    "state": "DE",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-DE-eleutherian-mills.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-andalusia-farm",
+   "slug": "GA-andalusia-farm",
+   "name": "Andalusia Farm: the work outside Flannery O’Connor’s window",
+   "town": "",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-andalusia-farm.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -307,7 +499,7 @@
   {
    "id": "vq_IA-amana-woolen-mill-workers",
    "slug": "IA-amana-woolen-mill-workers",
-   "name": "Amana — The weaver who went out to buy wool",
+   "name": "IA-amana-woolen-mill-workers",
    "town": "Amana",
    "state": "IA",
    "verifiedOn": null,
@@ -380,7 +572,7 @@
    "id": "vq_IA-cherokee-rail-depot-workers",
    "slug": "IA-cherokee-rail-depot-workers",
    "name": "Cherokee — The calls came through here",
-   "town": "Cherokee",
+   "town": "",
    "state": "IA",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -391,8 +583,8 @@
   {
    "id": "vq_IA-council-bluffs-missouri-river-portage",
    "slug": "IA-council-bluffs-missouri-river-portage",
-   "name": "Council Bluffs — Read the memorial against the river record",
-   "town": "Council Bluffs",
+   "name": "Council Bluffs: The view and the council",
+   "town": "",
    "state": "IA",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -421,6 +613,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-IA-des-moines-center-street-displacement.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IA-dubuque-mississippi-harbor-workers",
+   "slug": "IA-dubuque-mississippi-harbor-workers",
+   "name": "Dubuque Ice Harbor — The people who kept a river open",
+   "town": "",
+   "state": "IA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IA-dubuque-mississippi-harbor-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -463,8 +667,8 @@
   {
    "id": "vq_IA-keokuk-lock-and-dam-workers",
    "slug": "IA-keokuk-lock-and-dam-workers",
-   "name": "Keokuk — Three ways through the rapids",
-   "town": "Keokuk",
+   "name": "Keokuk — Three generations of work at the rapids",
+   "town": "",
    "state": "IA",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -499,7 +703,7 @@
   {
    "id": "vq_IA-mount-pisgah-mormon-trail-reflection",
    "slug": "IA-mount-pisgah-mormon-trail-reflection",
-   "name": "Mount Pisgah — The teams that came back",
+   "name": "Mount Pisgah: The teams that came back",
    "town": "",
    "state": "IA",
    "verifiedOn": null,
@@ -511,8 +715,8 @@
   {
    "id": "vq_IA-pella-dutch-immigrant-trades",
    "slug": "IA-pella-dutch-immigrant-trades",
-   "name": "Pella — Three wagons for the last leg",
-   "town": "Pella",
+   "name": "Pella: Three wagons from Burlington",
+   "town": "",
    "state": "IA",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -535,12 +739,24 @@
   {
    "id": "vq_IA-west-bend-grotto-builders",
    "slug": "IA-west-bend-grotto-builders",
-   "name": "West Bend — The hands behind the stone",
-   "town": "West Bend",
+   "name": "West Bend — The people who carried the stone",
+   "town": "",
    "state": "IA",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-IA-west-bend-grotto-builders.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IA-west-branch-hoover-childhood",
+   "slug": "IA-west-branch-hoover-childhood",
+   "name": "West Branch: The cottage that became a kitchen",
+   "town": "",
+   "state": "IA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IA-west-branch-hoover-childhood.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -655,7 +871,7 @@
   {
    "id": "vq_ID-cottonwood-air-force-station",
    "slug": "ID-cottonwood-air-force-station",
-   "name": "Cottonwood Air Force Station and the people who watched the sky",
+   "name": "Cottonwood Air Force Station: The School Run Below the Radar",
    "town": "Cottonwood",
    "state": "ID",
    "verifiedOn": null,
@@ -893,6 +1109,126 @@
    "attempts": []
   },
   {
+   "id": "vq_IL-black-hawk-state-historic-site",
+   "slug": "IL-black-hawk-state-historic-site",
+   "name": "Black Hawk State Historic Site: The Cornfields of Saukenuk",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-black-hawk-state-historic-site.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-galena-lead-mining-district-dowling-house",
+   "slug": "IL-galena-lead-mining-district-dowling-house",
+   "name": "The Dowling House and the work that built Galena",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-galena-lead-mining-district-dowling-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-illinois-michigan-canal-lockport",
+   "slug": "IL-illinois-michigan-canal-lockport",
+   "name": "Illinois & Michigan Canal at Lockport — A place to build a boat",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-illinois-michigan-canal-lockport.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-jane-addams-hull-house-museum",
+   "slug": "IL-jane-addams-hull-house-museum",
+   "name": "Hull-House: What a week's work paid",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-jane-addams-hull-house-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-john-deere-historic-site",
+   "slug": "IL-john-deere-historic-site",
+   "name": "John Deere Historic Site — the house, the shop and the work in between",
+   "town": "Grand Detour, Ogle County; Dixon postal address",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-john-deere-historic-site.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-john-hossack-house",
+   "slug": "IL-john-hossack-house",
+   "name": "John Hossack House: Jim Gray’s choice in Ottawa",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-john-hossack-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-joliet-iron-works-historic-site",
+   "slug": "IL-joliet-iron-works-historic-site",
+   "name": "Joliet Iron Works: The foundations they had to find again",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-joliet-iron-works-historic-site.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-pullman-national-historical-park",
+   "slug": "IL-pullman-national-historical-park",
+   "name": "Pullman National Historical Park: What Jennie Curtis Was Paid",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-pullman-national-historical-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-rock-island-arsenal-museum-confederate-cemetery",
+   "slug": "IL-rock-island-arsenal-museum-confederate-cemetery",
+   "name": "Rock Island Arsenal Museum and Confederate Cemetery — what the island kept",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-rock-island-arsenal-museum-confederate-cemetery.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-us-grant-home",
+   "slug": "IL-us-grant-home",
+   "name": "The house Galena gave the Grants",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-us-grant-home.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-abilene-independent-telephone-workers",
    "slug": "KS-abilene-independent-telephone-workers",
    "name": "Abilene: the people who connected the calls",
@@ -907,7 +1243,7 @@
   {
    "id": "vq_KS-abilene-rock-island-depot",
    "slug": "KS-abilene-rock-island-depot",
-   "name": "Rock Island Depot, Abilene, the 1887 combination depot that outlived its railroad",
+   "name": "Rock Island Depot, Abilene: passengers at one end, freight at the other",
    "town": "Abilene",
    "state": "KS",
    "verifiedOn": null,
@@ -943,7 +1279,7 @@
   {
    "id": "vq_KS-council-grove-kaw-mission-witness",
    "slug": "KS-council-grove-kaw-mission-witness",
-   "name": "Council Grove’s Kaw Mission — two records of the same years",
+   "name": "Council Grove’s Kaw Mission: A school in a much larger story",
    "town": "Council Grove",
    "state": "KS",
    "verifiedOn": null,
@@ -961,6 +1297,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-garden-city-finnup-high-plains-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-greensburg-big-well-public-water",
+   "slug": "KS-greensburg-big-well-public-water",
+   "name": "Greensburg Big Well — Who lined the shaft",
+   "town": "Greensburg",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-greensburg-big-well-public-water.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1003,8 +1351,8 @@
   {
    "id": "vq_KS-newton-main-street-district",
    "slug": "KS-newton-main-street-district",
-   "name": "Newton Main Street Historic District II, the Santa Fe division point's commercial spine",
-   "town": "Newton",
+   "name": "Newton — The jeweler on railroad time",
+   "town": "Newton, Harvey County, Kansas",
    "state": "KS",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1051,8 +1399,8 @@
   {
    "id": "vq_KS-topeka-union-pacific-depot",
    "slug": "KS-topeka-union-pacific-depot",
-   "name": "Union Pacific Depot, Topeka, the 1927 station on the town's first depot ground",
-   "town": "Topeka",
+   "name": "Topeka’s Union Pacific Depot: a ticket to Manhattan",
+   "town": "",
    "state": "KS",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1063,12 +1411,24 @@
   {
    "id": "vq_KS-wichita-east-douglas-avenue-district",
    "slug": "KS-wichita-east-douglas-avenue-district",
-   "name": "East Douglas Avenue Historic District, Wichita's main street and its 1914 Union Station",
-   "town": "Wichita",
+   "name": "Wichita — The street that had to make room for trains",
+   "town": "",
    "state": "KS",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-wichita-east-douglas-avenue-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-churchill-downs-derby-museum",
+   "slug": "KY-churchill-downs-derby-museum",
+   "name": "Churchill Downs · Before the Twin Spires",
+   "town": "",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-churchill-downs-derby-museum.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1229,6 +1589,30 @@
    "attempts": []
   },
   {
+   "id": "vq_LA-new-orleans-jazz-museum-old-us-mint",
+   "slug": "LA-new-orleans-jazz-museum-old-us-mint",
+   "name": "New Orleans Jazz Museum · What the old mint held",
+   "town": "",
+   "state": "LA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-LA-new-orleans-jazz-museum-old-us-mint.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_LA-northwest-louisiana-history-museum",
+   "slug": "LA-northwest-louisiana-history-museum",
+   "name": "Northwest Louisiana History Museum — Clementine Hunter",
+   "town": "Natchitoches",
+   "state": "LA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-LA-northwest-louisiana-history-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_LA-oakland-plantation-public-unit",
    "slug": "LA-oakland-plantation-public-unit",
    "name": "Oakland Plantation public unit",
@@ -1349,6 +1733,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MA-lowell-boott-mills",
+   "slug": "MA-lowell-boott-mills",
+   "name": "Boott Cotton Mills: What one visitor asked about the wheel",
+   "town": "Lowell",
+   "state": "MA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MA-lowell-boott-mills.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MA-new-bedford-whaling-district",
    "slug": "MA-new-bedford-whaling-district",
    "name": "New Bedford Historic District, the whaling port's counting-room quarter",
@@ -1357,6 +1753,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MA-new-bedford-whaling-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MA-saugus-iron-works",
+   "slug": "MA-saugus-iron-works",
+   "name": "Saugus Iron Works: the wheel they found under the road",
+   "town": "Saugus",
+   "state": "MA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MA-saugus-iron-works.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1385,6 +1793,30 @@
    "attempts": []
   },
   {
+   "id": "vq_MN-crookston-sugar-beet-workers",
+   "slug": "MN-crookston-sugar-beet-workers",
+   "name": "Work and a place to stay: Crookston’s beet families",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-crookston-sugar-beet-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-duluth-ship-canal-harbor-work",
+   "slug": "MN-duluth-ship-canal-harbor-work",
+   "name": "MN-duluth-ship-canal-harbor-work",
+   "town": "Duluth",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-duluth-ship-canal-harbor-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MN-gooseberry-middle-falls",
    "slug": "MN-gooseberry-middle-falls",
    "name": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
@@ -1393,6 +1825,54 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MN-gooseberry-middle-falls.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-grand-marais-lighthouse-keepers",
+   "slug": "MN-grand-marais-lighthouse-keepers",
+   "name": "Grand Marais — The house behind the harbor light",
+   "town": "Grand Marais",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-grand-marais-lighthouse-keepers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-grand-portage-public-visitor-center",
+   "slug": "MN-grand-portage-public-visitor-center",
+   "name": "Grand Portage — The work at the carrying place",
+   "town": "Grand Portage, Cook County, Minnesota",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-grand-portage-public-visitor-center.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-hibbing-hull-rust-mine-town",
+   "slug": "MN-hibbing-hull-rust-mine-town",
+   "name": "Hibbing | Moving day on the Iron Range",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-hibbing-hull-rust-mine-town.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-international-falls-paper-mill-workers",
+   "slug": "MN-international-falls-paper-mill-workers",
+   "name": "International Falls: the paper machine and the people who built it",
+   "town": "International Falls",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-international-falls-paper-mill-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1409,6 +1889,42 @@
    "attempts": []
   },
   {
+   "id": "vq_MN-minneapolis-mill-city-flour-work",
+   "slug": "MN-minneapolis-mill-city-flour-work",
+   "name": "Minneapolis Mill City — The machines were still there",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-minneapolis-mill-city-flour-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-moorhead-hjemkomst-boatbuilders",
+   "slug": "MN-moorhead-hjemkomst-boatbuilders",
+   "name": "MN-moorhead-hjemkomst-boatbuilders",
+   "town": "Moorhead, Clay County, Minnesota",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-moorhead-hjemkomst-boatbuilders.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-new-ulm-german-newspapers",
+   "slug": "MN-new-ulm-german-newspapers",
+   "name": "New Ulm — The town on a four-page newspaper",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-new-ulm-german-newspapers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MN-peavey-haglin-experimental-concrete-grain-elevator",
    "slug": "MN-peavey-haglin-experimental-concrete-grain-elevator",
    "name": "Peavey–Haglin Experimental Concrete Grain Elevator, the concrete tube that proved a material",
@@ -1421,22 +1937,106 @@
    "attempts": []
   },
   {
-   "id": "vq_MO-arrow-rock-tavern-workers",
-   "slug": "MO-arrow-rock-tavern-workers",
-   "name": "Arrow Rock — The house that learned to feed a road",
-   "town": "Arrow Rock",
-   "state": "MO",
+   "id": "vq_MN-reads-landing-warehouse-river-work",
+   "slug": "MN-reads-landing-warehouse-river-work",
+   "name": "Reads Landing — Waiting at the foot of Lake Pepin",
+   "town": "Reads Landing, Wabasha County, Minnesota",
+   "state": "MN",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-arrow-rock-tavern-workers.md",
+   "corpusFile": "HT-RES-MN-reads-landing-warehouse-river-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-red-wing-pottery-workers",
+   "slug": "MN-red-wing-pottery-workers",
+   "name": "MN-red-wing-pottery-workers",
+   "town": "Red Wing, Goodhue County, Minnesota",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-red-wing-pottery-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-soudan-underground-mine-workers",
+   "slug": "MN-soudan-underground-mine-workers",
+   "name": "MN-soudan-underground-mine-workers",
+   "town": "Soudan, St. Louis County, Minnesota",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-soudan-underground-mine-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-st-paul-union-depot-railroad-workers",
+   "slug": "MN-st-paul-union-depot-railroad-workers",
+   "name": "MN-st-paul-union-depot-railroad-workers",
+   "town": "Saint Paul",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-st-paul-union-depot-railroad-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-stillwater-st-croix-lumber-boom-workers",
+   "slug": "MN-stillwater-st-croix-lumber-boom-workers",
+   "name": "St. Croix Boom Site — Whose log was it?",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-stillwater-st-croix-lumber-boom-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-two-harbors-iron-ore-dock-work",
+   "slug": "MN-two-harbors-iron-ore-dock-work",
+   "name": "MN-two-harbors-iron-ore-dock-work",
+   "town": "Two Harbors, Lake County, Minnesota",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-two-harbors-iron-ore-dock-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-wadena-railroad-households",
+   "slug": "MN-wadena-railroad-households",
+   "name": "Wadena — The town that kept railroad time",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-wadena-railroad-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-winona-river-trade-workers",
+   "slug": "MN-winona-river-trade-workers",
+   "name": "MN-winona-river-trade-workers",
+   "town": "Winona",
+   "state": "MN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MN-winona-river-trade-workers.md",
    "queueState": "queued",
    "attempts": []
   },
   {
    "id": "vq_MO-cape-girardeau-riverfront-floodwall-workers",
    "slug": "MO-cape-girardeau-riverfront-floodwall-workers",
-   "name": "Cape Girardeau — Somebody had to keep the pumps running",
-   "town": "Cape Girardeau",
+   "name": "Cape Girardeau: The people who kept the water out",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1469,22 +2069,10 @@
    "attempts": []
   },
   {
-   "id": "vq_MO-fort-osage-trading-house",
-   "slug": "MO-fort-osage-trading-house",
-   "name": "Fort Osage — A store behind the garrison",
-   "town": "",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-fort-osage-trading-house.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MO-hannibal-river-and-print-workers",
    "slug": "MO-hannibal-river-and-print-workers",
-   "name": "Hannibal — Type by hand, boats by the landing",
-   "town": "Hannibal",
+   "name": "Hannibal, where a printer learned the river",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1496,7 +2084,7 @@
    "id": "vq_MO-independence-trail-departures",
    "slug": "MO-independence-trail-departures",
    "name": "Independence — The wagon that left at four",
-   "town": "Independence",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1520,7 +2108,7 @@
    "id": "vq_MO-kennett-bootheel-cotton-workers",
    "slug": "MO-kennett-bootheel-cotton-workers",
    "name": "Kennett — What was left after the cotton was picked",
-   "town": "Kennett",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1532,23 +2120,11 @@
    "id": "vq_MO-kirksville-osteopathy-students",
    "slug": "MO-kirksville-osteopathy-students",
    "name": "Kirksville — A school small enough to move",
-   "town": "Kirksville",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MO-kirksville-osteopathy-students.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MO-lexington-battlefield-civilian-witness",
-   "slug": "MO-lexington-battlefield-civilian-witness",
-   "name": "Lexington — Two houses in the record",
-   "town": "Lexington",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-lexington-battlefield-civilian-witness.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1568,7 +2144,7 @@
    "id": "vq_MO-marceline-railroad-workers",
    "slug": "MO-marceline-railroad-workers",
    "name": "Marceline — The man at the dispatch desk",
-   "town": "Marceline",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1580,7 +2156,7 @@
    "id": "vq_MO-mexico-firebrick-workers",
    "slug": "MO-mexico-firebrick-workers",
    "name": "Mexico — What the work ticket counted",
-   "town": "Mexico",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1589,22 +2165,10 @@
    "attempts": []
   },
   {
-   "id": "vq_MO-missouri-mines-mill-workers",
-   "slug": "MO-missouri-mines-mill-workers",
-   "name": "Missouri Mines — The mill ran on more than ore",
-   "town": "Park Hills",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-missouri-mines-mill-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MO-new-madrid-earthquake-households",
    "slug": "MO-new-madrid-earthquake-households",
    "name": "New Madrid — What Eliza Bryan heard in the dark",
-   "town": "New Madrid",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1615,8 +2179,8 @@
   {
    "id": "vq_MO-sedalia-ragtime-working-musicians",
    "slug": "MO-sedalia-ragtime-working-musicians",
-   "name": "Sedalia — The names that made it into print",
-   "town": "Sedalia",
+   "name": "Sedalia — The names on the music",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1627,8 +2191,8 @@
   {
    "id": "vq_MO-springfield-route-66-black-motoring",
    "slug": "MO-springfield-route-66-black-motoring",
-   "name": "Springfield Route 66 — The address that meant a room",
-   "town": "Springfield",
+   "name": "The address that meant a room",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1637,22 +2201,10 @@
    "attempts": []
   },
   {
-   "id": "vq_MO-st-joseph-pony-express-stables",
-   "slug": "MO-st-joseph-pony-express-stables",
-   "name": "St. Joseph Pony Express Stables — A horse saddled, a pouch still waiting",
-   "town": "St. Joseph",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-st-joseph-pony-express-stables.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MO-st-louis-garment-workers",
    "slug": "MO-st-louis-garment-workers",
-   "name": "St. Louis — The garment workers’ winter",
-   "town": "St. Louis",
+   "name": "St. Louis: The garment workers’ winter",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1661,45 +2213,9 @@
    "attempts": []
   },
   {
-   "id": "vq_MO-st-louis-old-courthouse-scott-family",
-   "slug": "MO-st-louis-old-courthouse-scott-family",
-   "name": "Old Courthouse — Two petitions for freedom",
-   "town": "St. Louis",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-st-louis-old-courthouse-scott-family.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MO-ste-genevieve-french-creole-households",
-   "slug": "MO-ste-genevieve-french-creole-households",
-   "name": "Ste. Geneviève — Pélagie’s household on the census page",
-   "town": "Ste. Genevieve",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-ste-genevieve-french-creole-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MO-van-buren-big-spring-ccc-workers",
-   "slug": "MO-van-buren-big-spring-ccc-workers",
-   "name": "Big Spring near Van Buren — The stone was cut by hand",
-   "town": "Van Buren",
-   "state": "MO",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MO-van-buren-big-spring-ccc-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MO-watkins-woolen-mill-workers",
    "slug": "MO-watkins-woolen-mill-workers",
-   "name": "Watkins Woolen Mill — The workers between the belts",
+   "name": "Watkins Woolen Mill — Mandy Dangley’s name in the mill record",
    "town": "",
    "state": "MO",
    "verifiedOn": null,
@@ -1711,8 +2227,8 @@
   {
    "id": "vq_MO-weston-tobacco-and-river-workers",
    "slug": "MO-weston-tobacco-and-river-workers",
-   "name": "Weston Bend — From the drying barn to the bid",
-   "town": "Weston",
+   "name": "Weston Bend: The barn before the auction",
+   "town": "",
    "state": "MO",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -1889,6 +2405,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MS-delta-blues-museum-clarksdale",
+   "slug": "MS-delta-blues-museum-clarksdale",
+   "name": "Delta Blues Museum · The songs on one side of a disc",
+   "town": "",
+   "state": "MS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MS-delta-blues-museum-clarksdale.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MS-dentzel-carousel",
    "slug": "MS-dentzel-carousel",
    "name": "Highland Park Dentzel Carousel and the shelter that kept it working",
@@ -1985,18 +2513,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MS-forks-of-the-road",
-   "slug": "MS-forks-of-the-road",
-   "name": "Forks of the Road — the Natchez slave market",
-   "town": "Natchez",
-   "state": "MS",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MS-forks-of-the-road.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MS-fort-massachusetts-ship-island",
    "slug": "MS-fort-massachusetts-ship-island",
    "name": "Fort Massachusetts and the men who guarded Ship Island",
@@ -2021,6 +2537,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MS-friendship-cemetery-columbus",
+   "slug": "MS-friendship-cemetery-columbus",
+   "name": "Friendship Cemetery and the names absent from a reconciliation story",
+   "town": "",
+   "state": "MS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MS-friendship-cemetery-columbus.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MS-governors-mansion",
    "slug": "MS-governors-mansion",
    "name": "Mississippi Governor’s Mansion and the work of keeping a public house",
@@ -2033,14 +2561,14 @@
    "attempts": []
   },
   {
-   "id": "vq_MS-grand-village-natchez",
-   "slug": "MS-grand-village-natchez",
-   "name": "Grand Village of the Natchez — museum interpretation",
-   "town": "Natchez",
+   "id": "vq_MS-gulfport-union-depot",
+   "slug": "MS-gulfport-union-depot",
+   "name": "Gulfport Union Depot · Two railroads under one roof",
+   "town": "",
    "state": "MS",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MS-grand-village-natchez.md",
+   "corpusFile": "HT-RES-MS-gulfport-union-depot.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2213,18 +2741,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MS-melrose-estate",
-   "slug": "MS-melrose-estate",
-   "name": "Melrose Estate — the work behind the house",
-   "town": "Natchez",
-   "state": "MS",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MS-melrose-estate.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MS-merrehope",
    "slug": "MS-merrehope",
    "name": "Merrehope and the women who made the house public",
@@ -2233,18 +2749,6 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-MS-merrehope.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MS-mississippi-agriculture-forestry-museum-bisland-gin",
-   "slug": "MS-mississippi-agriculture-forestry-museum-bisland-gin",
-   "name": "Mississippi Agriculture and Forestry Museum — the men who put the Bisland gin back to work",
-   "town": "Jackson",
-   "state": "MS",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MS-mississippi-agriculture-forestry-museum-bisland-gin.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2537,18 +3041,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MS-william-johnson-house",
-   "slug": "MS-william-johnson-house",
-   "name": "William Johnson House — who laid the brick",
-   "town": "Natchez",
-   "state": "MS",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-MS-william-johnson-house.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MS-windsor-ruins-plantation-workers",
    "slug": "MS-windsor-ruins-plantation-workers",
    "name": "Windsor Ruins, the people who raised the columns and the men who left",
@@ -2575,7 +3067,7 @@
   {
    "id": "vq_MT-anaconda-stack",
    "slug": "MT-anaconda-stack",
-   "name": "Anaconda Smelter Stack, the 585-foot masonry stack over the Washoe smelter ground",
+   "name": "Anaconda Smelter Stack: the works that went home",
    "town": "Anaconda",
    "state": "MT",
    "verifiedOn": null,
@@ -2585,10 +3077,22 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-browning-plains-indian-museum",
+   "slug": "MT-browning-plains-indian-museum",
+   "name": "Museum of the Plains Indian, Browning",
+   "town": "",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-browning-plains-indian-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-butte-anaconda-historic-district",
    "slug": "MT-butte-anaconda-historic-district",
-   "name": "Butte-Anaconda Historic District, the copper nation's landmark landscape",
-   "town": "Butte",
+   "name": "Butte-Anaconda Historic District: The hill, the tracks and the furnace",
+   "town": "",
    "state": "MT",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -2597,10 +3101,22 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-butte-mining-labor",
+   "slug": "MT-butte-mining-labor",
+   "name": "Butte mining labor: What it took to set the table",
+   "town": "Butte",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-butte-mining-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-elkhorn-coolidge-historic-district",
    "slug": "MT-elkhorn-coolidge-historic-district",
-   "name": "Elkhorn-Coolidge Historic District, the silver project the 1927 flood finished",
-   "town": "Coolidge",
+   "name": "Elkhorn–Coolidge Historic District, Montana",
+   "town": "",
    "state": "MT",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -2609,9 +3125,33 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-fort-benton-river-labor",
+   "slug": "MT-fort-benton-river-labor",
+   "name": "Fort Benton river labor: the work behind an arrival",
+   "town": "Fort Benton",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-fort-benton-river-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-fort-peck-dam-workers",
+   "slug": "MT-fort-peck-dam-workers",
+   "name": "Fort Peck workers: the day two brothers had off",
+   "town": "Fort Peck",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-fort-peck-dam-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-garnet-historic-district",
    "slug": "MT-garnet-historic-district",
-   "name": "Garnet Historic District, the ghost town the Bureau of Land Management keeps",
+   "name": "Garnet: the store that kept an account",
    "town": "Garnet",
    "state": "MT",
    "verifiedOn": null,
@@ -2633,9 +3173,21 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-grant-kohrs-ranch-labor",
+   "slug": "MT-grant-kohrs-ranch-labor",
+   "name": "Grant-Kohrs Ranch: The kitchen that fed the bunkhouse",
+   "town": "",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-grant-kohrs-ranch-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-great-falls-milwaukee-depot",
    "slug": "MT-great-falls-milwaukee-depot",
-   "name": "Chicago, Milwaukee and St. Paul Passenger Depot, Great Falls, the depot with the 135-foot tower",
+   "name": "Great Falls Milwaukee Depot: a sign tall enough to find the train",
    "town": "Great Falls",
    "state": "MT",
    "verifiedOn": null,
@@ -2683,7 +3235,7 @@
   {
    "id": "vq_MT-livingston-commercial-district",
    "slug": "MT-livingston-commercial-district",
-   "name": "Livingston Commercial District, the Northern Pacific's Yellowstone gateway town",
+   "name": "Livingston Commercial District: the merchants who built two main streets",
    "town": "Livingston",
    "state": "MT",
    "verifiedOn": null,
@@ -2693,10 +3245,34 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-livingston-railroad-workers",
+   "slug": "MT-livingston-railroad-workers",
+   "name": "Livingston railroad workers: the railway as a household livelihood",
+   "town": "Livingston",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-livingston-railroad-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-mai-wah-community",
+   "slug": "MT-mai-wah-community",
+   "name": "Mai Wah: the language Joyce Chinn grew up with",
+   "town": "",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-mai-wah-community.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-missoula-milwaukee-depot",
    "slug": "MT-missoula-milwaukee-depot",
-   "name": "Milwaukee Depot, Missoula, the last transcontinental's Mission-style station of 1910",
-   "town": "Missoula",
+   "name": "Milwaukee Depot, Missoula: Two doors to the same train",
+   "town": "",
    "state": "MT",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -2707,8 +3283,8 @@
   {
    "id": "vq_MT-missoula-northern-pacific-depot",
    "slug": "MT-missoula-northern-pacific-depot",
-   "name": "Northern Pacific Depot, Missoula, Reed and Stem's 1901 station at Circle Square",
-   "town": "Missoula",
+   "name": "Northern Pacific Railroad Depot, Missoula",
+   "town": "",
    "state": "MT",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -2753,9 +3329,45 @@
    "attempts": []
   },
   {
+   "id": "vq_ND-dakota-territory-print-workers",
+   "slug": "ND-dakota-territory-print-workers",
+   "name": "The Bismarck Tribune’s other business",
+   "town": "Bismarck",
+   "state": "ND",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ND-dakota-territory-print-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ND-fargo-immigrant-labor",
+   "slug": "ND-fargo-immigrant-labor",
+   "name": "Fargo immigrant labor: the second workday",
+   "town": "Fargo",
+   "state": "ND",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ND-fargo-immigrant-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ND-fargo-meatpacking-workers",
+   "slug": "ND-fargo-meatpacking-workers",
+   "name": "West Fargo meatpacking workers: the promise of a job",
+   "town": "Bismarck",
+   "state": "ND",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ND-fargo-meatpacking-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NE-beatrice-burlington-depot",
    "slug": "NE-beatrice-burlington-depot",
-   "name": "Burlington Depot, Beatrice, the station the Burlington built for itself alone",
+   "name": "Burlington Depot, Beatrice: A station of its own",
    "town": "Beatrice",
    "state": "NE",
    "verifiedOn": null,
@@ -2803,8 +3415,8 @@
   {
    "id": "vq_NE-grand-island-burlington-depot",
    "slug": "NE-grand-island-burlington-depot",
-   "name": "Burlington Depot, Grand Island, the last passenger depot standing in the city",
-   "town": "Grand Island",
+   "name": "Grand Island’s Burlington Depot — the dance in the waiting room",
+   "town": "",
    "state": "NE",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -2839,24 +3451,12 @@
   {
    "id": "vq_NE-lincoln-beatrice-creamery",
    "slug": "NE-lincoln-beatrice-creamery",
-   "name": "Beatrice Creamery Company Lincoln Plant, the Meadow Gold Block",
-   "town": "Lincoln",
+   "name": "Lincoln’s Meadow Gold Block — where the cream had to stay cold",
+   "town": "",
    "state": "NE",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NE-lincoln-beatrice-creamery.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NE-lincoln-capitol-craft",
-   "slug": "NE-lincoln-capitol-craft",
-   "name": "Nebraska State Capitol — from clay to carved stone",
-   "town": "Lincoln",
-   "state": "NE",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-NE-lincoln-capitol-craft.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2875,7 +3475,7 @@
   {
    "id": "vq_NE-neligh-mill-water-and-wages",
    "slug": "NE-neligh-mill-water-and-wages",
-   "name": "Neligh Mill — water, grain and the people who kept the mill running",
+   "name": "Neligh Mill: a flour mill on the Elkhorn",
    "town": "Neligh",
    "state": "NE",
    "verifiedOn": null,
@@ -2897,10 +3497,22 @@
    "attempts": []
   },
   {
+   "id": "vq_NE-ogallala-cattle-and-rail",
+   "slug": "NE-ogallala-cattle-and-rail",
+   "name": "Ogallala — where the cattle changed hands",
+   "town": "Ogallala",
+   "state": "NE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NE-ogallala-cattle-and-rail.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NE-omaha-rail-and-commerce-district",
    "slug": "NE-omaha-rail-and-commerce-district",
-   "name": "Omaha Rail and Commerce Historic District, where six railroads fed a wholesale city",
-   "town": "Omaha",
+   "name": "Omaha’s Rail and Commerce District — a city in the loading business",
+   "town": "",
    "state": "NE",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
@@ -2911,7 +3523,7 @@
   {
    "id": "vq_NE-omaha-union-station-workers",
    "slug": "NE-omaha-union-station-workers",
-   "name": "Omaha Union Station — the red caps and the passenger hall",
+   "name": "Omaha Union Station — The chime that sent the red caps downstairs",
    "town": "Omaha",
    "state": "NE",
    "verifiedOn": null,
@@ -3005,6 +3617,42 @@
    "attempts": []
   },
   {
+   "id": "vq_NM-albuquerque-barelas-rail-workers",
+   "slug": "NM-albuquerque-barelas-rail-workers",
+   "name": "Barelas rail workers: the shift followed people home",
+   "town": "Albuquerque",
+   "state": "NM",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NM-albuquerque-barelas-rail-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-carlsbad-ccc-workers",
+   "slug": "NM-carlsbad-ccc-workers",
+   "name": "Carlsbad Caverns: The crews visitors came to remember",
+   "town": "Carlsbad",
+   "state": "NM",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NM-carlsbad-ccc-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-clovis-harvey-house-workers",
+   "slug": "NM-clovis-harvey-house-workers",
+   "name": "Clovis Harvey House workers: the names behind the service",
+   "town": "Clovis",
+   "state": "NM",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NM-clovis-harvey-house-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_NM-valley-of-fires-carrizozo",
    "slug": "NM-valley-of-fires-carrizozo",
    "name": "Valley of Fires: The Island the Lava Went Around",
@@ -3013,6 +3661,66 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NM-valley-of-fires-carrizozo.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NV-boulder-city-dam-workers",
+   "slug": "NV-boulder-city-dam-workers",
+   "name": "Boulder City dam workers: the household behind the job",
+   "town": "",
+   "state": "NV",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NV-boulder-city-dam-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NV-carson-city-mint-workers",
+   "slug": "NV-carson-city-mint-workers",
+   "name": "Carson City mint workers: The people behind the two letters",
+   "town": "Carson City",
+   "state": "NV",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NV-carson-city-mint-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NV-elko-basque-boardinghouses",
+   "slug": "NV-elko-basque-boardinghouses",
+   "name": "Elko Basque boardinghouses: the work behind the shared table",
+   "town": "Elko",
+   "state": "NV",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NV-elko-basque-boardinghouses.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NV-ely-railroad-workers",
+   "slug": "NV-ely-railroad-workers",
+   "name": "Who kept the railroad’s books? Two working lives in East Ely",
+   "town": "Ely",
+   "state": "NV",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NV-ely-railroad-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NV-goldfield-newspaper-labor",
+   "slug": "NV-goldfield-newspaper-labor",
+   "name": "Goldfield newspaper labor: more names than the editor's",
+   "town": "Goldfield",
+   "state": "NV",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-NV-goldfield-newspaper-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3043,7 +3751,7 @@
   {
    "id": "vq_NY-harmony-mills-cohoes",
    "slug": "NY-harmony-mills-cohoes",
-   "name": "Harmony Mills, the largest cotton factory in the world in 1872, and the company town around it",
+   "name": "Harmony Mills: When the mill stopped and the rent did not",
    "town": "Cohoes",
    "state": "NY",
    "verifiedOn": null,
@@ -3073,6 +3781,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-NY-watkins-glen-cavern-cascade.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OH-ohio-state-reformatory",
+   "slug": "OH-ohio-state-reformatory",
+   "name": "Ohio State Reformatory, the prison built to reform that a federal court had to close",
+   "town": "Mansfield",
+   "state": "OH",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OH-ohio-state-reformatory.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3113,6 +3833,18 @@
    "attempts": []
   },
   {
+   "id": "vq_OK-boise-city-dust-bowl-households",
+   "slug": "OK-boise-city-dust-bowl-households",
+   "name": "Boise City — A schoolhouse and a rented sod house",
+   "town": "Boise City",
+   "state": "OK",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OK-boise-city-dust-bowl-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_OK-boston-avenue-methodist-church",
    "slug": "OK-boston-avenue-methodist-church",
    "name": "Boston Avenue Methodist Church, a skyscraper built for a congregation",
@@ -3127,7 +3859,7 @@
   {
    "id": "vq_OK-elk-city-route-66-road-work",
    "slug": "OK-elk-city-route-66-road-work",
-   "name": "Elk City — the work under the new highway",
+   "name": "Elk City — before the pavement went down",
    "town": "Elk City",
    "state": "OK",
    "verifiedOn": null,
@@ -3149,18 +3881,6 @@
    "attempts": []
   },
   {
-   "id": "vq_OK-fort-towson-border-supply-witness",
-   "slug": "OK-fort-towson-border-supply-witness",
-   "name": "Fort Towson — what it took to supply a post",
-   "town": "Fort Towson",
-   "state": "OK",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-OK-fort-towson-border-supply-witness.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_OK-gloss-mountains",
    "slug": "OK-gloss-mountains",
    "name": "Gloss Mountains, where gypsum caps Oklahoma’s red mesas",
@@ -3175,7 +3895,7 @@
   {
    "id": "vq_OK-guthrie-territorial-printing",
    "slug": "OK-guthrie-territorial-printing",
-   "name": "Guthrie — the words at the top of the paper",
+   "name": "Guthrie: The press behind the masthead",
    "town": "Guthrie",
    "state": "OK",
    "verifiedOn": null,
@@ -3221,18 +3941,6 @@
    "attempts": []
   },
   {
-   "id": "vq_OK-langston-black-education-work",
-   "slug": "OK-langston-black-education-work",
-   "name": "Langston — making the case for a school",
-   "town": "Langston",
-   "state": "OK",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-OK-langston-black-education-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_OK-miami-coleman-theatre-work",
    "slug": "OK-miami-coleman-theatre-work",
    "name": "Miami — the manager and the last feature",
@@ -3253,6 +3961,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-OK-perry-cherokee-outlet-land-office.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-ponca-city-marland-estate-work",
+   "slug": "OK-ponca-city-marland-estate-work",
+   "name": "Ponca City — the hands that finished the Marland mansion",
+   "town": "Ponca City",
+   "state": "OK",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OK-ponca-city-marland-estate-work.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3289,6 +4009,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-OK-washita-cheyenne-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-ashland-railroad-labor",
+   "slug": "OR-ashland-railroad-labor",
+   "name": "Who woke the railroad men?",
+   "town": "Ashland",
+   "state": "OR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OR-ashland-railroad-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3391,7 +4123,7 @@
   {
    "id": "vq_PA-cornwall-iron-furnace",
    "slug": "PA-cornwall-iron-furnace",
-   "name": "Cornwall Iron Furnace, the charcoal furnace that ran from 1742 to 1883 beside the great ore banks",
+   "name": "Cornwall Iron Furnace: What it took to keep the iron running",
    "town": "Cornwall",
    "state": "PA",
    "verifiedOn": null,
@@ -3461,18 +4193,6 @@
    "attempts": []
   },
   {
-   "id": "vq_SD-mitchell-corn-palace-makers",
-   "slug": "SD-mitchell-corn-palace-makers",
-   "name": "Mitchell Corn Palace makers",
-   "town": "Mitchell",
-   "state": "SD",
-   "verifiedOn": null,
-   "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-SD-mitchell-corn-palace-makers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_SD-sisseton-wahpeton-public-history",
    "slug": "SD-sisseton-wahpeton-public-history",
    "name": "Sisseton Wahpeton public history",
@@ -3523,7 +4243,7 @@
   {
    "id": "vq_TN-davies-manor",
    "slug": "TN-davies-manor",
-   "name": "Davies Manor, the oldest surviving house in Shelby County",
+   "name": "Davies Manor: The house, the farm and Celia’s letter",
    "town": "Memphis",
    "state": "TN",
    "verifiedOn": null,
@@ -3713,6 +4433,18 @@
    "attempts": []
   },
   {
+   "id": "vq_TX-rusk-palestine-texas-state-railroad-work",
+   "slug": "TX-rusk-palestine-texas-state-railroad-work",
+   "name": "Texas State Railroad · The people who laid the line",
+   "town": "",
+   "state": "TX",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TX-rusk-palestine-texas-state-railroad-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TX-san-antonio-mission-san-jose-witness",
    "slug": "TX-san-antonio-mission-san-jose-witness",
    "name": "San Antonio — land, water and the record at Mission San José",
@@ -3721,6 +4453,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-TX-san-antonio-mission-san-jose-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TX-thurber-coal-brick-work",
+   "slug": "TX-thurber-coal-brick-work",
+   "name": "Thurber: The town that sold coal and paving brick",
+   "town": "Thurber",
+   "state": "TX",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TX-thurber-coal-brick-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_UT-kanab-film-workers",
+   "slug": "UT-kanab-film-workers",
+   "name": "Kanab film workers: after the cameras left",
+   "town": "Kanab",
+   "state": "UT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-UT-kanab-film-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3739,7 +4495,7 @@
   {
    "id": "vq_VT-robbins-and-lawrence-armory",
    "slug": "VT-robbins-and-lawrence-armory",
-   "name": "Robbins and Lawrence Armory and Machine Shop, the interchangeable-parts armory at Windsor",
+   "name": "Robbins and Lawrence Armory: what Mill Brook put to work",
    "town": "Windsor",
    "state": "VT",
    "verifiedOn": null,
@@ -3785,6 +4541,18 @@
    "attempts": []
   },
   {
+   "id": "vq_WA-everett-aviation-labor",
+   "slug": "WA-everett-aviation-labor",
+   "name": "Everett aviation labor: who got the airplane out the door",
+   "town": "Mukilteo",
+   "state": "WA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WA-everett-aviation-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WA-fort-walla-walla",
    "slug": "WA-fort-walla-walla",
    "name": "Fort Walla Walla · The garrison newspaper and the hospital ledger",
@@ -3811,12 +4579,24 @@
   {
    "id": "vq_WA-grays-harbor-timber",
    "slug": "WA-grays-harbor-timber",
-   "name": "Grays Harbor timber: the people behind the machinery",
-   "town": "Hoquiam",
+   "name": "The work behind the Polson house",
+   "town": "",
    "state": "WA",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-WA-grays-harbor-timber.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WA-longmire-park-labor",
+   "slug": "WA-longmire-park-labor",
+   "name": "Longmire: the work of explaining a mountain",
+   "town": "Longmire",
+   "state": "WA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WA-longmire-park-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3845,6 +4625,42 @@
    "attempts": []
   },
   {
+   "id": "vq_WA-yakima-valley-food-labor",
+   "slug": "WA-yakima-valley-food-labor",
+   "name": "Yakima Valley food and labor: the school calendar followed the crop",
+   "town": "Yakima",
+   "state": "WA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WA-yakima-valley-food-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-aztalan",
+   "slug": "WI-aztalan",
+   "name": "Aztalan: What the wall left in the ground",
+   "town": "Lake Mills",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-aztalan.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-circus-world-baraboo",
+   "slug": "WI-circus-world-baraboo",
+   "name": "HT-RES-WI-circus-world-baraboo — Where the circus went to work",
+   "town": "",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-circus-world-baraboo.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WI-copper-falls-bad-river",
    "slug": "WI-copper-falls-bad-river",
    "name": "Copper Falls: Where the Bad River Cuts Through Lava",
@@ -3853,6 +4669,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-WI-copper-falls-bad-river.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-hh-bennett-studio",
+   "slug": "WI-hh-bennett-studio",
+   "name": "H. H. Bennett Studio — the rooms behind the photograph",
+   "town": "",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-hh-bennett-studio.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3869,9 +4697,33 @@
    "attempts": []
   },
   {
+   "id": "vq_WI-pendarvis",
+   "slug": "WI-pendarvis",
+   "name": "Pendarvis — the houses they decided to keep",
+   "town": "",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-pendarvis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-villa-louis",
+   "slug": "WI-villa-louis",
+   "name": "Villa Louis — the house the family kept changing",
+   "town": "",
+   "state": "WI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WI-villa-louis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WY-centennial-depot",
    "slug": "WY-centennial-depot",
-   "name": "Centennial Depot, the Hahn's Peak line's depot that became the Nici Self Museum",
+   "name": "Centennial Depot: the station the valley kept",
    "town": "Centennial",
    "state": "WY",
    "verifiedOn": null,
@@ -3881,21 +4733,21 @@
    "attempts": []
   },
   {
-   "id": "vq_WY-cheyenne-union-pacific-depot",
-   "slug": "WY-cheyenne-union-pacific-depot",
-   "name": "Union Pacific Depot, Cheyenne, the last grand depot of the transcontinental railroad",
-   "town": "Cheyenne",
+   "id": "vq_WY-fort-laramie-treaty-reflection",
+   "slug": "WY-fort-laramie-treaty-reflection",
+   "name": "The two Fort Laramie treaties were not signed in the same place",
+   "town": "Fort Laramie",
    "state": "WY",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
-   "corpusFile": "HT-RES-WY-cheyenne-union-pacific-depot.md",
+   "corpusFile": "HT-RES-WY-fort-laramie-treaty-reflection.md",
    "queueState": "queued",
    "attempts": []
   },
   {
    "id": "vq_WY-fremont-elkhorn-missouri-valley-depot",
    "slug": "WY-fremont-elkhorn-missouri-valley-depot",
-   "name": "Fremont, Elkhorn and Missouri Valley Railroad Depot, Douglas's unchanged 1886 depot",
+   "name": "Douglas: three jobs under one depot roof",
    "town": "Douglas",
    "state": "WY",
    "verifiedOn": null,
@@ -3905,14 +4757,86 @@
    "attempts": []
   },
   {
+   "id": "vq_WY-gillette-energy-workers",
+   "slug": "WY-gillette-energy-workers",
+   "name": "What the sign left out",
+   "town": "Gillette",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-gillette-energy-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_WY-laramie-railroad-depot",
    "slug": "WY-laramie-railroad-depot",
-   "name": "Laramie Downtown Historic District, the Mountain Division town and its 1925 Union Pacific depot",
+   "name": "Laramie’s depot after the fire",
    "town": "Laramie",
    "state": "WY",
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-WY-laramie-railroad-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-medicine-lodge-public-interpretation",
+   "slug": "WY-medicine-lodge-public-interpretation",
+   "name": "HT-RES-WY-medicine-lodge-public-interpretation — Living voices, not a vanished people",
+   "town": "Hyattville",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-medicine-lodge-public-interpretation.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-sheridan-trail-end-staff",
+   "slug": "WY-sheridan-trail-end-staff",
+   "name": "At Trail End, not everyone ate at the big table",
+   "town": "Sheridan",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-sheridan-trail-end-staff.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-thermopolis-hot-springs-history",
+   "slug": "WY-thermopolis-hot-springs-history",
+   "name": "Thermopolis: The work behind the spring town",
+   "town": "Thermopolis",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-thermopolis-hot-springs-history.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-wyoming-frontier-prison",
+   "slug": "WY-wyoming-frontier-prison",
+   "name": "Wyoming Frontier Prison: the work behind the wall",
+   "town": "Rawlins",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-wyoming-frontier-prison.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-wyoming-womens-suffrage",
+   "slug": "WY-wyoming-womens-suffrage",
+   "name": "A vote worth using",
+   "town": "Cheyenne",
+   "state": "WY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-WY-wyoming-womens-suffrage.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -4133,18 +5057,6 @@
    "attempts": []
   },
   {
-   "id": "vq_AZ-clifton-morenci-worker-households",
-   "slug": "AZ-clifton-morenci-worker-households",
-   "name": "Clifton–Morenci: the household was part of the story",
-   "town": "Clifton",
-   "state": "AZ",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AZ-clifton-morenci-worker-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_AZ-dine-weavers-public-history",
    "slug": "AZ-dine-weavers-public-history",
    "name": "Diné weavers: put the artist's name back into the story",
@@ -4169,18 +5081,6 @@
    "attempts": []
   },
   {
-   "id": "vq_AZ-flagstaff-observatory-workers",
-   "slug": "AZ-flagstaff-observatory-workers",
-   "name": "Flagstaff observatory workers: the person behind the word “computer”",
-   "town": "Flagstaff",
-   "state": "AZ",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AZ-flagstaff-observatory-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_AZ-grand-canyon-havasupai-public-history",
    "slug": "AZ-grand-canyon-havasupai-public-history",
    "name": "Havasupai public history: a homeland, not only a view",
@@ -4189,18 +5089,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-AZ-grand-canyon-havasupai-public-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_AZ-holbrook-roadside-workers",
-   "slug": "AZ-holbrook-roadside-workers",
-   "name": "Holbrook roadside workers: keeping the welcome alive",
-   "town": "Holbrook",
-   "state": "AZ",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AZ-holbrook-roadside-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -4325,18 +5213,6 @@
    "attempts": []
   },
   {
-   "id": "vq_AZ-tubac-print-workers",
-   "slug": "AZ-tubac-print-workers",
-   "name": "Tubac print workers: making a town public on paper",
-   "town": "Tubac",
-   "state": "AZ",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AZ-tubac-print-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_AZ-tucson-barrio-preservation",
    "slug": "AZ-tucson-barrio-preservation",
    "name": "Tucson barrio preservation: the people beyond the buildings",
@@ -4445,18 +5321,6 @@
    "attempts": []
   },
   {
-   "id": "vq_CA-delano-filipino-farmworker-history",
-   "slug": "CA-delano-filipino-farmworker-history",
-   "name": "HT-RES-CA-delano-filipino-farmworker-history — How a worker heard the news",
-   "town": "Delano",
-   "state": "CA",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CA-delano-filipino-farmworker-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_CA-eureka-timber-labor",
    "slug": "CA-eureka-timber-labor",
    "name": "Eureka timber labor: the boy carrying water behind the lumber story",
@@ -4489,18 +5353,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CA-kern-dust-bowl-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CA-long-beach-oil-workers",
-   "slug": "CA-long-beach-oil-workers",
-   "name": "Long Beach oil workers: Allan Grant’s household wage decision",
-   "town": "Long Beach",
-   "state": "CA",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CA-long-beach-oil-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -4585,18 +5437,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CA-salinas-farmworker-organizing.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CA-san-diego-tuna-cannery-labor",
-   "slug": "CA-san-diego-tuna-cannery-labor",
-   "name": "San Diego tuna cannery labor: a wage, a household, a remembered community",
-   "town": "San Diego",
-   "state": "CA",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CA-san-diego-tuna-cannery-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -4697,30 +5537,6 @@
    "attempts": []
   },
   {
-   "id": "vq_CO-aspen-ski-workers",
-   "slug": "CO-aspen-ski-workers",
-   "name": "Aspen ski workers: a guest's holiday, a mother's working day",
-   "town": "Aspen",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-aspen-ski-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CO-bents-old-fort-public-history",
-   "slug": "CO-bents-old-fort-public-history",
-   "name": "Bent's Old Fort: the labor behind a trading place",
-   "town": "La Junta",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-bents-old-fort-public-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_CO-boulder-queer-community-history",
    "slug": "CO-boulder-queer-community-history",
    "name": "HT-RES-CO-boulder-queer-community-history — Belonging is something people build",
@@ -4805,54 +5621,6 @@
    "attempts": []
   },
   {
-   "id": "vq_CO-durango-railroad-workers",
-   "slug": "CO-durango-railroad-workers",
-   "name": "Durango railroad workers: a working life beyond the passenger window",
-   "town": "Durango",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-durango-railroad-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CO-estes-park-ccc-history",
-   "slug": "CO-estes-park-ccc-history",
-   "name": "Estes Park CCC history: the landscape had a payroll",
-   "town": "Estes Park",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-estes-park-ccc-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CO-fort-collins-sugar-beet-workers",
-   "slug": "CO-fort-collins-sugar-beet-workers",
-   "name": "Fort Collins sugar beet workers: families behind the city's growth",
-   "town": "Fort Collins",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-fort-collins-sugar-beet-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CO-fort-garland-community-history",
-   "slug": "CO-fort-garland-community-history",
-   "name": "Fort Garland: a community story beyond the uniform",
-   "town": "Fort Garland",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-fort-garland-community-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_CO-grand-junction-orchard-workers",
    "slug": "CO-grand-junction-orchard-workers",
    "name": "Grand Valley orchard workers: the work behind the peach",
@@ -4877,18 +5645,6 @@
    "attempts": []
   },
   {
-   "id": "vq_CO-ludlow-worker-households",
-   "slug": "CO-ludlow-worker-households",
-   "name": "Ludlow worker households: what families carried forward",
-   "town": "Trinidad",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-ludlow-worker-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_CO-mesa-verde-tribal-public-history",
    "slug": "CO-mesa-verde-tribal-public-history",
    "name": "Mesa Verde: descendants, not a vanished people",
@@ -4897,18 +5653,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-CO-mesa-verde-tribal-public-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_CO-pueblo-steel-workers",
-   "slug": "CO-pueblo-steel-workers",
-   "name": "Pueblo steel workers: the people who carried the working day home",
-   "town": "Pueblo",
-   "state": "CO",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-CO-pueblo-steel-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -5429,18 +6173,6 @@
    "attempts": []
   },
   {
-   "id": "vq_KS-cimarron-santa-fe-crossing-witness",
-   "slug": "KS-cimarron-santa-fe-crossing-witness",
-   "name": "Cimarron Crossing — A letter at the Arkansas",
-   "town": "Cimarron",
-   "state": "KS",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-KS-cimarron-santa-fe-crossing-witness.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_KS-coffeyville-condon-bank-witness",
    "slug": "KS-coffeyville-condon-bank-witness",
    "name": "Coffeyville Condon Bank — The words that reached the plaza",
@@ -5453,18 +6185,6 @@
    "attempts": []
   },
   {
-   "id": "vq_KS-concordia-orphan-train-rider-voices",
-   "slug": "KS-concordia-orphan-train-rider-voices",
-   "name": "Concordia — Paul Young and the depot that keeps his story",
-   "town": "Concordia",
-   "state": "KS",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-KS-concordia-orphan-train-rider-voices.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_KS-emporia-red-rocks-newspaper-work",
    "slug": "KS-emporia-red-rocks-newspaper-work",
    "name": "Emporia Red Rocks — Sallie White and the work behind the byline",
@@ -5473,18 +6193,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-KS-emporia-red-rocks-newspaper-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_KS-florence-harvey-house-work",
-   "slug": "KS-florence-harvey-house-work",
-   "name": "Florence Harvey House — The work on both sides of the pass-through",
-   "town": "Florence",
-   "state": "KS",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-KS-florence-harvey-house-work.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -5509,18 +6217,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-KS-franklin-coal-camp-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_KS-greensburg-big-well-public-water",
-   "slug": "KS-greensburg-big-well-public-water",
-   "name": "Greensburg Big Well — Who lined the shaft",
-   "town": "Greensburg",
-   "state": "KS",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-KS-greensburg-big-well-public-water.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -5645,30 +6341,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MT-browning-plains-indian-museum",
-   "slug": "MT-browning-plains-indian-museum",
-   "name": "Browning's Museum of the Plains Indian: artists in the present tense",
-   "town": "Browning",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-browning-plains-indian-museum.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MT-butte-mining-labor",
-   "slug": "MT-butte-mining-labor",
-   "name": "Butte mining labor: the paycheck comes home",
-   "town": "Butte",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-butte-mining-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MT-cskt-bison-range",
    "slug": "MT-cskt-bison-range",
    "name": "CSKT Bison Range: restoration means responsibility",
@@ -5705,18 +6377,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MT-fort-benton-river-labor",
-   "slug": "MT-fort-benton-river-labor",
-   "name": "Fort Benton river labor: arrival was somebody else's work",
-   "town": "Fort Benton",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-fort-benton-river-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MT-fort-missoula-incarceration",
    "slug": "MT-fort-missoula-incarceration",
    "name": "HT-RES-MT-fort-missoula-incarceration — A letter through the fence",
@@ -5729,18 +6389,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MT-fort-peck-dam-workers",
-   "slug": "MT-fort-peck-dam-workers",
-   "name": "Fort Peck workers: a shared Sunday",
-   "town": "Fort Peck",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-fort-peck-dam-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MT-glacier-hospitality-labor",
    "slug": "MT-glacier-hospitality-labor",
    "name": "Glacier hospitality labor: the person serving the view",
@@ -5749,18 +6397,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MT-glacier-hospitality-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MT-grant-kohrs-ranch-labor",
-   "slug": "MT-grant-kohrs-ranch-labor",
-   "name": "Grant-Kohrs Ranch: the people who kept everyone fed",
-   "town": "",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-grant-kohrs-ranch-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -5809,30 +6445,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MT-little-bighorn-reflection.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MT-livingston-railroad-workers",
-   "slug": "MT-livingston-railroad-workers",
-   "name": "Livingston railroad workers: the railway as a household livelihood",
-   "town": "Livingston",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-livingston-railroad-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MT-mai-wah-community",
-   "slug": "MT-mai-wah-community",
-   "name": "HT-RES-MT-mai-wah-community — A family, not a backdrop",
-   "town": "Butte",
-   "state": "MT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-mai-wah-community.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -5909,18 +6521,6 @@
    "attempts": []
   },
   {
-   "id": "vq_ND-dakota-territory-print-workers",
-   "slug": "ND-dakota-territory-print-workers",
-   "name": "Dakota Territory print workers: the town needed more than news",
-   "town": "Bismarck",
-   "state": "ND",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-ND-dakota-territory-print-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_ND-devils-lake-rail-and-grain",
    "slug": "ND-devils-lake-rail-and-grain",
    "name": "Devils Lake rail and grain: getting a harvest beyond the farm",
@@ -5929,30 +6529,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-ND-devils-lake-rail-and-grain.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_ND-fargo-immigrant-labor",
-   "slug": "ND-fargo-immigrant-labor",
-   "name": "Fargo immigrant labor: the second workday",
-   "town": "Fargo",
-   "state": "ND",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-ND-fargo-immigrant-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_ND-fargo-meatpacking-workers",
-   "slug": "ND-fargo-meatpacking-workers",
-   "name": "Fargo-area meatpacking workers: promises of employment, contested working lives",
-   "town": "Bismarck",
-   "state": "ND",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-ND-fargo-meatpacking-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -6221,18 +6797,6 @@
    "attempts": []
   },
   {
-   "id": "vq_NE-ogallala-cattle-and-rail",
-   "slug": "NE-ogallala-cattle-and-rail",
-   "name": "Ogallala — where the cattle changed hands",
-   "town": "Ogallala",
-   "state": "NE",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NE-ogallala-cattle-and-rail.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_NE-rock-creek-station-division-of-work",
    "slug": "NE-rock-creek-station-division-of-work",
    "name": "Rock Creek Station — the work between riders",
@@ -6253,18 +6817,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NM-acoma-public-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NM-albuquerque-barelas-rail-workers",
-   "slug": "NM-albuquerque-barelas-rail-workers",
-   "name": "Barelas rail workers: the shift followed people home",
-   "town": "Albuquerque",
-   "state": "NM",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NM-albuquerque-barelas-rail-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -6305,18 +6857,6 @@
    "attempts": []
   },
   {
-   "id": "vq_NM-carlsbad-ccc-workers",
-   "slug": "NM-carlsbad-ccc-workers",
-   "name": "Carlsbad CCC workers: who kept their names in the story",
-   "town": "Carlsbad",
-   "state": "NM",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NM-carlsbad-ccc-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_NM-chimayo-weaver-households",
    "slug": "NM-chimayo-weaver-households",
    "name": "Chimayó weaving: inheriting a practice, choosing a life",
@@ -6325,18 +6865,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NM-chimayo-weaver-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NM-clovis-harvey-house-workers",
-   "slug": "NM-clovis-harvey-house-workers",
-   "name": "Clovis Harvey House workers: the names behind the service",
-   "town": "Clovis",
-   "state": "NM",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NM-clovis-harvey-house-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -6361,18 +6889,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NM-farmington-energy-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NM-gallup-roadside-artisan-labor",
-   "slug": "NM-gallup-roadside-artisan-labor",
-   "name": "Gallup artisan labor: more than the finished piece",
-   "town": "Gallup",
-   "state": "NM",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NM-gallup-roadside-artisan-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -6533,54 +7049,6 @@
    "attempts": []
   },
   {
-   "id": "vq_NV-boulder-city-dam-workers",
-   "slug": "NV-boulder-city-dam-workers",
-   "name": "Boulder City dam workers: the household behind the job",
-   "town": "Boulder City",
-   "state": "NV",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NV-boulder-city-dam-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NV-carson-city-mint-workers",
-   "slug": "NV-carson-city-mint-workers",
-   "name": "Carson City mint workers: who appears in the record?",
-   "town": "Carson City",
-   "state": "NV",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NV-carson-city-mint-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NV-elko-basque-boardinghouses",
-   "slug": "NV-elko-basque-boardinghouses",
-   "name": "Elko Basque boardinghouses: the work behind the shared table",
-   "town": "Elko",
-   "state": "NV",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NV-elko-basque-boardinghouses.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NV-ely-railroad-workers",
-   "slug": "NV-ely-railroad-workers",
-   "name": "Ely railroad workers: the work that counted, and the work that kept memory alive",
-   "town": "Ely",
-   "state": "NV",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NV-ely-railroad-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_NV-fallon-farm-worker-history",
    "slug": "NV-fallon-farm-worker-history",
    "name": "HT-RES-NV-fallon-farm-worker-history — The work before the work",
@@ -6589,18 +7057,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-NV-fallon-farm-worker-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_NV-goldfield-newspaper-labor",
-   "slug": "NV-goldfield-newspaper-labor",
-   "name": "Goldfield newspaper labor: more names than the editor's",
-   "town": "Goldfield",
-   "state": "NV",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-NV-goldfield-newspaper-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -6809,30 +7265,6 @@
    "attempts": []
   },
   {
-   "id": "vq_OK-bartlesville-oil-work",
-   "slug": "OK-bartlesville-oil-work",
-   "name": "Bartlesville — Merchant, leaseholder and the name above the well",
-   "town": "Bartlesville",
-   "state": "OK",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OK-bartlesville-oil-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_OK-boise-city-dust-bowl-households",
-   "slug": "OK-boise-city-dust-bowl-households",
-   "name": "Boise City — Two kinds of Dust Bowl house",
-   "town": "Boise City",
-   "state": "OK",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OK-boise-city-dust-bowl-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_OK-boley-black-town-business",
    "slug": "OK-boley-black-town-business",
    "name": "Boley — Who had the authority to sell a lot",
@@ -6841,18 +7273,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-OK-boley-black-town-business.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_OK-duncan-chisholm-trail-cattle-work",
-   "slug": "OK-duncan-chisholm-trail-cattle-work",
-   "name": "Duncan — the labor of getting a herd north",
-   "town": "Duncan",
-   "state": "OK",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OK-duncan-chisholm-trail-cattle-work.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -6877,30 +7297,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-OK-oklahoma-city-memorial-rescue-witness.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_OK-ponca-city-marland-estate-work",
-   "slug": "OK-ponca-city-marland-estate-work",
-   "name": "Ponca City — the hands that finished the Marland mansion",
-   "town": "Ponca City",
-   "state": "OK",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OK-ponca-city-marland-estate-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_OR-ashland-railroad-labor",
-   "slug": "OR-ashland-railroad-labor",
-   "name": "Ashland railroad labor: the work between trains",
-   "town": "Ashland",
-   "state": "OR",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OR-ashland-railroad-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -7205,18 +7601,6 @@
    "attempts": []
   },
   {
-   "id": "vq_SD-spearfish-hatchery-workers",
-   "slug": "SD-spearfish-hatchery-workers",
-   "name": "Spearfish hatchery workers and the spring supply",
-   "town": "Spearfish",
-   "state": "SD",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-SD-spearfish-hatchery-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_SD-western-south-dakota-ranch-households",
    "slug": "SD-western-south-dakota-ranch-households",
    "name": "Western South Dakota ranch households: work inside and outside the house",
@@ -7297,18 +7681,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-UT-helper-coal-community.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_UT-kanab-film-workers",
-   "slug": "UT-kanab-film-workers",
-   "name": "Kanab film workers: the town behind the picture",
-   "town": "Kanab",
-   "state": "UT",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-UT-kanab-film-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -7565,18 +7937,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WA-everett-aviation-labor",
-   "slug": "WA-everett-aviation-labor",
-   "name": "HT-RES-WA — Everett aviation labor: the people behind the rollout",
-   "town": "Mukilteo",
-   "state": "WA",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WA-everett-aviation-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WA-fort-spokane-boarding-school",
    "slug": "WA-fort-spokane-boarding-school",
    "name": "HT-RES-WA-fort-spokane-boarding-school — Families remember beyond the institution",
@@ -7609,18 +7969,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WA-hanford-home-front.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WA-longmire-park-labor",
-   "slug": "WA-longmire-park-labor",
-   "name": "HT-RES-WA — Longmire park labor: making a mountain understandable",
-   "town": "Longmire",
-   "state": "WA",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WA-longmire-park-labor.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -7733,18 +8081,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WA-yakima-valley-food-labor",
-   "slug": "WA-yakima-valley-food-labor",
-   "name": "Yakima Valley food and labor: a museum stop, not a farm tour",
-   "town": "Yakima",
-   "state": "WA",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WA-yakima-valley-food-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WY-buffalo-basque-shepherds",
    "slug": "WY-buffalo-basque-shepherds",
    "name": "Buffalo Basque sheepherders: a familiar voice across the range",
@@ -7829,18 +8165,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WY-fort-laramie-treaty-reflection",
-   "slug": "WY-fort-laramie-treaty-reflection",
-   "name": "Fort Laramie treaty reflection: the promise, the place, and whose account is heard",
-   "town": "Fort Laramie",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-fort-laramie-treaty-reflection.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WY-fossil-butte-community-science",
    "slug": "WY-fossil-butte-community-science",
    "name": "HT-RES-WY-fossil-butte-community-science — An object becomes evidence",
@@ -7849,18 +8173,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WY-fossil-butte-community-science.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WY-gillette-energy-workers",
-   "slug": "WY-gillette-energy-workers",
-   "name": "Gillette energy workers: the town beyond the production figures",
-   "town": "Gillette",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-gillette-energy-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -7925,30 +8237,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WY-laramie-territorial-prison",
-   "slug": "WY-laramie-territorial-prison",
-   "name": "HT-RES-WY-laramie-territorial-prison — Who made the ordinary things?",
-   "town": "Laramie",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-laramie-territorial-prison.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WY-medicine-lodge-public-interpretation",
-   "slug": "WY-medicine-lodge-public-interpretation",
-   "name": "HT-RES-WY-medicine-lodge-public-interpretation — Living voices, not a vanished people",
-   "town": "Hyattville",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-medicine-lodge-public-interpretation.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WY-northern-arapaho-public-history",
    "slug": "WY-northern-arapaho-public-history",
    "name": "Northern Arapaho public history: an invitation to learn is not permission to enter everywhere",
@@ -7973,18 +8261,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WY-sheridan-trail-end-staff",
-   "slug": "WY-sheridan-trail-end-staff",
-   "name": "Trail End staff: whose breakfast memory counts?",
-   "town": "Sheridan",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-sheridan-trail-end-staff.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WY-south-pass-city-labor",
    "slug": "WY-south-pass-city-labor",
    "name": "South Pass City: the work that kept a gold town alive",
@@ -7993,42 +8269,6 @@
    "verifiedOn": "2026-11-19",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WY-south-pass-city-labor.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WY-thermopolis-hot-springs-history",
-   "slug": "WY-thermopolis-hot-springs-history",
-   "name": "Thermopolis: public waters, remembered work, and the words used to tell a town",
-   "town": "Thermopolis",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-thermopolis-hot-springs-history.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WY-wyoming-womens-suffrage",
-   "slug": "WY-wyoming-womens-suffrage",
-   "name": "Wyoming women's suffrage: a right women had to use and defend",
-   "town": "Cheyenne",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-wyoming-womens-suffrage.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WY-yellowstone-public-land-history",
-   "slug": "WY-yellowstone-public-land-history",
-   "name": "Yellowstone public-land history: a park designation is not the beginning of a homeland",
-   "town": "Yellowstone National Park",
-   "state": "WY",
-   "verifiedOn": "2026-11-19",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-yellowstone-public-land-history.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -8093,18 +8333,6 @@
    "attempts": []
   },
   {
-   "id": "vq_AR-calico-rock-river-and-rail-workers",
-   "slug": "AR-calico-rock-river-and-rail-workers",
-   "name": "Calico Rock — A grocer and a newspaper on the same block",
-   "town": "Calico Rock",
-   "state": "AR",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AR-calico-rock-river-and-rail-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_AR-camden-ouachita-river-workers",
    "slug": "AR-camden-ouachita-river-workers",
    "name": "Camden’s Ouachita harbor and McCollum–Chidester House Museum",
@@ -8137,30 +8365,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-AR-el-dorado-oil-field-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_AR-fayetteville-black-education-workers",
-   "slug": "AR-fayetteville-black-education-workers",
-   "name": "Fayetteville Lincoln School and Walker Park public reading stop",
-   "town": "Fayetteville",
-   "state": "AR",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AR-fayetteville-black-education-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_AR-jacksonport-steamboat-workers",
-   "slug": "AR-jacksonport-steamboat-workers",
-   "name": "Jacksonport State Park, White River port",
-   "town": "Jacksonport",
-   "state": "AR",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AR-jacksonport-steamboat-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -8237,18 +8441,6 @@
    "attempts": []
   },
   {
-   "id": "vq_AR-walnut-ridge-rail-and-airfield-workers",
-   "slug": "AR-walnut-ridge-rail-and-airfield-workers",
-   "name": "Walnut Ridge Army Air Field and Wings of Honor Museum",
-   "town": "Walnut Ridge",
-   "state": "AR",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-AR-walnut-ridge-rail-and-airfield-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_AR-west-fork-winslow-railroad-tunnel",
    "slug": "AR-west-fork-winslow-railroad-tunnel",
    "name": "Winslow Tunnel and Winslow Museum",
@@ -8269,42 +8461,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-IA-buxton-coal-mining-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IA-dubuque-mississippi-harbor-workers",
-   "slug": "IA-dubuque-mississippi-harbor-workers",
-   "name": "Dubuque Ice Harbor — A river channel had to be made and remade",
-   "town": "Dubuque",
-   "state": "IA",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IA-dubuque-mississippi-harbor-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IA-effigy-mounds-public-visitor-center",
-   "slug": "IA-effigy-mounds-public-visitor-center",
-   "name": "Effigy Mounds — Whose history the park was entrusted to hold",
-   "town": "",
-   "state": "IA",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IA-effigy-mounds-public-visitor-center.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IA-west-branch-hoover-childhood",
-   "slug": "IA-west-branch-hoover-childhood",
-   "name": "West Branch — The house the Hoovers came back to",
-   "town": "West Branch",
-   "state": "IA",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IA-west-branch-hoover-childhood.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -8489,18 +8645,6 @@
    "attempts": []
   },
   {
-   "id": "vq_LA-fort-st-jean-baptiste",
-   "slug": "LA-fort-st-jean-baptiste",
-   "name": "Fort St. Jean Baptiste State Historic Site replica",
-   "town": "Natchitoches",
-   "state": "LA",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-LA-fort-st-jean-baptiste.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_LA-grand-ecore",
    "slug": "LA-grand-ecore",
    "name": "Grand Ecore — Red River bluff, landing and Civil War ground",
@@ -8537,18 +8681,6 @@
    "attempts": []
   },
   {
-   "id": "vq_LA-natchitoches-front-street-mercantile",
-   "slug": "LA-natchitoches-front-street-mercantile",
-   "name": "Front Street and Kaffie-Frederick General Mercantile",
-   "town": "",
-   "state": "LA",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-LA-natchitoches-front-street-mercantile.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_LA-natchitoches-texas-pacific-depot",
    "slug": "LA-natchitoches-texas-pacific-depot",
    "name": "Texas and Pacific Railway Depot, Natchitoches",
@@ -8557,18 +8689,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-LA-natchitoches-texas-pacific-depot.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_LA-northwest-louisiana-history-museum",
-   "slug": "LA-northwest-louisiana-history-museum",
-   "name": "Northwest Louisiana History Museum — Clementine Hunter",
-   "town": "Natchitoches",
-   "state": "LA",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-LA-northwest-louisiana-history-museum.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -8597,30 +8717,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MN-crookston-sugar-beet-workers",
-   "slug": "MN-crookston-sugar-beet-workers",
-   "name": "MN-crookston-sugar-beet-workers",
-   "town": "Crookston",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-crookston-sugar-beet-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-duluth-ship-canal-harbor-work",
-   "slug": "MN-duluth-ship-canal-harbor-work",
-   "name": "MN-duluth-ship-canal-harbor-work",
-   "town": "Duluth",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-duluth-ship-canal-harbor-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MN-fort-snelling-dakota-witness",
    "slug": "MN-fort-snelling-dakota-witness",
    "name": "Historic Fort Snelling — The Dakota families held below the bluff",
@@ -8629,66 +8725,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MN-fort-snelling-dakota-witness.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-grand-marais-lighthouse-keepers",
-   "slug": "MN-grand-marais-lighthouse-keepers",
-   "name": "Grand Marais — A light to come in by",
-   "town": "Grand Marais",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-grand-marais-lighthouse-keepers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-grand-portage-public-visitor-center",
-   "slug": "MN-grand-portage-public-visitor-center",
-   "name": "Grand Portage — The work at the carrying place",
-   "town": "Grand Portage",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-grand-portage-public-visitor-center.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-hibbing-hull-rust-mine-town",
-   "slug": "MN-hibbing-hull-rust-mine-town",
-   "name": "MN-hibbing-hull-rust-mine-town",
-   "town": "Hibbing",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-hibbing-hull-rust-mine-town.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-international-falls-paper-mill-workers",
-   "slug": "MN-international-falls-paper-mill-workers",
-   "name": "International Falls — The paper machine and the people who built it",
-   "town": "International Falls",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-international-falls-paper-mill-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-jeffers-petroglyphs-public-interpretation",
-   "slug": "MN-jeffers-petroglyphs-public-interpretation",
-   "name": "Jeffers Petroglyphs — The number grew as the record changed",
-   "town": "",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-jeffers-petroglyphs-public-interpretation.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -8725,174 +8761,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MN-luverne-rural-settlement.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-minneapolis-mill-city-flour-work",
-   "slug": "MN-minneapolis-mill-city-flour-work",
-   "name": "Minneapolis Mill City — The machines were still there",
-   "town": "Minneapolis",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-minneapolis-mill-city-flour-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-moorhead-hjemkomst-boatbuilders",
-   "slug": "MN-moorhead-hjemkomst-boatbuilders",
-   "name": "MN-moorhead-hjemkomst-boatbuilders",
-   "town": "Moorhead",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-moorhead-hjemkomst-boatbuilders.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-new-ulm-german-newspapers",
-   "slug": "MN-new-ulm-german-newspapers",
-   "name": "MN-new-ulm-german-newspapers",
-   "town": "New Ulm",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-new-ulm-german-newspapers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-pipestone-visitor-center-witness",
-   "slug": "MN-pipestone-visitor-center-witness",
-   "name": "Pipestone — A treaty promise and a public building built much later",
-   "town": "Pipestone",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-pipestone-visitor-center-witness.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-reads-landing-warehouse-river-work",
-   "slug": "MN-reads-landing-warehouse-river-work",
-   "name": "MN-reads-landing-warehouse-river-work",
-   "town": "Reads Landing",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-reads-landing-warehouse-river-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-red-wing-pottery-workers",
-   "slug": "MN-red-wing-pottery-workers",
-   "name": "MN-red-wing-pottery-workers",
-   "town": "Red Wing",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-red-wing-pottery-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-soudan-underground-mine-workers",
-   "slug": "MN-soudan-underground-mine-workers",
-   "name": "MN-soudan-underground-mine-workers",
-   "town": "Soudan",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-soudan-underground-mine-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-split-rock-lighthouse-keeper-work",
-   "slug": "MN-split-rock-lighthouse-keeper-work",
-   "name": "Split Rock Lighthouse — Fuel, supplies and the work of keeping a light",
-   "town": "",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-split-rock-lighthouse-keeper-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-st-paul-rondo-displacement",
-   "slug": "MN-st-paul-rondo-displacement",
-   "name": "MN-st-paul-rondo-displacement",
-   "town": "",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-st-paul-rondo-displacement.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-st-paul-union-depot-railroad-workers",
-   "slug": "MN-st-paul-union-depot-railroad-workers",
-   "name": "MN-st-paul-union-depot-railroad-workers",
-   "town": "Saint Paul",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-st-paul-union-depot-railroad-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-stillwater-st-croix-lumber-boom-workers",
-   "slug": "MN-stillwater-st-croix-lumber-boom-workers",
-   "name": "MN-stillwater-st-croix-lumber-boom-workers",
-   "town": "Stillwater",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-stillwater-st-croix-lumber-boom-workers.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-two-harbors-iron-ore-dock-work",
-   "slug": "MN-two-harbors-iron-ore-dock-work",
-   "name": "MN-two-harbors-iron-ore-dock-work",
-   "town": "Two Harbors",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-two-harbors-iron-ore-dock-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-wadena-railroad-households",
-   "slug": "MN-wadena-railroad-households",
-   "name": "MN-wadena-railroad-households",
-   "town": "Wadena",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-wadena-railroad-households.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MN-winona-river-trade-workers",
-   "slug": "MN-winona-river-trade-workers",
-   "name": "MN-winona-river-trade-workers",
-   "town": "Winona",
-   "state": "MN",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MN-winona-river-trade-workers.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -8941,18 +8809,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MS-rosemont.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_OK-clinton-route-66-road-work",
-   "slug": "OK-clinton-route-66-road-work",
-   "name": "Clinton: the road made the work, then moved it",
-   "town": "Clinton",
-   "state": "OK",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OK-clinton-route-66-road-work.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -9173,18 +9029,6 @@
    "attempts": []
   },
   {
-   "id": "vq_TX-rusk-palestine-texas-state-railroad-work",
-   "slug": "TX-rusk-palestine-texas-state-railroad-work",
-   "name": "Texas State Railroad — whose work laid the line",
-   "town": "",
-   "state": "TX",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-TX-rusk-palestine-texas-state-railroad-work.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_TX-san-antonio-mission-espada-water-work",
    "slug": "TX-san-antonio-mission-espada-water-work",
    "name": "Mission Espada — the system that moved water",
@@ -9197,18 +9041,6 @@
    "attempts": []
   },
   {
-   "id": "vq_TX-serbin-wendish-print-language",
-   "slug": "TX-serbin-wendish-print-language",
-   "name": "Serbin — carrying a language into a new school",
-   "town": "Serbin",
-   "state": "TX",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-TX-serbin-wendish-print-language.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_TX-texas-city-1947-disaster-witness",
    "slug": "TX-texas-city-1947-disaster-witness",
    "name": "Texas City 1947 — the people who came to help",
@@ -9217,18 +9049,6 @@
    "verifiedOn": "2026-11-20",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-TX-texas-city-1947-disaster-witness.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_TX-thurber-coal-brick-work",
-   "slug": "TX-thurber-coal-brick-work",
-   "name": "Thurber — coal under the town, brick under other cities",
-   "town": "Thurber",
-   "state": "TX",
-   "verifiedOn": "2026-11-20",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-TX-thurber-coal-brick-work.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -9401,18 +9221,6 @@
    "attempts": []
   },
   {
-   "id": "vq_GA-andalusia-farm",
-   "slug": "GA-andalusia-farm",
-   "name": "GA-andalusia-farm",
-   "town": "",
-   "state": "GA",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-GA-andalusia-farm.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_GA-mighty-eighth-air-force-museum",
    "slug": "GA-mighty-eighth-air-force-museum",
    "name": "GA-mighty-eighth-air-force-museum",
@@ -9461,78 +9269,6 @@
    "attempts": []
   },
   {
-   "id": "vq_IL-bishop-hill-state-historic-site",
-   "slug": "IL-bishop-hill-state-historic-site",
-   "name": "Bishop Hill State Historic Site — the Swedish Pietist colony of 1846, its church, hotel and Krans paintings",
-   "town": "Bishop Hill, Henry County",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-bishop-hill-state-historic-site.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-black-hawk-state-historic-site",
-   "slug": "IL-black-hawk-state-historic-site",
-   "name": "Black Hawk State Historic Site — Saukenuk, the CCC lodge, and the bluff above the Rock River",
-   "town": "Rock Island",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-black-hawk-state-historic-site.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-black-metropolis-bronzeville",
-   "slug": "IL-black-metropolis-bronzeville",
-   "name": "Black Metropolis–Bronzeville — the Great Migration's city within a city, and the Bronzeville Walk of Fame",
-   "town": "Chicago",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-black-metropolis-bronzeville.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-dusable-black-history-museum",
-   "slug": "IL-dusable-black-history-museum",
-   "name": "DuSable Black History Museum and Education Center — the museum that began in a Bronzeville living room",
-   "town": "Chicago",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-dusable-black-history-museum.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-first-division-museum-cantigny",
-   "slug": "IL-first-division-museum-cantigny",
-   "name": "First Division Museum at Cantigny — the Big Red One's museum on Colonel McCormick's estate",
-   "town": "Wheaton",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-first-division-museum-cantigny.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-galena-lead-mining-district-dowling-house",
-   "slug": "IL-galena-lead-mining-district-dowling-house",
-   "name": "Galena lead-mining district and the Dowling House — the 1826 stone trading post in the town lead built",
-   "town": "Galena",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-galena-lead-mining-district-dowling-house.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_IL-graue-mill-and-museum",
    "slug": "IL-graue-mill-and-museum",
    "name": "Graue Mill and Museum — a working Salt Creek gristmill and an Underground Railroad station",
@@ -9545,78 +9281,6 @@
    "attempts": []
   },
   {
-   "id": "vq_IL-haymarket-martyrs-monument",
-   "slug": "IL-haymarket-martyrs-monument",
-   "name": "Haymarket Martyrs' Monument, Forest Home Cemetery — the Haymarket defendants' graves and labor's memorial ground",
-   "town": "Forest Park",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-haymarket-martyrs-monument.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-illinois-michigan-canal-lockport",
-   "slug": "IL-illinois-michigan-canal-lockport",
-   "name": "Illinois & Michigan Canal at Lockport — the canal's headquarters town, its office, and its warehouse",
-   "town": "Lockport",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-illinois-michigan-canal-lockport.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-jane-addams-hull-house-museum",
-   "slug": "IL-jane-addams-hull-house-museum",
-   "name": "Jane Addams Hull-House Museum — the Hull-House settlement",
-   "town": "Chicago",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-jane-addams-hull-house-museum.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-john-deere-historic-site",
-   "slug": "IL-john-deere-historic-site",
-   "name": "John Deere Historic Site — the Grand Detour shop, the 1837 steel plow, and the excavated forge ground",
-   "town": "Grand Detour (Dixon postal address), Ogle County",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-john-deere-historic-site.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-john-hossack-house",
-   "slug": "IL-john-hossack-house",
-   "name": "John Hossack House — the Ottawa Underground Railroad station and the Jim Gray rescue of 1859",
-   "town": "Ottawa, LaSalle County",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-john-hossack-house.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-joliet-iron-works-historic-site",
-   "slug": "IL-joliet-iron-works-historic-site",
-   "name": "Joliet Iron Works Historic Site — the ruins of Joliet's first great steel works",
-   "town": "Joliet",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-joliet-iron-works-historic-site.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_IL-old-joliet-prison",
    "slug": "IL-old-joliet-prison",
    "name": "Old Joliet Prison — the Illinois State Penitentiary at Joliet, 1858–2002",
@@ -9625,66 +9289,6 @@
    "verifiedOn": "2026-11-21",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-IL-old-joliet-prison.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-pullman-national-historical-park",
-   "slug": "IL-pullman-national-historical-park",
-   "name": "Pullman National Historical Park — the Pullman company town, strike, and porters' ground",
-   "town": "Chicago",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-pullman-national-historical-park.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-rock-island-arsenal-museum-confederate-cemetery",
-   "slug": "IL-rock-island-arsenal-museum-confederate-cemetery",
-   "name": "Rock Island Arsenal Museum & Confederate Cemetery — the prison barracks' last vestige on an active arsenal island",
-   "town": "Rock Island (Arsenal Island; visitor entry via Moline)",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-rock-island-arsenal-museum-confederate-cemetery.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-ronald-reagan-boyhood-home",
-   "slug": "IL-ronald-reagan-boyhood-home",
-   "name": "Ronald Reagan Boyhood Home — a rented house on Hennepin Avenue, Dixon",
-   "town": "Dixon",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-ronald-reagan-boyhood-home.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-us-grant-home",
-   "slug": "IL-us-grant-home",
-   "name": "U.S. Grant Home State Historic Site — the furnished house Galena gave its general in 1865",
-   "town": "Galena",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-us-grant-home.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_IL-washburne-house",
-   "slug": "IL-washburne-house",
-   "name": "Washburne House State Historic Site — the Galena library where Grant learned he was president",
-   "town": "Galena",
-   "state": "IL",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-IL-washburne-house.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -9709,18 +9313,6 @@
    "verifiedOn": "2026-11-21",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-KY-buffalo-trace-distillery.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_KY-churchill-downs-derby-museum",
-   "slug": "KY-churchill-downs-derby-museum",
-   "name": "KY-churchill-downs-derby-museum",
-   "town": "",
-   "state": "KY",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-KY-churchill-downs-derby-museum.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -9841,18 +9433,6 @@
    "verifiedOn": "2026-11-21",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-LA-madame-johns-legacy.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_LA-new-orleans-jazz-museum-old-us-mint",
-   "slug": "LA-new-orleans-jazz-museum-old-us-mint",
-   "name": "New Orleans Jazz Museum at the Old U.S. Mint — the only mint that coined for both the United States and the Confederacy, and the vault that now holds Louis Armstrong's first cornet",
-   "town": "",
-   "state": "LA",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-LA-new-orleans-jazz-museum-old-us-mint.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -10001,18 +9581,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MS-delta-blues-museum-clarksdale",
-   "slug": "MS-delta-blues-museum-clarksdale",
-   "name": "The freight depot, a Stovall cabin, and the people who recorded Muddy Waters",
-   "town": "",
-   "state": "MS",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MS-delta-blues-museum-clarksdale.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MS-dockery-farms",
    "slug": "MS-dockery-farms",
    "name": "Cotton work and the musicians who learned from each other at Dockery",
@@ -10061,18 +9629,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MS-friendship-cemetery-columbus",
-   "slug": "MS-friendship-cemetery-columbus",
-   "name": "Friendship Cemetery and the names absent from a reconciliation story",
-   "town": "",
-   "state": "MS",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MS-friendship-cemetery-columbus.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MS-graball-landing-reflection",
    "slug": "MS-graball-landing-reflection",
    "name": "Graball Landing and the signs people kept putting back",
@@ -10117,18 +9673,6 @@
    "verifiedOn": "2026-11-21",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MS-greenville-history-museum.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MS-gulfport-union-depot",
-   "slug": "MS-gulfport-union-depot",
-   "name": "Gulfport’s Union Depot and the passenger railroad that returned",
-   "town": "",
-   "state": "MS",
-   "verifiedOn": "2026-11-21",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MS-gulfport-union-depot.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -10553,18 +10097,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MT-old-montana-prison",
-   "slug": "MT-old-montana-prison",
-   "name": "HT-RES-MT-old-montana-prison — A territorial prison opened in 1871 and emptied in 1979, its wall and cell house still standing on Main Street, Deer Lodge",
-   "town": "Deer Lodge",
-   "state": "MT",
-   "verifiedOn": "2026-11-22",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MT-old-montana-prison.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_NY-camp-santanoni",
    "slug": "NY-camp-santanoni",
    "name": "HT-RES-NY-camp-santanoni — Five miles of carriage road between the gate and the lake",
@@ -10765,18 +10297,6 @@
    "verifiedOn": "2026-11-22",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-OH-oberlin-abolition-ground.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_OH-ohio-state-reformatory",
-   "slug": "OH-ohio-state-reformatory",
-   "name": "HT-RES-OH-ohio-state-reformatory — A limestone front built to reform young men, closed by a federal court",
-   "town": "Mansfield",
-   "state": "OH",
-   "verifiedOn": "2026-11-22",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-OH-ohio-state-reformatory.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11117,18 +10637,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WY-wyoming-frontier-prison",
-   "slug": "WY-wyoming-frontier-prison",
-   "name": "HT-RES-WY-wyoming-frontier-prison — Thirteen years from cornerstone to first prisoner, then eighty years of use behind a concrete wall in Rawlins",
-   "town": "Rawlins",
-   "state": "WY",
-   "verifiedOn": "2026-11-22",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WY-wyoming-frontier-prison.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_AK-anchorage-turnagain-heights-earthquake-park",
    "slug": "AK-anchorage-turnagain-heights-earthquake-park",
    "name": "HT-RES-AK-anchorage-turnagain-heights-earthquake-park — Anchorage: the Turnagain Heights slide and the park that keeps its ground",
@@ -11441,18 +10949,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MA-lowell-boott-mills",
-   "slug": "MA-lowell-boott-mills",
-   "name": "HT-RES-MA-lowell-boott-mills — The Mill That Still Weaves",
-   "town": "Lowell",
-   "state": "MA",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MA-lowell-boott-mills.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MA-salem-derby-wharf",
    "slug": "MA-salem-derby-wharf",
    "name": "HT-RES-MA-salem-derby-wharf — Made Land in the Harbor: The Derby Family's Wharf at Salem",
@@ -11461,18 +10957,6 @@
    "verifiedOn": "2026-11-26",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-MA-salem-derby-wharf.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MA-saugus-iron-works",
-   "slug": "MA-saugus-iron-works",
-   "name": "HT-RES-MA-saugus-iron-works — Hammersmith, 1646: Where American Iron Began",
-   "town": "Saugus",
-   "state": "MA",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MA-saugus-iron-works.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -11549,21 +11033,9 @@
    "attempts": []
   },
   {
-   "id": "vq_MI-fort-holmes",
-   "slug": "MI-fort-holmes",
-   "name": "HT-RES-MI-fort-holmes — A blockhouse on the island's highest point, built by one army and named by the other",
-   "town": "Mackinac Island (Mackinac County)",
-   "state": "MI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MI-fort-holmes.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MI-fort-michilimackinac",
    "slug": "MI-fort-michilimackinac",
-   "name": "HT-RES-MI-fort-michilimackinac — The fort a ball game took, rebuilt from its own soil",
+   "name": "HT-RES-MI-fort-michilimackinac — What the traders left in the sand",
    "town": "Mackinaw City",
    "state": "MI",
    "verifiedOn": "2026-11-26",
@@ -11585,54 +11057,6 @@
    "attempts": []
   },
   {
-   "id": "vq_MI-fort-wilkins",
-   "slug": "MI-fort-wilkins",
-   "name": "HT-RES-MI-fort-wilkins — An 1844 Army post at the top of the Keweenaw, garrisoned five years and kept for a hundred more",
-   "town": "Copper Harbor (Keweenaw County)",
-   "state": "MI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MI-fort-wilkins.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MI-hartwick-pines",
-   "slug": "MI-hartwick-pines",
-   "name": "HT-RES-MI-hartwick-pines — The stand the saws left standing",
-   "town": "Grayling",
-   "state": "MI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MI-hartwick-pines.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MI-historic-mill-creek",
-   "slug": "MI-historic-mill-creek",
-   "name": "HT-RES-MI-historic-mill-creek — The sawmill that built an island, forgotten for a century, and dug back up",
-   "town": "Mackinaw City (Cheboygan County)",
-   "state": "MI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MI-historic-mill-creek.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_MI-port-oneida",
-   "slug": "MI-port-oneida",
-   "name": "HT-RES-MI-port-oneida — A whole farming neighborhood, kept",
-   "town": "Glen Arbor vicinity (Leelanau County) — the nomination's location line reads \"Rural Route Port Oneida,\" Maple City vicinity; see §6",
-   "state": "MI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-MI-port-oneida.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_MI-quincy-mine",
    "slug": "MI-quincy-mine",
    "name": "HT-RES-MI-quincy-mine — Old Reliable's No. 2 ground",
@@ -11647,7 +11071,7 @@
   {
    "id": "vq_MI-whitefish-point-light",
    "slug": "MI-whitefish-point-light",
-   "name": "HT-RES-MI-whitefish-point-light — The oldest light on Superior, standing over the Shipwreck Coast",
+   "name": "HT-RES-MI-whitefish-point-light — The stairs the keepers climbed",
    "town": "Paradise",
    "state": "MI",
    "verifiedOn": "2026-11-26",
@@ -11933,18 +11357,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WI-aztalan",
-   "slug": "WI-aztalan",
-   "name": "HT-RES-WI-aztalan — A walled Mississippian town on the Crawfish River, misnamed for the Aztecs",
-   "town": "Lake Mills",
-   "state": "WI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WI-aztalan.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WI-cana-island-lighthouse",
    "slug": "WI-cana-island-lighthouse",
    "name": "HT-RES-WI-cana-island-lighthouse — An 1869 brick tower in a steel skin, at the end of a causeway the lake covers when it pleases",
@@ -11957,42 +11369,6 @@
    "attempts": []
   },
   {
-   "id": "vq_WI-circus-world-baraboo",
-   "slug": "WI-circus-world-baraboo",
-   "name": "HT-RES-WI-circus-world-baraboo — A winter's worth of barns: the circus as a Baraboo industry",
-   "town": "Baraboo",
-   "state": "WI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WI-circus-world-baraboo.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WI-hh-bennett-studio",
-   "slug": "WI-hh-bennett-studio",
-   "name": "HT-RES-WI-hh-bennett-studio — The storefront that sold the Dells to America, one stereograph at a time",
-   "town": "Wisconsin Dells",
-   "state": "WI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WI-hh-bennett-studio.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WI-man-mound",
-   "slug": "WI-man-mound",
-   "name": "HT-RES-WI-man-mound — A horned figure walking west, cut by a road and saved for $300",
-   "town": "Town of Greenfield (Sauk County), Baraboo vicinity",
-   "state": "WI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WI-man-mound.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_WI-old-wade-house",
    "slug": "WI-old-wade-house",
    "name": "HT-RES-WI-old-wade-house — The halfway house the railroad passed by",
@@ -12001,18 +11377,6 @@
    "verifiedOn": "2026-11-26",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WI-old-wade-house.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WI-pendarvis",
-   "slug": "WI-pendarvis",
-   "name": "HT-RES-WI-pendarvis — Stone cottages a Cornish mining town built, and two men rebuilt",
-   "town": "Mineral Point (Iowa County)",
-   "state": "WI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WI-pendarvis.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12037,18 +11401,6 @@
    "verifiedOn": "2026-11-26",
    "verifiedOnSource": "corpus-checked-line",
    "corpusFile": "HT-RES-WI-taliesin.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
-   "id": "vq_WI-villa-louis",
-   "slug": "WI-villa-louis",
-   "name": "HT-RES-WI-villa-louis — A fur-trade fortune in cream brick, standing on a mound above the Mississippi",
-   "town": "Prairie du Chien",
-   "state": "WI",
-   "verifiedOn": "2026-11-26",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-WI-villa-louis.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -12797,18 +12149,6 @@
    "attempts": []
   },
   {
-   "id": "vq_SD-deadwood-bullock-hotel-bullys",
-   "slug": "SD-deadwood-bullock-hotel-bullys",
-   "name": "HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage",
-   "town": "Deadwood",
-   "state": "SD",
-   "verifiedOn": "2026-12-03",
-   "verifiedOnSource": "corpus-checked-line",
-   "corpusFile": "HT-RES-SD-deadwood-bullock-hotel-bullys.md",
-   "queueState": "queued",
-   "attempts": []
-  },
-  {
    "id": "vq_TX-austin-driskill-1886-cafe",
    "slug": "TX-austin-driskill-1886-cafe",
    "name": "HT-RES-TX-austin-driskill-1886-cafe — A hotel café beneath the old cattle-country stonework",
@@ -12967,7 +12307,7 @@
   {
    "id": "vq_WY-riverton-depot-restaurant",
    "slug": "WY-riverton-depot-restaurant",
-   "name": "HT-RES-WY-riverton-depot-restaurant — The long red depot south of Main Street",
+   "name": "HT-RES-WY-riverton-depot-restaurant — The railroad worked both sides of this building",
    "town": "Riverton",
    "state": "WY",
    "verifiedOn": "2026-12-03",
@@ -13335,11 +12675,683 @@
    "corpusFile": "HT-RES-WV-matewan-mine-wars-museum.md",
    "queueState": "queued",
    "attempts": []
+  },
+  {
+   "id": "vq_IA-effigy-mounds-public-visitor-center",
+   "slug": "IA-effigy-mounds-public-visitor-center",
+   "name": "Effigy Mounds — Whose history the park was entrusted to hold",
+   "town": "",
+   "state": "IA",
+   "verifiedOn": "2026-12-07",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IA-effigy-mounds-public-visitor-center.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-fort-osage-trading-house",
+   "slug": "MO-fort-osage-trading-house",
+   "name": "Fort Osage: The store the treaty promised",
+   "town": "",
+   "state": "MO",
+   "verifiedOn": "2026-12-07",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-fort-osage-trading-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-missouri-mines-mill-workers",
+   "slug": "MO-missouri-mines-mill-workers",
+   "name": "Missouri Mines: The jobs between the shaft and the mill",
+   "town": "Park Hills",
+   "state": "MO",
+   "verifiedOn": "2026-12-07",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-missouri-mines-mill-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-st-joseph-pony-express-stables",
+   "slug": "MO-st-joseph-pony-express-stables",
+   "name": "St. Joseph Pony Express Stables: Before the rider could leave",
+   "town": "St. Joseph",
+   "state": "MO",
+   "verifiedOn": "2026-12-07",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-st-joseph-pony-express-stables.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-st-louis-old-courthouse-scott-family",
+   "slug": "MO-st-louis-old-courthouse-scott-family",
+   "name": "Old Courthouse: Harriet Scott filed in her own name",
+   "town": "St. Louis",
+   "state": "MO",
+   "verifiedOn": "2026-12-07",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-st-louis-old-courthouse-scott-family.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-van-buren-big-spring-ccc-workers",
+   "slug": "MO-van-buren-big-spring-ccc-workers",
+   "name": "Big Spring near Van Buren: The hands behind the stonework",
+   "town": "Van Buren",
+   "state": "MO",
+   "verifiedOn": "2026-12-07",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-van-buren-big-spring-ccc-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-bishop-hill-state-historic-site",
+   "slug": "IL-bishop-hill-state-historic-site",
+   "name": "Bishop Hill State Historic Site: A church people lived in",
+   "town": "Bishop Hill, Henry County, Illinois",
+   "state": "IL",
+   "verifiedOn": "2026-12-08",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-bishop-hill-state-historic-site.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-arrow-rock-tavern-workers",
+   "slug": "MO-arrow-rock-tavern-workers",
+   "name": "Arrow Rock: The work on the other side of the guest book",
+   "town": "",
+   "state": "MO",
+   "verifiedOn": "2026-12-08",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-arrow-rock-tavern-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-lexington-battlefield-civilian-witness",
+   "slug": "MO-lexington-battlefield-civilian-witness",
+   "name": "Lexington: The house that stood and the house that burned",
+   "town": "",
+   "state": "MO",
+   "verifiedOn": "2026-12-08",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-lexington-battlefield-civilian-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MO-ste-genevieve-french-creole-households",
+   "slug": "MO-ste-genevieve-french-creole-households",
+   "name": "Ste. Geneviève: Pélagie’s name at the head of the page",
+   "town": "",
+   "state": "MO",
+   "verifiedOn": "2026-12-08",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MO-ste-genevieve-french-creole-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-black-metropolis-bronzeville",
+   "slug": "IL-black-metropolis-bronzeville",
+   "name": "Black Metropolis–Bronzeville: A newspaper gets its own front door",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-black-metropolis-bronzeville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-dusable-black-history-museum",
+   "slug": "IL-dusable-black-history-museum",
+   "name": "DuSable Black History Museum: Making room for a museum",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-dusable-black-history-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-first-division-museum-cantigny",
+   "slug": "IL-first-division-museum-cantigny",
+   "name": "First Division Museum at Cantigny — from the stable to the museum",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-first-division-museum-cantigny.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-haymarket-martyrs-monument",
+   "slug": "IL-haymarket-martyrs-monument",
+   "name": "Haymarket Martyrs’ Monument: What the families built",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-haymarket-martyrs-monument.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-ronald-reagan-boyhood-home",
+   "slug": "IL-ronald-reagan-boyhood-home",
+   "name": "Ronald Reagan Boyhood Home: The first Dixon address",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-ronald-reagan-boyhood-home.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-washburne-house",
+   "slug": "IL-washburne-house",
+   "name": "Washburne House: The library on Third Street",
+   "town": "",
+   "state": "IL",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-IL-washburne-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-split-rock-lighthouse-keeper-work",
+   "slug": "MN-split-rock-lighthouse-keeper-work",
+   "name": "Split Rock Lighthouse — Fuel, supplies and the work of keeping a light",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": "2026-12-09",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MN-split-rock-lighthouse-keeper-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WI-man-mound",
+   "slug": "WI-man-mound",
+   "name": "HT-RES-WI-man-mound — A figure in the grass, and the road that cut it",
+   "town": "Town of Greenfield (Sauk County), Baraboo vicinity",
+   "state": "WI",
+   "verifiedOn": "2026-12-10",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WI-man-mound.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-walnut-ridge-rail-and-airfield-workers",
+   "slug": "AR-walnut-ridge-rail-and-airfield-workers",
+   "name": "Walnut Ridge Army Air Field and Wings of Honor Museum",
+   "town": "Walnut Ridge",
+   "state": "AR",
+   "verifiedOn": "2026-12-11",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AR-walnut-ridge-rail-and-airfield-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-jacksonport-steamboat-workers",
+   "slug": "AR-jacksonport-steamboat-workers",
+   "name": "Jacksonport State Park, White River port",
+   "town": "Jacksonport",
+   "state": "AR",
+   "verifiedOn": "2026-12-13",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AR-jacksonport-steamboat-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-aspen-ski-workers",
+   "slug": "CO-aspen-ski-workers",
+   "name": "Aspen ski workers: a guest's holiday, a mother's working day",
+   "town": "Aspen",
+   "state": "CO",
+   "verifiedOn": "2026-12-13",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CO-aspen-ski-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NM-gallup-roadside-artisan-labor",
+   "slug": "NM-gallup-roadside-artisan-labor",
+   "name": "Gallup artisan labor: more than the finished piece",
+   "town": "Gallup",
+   "state": "NM",
+   "verifiedOn": "2026-12-13",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NM-gallup-roadside-artisan-labor.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-hope-railroad-and-farm-market",
+   "slug": "AR-hope-railroad-and-farm-market",
+   "name": "Hope Visitor Information Center and Missouri Pacific Railroad Depot",
+   "town": "Hope",
+   "state": "AR",
+   "verifiedOn": "2026-12-14",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-AR-hope-railroad-and-farm-market.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_LA-fort-st-jean-baptiste",
+   "slug": "LA-fort-st-jean-baptiste",
+   "name": "Fort St. Jean Baptiste State Historic Site replica",
+   "town": "Natchitoches",
+   "state": "LA",
+   "verifiedOn": "2026-12-14",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-LA-fort-st-jean-baptiste.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_LA-natchitoches-front-street-mercantile",
+   "slug": "LA-natchitoches-front-street-mercantile",
+   "name": "Front Street and Kaffie-Frederick General Mercantile",
+   "town": "",
+   "state": "LA",
+   "verifiedOn": "2026-12-14",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-LA-natchitoches-front-street-mercantile.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TX-serbin-wendish-print-language",
+   "slug": "TX-serbin-wendish-print-language",
+   "name": "Serbin — carrying a language into a new school",
+   "town": "Serbin",
+   "state": "TX",
+   "verifiedOn": "2026-12-14",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-TX-serbin-wendish-print-language.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-forks-of-the-road",
+   "slug": "MS-forks-of-the-road",
+   "name": "Forks of the Road — the Natchez slave market",
+   "town": "Natchez",
+   "state": "MS",
+   "verifiedOn": "2026-12-15",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-forks-of-the-road.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-grand-village-natchez",
+   "slug": "MS-grand-village-natchez",
+   "name": "Grand Village of the Natchez — museum interpretation",
+   "town": "Natchez",
+   "state": "MS",
+   "verifiedOn": "2026-12-15",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-grand-village-natchez.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-melrose-estate",
+   "slug": "MS-melrose-estate",
+   "name": "Melrose Estate — the work behind the house",
+   "town": "Natchez",
+   "state": "MS",
+   "verifiedOn": "2026-12-15",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-melrose-estate.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-mississippi-agriculture-forestry-museum-bisland-gin",
+   "slug": "MS-mississippi-agriculture-forestry-museum-bisland-gin",
+   "name": "Mississippi Agriculture and Forestry Museum — the men who put the Bisland gin back to work",
+   "town": "Jackson",
+   "state": "MS",
+   "verifiedOn": "2026-12-15",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-mississippi-agriculture-forestry-museum-bisland-gin.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MS-william-johnson-house",
+   "slug": "MS-william-johnson-house",
+   "name": "William Johnson House — who laid the brick",
+   "town": "Natchez",
+   "state": "MS",
+   "verifiedOn": "2026-12-15",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MS-william-johnson-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-bartlesville-oil-work",
+   "slug": "OK-bartlesville-oil-work",
+   "name": "Bartlesville — Merchant, leaseholder and the name above the well",
+   "town": "Bartlesville",
+   "state": "OK",
+   "verifiedOn": "2026-12-17",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OK-bartlesville-oil-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-clinton-route-66-road-work",
+   "slug": "OK-clinton-route-66-road-work",
+   "name": "Clinton: the road made the work, then moved it",
+   "town": "Clinton",
+   "state": "OK",
+   "verifiedOn": "2026-12-17",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OK-clinton-route-66-road-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-duncan-chisholm-trail-cattle-work",
+   "slug": "OK-duncan-chisholm-trail-cattle-work",
+   "name": "Duncan — the labor of getting a herd north",
+   "town": "Duncan",
+   "state": "OK",
+   "verifiedOn": "2026-12-17",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OK-duncan-chisholm-trail-cattle-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-fort-towson-border-supply-witness",
+   "slug": "OK-fort-towson-border-supply-witness",
+   "name": "Fort Towson — what it took to supply a post",
+   "town": "Fort Towson",
+   "state": "OK",
+   "verifiedOn": "2026-12-17",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OK-fort-towson-border-supply-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OK-langston-black-education-work",
+   "slug": "OK-langston-black-education-work",
+   "name": "Langston — making the case for a school",
+   "town": "Langston",
+   "state": "OK",
+   "verifiedOn": "2026-12-17",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-OK-langston-black-education-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-concordia-orphan-train-rider-voices",
+   "slug": "KS-concordia-orphan-train-rider-voices",
+   "name": "Concordia — Paul Young and the depot that keeps his story",
+   "town": "Concordia",
+   "state": "KS",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KS-concordia-orphan-train-rider-voices.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MI-fort-holmes",
+   "slug": "MI-fort-holmes",
+   "name": "HT-RES-MI-fort-holmes — A blockhouse on the island's highest point, built by one army and named by the other",
+   "town": "Mackinac Island (Mackinac County)",
+   "state": "MI",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-fort-holmes.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MI-fort-wilkins",
+   "slug": "MI-fort-wilkins",
+   "name": "HT-RES-MI-fort-wilkins — An 1844 Army post at the top of the Keweenaw, garrisoned five years and kept for a hundred more",
+   "town": "Copper Harbor (Keweenaw County)",
+   "state": "MI",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-fort-wilkins.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MI-hartwick-pines",
+   "slug": "MI-hartwick-pines",
+   "name": "HT-RES-MI-hartwick-pines — The stand the saws left standing",
+   "town": "Grayling",
+   "state": "MI",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-hartwick-pines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MI-historic-mill-creek",
+   "slug": "MI-historic-mill-creek",
+   "name": "HT-RES-MI-historic-mill-creek — The sawmill that built an island, forgotten for a century, and dug back up",
+   "town": "Mackinaw City (Cheboygan County)",
+   "state": "MI",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-historic-mill-creek.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MI-port-oneida",
+   "slug": "MI-port-oneida",
+   "name": "HT-RES-MI-port-oneida — A whole farming neighborhood, kept",
+   "town": "Glen Arbor vicinity (Leelanau County) — the nomination's location line reads \"Rural Route Port Oneida,\" Maple City vicinity; see §6",
+   "state": "MI",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MI-port-oneida.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-jeffers-petroglyphs-public-interpretation",
+   "slug": "MN-jeffers-petroglyphs-public-interpretation",
+   "name": "Jeffers Petroglyphs — The number grew as the record changed",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MN-jeffers-petroglyphs-public-interpretation.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-pipestone-visitor-center-witness",
+   "slug": "MN-pipestone-visitor-center-witness",
+   "name": "Pipestone — A treaty promise and a public building built much later",
+   "town": "Pipestone",
+   "state": "MN",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MN-pipestone-visitor-center-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MN-st-paul-rondo-displacement",
+   "slug": "MN-st-paul-rondo-displacement",
+   "name": "MN-st-paul-rondo-displacement",
+   "town": "",
+   "state": "MN",
+   "verifiedOn": "2026-12-19",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MN-st-paul-rondo-displacement.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_MT-old-montana-prison",
+   "slug": "MT-old-montana-prison",
+   "name": "Old Montana Prison: the people who built the wall",
+   "town": "",
+   "state": "MT",
+   "verifiedOn": "2026-12-20",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-MT-old-montana-prison.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-cheyenne-union-pacific-depot",
+   "slug": "WY-cheyenne-union-pacific-depot",
+   "name": "Cheyenne’s Union Pacific Depot: the railroad on Capitol Avenue",
+   "town": "Cheyenne",
+   "state": "WY",
+   "verifiedOn": "2026-12-20",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WY-cheyenne-union-pacific-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-laramie-territorial-prison",
+   "slug": "WY-laramie-territorial-prison",
+   "name": "Wyoming Territorial Prison: the name left off the label",
+   "town": "Laramie",
+   "state": "WY",
+   "verifiedOn": "2026-12-20",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WY-laramie-territorial-prison.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-cimarron-santa-fe-crossing-witness",
+   "slug": "KS-cimarron-santa-fe-crossing-witness",
+   "name": "Cimarron Crossing — A letter at the Arkansas",
+   "town": "Cimarron",
+   "state": "KS",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KS-cimarron-santa-fe-crossing-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-florence-harvey-house-work",
+   "slug": "KS-florence-harvey-house-work",
+   "name": "Florence Harvey House — The work on both sides of the pass-through",
+   "town": "Florence",
+   "state": "KS",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-KS-florence-harvey-house-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_NE-lincoln-capitol-craft",
+   "slug": "NE-lincoln-capitol-craft",
+   "name": "Nebraska State Capitol — from clay to carved stone",
+   "town": "Lincoln",
+   "state": "NE",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-NE-lincoln-capitol-craft.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_SD-deadwood-bullock-hotel-bullys",
+   "slug": "SD-deadwood-bullock-hotel-bullys",
+   "name": "HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage",
+   "town": "Deadwood",
+   "state": "SD",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-SD-deadwood-bullock-hotel-bullys.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_SD-mitchell-corn-palace-makers",
+   "slug": "SD-mitchell-corn-palace-makers",
+   "name": "The hands behind Mitchell's Corn Palace",
+   "town": "Mitchell",
+   "state": "SD",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-SD-mitchell-corn-palace-makers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_SD-spearfish-hatchery-workers",
+   "slug": "SD-spearfish-hatchery-workers",
+   "name": "The water that made Spearfish's hatchery work",
+   "town": "Spearfish",
+   "state": "SD",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-SD-spearfish-hatchery-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_WY-yellowstone-public-land-history",
+   "slug": "WY-yellowstone-public-land-history",
+   "name": "Yellowstone: the park began in 1872. The place did not.",
+   "town": "Yellowstone National Park",
+   "state": "WY",
+   "verifiedOn": "2026-12-21",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-WY-yellowstone-public-land-history.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-rocky-hill-dinosaur-trackway",
+   "slug": "CT-rocky-hill-dinosaur-trackway",
+   "name": "HT-RES-CT-rocky-hill-dinosaur-trackway — Rocky Hill Dinosaur Trackway",
+   "town": "Rocky Hill",
+   "state": "CT",
+   "verifiedOn": "2026-12-22",
+   "verifiedOnSource": "corpus-checked-line",
+   "corpusFile": "HT-RES-CT-rocky-hill-dinosaur-trackway.md",
+   "queueState": "queued",
+   "attempts": []
   }
  ],
  "counts": {
-  "items": 1111,
-  "dated": 775,
-  "unrecorded": 336
+  "items": 1112,
+  "dated": 699,
+  "unrecorded": 413
  }
 }

@@ -141183,7 +141183,7 @@
   {
    "id": "lq_8a40cb1807001166",
    "projectedSlug": "il-john-hossack-house",
-   "targetSlug": null,
+   "targetSlug": "IL-john-hossack-house",
    "name": "John Hossack House",
    "town": "Ottawa",
    "county": "LaSalle",
@@ -141199,14 +141199,14 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
    "id": "lq_8b11c3eaa610c62b",
    "projectedSlug": "il-black-hawk-state-historic-site",
-   "targetSlug": null,
+   "targetSlug": "IL-black-hawk-state-historic-site",
    "name": "Black Hawk State Historic Site",
    "town": "Rock Island",
    "county": "Rock Island",
@@ -141222,8 +141222,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -141390,7 +141390,7 @@
   {
    "id": "lq_b38a3c9a23495a07",
    "projectedSlug": "il-ronald-reagan-boyhood-home",
-   "targetSlug": null,
+   "targetSlug": "IL-ronald-reagan-boyhood-home",
    "name": "Ronald Reagan Boyhood Home",
    "town": "Dixon",
    "county": "Lee",
@@ -141406,14 +141406,14 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
    "id": "lq_b4cf5c3af43bb61d",
    "projectedSlug": "il-joliet-iron-works-historic-site",
-   "targetSlug": null,
+   "targetSlug": "IL-joliet-iron-works-historic-site",
    "name": "Joliet Iron Works Historic Site",
    "town": "Joliet",
    "county": "Will",
@@ -141429,8 +141429,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -141505,7 +141505,7 @@
   {
    "id": "lq_be5d554532d05bc2",
    "projectedSlug": "il-haymarket-martyrs-monument-forest-home-cemetery",
-   "targetSlug": "IL-haymarket-martyrs-monument",
+   "targetSlug": null,
    "name": "Haymarket Martyrs' Monument, Forest Home Cemetery",
    "town": "Forest Park",
    "county": "Cook",
@@ -141521,8 +141521,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "published",
-   "reconcile": "published",
+   "queueState": "queued",
+   "reconcile": null,
    "attempts": []
   },
   {
@@ -144392,7 +144392,7 @@
   {
    "id": "lq_8a8503f5fa1bdad8",
    "projectedSlug": "oh-ohio-state-reformatory",
-   "targetSlug": null,
+   "targetSlug": "OH-ohio-state-reformatory",
    "name": "Ohio State Reformatory",
    "town": "Mansfield",
    "county": "Richland",
@@ -144408,8 +144408,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -148239,7 +148239,7 @@
   {
    "id": "lq_2687b8d8db594118",
    "projectedSlug": "wi-pendarvis",
-   "targetSlug": null,
+   "targetSlug": "WI-pendarvis",
    "name": "Pendarvis",
    "town": "Mineral Point",
    "county": "Iowa",
@@ -148255,8 +148255,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -150102,7 +150102,7 @@
   {
    "id": "lq_ecd39a81408fa799",
    "projectedSlug": "wi-villa-louis",
-   "targetSlug": null,
+   "targetSlug": "WI-villa-louis",
    "name": "Villa Louis",
    "town": "Prairie du Chien",
    "county": "Crawford",
@@ -150118,8 +150118,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 62,
-   "queued": 6918
+   "published": 68,
+   "queued": 6912
   },
   "byState": {
    "AK": 121,

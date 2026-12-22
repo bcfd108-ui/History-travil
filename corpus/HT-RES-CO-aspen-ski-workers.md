@@ -1,12 +1,12 @@
 # Aspen ski workers: a guest's holiday, a mother's working day
 
-CO OP03 • local research draft • checked November 19, 2026 • public historical museum/reading companion only.
+CO OP03 • local research draft • access rechecked December 13, 2026 • public historical museum/reading companion only.
 
 ## 1. Trip gate
 
-**Public anchor: Wheeler/Stallard Museum, Aspen Historical Society, 620 W. Bleeker Street, Aspen, CO 81611.** Its dedicated operator page publishes Tuesday–Saturday noon–5 p.m., free admission, closed major holidays. [1] This is a historical museum, not a resort entrance.
+**Public anchor: Wheeler/Stallard Museum, Aspen Historical Society, 620 W. Bleeker Street, Aspen, CO 81611.** Its dedicated operator page publishes Tuesday–Saturday noon–5 p.m., free admission, with posted closures December 24, 25 and 31 and January 1. [1] This is a historical museum, not a resort entrance.
 
-**Current winter qualification:** the operator's activity listing says Tuesday–Friday while its indexed November calendar includes Saturdays. The indexed calendar also repeats a museum entry on November 26 despite the major-holiday closure rule. Do not treat recurring entries as a Thanksgiving exception. Use Tuesday–Friday on non-holidays as the overlap of published schedules, with same-day confirmation; Saturday and holiday availability remain unresolved. Direct calendar extraction did not render the dated entries, so their provenance is search-index text, not a live booking screen. [1–2]
+**Winter hours:** The operator’s dedicated museum page lists Tuesday–Saturday, noon–5 p.m., and names the holiday closures above. A separate activity entry says Tuesday–Friday. Check with the museum before making a Saturday trip; the dedicated museum page controls its posted holiday closures. [1–2]
 
 **Separate archive gate:** Archives Office Monday–Friday 10–4, appointments required, closed major holidays or closest weekday. Physical collection access is not included in museum admission. Monthly archive tours require registration; no date or seat secured. [3–4]
 
@@ -16,13 +16,19 @@ Accessibility matters: the operator provides a wheelchair lift at the museum's H
 
 ## 2. The story
 
-**Named firsthand worker and household voice: Gretl Uhl**, interviewed by Judy/Judith Gertler in 1995, Aspen Historical Society oral history **1995.048.0001 / C137**. The published transcript was read; audio was not heard. Before ski teaching, she recalls hotel housekeeping constrained by limited English and childcare: eight months, 42 beds daily and 78 cents hourly, all remembered figures rather than payroll-verified totals. She later confirms beginning ski instruction around 1955 and remembers satisfaction in teaching. [6]
+Gretl Uhl remembered carrying her daughter on one side and a vacuum cleaner on the other. She was working at Aspen’s Hillside Lodge, going up and down the stairs, and there were few jobs she could take with a child. Her English was limited to things like the verses she had learned by heart. That went only so far when she needed work. In her 1995 interview with Judy Gertler, Uhl put numbers to the job: eight months, 42 beds a day, 78 cents an hour. Those were the numbers that stayed with her, not figures recovered from a payroll. [6]
 
-Short primary voice: **“I loved to teach, I really loved it until the day I stopped.”** [6]
+You can picture what a bed meant to a guest: a room ready when they arrived. Uhl remembered the stairs between rooms. The lodge work is worth telling on its own, not just as the job before she became a ski instructor. It was how she brought in money when the choice of jobs was narrow. She remembered wanting to do the work well even as she wondered, decades later, how she had managed it. [6]
 
-**Original interpretive voice:** A visitor's holiday and a worker's ordinary day occupy the same town, but they are not the same experience. Before the remembered instructor comes a mother trying to earn, care for a child and be understood. That sequence changes what counts as a ski-town story. It is not only skill on snow or famous guests. It is the less visible work that makes leisure possible.
+By about 1955, with a second child still small, Uhl was teaching skiing. She remembered teaching classes first and getting to teach fast, expert groups a year or two later. She recalled other women teaching, including Sarah Sabbatini, and described her own assignment to the fast groups as a first for a woman at that school. This is her recollection, not a claim about every ski school or a ranking confirmed from staff records. When she talked about why she stayed, what she liked was being there to see someone get better. Students came back to her year after year. [6]
 
-Keep pride and constraint together. Do not present a remembered wage as typical of all women, compare it to today's buying power without research, or treat recollected childcare arrangements as advice. This is a bounded personal account, not a complete employment history or a universal model of migration.
+She had to learn the school’s way of teaching, too. In the interview she contrasted the wide turns taught in Aspen with the way she had skied in Europe. There were clinics at the start of December. In time she led groups of instructors, not just classes for visitors. Think of that before the first lesson of the season: the person the guest sees making turns on snow has already spent part of the winter learning how to show someone else those turns. Uhl remembered enjoying that work every bit as much as helping people in her own classes. [6]
+
+There was another kind of work to do if she wanted more women to stay in the profession. Uhl recalled standing up at a Southern Rocky Mountain Ski Instructors Association vote to say that women needed a voice on its board. The others asked her to stand for the job. In her account, the weeklong instructor exam and the long written requirement were expensive hurdles; she described the change to a weekend format as a relief. Gertler asked if the old requirements had been different for women. Uhl said they had applied to everyone. It was the price of being there for a week that she took issue with. Her account gives the reason she pressed for a change; it does not substitute for the association’s minutes or establish every change she helped make. [6]
+
+The Wheeler/Stallard Museum on West Bleeker is a place to read this story, not the lodge where she made beds or the home where she raised her children. The Historical Society does record a connection to hotel labor here: after the house’s 1945 sale, it served for a time as housing for Hotel Jerome employees. Those were people with their own jobs and lives. The record does not put Uhl among them. The museum’s building does let you ask a more grounded question about a town that earns its living from visitors: where do the people who make the rooms, teach the classes and look after the children get to live? [1,6]
+
+A guest came to Aspen for a few days on the mountain. Uhl remembered making a living here, first with a vacuum and then with skis. Read the interview from the museum or from home. Listen for the pride in both jobs, and for the thing her story makes difficult to overlook: someone else’s holiday still takes a working day.
 
 ## 3. Then / now
 
@@ -56,15 +62,16 @@ An archive appointment would be a separate future research activity, not a spont
 
 - Oral-history description gives **August 17, 1995**, while the transcript header gives **July 11, 1995** and the apparent typo “Uhlm.” Preserve the discrepancy; year-only visitor attribution until clarified. [6]
 - Transcript recollections were not checked against payroll, correspondence or audio. Introductory biography and spoken testimony are not interchangeable.
-- Tuesday–Saturday museum page versus Tuesday–Friday activity label remains unresolved. Holiday repetition on a calendar is not confirmed special opening. [1–2]
-- Major holidays are not individually enumerated in the reviewed museum page. Do not invent observed dates or Christmas/New Year week hours.
+- Tuesday–Saturday on the dedicated museum page versus Tuesday–Friday on the activity entry. The museum’s December notice names four holiday closures, not special opening exceptions. [1–2]
 - Museum accessibility is not all-floor accessibility. [5]
-- No specifically identified current exhibit item tied to the narrator, approved image license or exact public entrance coordinates.
+- No specifically identified current exhibit item tied to the narrator, approved Uhl portrait license or exact public entrance coordinates.
 - This is not a comprehensive account of Aspen or its Indigenous history. A local institution's acknowledgement is not substituted for a Tribal-published historical voice.
 
 ## 7. Photo record
 
-**Image inspected:** black-and-white head-and-shoulders photograph of a smiling woman, presented on the narrator's oral-history page. [6,7] Download inspected locally at `/tmp/aspen/gretl.jpg`; no public reproduction made.
+**First photograph:** Daniel Case’s Wheeler/Stallard house exterior, August 13, 2010. CC BY-SA 3.0; resized and converted to WebP without cropping, under the same license. The museum is a reading anchor, not the house or lodge where Uhl worked. [9]
+
+**Image inspected:** black-and-white head-and-shoulders photograph of a smiling woman, presented on the narrator's oral-history page. [6,7] The image was inspected in the earlier research pass; no public reproduction made.
 
 - Exact asset path: `assets/2024/11/oral-Gretl.jpg`.
 - Holding institution: Aspen Historical Society.
@@ -121,6 +128,9 @@ https://assets.archiveaspen.org/assets/2024/11/oral-Gretl.jpg
 
 [8] Archive Aspen, Photo Purchasing and Usage. Read editorial/commercial permissions and research restrictions. No purchase, form submission or permission request made.
 https://archiveaspen.org/commercial-use/
+
+[9] Wikimedia Commons, Daniel Case’s exact original exterior, own work, date and CC BY-SA 3.0.
+https://commons.wikimedia.org/wiki/File:Wheeler-Stallard_House,_Aspen,_CO.jpg
 
 ## 10. Locator record
 

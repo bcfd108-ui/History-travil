@@ -14,13 +14,13 @@ An outdoor miners' monument is documented beside the recreation center, but a cu
 
 ## 2. The story
 
-**One-minute hook:** a disaster statistic cannot tell you who still had to put food on the table afterward. Hanna's history belongs both to miners and to the households that kept going.
+At Hanna Basin Museum, start with the building. Before it held exhibits it was a dance hall, then a place for classrooms, a library, worship, and community gatherings. The museum says the wrought-iron lights paid for by the coal company are still in use. When you walk in, look up. This town's history wasn't only made underground. [1]
 
-Tom Rea's published account identifies Charles M. Stebner's privately published *Letters to Dear Dan* (1989) as its principal family source. It recalls Mary Hughes hearing the 1908 disaster as **“like thunder under the house.”** Her father Charles Hughes died; her husband Bruno Stebner subsequently died after a workplace injury in 1914. Mary supported her children through boarding-house work. This is a documented family-memory chain, not an interview conducted for this dossier: Stebner memoir → Rea's 2014 account → this short interpretation. The memoir itself and any original recording have not been inspected. [6]
+Mary Hughes was making a pudding when the ground shook in 1908. Tom Rea, drawing on a memoir published by her son Charles Stebner, tells how her father put on his coat and left the house. He never came back. Years later Mary lost her husband Bruno after a workplace injury. She took in boarders to support her children. A boarding house could turn the same daily work Mary already knew into the income that kept her family going. The account comes through her family; it is not a surviving interview with Mary that we can listen to today. [6]
 
-A second household is independently named by the museum: Harriet and John Crawford raised six children in House 11, Two Town. Daughter **Muriel Kitching** remembered Harriet managing the household with a tub, washboard and outdoor plumbing. The museum publishes that recollection in paraphrase, without a recording or manuscript locator; do not turn it into a fabricated direct quotation. [7]
+The little house beside the museum belongs to a different story. When Muriel Kitching remembered her mother, Harriet Crawford, she remembered the washboard and tub, the outdoor plumbing, and six children in a small company house. House 11 was moved here after it was donated. Its contents came from several local families. It isn't Mary's boarding house, and the objects don't all come from the Crawfords. What the cottage makes plain is how much work it took to keep a household going between shifts at the mine. [7]
 
-**A later community voice:** Nancy Anderson's history quotes **Ruth Boam**, whose husband lost work when the Union Pacific mines closed in 1954: **“We never thought for a moment what it meant for us.”** Her recollection describes enthusiasm for diesel locomotives before the employment consequences became clear. This is a published remembered voice, not contemporary audio heard here. Anderson also documents miners' union organization and community institutions, so the town should not be reduced to helpless victims or to a company success story. [8]
+Nancy Anderson's history preserves another kind of aftershock. Ruth Boam remembered how exciting diesel locomotives looked before the switch meant lost mining work, including her husband's. The new engine was something to cheer for until you saw what it meant back home. If the cottage is open, see it on the museum's terms. If it isn't, the old hall is enough: here was a place where people could meet, borrow a book, or keep a community going when the job that had brought them to Hanna changed. [1][7][8]
 
 ## 3. Then / now
 
@@ -55,9 +55,11 @@ The two main disaster totals supported by the community historian and family-bas
 
 Museum-building dates also differ: county tourism gives 1890, while WyoHistory's museum field-trip page gives 1894 and a 1930 remodel. [3][11] These are not resolved by the operator's 1931 dedication date. Keep construction/remodel/dedication distinct.
 
-No complete original memoir, named interview recording, onsite exhibit inventory, live gate observation, memorial maintenance notice or entrance accessibility assessment was obtained. The Crawford page was readable in indexed operator text, but repeated direct opens failed. No original mine-inspector document was inspected; the community website supplies a transcription. No technical mine content is carried into this visitor dossier.
+No complete original memoir, named interview recording, onsite exhibit inventory, live gate observation, memorial maintenance notice or entrance accessibility assessment was obtained. The operator’s House 11 page was read directly; it gives the family recollection without a source recording. No original mine-inspector document was inspected; the community website supplies a transcription. No technical mine content is carried into this visitor dossier.
 
 ## 7. Photo record
+**Lead photograph:** Jeffrey Beall’s [April 2014 view of Hanna Community Hall](https://commons.wikimedia.org/wiki/File:Hanna_Community_Hall.JPG) shows the building housing the Hanna Basin Museum. [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Resized and converted to WebP; the derivative retains the same license. The image is not House 11, Mary’s boarding house, the monument, or present-day access evidence.
+
 
 **Candidate historical frame:** Mary Hughes Stebner Ford at her boarding house, circa 1935, captioned as a Stebner family photograph. Rea credits the family images to Kenneth Stebner. [6] Caption and attribution were read; original image pixels, accession number and reuse license were not verified. This is not a public-domain assumption or a clearance to download/reprint.
 
@@ -97,7 +99,7 @@ https://wyohistory.org/index.php/field-trips/hanna-miners-monuments-war-memorial
 [6] Tom Rea, family account and source/illustration provenance, 8 November 2014; full text read, original memoir not inspected.
 https://wyohistory.org/encyclopedia/thunder-under-house-one-family-and-hanna-mine-disasters
 
-[7] Museum operator, House 11 and Muriel Kitching's family recollection; indexed text read, direct retrieval failed.
+[7] Museum operator, House 11 and Muriel Kitching’s family recollection; direct source read.
 https://www.hannabasinmuseum.net/house-11-two-town
 
 [8] Nancy Anderson, community history and quoted local memories, 8 November 2014; text read.

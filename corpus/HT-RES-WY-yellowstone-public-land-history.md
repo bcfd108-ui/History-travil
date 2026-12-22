@@ -1,102 +1,44 @@
-# Yellowstone public-land history: a park designation is not the beginning of a homeland
-Local research draft • WY OP04 • checked 19 November 2026 • not approved or published
+# Yellowstone: the park began in 1872. The place did not.
 
-## 1. Trip gate
-**Wyoming public anchor: Albright Visitor Center, Yellowstone National Park.** NPS's current Operating Dates table identifies it as open year-round under Winter 2026–27. The center's own page identifies a public history-and-orientation facility in the former 1909 bachelor officers' quarters. This independently establishes the public interpretive institution, not a witnessed open door or a travel route. [1][2]
+## 1. Before you go
 
-The official visitor-center search extract prints **2 Officers Row, Yellowstone National Park, WY 82190**, and winter hours **November 1–February 28, daily 8 a.m.–5 p.m.** Its directly opened page did not render those dynamic address/hour fields. Treat the precise timetable as **official indexed evidence requiring recheck**, while the separate operating table directly confirms year-round status. The mailing PO Box is not an entrance. [3]
-
-**A historic road or district pin is not a public entrance.** Exact entrance threshold and coordinates remain blank. Only the designated public center entrance and admitted interior are within scope. No seasonal road routing, thermal-area visit, historic-ground search, staff building, backcountry office, or adjacent outdoor circuit is included. Montana and Idaho visitor venues are not substitutes for this Wyoming anchor.
-
-**Current use:** conditional public-interior interpretation only after same-day operator access confirmation; otherwise documentary-only. Winter footing, accessible arrival and interruptions were not checked on site. This dossier does not establish how a traveler can reach the door. No trip, ticket or appointment was booked.
+The Albright Visitor Center is a public stop at Mammoth Hot Springs, in the Wyoming part of Yellowstone. The National Park Service lists it as open year-round, but that does not mean every approach is open or that the door will be open when you arrive. Check the [center](https://www.nps.gov/yell/planyourvisit/albright-visitor-center.htm), [operating dates](https://www.nps.gov/yell/planyourvisit/operating-dates.htm) and [park roads](https://www.nps.gov/yell/planyourvisit/parkroads.htm) before setting out. This stop is the public visitor center, not its backcountry office or the rest of the former Army grounds. If you cannot reach the center, the two readings below work just as well at home.
 
 ## 2. The story
-**Start with a named Indigenous interpretation, not an empty-land premise.** Dr. Shane Doyle, Apsáalooke, writes “Land of Steam” for *National Parks*, Winter 2023. Yellowstone Peoples, which describes itself as a Native-American nonprofit including members of affiliated Indigenous nations, links to his article under his name. That is a community-published pointer to his own authored work, not a claim of endorsement by every Tribal government. [4][5][6]
 
-Doyle states: **“Yellowstone National Park is an ancient Native homeland”**. He recalls visiting as a child without understanding his family's connection, then learning from elders, oral historians and written materials. His introduction places educational exclusion and interrupted transmission alongside his later recovery of knowledge. This is his published personal and cultural interpretation, not a federal exhibit script. [5]
+Imagine coming to Yellowstone at eight, then spending years finding out what you didn't know on that first trip. That is how Apsáalooke writer Shane Doyle begins his account. He remembers seeing Old Faithful as a boy from Crow Agency without knowing what the place meant to his great-great-grandparents. Years later he asked elders and oral historians and sought out what had been written down. He describes how forced relocation, boarding schools and schooling that left out Native perspectives worked against the passing of that knowledge. It is a specific person's story of coming to understand a place. It isn't a single account on behalf of all Yellowstone's affiliated nations. [Read Doyle's essay](https://www.npca.org/articles/3330-land-of-steam), which [Yellowstone Peoples also shares under his name](https://www.yellowstonepeoples.org/news-1/1landofsteamapsaalooke).
 
-For the administrative history, NPS records that President Ulysses S. Grant signed the Yellowstone National Park Protection Act on **March 1, 1872**. That is a date of federal designation, not the beginning of human history or a finding that the land had no existing relationships. [7]
+Now put the federal date beside it. On March 1, 1872, President Ulysses S. Grant signed the law establishing Yellowstone National Park. That date answers when the United States created a park. It doesn't tell you when people first knew this ground or what their families carried forward. [National Park Service: Birth of a National Park](https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm).
 
-**Original visitor narration:** A legal boundary can create a new institution without creating the place itself. Begin with the institution's founding date, then ask what that date cannot tell you: whose knowledge was already here, whose relationships continued, and whose words a later visitor has been taught to hear. The most important correction is not adding an ornamental “before” paragraph. It is refusing to let the administrative anniversary stand for the whole history.
+## 3. Then and now
 
-This dossier does not retell Doyle's published sacred narratives, turn their locations into clues, or infer permission to perform ceremonies. It links readers to his own framing. His specific Apsáalooke perspective must not become a generic voice assigned to all Native nations. No legal opinion about present treaty rights or jurisdiction is supplied.
+The large stone building at Mammoth offers another date. The Army built it in 1909 as quarters for unmarried officers. Today it's a place for visitors to learn about Yellowstone's history and wildlife. The same building has served two different institutions; neither layer tells you everything the land meant to the people who came before. [National Park Service: Albright Visitor Center](https://www.nps.gov/yell/planyourvisit/albright-visitor-center.htm).
 
-## 3. Then / now
-- **1872:** federal park establishment is a documented administrative event. Keep it in its historical scope. [7]
-- **1909 structure / present interpretation:** NPS identifies the Albright building's original Army residential function and its current visitor-center use. A building can carry several histories without making every room public. [2]
-- **Contemporary authored interpretation:** Doyle's essay is living, named scholarship and recollection, not an anonymous relic of a vanished population. [5]
-- **Community direction:** Yellowstone Peoples publishes a vision for intertribal cultural revitalization, youth mentorship and stronger Tribal participation in management. This is the organization's stated aim, not proof that a particular governance change or current visitor event has occurred. [6]
+## 4. What you can see
 
-Original comparison prompt: *What changes when a place is introduced as an institution, and what changes when it is introduced as a homeland?* Both sources remain identified; they are not blended into an invented consensus.
+Look at the stone facade as you arrive, then use the designated visitor entrance if the center is receiving guests. The NPS describes history and wildlife interpretation inside. We did not verify a particular exhibit, a copy of the 1872 law, or Doyle's essay on display. The linked readings are part of this visit, not a promise about what's on a wall.
 
-## 4. What's still there
-The public center and its historical building supply a Wyoming institutional anchor. NPS describes cultural orientation and wildlife interpretation there. **No current display of Doyle's essay, a specific Indigenous-authored panel, the original 1872 act or a named archival photograph was verified.** [2]
+## 5. One thing to take with you
 
-The essay and federal historical account remain available online. They support a meaningful documentary visit even without entering the park. Reading a place's history does not require touching an artifact, finding a cultural location or approaching a geological feature.
+Read the NPS founding date and Doyle's account of his first visit. Then ask yourself what you'd say Yellowstone began with if you had only been given one of the two. That's the story this stop holds. It does not send you looking for a sacred site, a thermal feature or an object.
 
-Current public interpretation is not equivalent to access to administrative offices or historic rooms. A center's surrounding historic district is not automatically part of this visit. The scope stops at the public interior and the cited documents.
+## 6. Limits
 
-## 5. Trip-shaped stop progression
-**Conditional indoor version, editorial allowance 35–50 minutes:**
-1. Confirm the center is actually receiving visitors and use its designated public admission door. If that cannot be established, use the documentary version.
-2. Begin with the administrative date and identify its source. State what the date establishes, without calling it the beginning of the place.
-3. Read Doyle's brief attributed sentence and introduction through the linked publication. Do not promise the text is displayed or available as center audio.
-4. Consider an available public history label, if present, and distinguish the narrator from the people being described. No exact panel or artifact is promised.
-5. **End at the strongest story moment:** the park's creation belongs inside a longer human history, and a visitor's understanding changes when named Indigenous people speak for themselves.
-
-**Documentary version, editorial allowance 20–30 minutes:** read the institutional history and the author's introductory reflection, with bylines visible; compare what each addresses and what it leaves unresolved. Finish with the same question about whose account frames the place.
-
-These are proposed reading sequences, not operator programs or scheduled talks. There is no road itinerary, thermal excursion, reenactment, culturally themed scavenger hunt or implied invitation to a community event.
-
-## 6. Honest gaps and conflicting dates
-- Current operating table supports year-round opening; precise winter hours and physical address were retrieved in an official indexed extract but not rendered in the direct page body. Recheck before travel. [1][3]
-- The general Albright page describes a downstairs backcountry office, but the current operating table marks that office closed. It is excluded entirely; center opening does not establish office service. [1][2]
-- *Land of Steam* is labeled Winter 2023 by its original publisher; Yellowstone Peoples dates its link December 21, 2023. These are different publication contexts, not competing interview dates. [4][5]
-- No claim is made that Doyle speaks for all affiliated nations or that this brief covers each nation's history.
-- Detailed treaty texts, removal histories, current governance agreements and a complete land-tenure chronology were not independently examined. Do not upgrade this interpretive entry into a legal or comprehensive history.
-- No exact doorway, current Indigenous gallery label, collection accession for an exhibit, historic photograph, winter approach or individual ranger program was verified.
-- No sacred narrative has been adapted for a game or physical search. Public publication is not unrestricted cultural permission.
+Current road access, precise hours and the exact entrance threshold weren't verified on site. No coordinates inferred from the building photograph. Doyle speaks in his own voice; this is not a compilation of tribal traditions, a retelling of sacred narratives or an account of current treaty rights.
 
 ## 7. Photo record
-**No image selected or released.** NPS's Albright page captions a visitor-center-and-sign photograph credited **NPS/Jim Peaco**. The image itself was not visually inspected for this dossier; exact accession and date are unverified. Attribution alone is not a completed rights review. [2]
 
-Doyle's published essay includes artworks by Del Curfman with explicit copyright credit. Those are artwork, not archival photographs, and are not available for reuse merely because the surrounding subject is a national park. No painting or portrait is copied. [5]
+The Albright Visitor Center at Mammoth Hot Springs, photographed August 9, 2021, by [Steven Pavlov](https://commons.wikimedia.org/wiki/File:Albright_Visitor_Center,_Yellowstone_National_Park_(2021-08-09),_01.jpg). [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and converted to WebP, full frame. The image shows the building, not current access or an entrance locator.
 
-- Historical photograph accession:
-- Photographer/date of historical photograph:
-- Contemporary candidate: Albright Visitor Center and Sign; NPS/Jim Peaco, operator caption only.
-- Rights gate: HOLD pending exact asset metadata, visual review and reuse terms.
-- Photo Point (APPROXIMATE):
-- Latitude:
-- Longitude:
+## 8. Reflection
 
-No cultural feature, thermal location or historical pin is proposed for recreation photography.
+Whose words do you hear first when you are introduced to a place? Notice which question each source can answer, and leave its unanswered questions open.
 
-## 8. Candidate finds
-Reflection only: identify the speaker and publication context; distinguish a legal creation date from a human-history starting point; notice an unanswered question without inventing its answer. No sacred names, places or cultural belongings become game keys.
+## 9. Sources checked December 21, 2026 UTC
 
-- Candidate find key:
-- Hunt key:
-- Object key:
-- Photo Point key:
-- Route Group key:
-- Visit release: conditional verified public interior; documentary fallback.
-- Interpretation release: local draft; no hunt, route or event activated.
-
-## 9. Source list
-[1] https://www.nps.gov/yell/planyourvisit/operating-dates.htm — directly read current Winter 2026–27 table: Albright open year-round, Mammoth Backcountry Office closed. No roads extracted as directions.
-
-[2] https://www.nps.gov/yell/planyourvisit/albright-visitor-center.htm — directly read operator page, updated April 30, 2025; building history, public interpretation and photo caption. Precise dynamic fields did not render.
-
-[3] https://www.nps.gov/yell/planyourvisit/visitorcenters.htm?fullweb=1 — official indexed extract supplies 2 Officers Row and winter 8–5 timetable; directly opened body supports year-round description but omits dynamic address/hour fields. Explicitly limited read status.
-
-[4] https://www.yellowstonepeoples.org/news-1/1landofsteamapsaalooke — directly read Native nonprofit publication/link page, Dr. Shane Doyle byline, December 21, 2023; links original article.
-
-[5] https://www.npca.org/articles/3330-land-of-steam — directly read Dr. Shane Doyle, Apsáalooke, Winter 2023; self-authored interpretation and recollection. Original publisher, not an NPS policy or universal Tribal statement. Del Curfman artwork rights captions read; images not inspected or reproduced.
-
-[6] https://www.yellowstonepeoples.org/about — directly read organization's self-description and vision; aspirations not treated as completed policy or current event availability.
-
-[7] https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm — directly read federal historical account of March 1, 1872 designation; historical context, not present legal advice.
+- [NPS: Albright Visitor Center](https://www.nps.gov/yell/planyourvisit/albright-visitor-center.htm) — Army building, public function and location; [operating dates](https://www.nps.gov/yell/planyourvisit/operating-dates.htm) and [roads](https://www.nps.gov/yell/planyourvisit/parkroads.htm) for changing access.
+- [Dr. Shane Doyle, “Land of Steam,” National Parks, Winter 2023](https://www.npca.org/articles/3330-land-of-steam) — his childhood visit and the people from whom he later learned; [Yellowstone Peoples](https://www.yellowstonepeoples.org/news-1/1landofsteamapsaalooke) credits and links to the original.
+- [NPS: Birth of a National Park](https://www.nps.gov/yell/learn/historyculture/yellowstoneestablishment.htm) — federal designation.
 
 ## 10. Locator record
 - Stable entry name: Yellowstone public-land history — designation and continuing homeland.

@@ -1,38 +1,48 @@
-**Trip gate · checked November 20, 2026 Pacific:** Winona County History Center, 160 Johnson Street, has public museum exhibits listed daily 10 a.m.–4 p.m. Use the signed entrance, check day-of holiday or weather closures, and read remotely if closed. This route ends at the museum. Historic levee ground and commercial docks are outside the visit. [1–3]
+## 1 · Visitor brief
 
-## 2 · Story — A town waited for the boats
+Start at the **Winona County History Center, 160 Johnson Street, Winona, Minnesota**. The Historical Society lists public exhibits daily from 10 a.m. to 4 p.m., excluding holidays. The River Gallery is listed; check the operator before a special trip because work on other exhibits continues. Use the signed museum entrance. This is an indoor stop for the story of the landing, not a route to the historic riverbank or the docks. [1,12–13]
 
-Winona’s landing had a working calendar. Archivists describe the typed extracts assembled by Orrin F. Smith from the *Winona Daily Republican* as following the ice breaking, the first boats through, freight and passenger rates, cargoes, strikes and accidents. They run across years rather than one spectacular arrival. The compiler’s extracts are described in the finding aid, and their individual entries were not read online. The working record is useful precisely because it suggests a season measured in repeated tasks, whether that meant moving a load, reporting the river level or announcing a rate. [4]
+## 2 · Story — Who met the boats
 
-The Winona County files of the Federal Writers’ Project preserve a later account of that reliance. Its historical narrative says “the levee at Winona was lined with warehouses.” It dates the county’s first wheat exports to 1859. This is a 1930s compilation about earlier commerce, not a boatman’s diary or freight ledger. The Third Street nomination records supplies and services for crews on Front and Center and traces later commerce inland after the 1862 fire, in stages toward the depot and Third Street. Those parts of the city supported one another: a wheeled load between boat and warehouse and another between farm, train and mill. [5–6]
+Jackson Houser once worked at a grain depot. In Winona he worked as a steamboat baggage master. By 1890 he had opened the Red Front Fish Market on Fourth Street. Those jobs turn up in the Winona County Historical Society’s research on Jackson and Maria Houser, who moved from Jo Daviess County, Illinois, to Winona between 1866 and 1870. The researchers could not establish why they chose Winona. What they could trace was how a man who had worked near freight made a living in a river town, and then made the jump into business on a street a few blocks back from the water. [12]
 
-The approximate 1898 photograph makes the human scale visible. The land falls away toward side-by-side boats. People stand on the upper edge and down at the water. The catalog names the *Lafayette Lamb*, *Lotus* and *Lily*, but the image does not establish that any pictured person is a particular worker or any pictured load is a particular commodity. Read the frame as evidence that boarding, waiting and movement shared an edge. [7]
+A photograph taken around 1898 makes the distance between the river and the town visible. A broad slope leads down from an upper landing to the boats. There are people at the bottom of the steps, more at the water’s edge, and a person standing apart toward the right. Steel trusses cross the background. The Library of Congress record names three sternwheelers associated with the photograph: *Lafayette Lamb*, *Lotus*, and *Lily*. It does not name the people on shore. This isn’t a photograph of Houser. It shows the kind of place where the baggage master’s work fit in: not inside a handsome passenger saloon, but at the point where people and their belongings came ashore. [7,12]
+
+That work was not equally safe for everyone. A steamboat called the *Dubuque* arrived at Winona in 1869 with news of a deadly racist attack on Black crew members farther downriver. The museum treats the attack and the Housers’ story in the same gallery. They are not the same story. The society does not establish that Jackson or Maria witnessed the events or tell us how either responded. The connection is the working world they entered: a man could make his living on the river, own property in town, and still belong to a community that had to reckon with such violence. [12]
+
+Another family kept part of the river’s work calendar. Orrin Fruit Smith, a Winona native and former steamboat agent, is believed by Minnesota Historical Society archivists to have compiled typed extracts from the *Winona Daily Republican*. The surviving folders span 1862–1872. The finding aid describes notices that followed the breakup of ice, the first boats to reach town, charges for freight and passage, cargoes, strikes, and accidents. It also describes reviews at the end of each navigation season. The entries themselves were not retrieved for this visit. The inventory alone makes a point the photograph cannot: arrival was not a picturesque event that happened on command. Townspeople looked for the first boats because it mattered when they came. [4]
+
+Smith’s mother, Catharine, saw the landing from a different kind of workplace. Her household came to Winona in 1852. The family finding aid says that the house became a stopping place for new arrivals and that Catharine began taking boarders, as she had in La Crosse. She kept the boarding house after her husband Abner died. There is no record here of who slept in which room or how they got there. There is enough to say that receiving people was work too, and that the place to look for it is not always at the bottom of the levee. [4]
+
+Federal Writers’ Project compilers, looking back in the 1930s, described warehouses lining Winona’s landing and dated the county’s first wheat exports to 1859. Their manuscript is not a contemporary shipping log. The commercial district nomination follows another part of the connection: businesses near Front and Center supplied river crews, while retail shifted inland over time after the 1862 fire. Grain, luggage, food, and passengers did not all move in the same way, but each used that short stretch between the water and the streets. At the museum, the Houser family gives that movement a name. No grain-market ranking is needed to understand what was at stake for a person earning a living there. [5–6,12]
 
 ## 3 · Then / now
 
-**Then:** steamboat landing and warehouses on the river edge, merchants serving crews nearby, and growing rail connections. **Now:** the historical society’s visitor museum occupies a 1915 armory and later addition. For this draft it supplies the indoor reading stop. A federal hearing record identifies sensitive burial ground in the historic levee area. The City’s current park listing does not resolve the boundary needed to separate an ordinary visitor path from that ground. The present bridge is from 1942, with a later companion span, so the nineteenth-century spans in the photo cannot fix the current camera location. [1–3,6–8]
+**Then:** the landing was a place to put a boat alongside the town. Warehouses and early shops served the trade. The familiar bridges in the historic photograph are not the bridge arrangement of today: MnDOT dates the historic present highway span to 1942, decades after the photograph. [5–8]
 
-## 4 · Surviving features and access
+**Now:** read that history at the museum in the former National Guard armory and its modern addition. The storefronts and commercial blocks recorded in the Third Street district give a sense of the town that grew inland from the shore, but the museum building itself was not the steamboat terminal. The city has a present-day Levee Park; that does not make the old landing, commercial docks, or culturally sensitive riverfront part of this stop. [1–3,6,9]
 
-- **Public interior:** Winona County History Center exhibits during public hours. The separately listed research library is source-only. [1]
-- **Public exterior:** signed museum approach from Johnson Street. Adjacent Third Street commercial buildings survive in the listed district. Their storefronts and interiors have separate operators. [1,6,9]
-- **Outside this visit:** historic levee and river operations. The federal assessment also described a historic museum steamboat then on site. A later city record documents the destruction of the original in 1981, and the City’s redevelopment record distinguishes the later replica. No steamboat interior is promised. [2–3,10–11]
+## 4 · What is here, and what stays outside the visit
 
-## 5 · Trip progression
+- **Inside:** the Society lists the River Gallery, with interpretation about the Mississippi and the people of its watershed. Its coverage of the Housers and the *Dubuque* comes from the exhibit team and genealogical research, not from the faces in the photograph. The research library has separate access arrangements. [1,12–13]
+- **At the entrance:** look at the old armory and the adjoining modern building. The nomination notes that the armory was also used for community gatherings. It is an example of a building whose later public use is part of its story. [1,6]
+- **Outside the itinerary:** historical levee ground, shoreline, docks, and any place closed or reserved for operations. The historic museum steamboat mentioned in an older federal record was not the later replica. Neither is offered here as a visit. [2–3,10–11]
 
-Start at the signed History Center entrance and orient with downtown’s street pattern. Read the nomination’s shift from the landing toward Third Street, then view the historic photograph as a source wherever ordinary museum rules permit reading. **Story landing — The first boat after the ice.** Put the photo beside Smith’s archive description and think about the workers’ season starting again when navigation resumed. Remain indoors and give the sensitive riverfront its quiet. [1,3–7]
+## 5 · A short visit
+
+Come in on Johnson Street and ask for the River Gallery. Start with the people at the water’s edge in the photograph here, then look for the museum’s account of the Houser family. What makes their story stick is where the two pieces of evidence part company: the photograph shows the landing without naming its people, while the museum can trace Jackson through work at a grain depot, a boat, and a market without putting his face in the frame. If the exhibit is closed, the Society’s account and the Library of Congress image make the same comparison possible off-site. [1,7,12–13]
 
 ## 6 · Gaps and conflicts
 
-The Writers’ Project packet gives a fourth-place grain market ranking in the United States in one account and the world in another. Its date and comparison bases differ or are incomplete. The draft gives neither ranking as fact. The typed newspaper extracts and current map of the sensitive levee boundary were not retrieved. The public page and photo were read, but a named deckhand or loading worker was not established. The federal hearing’s original boat is not the replica in the later city plan. [2–7,10–11]
+No wage record, boat assignment, arrival date for the Houser family, or named person in the photograph was verified. The Smith newspaper extracts were located through the collection inventory but not read entry by entry. The Writers’ Project papers use inconsistent comparisons for the grain market; no rank is adopted. The district nomination dates the armory to 1914; the museum calls it the 1915 armory. A cause for that difference was not confirmed. No historic camera station, burial-ground map, or dock access route is provided. [3–7,12]
 
-## 7 · Historical photo
+## 7 · First photograph
 
-**Adoption candidate for Dash:** Library of Congress, Prints & Photographs Division, Detroit Publishing Company collection, LCCN 2016802780, Detroit Publishing Co. no. 1934, digital det.4a32093. Credit Detroit Publishing Co., publisher, circa 1898, photographer unprinted. The inspected cyanotype shows several steam vessels, people, an inclined levee and earlier truss crossings. U.S. rights basis is the documented copyright deposit and 1899 catalogue listing, long out of term. No current matched image, public camera anchor or Photo Point. [7–8]
+*Winona, Minn., the levee below the bridge*, c. 1898. Detroit Publishing Co., publisher; photographer unlisted. Library of Congress, Prints and Photographs Division, Detroit Publishing Company Collection, LOT 12687 no. 2, LCCN 2016802780, digital file det.4a32093. The Library records the cyanotype and its appearance in the publisher’s 1899 catalog and lists no known restrictions on publication. This is the historic landing, not the building you enter to visit the gallery. [7]
 
 ## 8 · Optional photo tags
 
-None proposed. The riverfront and sensitive ground stay outside the itinerary.
+None. The historical frame does not invite a matching photograph from the shoreline.
 
 ## 9 · Sources
 
@@ -46,7 +56,11 @@ None proposed. The riverfront and sensitive ground stay outside the itinerary.
 8. https://www.dot.state.mn.us/historicbridges/5900.html
 9. https://npgallery.nps.gov/AssetDetail/NRIS/98001220
 10. https://winonamn.gov/DocumentCenter/View/3648/Education-Plan---Winona-HPC-2015?bidId=
-11. https://www.winonamn.gov/DocumentCenter/View/2314/Downtown-Final?bidId=
+11. https://winonamn.gov/DocumentCenter/View/2314/Downtown-Final?bidId=
+12. https://winonahistory.org/the-houser-family-and-black-heritage/
+13. https://winonahistory.org/visit/on-exhibit/
+
+14. https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=160%20Johnson%20St%20Winona%20MN%2055987&benchmark=Public_AR_Current&format=json
 
 ## 10 · Locator
 
@@ -54,15 +68,15 @@ None proposed. The riverfront and sensitive ground stay outside the itinerary.
 |---|---|
 | Stable site name | Winona River Trade and Winona County History Center |
 | Town | Winona |
-| Public anchor | Winona County History Center |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | 98001220 (Third Street commercial district context) |
+| Public anchor | Winona County History Center, 160 Johnson Street |
+| Latitude | 44.05253 (approximate) |
+| Longitude | -91.63945 (approximate) |
+| Coordinate source | US Census Geocoder exact address match, interpolated on TIGER/Line 31662553 [14] |
+| Coordinate scope | Johnson Street address-range reference only, not the door or a surveyed point; no historic camera, shoreline or sensitive-ground pin |
+| National Register reference | 98001220 (armory is a contributing property in the commercial district) |
 | HMdb marker ID | |
 | Archives West ARK | |
-| Archive collection identifier | MNHS P1434, Orrin F. Smith and Family Papers |
+| Archive collection identifier | MNHS P1434 (Smith family); LOC LOT 12687, no. 2 (photo) |
 | Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/98001220 |
 | Governing CFR/agency specification | |
 | Official manager/operator | Winona County Historical Society (visitor anchor) |

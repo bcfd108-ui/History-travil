@@ -1,14 +1,14 @@
-**1. Trip gate — Drive up to city-managed Cimarron Crossing Park on the south side of Cimarron. Short walk within the signed public park to the interpretation, daylight and clear footing only. Exterior only. No ford, riverbank descent, or historic conflict ground. Current park hours and day-of conditions are unposted in the sources checked November 19, 2026. Read remotely if access is closed or the low ground is unsafe. [1,2]**
+**1. Trip gate — Drive up to city-managed Cimarron Crossing Park on the south side of Cimarron. Short walk within the signed public park to the interpretation, daylight and clear footing only. Exterior only. No ford, riverbank descent, or historic conflict ground. Current park hours and day-of conditions are unposted in the sources checked December 21, 2026. Read remotely if access is closed or the low ground is unsafe. [1,2]**
 
 # Cimarron Crossing — A letter at the Arkansas
 
 ## 2. The story
 
-**A road with a decision in it.** The Santa Fe Trail ran west along the Arkansas. At the middle ford, travelers could leave the river corridor for the Cimarron route, while the Mountain Route continued west. Louise Barry brought together guidebooks that called this ford different things. The term Cimarron Crossing appears regularly in her tables for the 1860s. This was a crossing of the Arkansas River near present Cimarron, Kansas. The Cimarron River was elsewhere on the route. [2,3]
+**A letter from the crossing.** “The river is very high,” Mabillion W. McGee wrote to Adam Hill on June 17, 1867. McGee was writing from Cimarron Crossing. Freighter Charley Parker had brought him news of the previous day’s violence; the letter carried that news to a family. McGee names Curtis Hill, but several of the other people appear only as a Frenchman and Mexicans. The letter tells us what reached McGee and what he passed on. It does not give us every name or the voices of the Native people whose homeland the wagon road crossed. [2,3]
 
-**Who worked at the fork.** Brothers William and John Francis “Frank” Hartwell had tried a stage ranch farther east. William’s reminiscences, reproduced in Barry's study with editing, associate their move with a stage superintendent's need for a ranch at the crossing. The ranch opened in 1866. Its people supplied travelers and tended animals. The NPS reproduces the site's interpretive description of sod roofs, a corral and stables. What the traveler sees now is a municipal park and interpretation. The station’s dimensions and fabric come from the record. [2,3]
+**Why a ranch stood here.** Beyond the Arkansas, the Cimarron route turned southwest; the Mountain Route continued west along the river. The crossing near today’s town was of the Arkansas, not the Cimarron River. Louise Barry’s study compares travelers’ records showing that even the main ford moved over time. William Hartwell later recalled that a stage superintendent needed a ranch at the crossing. He and his brother Frank were among those who opened it in 1866. Animals needed tending, travelers needed supplies, and timber was scarce. The park’s interpretation describes sod roofing and a corral with stables. That is a record of the ranch, not a list of surviving structures. [2,3]
 
-**A family has to be told.** Mabillion W. McGee wrote from Cimarron Crossing to Adam Hill on June 17, 1867, after learning about a fatal incident the day before from freighter Charley Parker. The letter’s physical observation was plain: “The river is very high.” His account of the violence was partly relayed from Parker. The letter names Curtis Hill and identifies other people as a Frenchman and Mexicans without supplying their full identities. Its list of absences shows where the traveler record goes silent. The NPS places the episode amid territorial expansion into Native homelands. The military and settler accounts do not supply the Native participants’ own voices. Quiet reflection leaves that evidentiary gap visible. [2,3]
+**What you can see today.** From the signed public park, read the exhibit and look toward the river if it is visible from dry ground. The ranch once stood in this area. The modern channel does not tell you where the wagons crossed, and the letter does not give you a place to search for the people it names. It gives you a reason to stop and read. [1–3]
 
 ## 3. Then / now
 
@@ -50,7 +50,7 @@ Quiet reflection only.
 
 ## 9. Source list
 
-1. https://www.cimarronks.org/page/cimarron-crossing-park
+1. https://www.cimarronks.org/o/cimarron/page/cimarron-crossing-park
 2. https://www.nps.gov/places/cimarron-crossing-park.htm
 3. https://www.kansashistory.gov/p/kansas-historical-quarterly-the-ranch-at-cimarron-crossing/13237
 

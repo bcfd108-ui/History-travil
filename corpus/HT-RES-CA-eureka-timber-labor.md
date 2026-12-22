@@ -16,15 +16,11 @@ This museum is not a surviving mill interior. No present exhibit about the narra
 
 ## 2. The story
 
-**One-minute hook:** great timber operations also depended on repetitive, exhausting work that left fewer monuments than a mill owner's house.
+P. J. Rutledge was fifteen when he went to work in the woods in 1889. At the creek he could not fill one canvas sack all the way before turning the pack animal. The weight would tip the saddle. He remembered filling the sacks a little at a time, then taking the water uphill to tubs set out along the logging chutes and skid roads. When the sacks were empty, he went back down for another load. [4, printed p. 7]
 
-**P. J. Rutledge**, interviewed in **Eureka in March 1953 by John Larson** for the Forest History Foundation, recalled entering woods work at fifteen in **1889**. His first job supplied water, repeatedly, through a long working day. His concise memory is **“It kept me busy”**. He described about eleven hours of work within a twelve-hour camp-to-operation day. [4, printed p.7]
+Rutledge told that story to John Larson in Eureka in 1953. The day he remembered ran about twelve hours from leaving camp to getting back, with around eleven hours on the job. The family had arrived in Eureka in 1883; he joined Dolbeer and Carson in 1898 and later became a foreman and superintendent. He was remembering his first work from the other end of a long career. [4, printed pp. 7, 10]
 
-Rutledge also recalled arriving with his family in Eureka in **1883**, joining **Dolbeer and Carson in 1898**, and later advancing to foreman and superintendent. [4, printed p.10] This is therefore a worker's youthful memory told by a man who later held management authority, not a representative voice for every employee or household.
-
-The transcript was read; audio was not heard. The narrative emphasizes effort and time, not machinery operation. It supplies no historical logging technique to try and no directions to the place where he worked.
-
-**Original interpretation:** a visitor can admire a finished building and still ask who carried, cleaned, fed, repaired and repeated the work that made production possible. The story's payoff is a change in attention, not a machine demonstration.
+The transcript gives the lumber story a piece of work that seldom gets its own photograph: a boy and a pack animal making the same climb until the day was over. It is Rutledge's account, not a description of every camp or an invitation to visit one.
 
 ## 3. Then / now
 

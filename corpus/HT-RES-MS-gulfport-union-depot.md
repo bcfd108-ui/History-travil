@@ -1,41 +1,34 @@
+# Gulfport Union Depot · Two railroads under one roof
+
+Mississippi · OP24 · Story and first photograph for Dash review · December 14, 2026
+
 ## 1. Trip gate
-**Rail operator checked November 21, 2026 [1] — Gulfport’s public station approach at 1419 27th Avenue is the land-side exterior anchor; ordinary museum hours are unverified. Use only the signed non-track approach in daylight and safe weather, check for construction or storm closures, and leave platforms, rails and shore outside this short visit.**
+Use the signed street-side approach to Gulfport's Amtrak station at **1419 27th Avenue**. This is an exterior stop; it does not take you onto an active platform, across tracks or inside the depot museum. Current walk-up museum hours are not verified. [1–3,6–7]
 
-# Gulfport’s Union Depot and the passenger railroad that returned
+## 2. The story
+The roof at Gulfport's depot turns a corner. Its deep eaves follow the bend, sheltering people waiting along the two wings. That turn is a clue to the building's job. The Louisville & Nashville ran along the coast between New Orleans and Mobile. The Gulf & Ship Island brought a line down from Jackson through Hattiesburg. When the depot opened in 1904, both railroads used it. The postcard says L & N; the name on the card tells only half the story. [2–3,8,11]
 
-*On Old Ground · Mississippi OP24 · Labeled research draft.*
+The railroad from Jackson did not arrive all at once. The district history records a project that repeatedly stalled before Joseph T. Jones and his Bradford Construction Company put money behind it in the 1890s. The line reached the coast around 1900. By the 1904 Sanborn maps, the busiest commercial blocks were already concentrated between 13th Street and the tracks on 26th and 27th avenues. The nomination traces that growth to the depot's doorstep: the new city put stores close to where travelers got off. [2]
 
-## 2. Story
-Two railroads gave Gulfport its defining junction. The Louisville & Nashville route ran east-west along the Gulf Coast. The Gulf & Ship Island Railroad carried traffic between Gulfport and the Mississippi interior. The original district nomination traces a struggling effort that gained capital under Joseph T. Jones and his Bradford Construction Company in 1895. Its account puts the completed line to Jackson in 1900 and the developed port’s official opening in 1902. The union station that opened in 1904 served passengers traveling on both lines. [2, 3]
-
-A junction also made architecture. Amtrak’s station account describes two wings and a curved junction where passengers waited. Deep eaves gave shelter along the old platform sides. The district record distinguishes the depot from a surviving train shed moved from its original place. This is a building that had to answer for two directions of travel. It shaped the business blocks that grew around it, beyond the physical room where travelers waited. [1–3, 8]
-
-Katrina damaged the historic commercial district. The later district boundary and inventory reflect the surviving buildings. For passenger rail, a different public record makes the next date precise: Amtrak’s new schedule gave August 18, 2025 as the effective date of Gulf Coast passenger service. In its first-anniversary report, Amtrak executive Jennifer Mitchell credited “Amtrak train, engine, on-board and maintenance teams.” This contemporary operating voice identifies the people needed to provide service. The date does not reopen the historical-society museum. [2–5]
+The old passenger shed survives in a different position. The brick depot itself is still at the junction, although the buildings that handled freight did not survive. A new chapter began on August 18, 2025, when Amtrak restored passenger service to Gulfport on its Gulf Coast route. That brought travelers back to the address; it did not automatically reopen the old waiting rooms. [1–4]
 
 ## 3. Then and now
-The former waiting-room building and the railroad operator’s active station are associated with the same address. The rail operator lists passenger service with a platform and no station shelter. The state inventory and historical society identify a museum in the depot. The exterior can be read from the ordinary signed public approach. Keep the route there. The historical society interior’s current walk-up access is unresolved. [1–4, 6, 7]
+In the archive photograph, the braces under the roof stand out against the brick wall. The district survey records the same detail: braces support the long overhang on the one-story, L-shaped building. Look for that bend and the rhythm of the braces from the street side. The old photograph was taken from the railway side and should not be used to retrace the photographer's position. [2,11]
 
-## 4. Surviving features and access
-| Feature | Access class and evidence |
-|---|---|
-| Union Depot exterior | Public exterior from the station’s signed street-side approach during ordinary access. [1–3] |
-| Historic waiting-room and museum interior | Interior hours held. No directions to a closed or appointment-only room. [1, 6, 7] |
-| Passenger shed | Historic fabric in a changed position. Consider only if visible from the same public, off-track approach. [2] |
-| Active platforms, rights-of-way and harbor | Excluded from the historic visit. [1, 2, 8] |
+## 4. What survives
+The brick depot is the 1904 building. The separate train shed was relocated and is not the depot. The signed Amtrak approach is the public anchor; the old station museum has its own access rules and no verified walk-up hours. [1–3,6–7]
 
-## 5. Public progression
-Use the signed land-side passenger approach and stay outside the active railroad area. From the public approach, look for the building’s change of direction and the eaves that sheltered passengers. End at **Where Two Lines Met**, reading how the union station brought an east-west railroad and a route from the Mississippi interior to one set of waiting rooms. If the approach is closed, defer the stop and use the state photographs and Amtrak description remotely. [1–3]
+## 5. A short visit
+Stop on the public street side and look along the roof until it turns. Then look back toward the nearby commercial blocks. What seems like a small bend in a building explains why two lines, a depot and a business district grew up against each other. If the approach is closed, use the archive photo and district inventory instead. [1–2,11]
 
-## 6. Gaps and disagreements
-- Visit Mississippi’s directory prints an internally inconsistent “10 pm – 3 pm” span. The historical society’s operator page gives an image and navigation with no readable current hours text. Amtrak verifies the passenger approach, not museum operation. The similarly named Gulfport History Museum in Florida is a separate institution. [1, 6, 7, 9]
-- The 1904 depot date and 1985/2011 district records refer to the standing depot and its historic context. The return of passenger trains in 2025 is a separate documented service event. Earlier railway employee testimony, construction records and precise fabric changes remain open. [2–5]
-- No individual railroad workers from the 1904 building crew were identified. No period depot photograph with item-level public-domain status was verified. The Library of Congress photograph of the railroad company’s office documents another building. [2, 10]
+## 6. What the records don't tell us
+The state archive does not give an exact exposure date or identify the photographer. The two railroad names are documented; the workers who built the depot are not named in the sources used here. The 2025 service date is not a museum reopening date. The university's separate postcard scan with restricted reuse was not used. [2,4,6–7,11,13]
 
-## 7. Historical photograph
-No frame adopted. The state nomination’s modern reference photograph and the historical society’s site image lack the independently verified historical public-domain record required here. The Detroit Publishing railroad-office item is a different site. No Photo Point assigned. [2, 6, 10]
+## 7. Photo record
+First photograph: *L. and N. Depot, Gulfport, Miss.*, postcard photograph, exact date unknown (archive catalog: 19xx). Mississippi Department of Archives and History, Railroad Depot Post Card Collection PI/1987.0009, 77365_photo. Public domain per the holding archive. Courtesy of the Mississippi Department of Archives and History. This is an archival rail-side view of the Union Depot, not the Illinois Central depot, the railroad offices, a museum interior, or a visitor approach. [2,11–13]
 
-## 8. Optional observations
-No visitor prompt while station and museum operations have different current status. Stay within the ordinary public approach.
+## 8. Optional observation
+From the public approach, compare the two wings. No marked photo point or contribution requested.
 
 ## 9. Original sources and operator records
 1. Amtrak current Gulfport station and scope — https://www.amtrak.com/stations/guf
@@ -48,6 +41,10 @@ No visitor prompt while station and museum operations have different current sta
 8. Amtrak-sponsored Great American Stations depot account — https://www.greatamericanstations.com/stations/gulfport-ms-guf/
 9. Separate Florida institution, used only for alias exclusion — https://www.gulfporthistoricalsociety.org/ghm/
 10. LOC railroad company office frame, separate building — https://www.loc.gov/item/2016809667/
+
+11. MDAH item: https://da.mdah.ms.gov/series/71333/detail/532058
+12. MDAH collection reuse and credit: https://da.mdah.ms.gov/series/71333/gentech
+13. Separate restricted university scan, excluded: https://scholarsjunction.msstate.edu/mss-lampton-images-ms-coast/618/
 
 ## 10. Structured locator
 - Stable site name: Gulfport Union Depot and Museum of History

@@ -1,107 +1,66 @@
-# Kanab film workers: the town behind the picture
+# Kanab film workers: after the cameras left
 
-Division UT • OP05 • Local research draft • Checked 19 November 2026
+## 1. Start in town
 
-Public museum and published testimony only. No private ranch, abandoned set, lodging-room or industrial access; no upload, outreach or route activation.
+The place to start is the [Kanab Museum](https://www.kanabmuseum.org/plan-your-visit.html), in the Deanna P. Glover Building at 13 N 100 E. Its permanent exhibits are free. The museum posts 10 a.m. to 5 p.m. Monday through Wednesday, Friday and Saturday, with Thursday and U.S. holidays closed. It does not list Sunday hours. Check the posted calendar before making a special trip. Parking is described by the operator; a step-free route has not been verified here.
 
-## 1. Trip gate
+This is a story about a town that worked on movies. It does not require finding the place a camera stood. If the museum is closed, read Trevor Leach’s interview instead. It is something you can take with you without needing a ticket, an unlocked door or an invitation onto a ranch.
 
-**Primary public anchor: Kanab Museum, 13 N 100 E, Kanab, Utah 84741, in the Deanna P. Glover Building.** The operator publishes free permanent-exhibit admission and Monday, Tuesday, Wednesday, Friday and Saturday hours of **10 a.m.–5 p.m.**, with **Thursday closed and all US holidays closed**. Sunday is omitted, not confirmed open. Parking is described in front, with additional parking behind the city office on 100 North. [1]
+## 2. The work of making a town disappear
 
-This is the preferable winter anchor because it supplies a specific public interior and operator schedule, not a presumed-open film landscape. No seasonal closure is stated on that page, but absence is not a guarantee: actual holiday dates, weather disruption and step-free access remain unverified. Its contact page invites accessibility questions but does not itself certify the route. [2] No inquiry was made. Use a daylight arrival as a planning preference; this dossier does not invent a daylight-only rule.
+A movie company had finished with its version of Jerusalem. Trevor Leach still had work to do. He and Johnny McAllister and McAllister’s son Ken took a cleanup contract on the set, Leach told interviewer Marsha Holland in Kanab in 2002. Audiences would see the walls as part of another country and another age. For the men left to clear them, those walls were a job in southern Utah. The [published transcript](https://contentdm.li.suu.edu/digital/api/collection/GSENM/id/1837/download#page=28) is the record of his recollection, not a surviving contract.
 
-**Little Hollywood Movie Museum is a separate, conditional option.** Its operator lists **297 W Center Street**, a back-lot museum reached through the Trading Post, current displayed hours **9 a.m.–10 p.m.**, and no admission charge with a suggested adult donation. [3] Regional tourism instead says March–December; state tourism says year-round 9–5. [4,5] That disagreement blocks a dependable winter visit promise, especially January/February. Do not transfer the Kanab Museum's hours to it.
+Leach worked cattle and took film jobs. His account moves between those worlds because that was how he made a living, not because he thought ranching belonged to the past and movies to the future. He remembered long days and poor pay before union membership. That qualification matters. A film crew could bring more business to town without every person on its payroll getting the same share. There is no wage sheet in the interview, and Leach was talking about his own experience.
 
-**Online fallback:** Southern Utah University's published oral-history transcript below can supply the worker story even when a museum visit is not confirmed.
+Marve Adams came to the movies from another trade. In a 1993 interview with reporter Nicole Bonham, he was identified as a carpenter who spent 35 years as a grip. A grip helps handle the equipment that makes a shot possible. It is a different job from being in the frame and different again from what Leach did after a company packed up. Put those two accounts side by side and a word like “extras” stops being a catchall for everybody who worked on a picture.
 
-## 2. The story
+Dennis Judd had yet another way in. He worked as a teenage bellhop at the Parry Lodge, appeared as an extra and brought experience with livestock from his ranching family. In a published account with Lynn Johnson, he recalled getting into the Teamsters at seventeen and making good money on movie days. His account does not cancel Leach’s. The two men were describing their own jobs and circumstances. Their stories offer a better question than whether movies were simply good or bad for Kanab: what work could you get, under what terms, and what did you go back to when there was no picture?
 
-**One-minute hook:** the person who helped create a film's illusion still had a livelihood outside the frame. Kanab's movie history belongs to local labor, not only visiting stars.
+The Parry family had already put together much of what a production needed. They knew how to move visitors around the region before they were in the business of moving movie crews. The [Parry Lodge nomination](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/02001734_text) traces the brothers’ transportation business, the purchase of the Johnson house in 1928 and the opening of the lodge in June 1931. The lodge was not just a place to put actors to bed. The business could put a company in touch with craftspeople, local extras and people who could supply animals. It could take meals out to people who could not leave a day’s work to come back to town.
 
-**Trevor Kenneth Leach**, interviewed in Kanab by **Marsha Holland on July 17, 2002**, described combining cattle work with movie jobs. On printed pages 22–23 he recalls long working days before union membership, and says, **“Before that we didn't get much pay.”** He also names **Johnny McAllister and his son Ken** as partners in a set-cleanup contract. [6] This is his firsthand testimony in a university-hosted transcript, not independently checked payroll or contract evidence. Relevant text was read; audio was not heard.
+Nobody needed to know how to make a whole movie to make an indispensable part of one. Somebody knew the country and could carry people through it. Somebody could work with animals or build what the camera needed. Somebody could keep a crew fed. And when make-believe walls were no longer needed, somebody still had to clear them away. The film was what the visitor bought a ticket to see. The work that held it up is the part you can come to Kanab to learn about.
 
-The interpretive point is the overlap between existing skills and temporary production work. Ranching, transport, construction and cleanup are not background color when they are how a production happens. This is an original framing, not a claim that every local household had the same experience.
+## 3. Then and now
 
-A second named worker, **Marve Adams**, described his local film career in Nicole A. Bonham's 1993 newspaper reporting. The article identifies him as a carpenter who spent 35 years working as a grip and records his recollections of production work. [7] That published firsthand interview material supports a labor-centered reading, although its film chronology contains errors and should not be copied wholesale.
+The Parry Lodge is a surviving place tied to that business. Its historic name is useful here because it connects Judd’s bellhop job and the crew logistics to an actual building. The museum named above is a different place. It tells the town’s history; it is not where the film work described by Leach took place. A stay at the lodge is not necessary to make this stop, and no private lodging rooms are part of it.
 
-## 3. Then / now
+A film set also needs a different kind of reading from a historic building. The [Little Hollywood Movie Museum](https://www.littlehollywoodmuseum.org/) describes material from films among the objects it presents. [Regional tourism](https://www.visitsouthernutah.com/attractions/little-hollywood-museum/) describes a later arrangement of brought-together sets. A piece used in a movie can be real as a film artifact after it has been moved, without being original to the ground it sits on. That difference is the point of looking at it.
 
-Kanab Museum identifies filmmaking as part of its historical remit and describes its artifact and archive holdings. [8] Its exhibits page currently says there is **no special exhibit**; it does not establish the display of a Leach transcript, Adams photograph, payroll sheet or particular grip tool. [9] Bring the published account as context rather than promise a specific object on a wall.
+If you encounter an image of the Parry Lodge sign, read it the same way: it can document the look of a place that served the movie business, but it cannot tell you what a set hand earned or show what the building looked like during a particular production.
 
-At Little Hollywood, the operator describes actual film-set material, including the homestead set from *The Outlaw Josey Wales*. [3] Regional tourism calls the presentation a reconstructed old-town setting assembled from brought-together sets. [4] These descriptions can coexist: an authentic set component can be relocated and arranged within a later museum landscape. Neither makes the museum yard the original filming location or an authentic nineteenth-century settlement.
+## 4. What can actually be seen
 
-Historic ranches, old sets, canyon locations and hotel rooms mentioned in film histories are not added stops. A title's location credit is evidence of past production, not current public access.
+The scheduled public interior here is the Kanab Museum. The institution covers local filmmaking, but its website is not a cabinet-by-cabinet inventory. Neither the presence of a Leach transcript on display nor a particular grip’s equipment has been established. Ask the labels to tell you what the object is before expecting them to tell you who made it or what a crew did with it.
 
-## 4. What's still there
+Little Hollywood is a separate, optional interpretive stop at 297 W Center Street. The operator, regional tourism and [Utah tourism](https://www.visitutah.com/places-to-go/cities-and-towns/kanab/little-hollywood-museum) do not agree on the hours or seasonal pattern. Do not plan a winter day around access without fresh confirmation. Enter only the visitor areas actually open. None of the accounts below establish access to an old filming ranch, an abandoned set or a canyon route.
 
-- **Public scheduled interior:** Kanab Museum, subject to the operator's holiday and opening rules. [1]
-- **Conditional public interpretive yard:** Little Hollywood, only during independently confirmed opening and within marked visitor areas. Its set structures are exhibits, not invitations to climb, enter closed rooms or test their construction. [3–5]
-- **Digital primary evidence:** the SUU transcript remains the independently accessible story source used here. [6]
-- **Unverified:** original film-work structures still standing at their original locations, public access to former working ranches, or the present condition of privately held film artifacts. No such field route is supplied.
+## 5. One way to make the visit
 
-## 5. Trip-shaped stop progression
+Start at the museum when it is open. Look for one name in the record that is there because of work rather than fame. It might be a maker’s name, a person identified in a photograph, or a photographer whose name survives while the subjects’ do not. If the film material is not on display, the town exhibits still put the local trades in context.
 
-1. **Choose the open public anchor first.** Do not start with a pin for a ranch or a photograph of a ruined set. If winter opening is uncertain, use the transcript instead.
-2. **At Kanab Museum, if open:** begin with town context and the actual labels available. Notice whether a film item credits a maker, employer or worker as well as an actor. Do not assume a film-specific display exists merely because the website discusses films.
-3. **Read the worker's account alongside the glamour.** Consider what information an employment record could add that a poster cannot: task, time, compensation and whether work continued between productions. This is a source-reading exercise, not an instruction to seek private personnel records.
-4. **Optional second setting only after its gate is cleared:** at Little Hollywood, distinguish a labeled film-used object from its modern museum placement. A relocated component can still be meaningful without pretending it stands where the camera stood.
-5. **Finish on the strongest story moment:** ask who was still working when the audience's imagined story ended. The local labor behind the picture is the payoff. No stunt, destructive-work demonstration or set re-creation is part of this stop.
+Then read a page of the Leach transcript. Think about the difference between being hired to make something stay in the frame and being hired to take it away. It is a distinction that can change what you notice in an ordinary photograph of a finished set.
 
-## 6. Honest gaps and conflicting dates
+If the second museum is open and you choose to visit, compare an item’s stated film use with where it stands today. The label may tell you which film an object was in without identifying the crew that built or moved it. A missing credit is not evidence that nobody local worked on it.
 
-Leach's view of why production declined is his retrospective interpretation, not a settled economic explanation. His pay recollection has no supplied year or inspected pay record. The transcript contains hazardous cleanup descriptions; this dossier deliberately supplies neither methods nor locations for reenactment or recovery. [6]
+## 6. What the record leaves open
 
-The 1993 article places *The Greatest Story Ever Told* filming in 1969; Kanab Museum's film list uses 1963. [7,10] These do not reconcile production versus release dates. Do not choose one silently or use this discrepancy to discredit every worker recollection. The exact film chronology needs primary production documentation.
+Leach’s testimony was recorded decades after the work. The transcript gives his voice and the names of two fellow contractors; it does not give their pay records, the full crew or a complete schedule. Adams’s interview is useful for his own working life. The newspaper article around it and the museum film list give different years for the production Leach names. The source disagreement is not resolved by choosing the best-known release date. No production year is assigned here. Sources similarly differ on the year of the early Tom Mix production; the sequence of transportation, lodging and crew support does not depend on settling that date.
 
-Winter museum hours conflict as described above. No real-time door check, phone call, accessibility verification or current exhibit inventory was obtained. The **Once Upon a Time in America Museum** is another institution, not an alternate name for either anchor. Its operator page simultaneously says closed for winter and gives December 12 as the season's last day with December 13 closure and an unset 2027 reopening. That internally awkward wording is not clearance to visit. [11]
+## 7. Ground and access
 
-No published local worker voice stands for all residents, and movie Westerns are not documentary accounts of Native communities. Tribal perspectives require their own published sources before being added; no cultural-site directions are included.
+Use the museum’s printed address, not a pin from a Western’s location list. This entry retains its existing public anchor and does not establish surveyed entrance coordinates. The film history and the visitor boundary are separate.
 
-## 7. Photo record
+## 8. One thing to look for
 
-**Historical candidate:** the 2006 newspaper oral-history excerpt page carries an early Kanab meeting-house image credited to Deseret Morning News archives. It is contextual town imagery, not a verified film-crew photograph; no stable image identifier, photographer, capture date or reuse license was established. [12]
+When a label names a film, see whether it also names a job. A poster can tell you who got top billing; a work record could tell you who built a wall and who was still there after the last shot. Those are different kinds of evidence. There is no hunt, answer key or private stop.
 
-**Better research target, not obtained:** a film-crew or payroll-associated image identifying local workers. The sources read here do not provide an inspected, rights-cleared example suitable for a then/now pair.
+## 9. Sources
 
-**Photo Point (APPROXIMATE):**
-
-State tourism prints museum GPS coordinates, but does not establish an exact public entrance or camera station. [5] They are deliberately not promoted into the locator. No matched historical/current photo pair, image inspection or reproduction permission is claimed. Museum object photography and publication rights require separate confirmation; ownership of a set does not imply ownership of film stills.
-
-## 8. Candidate finds
-
-**Inactive object-reading prompt:** if an actual public label is present, does it identify the object's film use, its maker and whether it was moved?
-
-**Answer:**
-
-**Onsite question:** what evidence distinguishes a film-used component from a reconstruction, and does that record identify any local worker?
-
-No answer key, stamp, stunt challenge or chained route is activated. Do not gather fragments from sets or former locations. If future interpretation introduces injury, exclusion or loss, treat that material as reflection, not a scored hunt.
-
-## 9. Source list
-
-[1] Kanab Museum, public visiting rules and printed address. https://www.kanabmuseum.org/plan-your-visit.html
-
-[2] Kanab Museum, accessibility inquiry route, not accessibility certification. https://www.kanabmuseum.org/contact.html
-
-[3] Little Hollywood Movie Museum operator, collection claims and published hours. https://www.littlehollywoodmuseum.org/
-
-[4] Regional tourism, reconstructed setting and seasonal claim. https://www.visitsouthernutah.com/attractions/little-hollywood-museum/
-
-[5] Utah tourism, conflicting year-round hours and general museum GPS. https://www.visitutah.com/places-to-go/cities-and-towns/kanab/little-hollywood-museum
-
-[6] Southern Utah University, Trevor Leach oral-history transcript, July 17, 2002, interviewer Marsha Holland; printed pp. 22–23, PDF pages 28–29 counting first page as 1. https://contentdm.li.suu.edu/digital/api/collection/GSENM/id/1837/download
-
-[7] Nicole A. Bonham, direct reporting including Marve Adams interview, November 1, 1993. https://www.deseret.com/1993/11/1/19074166/kanab-area-s-love-affair-with-film-started-in-24/
-
-[8] Kanab Museum, institutional remit. https://www.kanabmuseum.org/
-
-[9] Kanab Museum, current special-exhibit status. https://www.kanabmuseum.org/exhibits.html
-
-[10] Kanab Museum, film list; not public-location access evidence. https://www.kanabmuseum.org/films.html
-
-[11] Separate museum operator, season and closure wording. https://www.onceuponatimeinamericamuseum.com/visit
-
-[12] Deseret News, April 21, 2006, published oral-history excerpts and image credit; Leach's film passage belongs to Leach, not the following interviewee Jack Chynoweth. https://www.deseret.com/2006/4/21/19949234/history-project-participants-talk-about-lives/
+- Southern Utah University, [Trevor Kenneth Leach interview by Marsha Holland, July 17, 2002](https://contentdm.li.suu.edu/digital/api/collection/GSENM/id/1837/download#page=28), printed pages 22–23; recollection, not audited payroll.
+- Nicole A. Bonham, [Marve Adams’s interview in the Deseret News, 1993](https://www.deseret.com/1993/11/1/19074166/kanab-area-s-love-affair-with-film-started-in-24/), used for the worker’s account, not as a definitive production calendar.
+- Lynn R. Johnson, [published Dennis Judd testimony, 2016](https://archive.sltrib.com/article.php?id=3107857&itype=CMSID). The interview informs the story; no newspaper photo is reused.
+- National Register [Parry Lodge nomination, NRIS 02001734](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/02001734_text), Section 8; [BYU Parry family papers finding aid](https://archives.lib.byu.edu/repositories/14/resources/743), collection scope, not a claim to have inspected every paper.
+- Kanab Museum: [visit](https://www.kanabmuseum.org/plan-your-visit.html), [exhibits](https://www.kanabmuseum.org/exhibits.html) and [film list](https://www.kanabmuseum.org/films.html). [Little Hollywood operator](https://www.littlehollywoodmuseum.org/), [Kane County tourism](https://www.visitsouthernutah.com/attractions/little-hollywood-museum/) and [Utah tourism](https://www.visitutah.com/places-to-go/cities-and-towns/kanab/little-hollywood-museum) checked separately for conflicting access information.
 
 ## 10. Locator record
 

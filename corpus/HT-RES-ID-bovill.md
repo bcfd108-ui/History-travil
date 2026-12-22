@@ -2,23 +2,24 @@
 Division ID hunt-catalog Wave 1 • Research draft • Checked November 20, 2026 UTC
 Built from the original app's Bovill record; standalone Idaho entry, no route activated.
 
-Not a mill town — a junction town. Bovill existed to move logs out of the finest white pine stands in North Idaho, and more logging crews shipped out of it than any town around. The prime cut was done by about 1930. The town is still there.
+Logging crews left Bovill for the woods, and trainloads of logs came back through. Its work was different from the sawmill town up the road.
 
 ## 1. Trip gate
 The visit is Bovill's main street: Bovill, Idaho, in Latah County. The record pairs it with Elk River the same day — the junction and the mill town read as one story. The record names no hours, fees, or parking specifics for the town, and none are printed here.
 
 ## 2. The story
-The town is named for **Hugh Bovill**, an Englishman who built a hotel there in **1899**. The railroad was constructed into Bovill in **1906**, and the town's whole reason came with it. John B. Miller — Bovill's own historian, whose *The Trees Grew Tall* (1972) old-timers regarded as the record — put the distinction plainly in his 1973 oral history: Elk River was a mill town, Potlatch was a mill town, and *“Bovill was primarily a town that was set up to move logs.”* Not owned by the Potlatch Company, but established because of its forests — a junction point for the railroads in, as Miller said, the prime part of the white pine: *“there was none of it that equalled that stands that were around Bovill.”*
 
-More logging crews moved out of Bovill than out of any other town in the region — crews for Elk River and Deary operations shipped from Bovill too. The woods work ran on horses before it ran on machines: Potlatch wintered some **260 head** of draft horses across the meadow from the depot, none under a ton. Miller judged the low point at about **1930**, *“when the very hard logging of the prime timber in the near vicinity of Bovill was finished.”*
+From Main Street, it’s easy to think of Bovill as another old mill town. John B. Miller, who wrote a local history and recorded an oral history in 1973, drew a different map. Elk River and Potlatch had mills. Bovill was where crews left for the woods and timber moved onto the railroad. He remembered logging crews for Elk River and Deary shipping out from here, too. [2]
 
-The town's memory is unusually well kept: in the mid-1970s the Latah County Historical Society's Oral History Project recorded **more than three hundred interviews** with the logging generation, Bovill heavily among them — now digitized at the University of Idaho. The town counted 305 people in 2000 and 191 in 2020. Small numbers. The archive is not small.
+The railroad reached Bovill in 1906. By then Hugh Bovill, for whom the town was named, had already built a hotel. The growth Miller remembered depended on the white pine nearby and on work that continued when the woods went quiet. Potlatch wintered about 260 draft horses, by his account, across the meadow from the depot. The tracks still needed plowing. The horses still needed feeding. When the heavy cutting of nearby prime timber was mostly over around 1930, Miller remembered it as a low point for the town. [1–2]
+
+The University of Idaho has preserved Miller’s interview alongside hundreds of other Latah County voices. Main Street is still here, but people like Miller are what let us picture a town that sent hundreds of horses and crews into the woods, rather than just another place that used to have a railroad. [2]
 
 ## 3. Then / now
-**Then:** a humming rail junction — horse barns, side tracks to plow out all winter, crews shipping to camps in every direction, a main street of banks, hotels, and pool halls (the street in the photo, before the fire of July 1914 rebuilt it). **Now:** a quiet town of under two hundred where the historic timber heritage still shows in the rail beds of the spur lines that hauled logs out of the woods — you walk the grades the log trains ran.
+**Then:** a humming rail junction — horse barns, side tracks to plow out all winter, crews shipping to camps in every direction, a main street of banks, hotels, and pool halls. **Now:** a quiet town of under two hundred where the historic timber heritage still shows in the rail beds of the spur lines that hauled logs out of the woods. No public access to individual grades is established here.
 
 ## 4. What's still there
-- Main street itself — stand where the historic photo was taken: the First State Bank corner and the Spokane Hotel block. The photo shows the street before the fire of July 1914 rebuilt it; the record does not establish that the pictured buildings themselves stand today — the corner and the block are the ground
+- Main Street and the surviving street pattern. A viewpoint matching the historical photograph is not established.
 - The old rail beds and spur-line grades in and around town, the physical network that moved the logs
 - Village Park, donated by Potlatch Corporation in 1994, and Caroline Park's brick-and-cobblestone 'Billy Walk'
 - Up the road: Elk River, the sister mill town — homesteaded 1897, home of the first electric sawmill in the country (1910), its mill closed in 1932 after the bigger Lewiston mill took the work
@@ -26,19 +27,19 @@ The town's memory is unusually well kept: in the mid-1970s the Latah County Hist
 ## 5. Trip-shaped stop progression
 Conditional interpretation only, not an activated route:
 
-1. **On main street:** Stand where the historic photo was taken — the First State Bank corner and the Spokane Hotel block — holding the pictured street, which predates the July 1914 fire, against the street as it stands.
-2. **On the old rail beds and spur-line grades:** Walk the physical network that moved the logs — the junction's reason, still legible in the ground.
+1. **On Main Street:** Read the storefront row in the archive photo, then look at the street from public ground. No camera point or surviving business is identified.
+2. **Rail context:** The old grades explain how the junction worked. This entry does not establish a walk on any former rail right-of-way.
 3. **At Village Park and Caroline Park:** The 'Billy Walk' and the Potlatch-donated park — the town's kept memory, in brick and cobblestone.
 4. **Paired, as the record shapes it:** Elk River the same day — the junction and the mill town read as one story.
 
 ## 6. Honest gaps and conflicting dates
-- The pictured main street is the street **before** the fire of July 1914 rebuilt it: the record's photograph shows the First State Bank building and the Spokane Hotel as they stood before that fire, and the record does not say the pictured buildings survive today. This entry names the corner and the block as the ground, and does not name the pictured buildings as standing.
+- The archive identifies the subject as Main Street before the 1914 fire, but its approximate date field says 1915. No exact date, camera point, or present-day building match is established. [3]
 - 'First electric sawmill in the country' for Elk River is the local historical record's claim, carried as such.
 - Bovill's population figures are census counts (305 in 2000; 191 in 2020) as reported in the Idaho Magazine spotlight.
 - Miller's superlatives about the white pine are a participant-historian's judgment — labeled as his, which is exactly why they carry weight.
 
 ## 7. Photo record
-**Historic photograph:** *Bovill main street* — the First State Bank building and the Spokane Hotel, dirt street in front. Credited **University of Idaho Library digital collections** in the source record. Per the record's then/now, the photograph shows the street before the fire of July 1914 rebuilt it — it is evidence of the pre-fire street, not of what stands today. The record carries a credit line only and no license; candidate remains research-only pending rights clearance.
+**Historic photograph:** University of Idaho Library, Idaho Cities and Towns Collection, courtesy Latah County Historical Society, item 02-02-2003. Cataloged as Main Street before the 1914 fire; its approximate 1915 field conflicts, so the date is unresolved. The holding record marks this image public domain. No buildings are individually identified here. [3]
 
 Modern project photo: **blank**. Photo point: **blank**. No photograph was field-matched for this entry.
 
@@ -53,6 +54,8 @@ This entry's ground carries a find of the Valley Hunt; the hunt tie lives in the
 ## 9. Source list
 [1] Idaho Magazine — Bovill spotlight city: https://idahomagazine.com/article/bovill-spotlight-city/
 [2] John B. Miller oral history (1973), Univ. of Idaho: https://www.lib.uidaho.edu/digital/lcoh/people/miller_john_1.html
+
+[3] University of Idaho Library — People on Main Street before the 1914 Fire: https://www.lib.uidaho.edu/digital/cities/items/cities1151.html
 
 ## 10. Locator record
 - Stable name: Bovill, Idaho — main street

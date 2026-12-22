@@ -1,77 +1,80 @@
-**Trip gate · checked November 20, 2026 Pacific:** The Minnesota DNR lists a public exterior interpretive and picnic area at the St. Croix Boom Site north lot, off State Highway 95. Winter plowing and day-of footing are unverified. Use the drive-up lot and short signed land-side approach only when open and safe. No riverside descent, boating, ice or industrial-property access. [1]
+# St. Croix Boom Site — Whose log was it?
 
-## 2 · Story — Sorting an entire river
+## 1 · A place to start
 
-A boom was a sorting station for something too large for a building. As drives brought logs into the lower St. Croix, a marked log still belonged to a particular owner. The boom held mixed timber while workers identified marks, measured logs and directed them into the groups that would be assembled into rafts. The landmark nomination calls the people who assembled the groups “Fitting-up crews.” Each raft linked separate woods, logging outfits and mills to one stretch of water. [2–4]
+Use the signed north parking lot at the St. Croix Boom Site State Wayside, off Minnesota Highway 95 north of Stillwater. The Minnesota DNR lists interpretive panels and a picnic area there. You don't need to go down the stairs to read this place. The work happened across a reach of river, not at a single doorway, and the old company house across the highway is a separate property. Start with the panels on the public, land-side approach. [1–3]
 
-The boom operator’s territorial charter allowed a charge of 40 cents per thousand board feet sorted, according to the National Park Service. This was a charge for handling, separate from a worker’s wage. At heavy flows the work reached far upstream. Peak backups are variously estimated at nine and fifteen miles in the federal sources, with different descriptions of what was being measured. The present river reach cannot be used to reconstruct an exact length. [2–4]
+## 2 · Story — Whose log was it?
 
-The National Park Service labor account documents a 1902 strike for a ten-hour day. Sawmills shut for about a week, and many rivermen and rafters joined in sympathy. The same account says around 200 men and boys remained at work at the boom. It describes a seasonal labor pool that included boys and young men helping support families, as well as workers passing through. The operative questions were who worked, how many hours and who could afford to stop. The article's numbers and identities are secondary evidence pending a source payroll or union roll. [4]
+Imagine a newly cut log coming down the St. Croix with hundreds of others. From the bank it looks like the next one. To the people expecting it at a mill, it belongs to somebody. A mark cut or stamped into the wood could be the difference between getting the timber you bought and trying to sort out a claim later. In the 1945 study *Minnesota Log Marks*, interview evidence and an 1881 Stillwater register show that the marks were not decoration. A crew on the river had to make them work. [2, 4]
 
-A June 17, 1914 *Stillwater Gazette* clipping, transcribed in a 2014 article, reports that Captain W. F. McGray “also hitched the last log.” It ties his first log in 1856 to the closing operation at 2:30 p.m. June 12, 1914. A separate contemporary trade report in *Commercial West* corroborates the month but does not give that hour. It printed “the river is cleared” while wondering about the river’s future commercial use. The Gazette details come from a reprint, and the *Commercial West* wording comes from the digitized July 11 issue, page 17. [5–6]
+The boom held logs within a reach while workers put them in order. People inspected marks and measured the logs; timber belonging together had to be guided into the same group. The landmark nomination names the fitting-up crews, who turned sorted material into groups usable for rafting. The work did not end when a log had been identified. It had to go into the right raft and travel from the sorting water to a mill. If a crew made a mistake while the wood was loose, the next person working with the raft inherited it. The boom company charged for sorting under its charter. That charge was not what a worker earned for a day on the river. [2, 4–5]
+
+M. J. Thornton, whom the Minnesota log-marks study interviewed, recalled a pair of stern-wheelers named the *Saturn* and the *Satellite*. A smaller boat at the bow and a larger boat at the stern could work a big raft around turns. Thornton's account describes the work after sorting. It does not say that the two boats were present at the spot in this photograph. It is useful all the same. A log had a mark the length of a hand; putting enough marked logs on the water made something that took two powered boats and practiced crews to steer. [4]
+
+Think about the workday from the perspective of the people doing the sorting. In 1902 workers at Stillwater pressed for a ten-hour day. The milling dispute and the later boom strike were not one uninterrupted action. The federal history records sympathy from rivermen during the first fight and a separate summer dispute that shut the boom. When the log works stopped, the mills that counted on wood from them could feel it. When part of the work resumed, clearance of the backlog mattered to a company that didn't want logs waiting, and the hours still mattered to people who had to do the clearing. [5]
+
+Not everyone doing the work could negotiate on equal terms. The same NPS research, citing newspapers and the state labor report, describes a dispute over hiring boys at the boom. In July 1902 a case against superintendent Frank McGray was dismissed after he promised not to employ children, according to that account. The dismissed case is not a conviction. The episode shows how the boom's working life reached families as well as mills and owners. The sources tie some of that labor to wages families needed; they do not give us every family's reasons, or a complete payroll. [5]
+
+McGray is also the person associated with the end. On June 12, 1914, he tied the last log into the last group, according to the federal account. The *Stillwater Gazette* report, known here through a later reproduction, connects him to an early log in 1856. A separate July 1914 report in *Commercial West* confirms that the boom's work had ended and wondered what commerce might come after it. The last hitch makes a memorable ending, but the small acts that came before it explain the place: recognizing a mark, moving a log, handing the sorted load to the next crew. [5–7]
 
 ## 3 · Then / now
 
-The sorting site and river belonged to an industrial network that extended to downriver mills. The present anchor is the DNR’s roadside wayside. It interprets the former works from public ground developed in part as a Depression-era recreation area. The designation file recounts a 1975 survey locating remnants after no traces had been known. Even verified archaeological remnants are different from maintained visitor paths. The company house and barn have a separate register record. [1–2,7]
+Then, the low water and islands were part of industrial ground. Today the public wayside provides a land-side place to see the setting and read about the work. The landmark file reports a survey that located remnants in 1975. That is evidence of the former works, not a statement that a visitor can walk to a surviving boom or that any wood seen in the river can be identified as boom fabric. The photograph shows the water, an island edge and the bluffs. It does not tell us what the pieces of wood in the water are. [1–3, 8]
+
+Part of the present recreation area dates to a later public works era. The panels tell an industrial story from public space that did not have the same use or boundaries when the boom was running. Treat the interpretive stop and the company's former property across the highway as distinct. Understanding one does not require entering the other. [1–3]
 
 ## 4 · Surviving features and access
 
-| Historic location or feature | Lawful physical anchor and boundary |
+| Feature | Where to stop |
 |---|---|
-| DNR wayside and open interpretive panels | **Public exterior.** Drive to the signed north parking lot and use only the short open route to land-side panels. DNR lists seasonal sanitation and no overnight parking at waysides. Skip if the lot is closed, snowed in or the route is slippery. [1] |
-| River reach, boom alignments and documented remnants | **View from ground only where visible.** The nomination and HAER document historic engineering. No crossing, descent, launch or fishing destination. [1–2,8] |
-| Company House and Barn | **Separate property, no verified public access in this draft.** The nomination establishes its historic role. [7] |
+| DNR north lot and interpretation | Signed exterior day-use approach. DNR lists panels, picnic space and seasonal sanitation. Skip if signed closed or if snow, ice or unsafe footing blocks the short approach. [1] |
+| Boom reach and islands | Look only from appropriate open public ground. The historical working reaches are not a destination to cross onto. No descent to the river, walk on ice, launch or shoreline route is part of this stop. [1–2] |
+| Company house and barn | Separate historic property. This visit does not establish public access there and does not direct a road crossing. [3] |
 
 ## 5 · Trip progression
 
-From the north lot, stop at a public interpretive panel. Read how different owners’ logs became separate rafts. Where sightlines permit, look at the broad water from the designated upper area. **Story landing — The last hitch.** Read McGray’s reported final act beside the account of crews sorting and fitting logs. If the north lot or approach is unavailable, read away from the site. [1–6]
+At the panels, start with the question of who owned a log. Work forward: the person who could read its mark, the crew assembling a group and the crew steering that group downstream. If the upper ground gives you a view of the channel, use the breadth of the river to judge why the job took more than one person. The photograph is a view of the same historic reach, not an exact standing point to reproduce. If the lot is closed, read the log-marks account and look at the photo away from the site. [1, 4, 8]
 
 ## 6 · Gaps and conflicts
 
-- The July 1914 *Commercial West* item gives 13,079,000,000 feet of logs marketed from the tributary country. DNR estimates 15.5 billion feet at the Boom Site and the landmark wording says more than 15.5 billion passed through. Geographic reach and accounting units or definitions may differ. No ledger reconciles the estimates in this draft. [1–2,6]
-- The landmark nomination describes stored logs across nine miles at peak; NPS’s logging overview describes a backup of 15 miles in the 1880s. Do not use either as a measured section for today. [2–3]
-- DNR's longitude uses a minutes figure above 60 as printed. It is not ingested or converted. Use the signed highway approach. Current plowing, shore visibility, and day-use approach beyond the panel area were not confirmed. A search returned the separate Highway 243 bridge works, which does not establish access to this wayside. [1,9]
-- Original Gazette clipping, individual payroll, and union records were not obtained. The Stillwater library newspaper inventory supplies further source leads. [4–6,10]
+- Nine miles of stored logs and a fifteen-mile backup appear in different federal sources. The descriptions need not measure the same stretch. Neither is a measured length for today’s site. [2, 10]
+- The contemporary *Commercial West* total and the DNR/landmark estimate cannot be reconciled here by assuming both used the same geographic and accounting basis. [1–2, 7]
+- The original *Gazette* clipping, individual payroll and complete strike rolls were not read. The labor narrative relies on the cited federal archival synthesis. [5–6]
+- DNR prints malformed longitude text. No public entrance coordinate is derived from it. Use the signed north approach. Winter plowing and day-of conditions are unverified. [1]
 
-## 7 · Historical photo records
+## 7 · Photographs
 
-**Held working-era candidate.** Digital Public Library of America item 2fb0fa110a11a7c471b57fa88627d5cf, *Log booms on the St. Croix River, Stillwater, Minnesota*, points to Minnesota Digital Library spl:14898 and labels U.S. rights No Copyright. Metadata was available through indexing; the collection item returned HTTP 403 locally and the DPLA page yielded only a short page shell on open. Pixels, exact photographer and date were not verified. It cannot be used as proof of this sorting site’s camera position. The federal HAER MN-36 collection is an additional surveyed-site lead; individual credit and subject were not matched for an adoption candidate. No verified then/now pair or Photo Point. [8,11–12]
+**First photo:** McGhiever, *St. Croix Islands and Boom Site*, September 26, 2012, CC BY-SA 3.0. The exact frame shows the river at the boom site and islands. This is not an image from the working boom era or a visitor waypoint. The full frame is converted to WebP without cropping. [8]
+
+**Held working-era lead:** The Stillwater collection's indexed photograph of log booms is not reproduced. A verifiable open original and exact historic coverage are still needed before using it. [9]
 
 ## 8 · Optional photo tags
 
-No participant photo path pending a human field check and Gene’s authorization. No water or industrial access is implied. Reading and planning require no contribution.
+St. Croix river reach · islands · boom history. No replication point or riverbank route.
 
 ## 9 · Sources
 
-1. https://www.dnr.state.mn.us/state-parks/waysides/index.html
-2. https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000407_text
-3. https://home.nps.gov/sacn/learn/historyculture/logging.htm
-4. https://www.nps.gov/articles/000/stcroixboom.htm
-5. https://www.stcroix360.com/2014/05/celebrating-the-last-log-100-years-later/
-6. https://fraser.stlouisfed.org/docs/publications/nfr/commercialwest/commercialwest_19140711.pdf
-7. https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_MN/80000409.pdf
-8. https://loc.gov/pictures/item/mn0146/
-9. https://www.dot.state.mn.us/metro/projects/hwy243osceola/index.html
-10. https://library.stillwatermn.gov/research-and-learn/st-croix-collection/manuscript-magazine-and-news/
-11. https://dp.la/item/2fb0fa110a11a7c471b57fa88627d5cf
-12. https://reflections.mndigital.org/catalog/spl:14898
-13. https://npgallery.nps.gov/AssetDetail/NRIS/66000407
+1. [Minnesota DNR, State Waysides](https://www.dnr.state.mn.us/state-parks/waysides/index.html)
+2. [National Historic Landmark nomination, St. Croix Boom Site](https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000407_text)
+3. [National Register, St. Croix Boom Company House and Barn](https://s3.amazonaws.com/NARAprodstorage/lz/electronic-records/rg-079/NPS_MN/80000409.pdf)
+4. [*Minnesota Log Marks*, Minnesota Historical Society](https://collections.mnhs.org/MNHistoryMagazine/articles/26/v26i02p126-137.pdf)
+5. [NPS, The St. Croix Boom, archival interpretation](https://www.nps.gov/articles/000/stcroixboom.htm)
+6. [St. Croix 360, reproduction of the 1914 closing account](https://www.stcroix360.com/2014/05/celebrating-the-last-log-100-years-later/)
+7. [*Commercial West*, July 11, 1914](https://fraser.stlouisfed.org/docs/publications/nfr/commercialwest/commercialwest_19140711.pdf)
+8. [Photographer's original and rights, St. Croix Islands and Boom Site](https://commons.wikimedia.org/wiki/File:St._Croix_Islands_and_Boom_Site.JPG)
+9. [Minnesota Digital Library, working-era photo lead](https://reflections.mndigital.org/catalog/spl:14898)
+10. [NPS, Logging on the St. Croix](https://home.nps.gov/sacn/learn/historyculture/logging.htm)
 
 ## 10 · Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | St. Croix Boom Site and north DNR wayside |
-| Town | Stillwater |
-| Public anchor | St. Croix Boom Site |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | 66000407 (Boom Site) |
-| HMdb marker ID | |
-| Archives West ARK | |
+| Public anchor | Signed St. Croix Boom Site State Wayside north lot, MN Highway 95, north of Stillwater |
+| Approximate contextual latitude / longitude | 45.084661, −92.784782 |
+| Coordinate basis | Photographer's documented camera position on the historic reach, not the visitor lot, turnoff or public route. |
+| Verified north-lot coordinate | |
+| National Register reference | 66000407 |
 | Archive collection identifier | HAER MN-36 |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/66000407 |
-| Governing CFR/agency specification | |
-| Official manager/operator | Minnesota Department of Natural Resources (public wayside) |
+| Manager | Minnesota Department of Natural Resources |

@@ -1,73 +1,69 @@
-# Milwaukee Depot, Missoula, the last transcontinental's Mission-style station of 1910
+# Milwaukee Depot, Missoula: Two doors to the same train
 
-Labeled research draft · On Old Ground · Montana · Missoula County · December 1, 2026 Pacific
+On Old Ground · Montana · Missoula County · Internal review draft · December 20, 2026
 
 ## 1. Trip gate
 
-The depot stands at 250 Station Street in Missoula — the Chicago, Milwaukee, St. Paul and Pacific's 1910 station, Mission-style with two towers and a Spanish tile roof, renovated in 1980–81 as a restaurant and bar. It is the younger of Missoula's two depots and the more theatrical: the last transcontinental railroad to reach the Pacific built its Missoula front door as a mission.
-
-**Trip gate:** Go for the latecomer's statement — a 1910 Mission-style depot with a five-story tower, built by the last railroad to cross the continent, and kept by conversion rather than demolition.
+Take the public riverfront path near the Higgins Street Bridge and look back at the brick buildings. The taller one was for people. The smaller one did the less visible work of getting baggage on and off the train. A link now joins them, but read the two buildings separately first. The station makes more sense from the old track side, where the river, the line and the city above it all fit in one look. No ticket or interior visit is needed to see that relationship.
 
 ## 2. Story
 
-The Milwaukee Road's line through Missoula was built in 1907–1909 — the Pacific extension of the Chicago, Milwaukee and St. Paul, the last transcontinental railroad built through this country (Nomination §§7–8). Its Missoula depot followed in 1910: designed by J. A. Lindstrand, a depot building of 94 by 44 feet with a baggage building of 76 by 28 feet, Mission-style in its detailing, with two towers — one of about five stories, one of about three — under a Spanish tile roof. The nominated ground is 2.58 acres at 250 Station Street. The depot's working life was the Milwaukee's Pacific extension life; its survival came by conversion — renovated in 1980–81 as a restaurant and bar, the use the nomination records. Missoula is one of the corridor's two-depot towns, and this is the younger house: the Northern Pacific's 1901 depot stands across downtown, nine years and one railroad war apart.
+A photograph held in the station operator's history shows passengers waiting to board the Hiawatha at Missoula in 1953. They stand where the edge of the railroad was a place to wait, not a place to hurry across. The list of their names has not come with the picture. We can still work out what the building was asking of them. Find the passenger part, go through the door and wait for the call. Bags had their own door and their own workroom. A station was a way of sorting the people who were going somewhere and the things that had to make the same train. [Operator's depot history](https://aws.boone-crockett.org/s3fs-public/atoms/files/hq-oldmilwaukeedepotflyer.pdf#page=1)
+
+The Milwaukee Road reached Missoula as a latecomer. Its Montana line went in between 1907 and 1909. Residents already had the Northern Pacific, and the two lines left two different depots. An architect employed in the Milwaukee's Bridge and Building Department, J. A. Lindstrand, designed this one for the new line. The depot opened the railroad's door on the river side of town, at a level below the general city streets but above the ordinary high-water level described in the nomination. The height difference is still one of the easiest things to see when you come off the bridge. It is part of why this station feels like a place apart even though downtown is so close. [National Register nomination, Sections 7–8](https://npgallery.nps.gov/GetAsset/4f31e987-4bf7-4b63-974f-e9e2a62f5277)
+
+The 1910 station was not a little rectangle with one shared door. The nomination describes a passenger building roughly 94 feet by 44 and a separate lower baggage building about 76 by 28. A worker moving luggage could stay in the short building and near the platform; the people waiting had more height, windows and a room where they could sit. Those are two kinds of space and two kinds of waiting. The buildings gave each enough room without asking the same doorway to do both jobs. This is a reading of the documented arrangement, not a reconstruction of any one worker's shift.
+
+Steel rails by a river do not require a Spanish tile roof. The Milwaukee put one here anyway. Look along the first-floor band of tall windows; then look for the smaller round-headed windows above. The window rhythm rises again into the tower. Pale concrete against brick makes it easier to see even when the light is low, and the stepped parapets make the tower stand out from both ends of the platform. That face was the railway company's greeting to Missoula. For the person hauling bags, the important measurements were more likely the height of a sill and how far the load had to travel to the cars.
+
+By the time the National Register nomination was written, the buildings were already being converted to a restaurant and bar. In 1980–81 an addition linked their interiors. An original freight delivery door gave way to a chimney; the nomination records those changes because this was not a station held still at the moment of closure. The business was a chapter in its reuse, not what you will find there today. In 1992 the Boone and Crockett Club bought the vacant complex for a headquarters. Its restoration record describes reopening transoms at the former baggage house, rebuilding some missing finishes and adapting the rooms for present-day work. A new connecting gallery opened to the public in 2010. [Club headquarters history](https://www.boone-crockett.org/boone-and-crockett-club-national-headquarters)
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry shows the depot as the nomination documents it: the Mission-style front with its two towers and tile roof. The building stands on Station Street today in its converted use — the towers and tile intact, the depot's second life as a restaurant and bar the reason the building was kept at all, which the nomination already records as the fact of its survival.
+Then, the path beside the Clark Fork brought trains up to the passenger and baggage buildings. The 1953 picture makes the space beside the building look like part of the station rather than leftover ground. The public could wait there because the railway had somewhere for the baggage, the workers and the people to go when the train came.
+
+Now, the station still has two masses and that tall tower. The current owner uses much of the complex for its own work; the connecting gallery is the part it describes as public. On the river side, walkers go by on a former rail corridor. Some interior pieces were reconstructed and some walls repaired. From the path the complex looks continuous; walking around it gives you a chance to read the connection as a later building, not an original platform or waiting room.
 
 ## 4. Surviving features and access
 
-| | |
+| Feature | How to read or visit it |
 | --- | --- |
-| Stable site name | Milwaukee Depot (Chicago, Milwaukee, St. Paul and Pacific Depot), Missoula |
-| Street address | 250 Station Street, Missoula (Missoula County) |
-| Town | Missoula |
-| County | Missoula |
-| Present use | Restaurant and bar conversion (1980–81 renovation, per the nomination) |
-| What survives | The 1910 depot and baggage building: Mission-style detailing, two towers, Spanish tile roof |
-| Coordinate source and scope | The nomination prints a single UTM reference — Zone 12, easting 271560, northing 5194590. UTM is a grid reference rather than a latitude/longitude point, so no decimal pair is printed in this entry's locator; the grid reference stands here as the record's own locator. |
+| Passenger building and tall tower | Read the larger brick block and its upper windows from the public approach. Do not assume access to offices or tower stairs. |
+| One-story baggage building | Look for the shift in scale toward the smaller block. The operator says the restored baggage house now serves as its warehouse, not as public exhibit space. |
+| Connecting Visitors Gallery | The club identifies this as the public part of the complex at 250 Station Drive. Confirm gallery-specific access if the interior matters; listed headquarters phone hours do not establish gallery hours. |
+| Riverfront | Use the designated city trail or public sidewalks. The city identifies the park segment from the depot toward Orange Street Bridge as part of the Ron MacDonald Riverfront Trail. |
+
+[City riverfront access](https://www.missoulaparks.org/Facilities/Facility/Details/Caras-Park-9)
 
 ## 5. Public progression
 
-- Reads with the Northern Pacific Depot entry as Missoula's pair, and with the Avery Depot entry in Idaho — the same railroad's canyon frame depot at the other end of its Montana–Idaho mountain line.
-- J. A. Lindstrand appears twice in this wave: here, and at Great Falls, where he designed the Milwaukee's passenger depot of 1915.
-- For the visitor, the two Missoula depots are one walk; this is the younger and taller-towered of them.
+Start outside on the river side, then find the difference between the two historic roofs before looking for the later link. If the gallery is open, use it to see how the station's spaces have been reused. If it is closed, the trail still gives you the main view. See the Northern Pacific depot as a separate stop in Missoula; its name is not interchangeable with this one. The city says the longer Milwaukee Trail only loosely follows the old line and uses easements and street rights-of-way. A railroad map is not a substitute for the public trail map. [City Milwaukee Trail](https://missoulaparks.org/183/Milwaukee-Trail)
 
 ## 6. Gaps and conflicts
 
-- **The electrification claim is not in this record:** route material for this wave carried a statement that the depot served a 440-mile electrified district between Harlowton and Avery. The nomination does not document that claim, and this entry does not print it as fact; it is carried here as unverified by the record.
-- Tower heights print as the nomination gives them — about five and about three stories; the form gives no foot measurements for the towers.
+The old catalog's Station Street text comes from the historic record; the owner uses 250 Station Drive now. Do not use the older wording to find the public approach. The nomination describes the taller and shorter towers by approximate stories, not surveyed feet. The 1980–81 restaurant conversion is historical only. The sources used here do not confirm the old catalog's proposed electrified-district mileage or the present public gallery hours. The historical passenger image establishes its own year and subject, not a reuse license for this site.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** The Milwaukee depot at Missoula looking southwest: the depot with its tall stepped-gable tower above the entrance, the baggage building beyond along the platform — photograph 1 of the set. From the National Register nomination photo set for the Milwaukee Depot (NRIS 82003175), held by the National Park Service at NPGallery.
+Robstutz, Milwaukee Depot, September 9, 2012, exact station exterior. [Original photograph](https://commons.wikimedia.org/wiki/File:Milwaukee_Depot_(2012)_-_Missoula_County,_Montana.png) · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Resized and converted to WebP without cropping. This is a preserved-depot view, not rail-era evidence. James R. McDonald's April 1980 nomination frame remains recorded as an archival source; its credit and federal custody do not establish an item-level reuse license.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 82003175 — https://npgallery.nps.gov/AssetDetail/NRIS/82003175 (photo set PDF: https://npgallery.nps.gov/GetAsset/8e894c9d-541d-4c86-8d1e-2f1d3a9d90e8)
-- Photographer: James R. McDonald
-- Date, as the record supports it: Dated by the photo set's caption card: April 1980, James R. McDonald.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `mt-missoula-milwaukee-depot-6b130e76b8.webp` — 1024 × 804 px, 115,694 bytes, SHA-256 6b130e76b876d397c1a9ed9f05de5847f781969e5d3b2eb1b9e35665e6f523fd.
-- Print credit: James R. McDonald, 1980. National Park Service, NPGallery — National Register photo set for the Milwaukee Depot, Missoula (NRIS 82003175).
+## 8. One thing to look for
 
-## 8. Optional observations
-
-The Milwaukee was the last line built and the first of the great lines to vanish, and its Missoula depot survives by the most American of routes: somebody made a restaurant of it. The nomination, filed while the conversion was fresh, treats that as preservation — and the building's towers say it was right.
+Find the place where the tall wall gives way to the low link. Try following that gap back to the 1953 view in the operator's history. What now looks like a continuous office complex was once two different working buildings with a platform beside them. You can read an operating railroad in that small interruption without a locomotive in sight.
 
 ## 9. Source packet
 
-- National Register Nomination, Milwaukee Depot (Missoula), NRIS 82003175 — National Park Service, NPGallery, with the nomination photo set.
+- [National Register nomination, 82003175](https://npgallery.nps.gov/GetAsset/4f31e987-4bf7-4b63-974f-e9e2a62f5277): structure, land, architect, 1980–81 changes.
+- [Boone and Crockett Club headquarters](https://www.boone-crockett.org/boone-and-crockett-club-national-headquarters): current address and gallery; operator's depot history for the 1953 image and restoration.
+- [Missoula Parks and Recreation](https://www.missoulaparks.org/Facilities/Facility/Details/Caras-Park-9): present public riverfront context.
 
 ## 10. Structured locator
 
 | Field | Entry |
 | --- | --- |
-| Town | Missoula |
-| County | Missoula |
-| State | Montana |
-| Latitude | |
-| Longitude | |
-| Stable site name | Milwaukee Depot, Missoula |
-| Current site or collection | 250 Station Street, Missoula |
-| Route or collection grouping | Northern Rockies corridor — main stem |
-| Search lead | Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 82003175 |
+| Site | Milwaukee Depot, Missoula |
+| City, county, state | Missoula, Missoula County, Montana |
+| Current approach | 250 Station Drive; public exterior also visible from designated riverfront |
+| Nomination grid | Zone 12, easting 271560 and northing 5194590, as printed; no datum conversion inferred |
+| Published reference point | 46.867500, −113.997500 is the 2012 camera position, not an entrance |
+| Catalog pin | Unchanged |

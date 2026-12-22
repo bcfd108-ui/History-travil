@@ -2,21 +2,20 @@
 Local research draft • KS OP02 • researched 20 November 2026 • not a published route or accepted field test
 
 ## 1. Trip gate
-**Visitable anchor:** Spring Hill ranch headquarters at Tallgrass Prairie National Preserve. Drive to designated visitor parking and take the short public walk to the house and barn when open. This is the historic headquarters, not an invitation onto neighboring ranch land. [7–9] NPS's seasonal schedule lists the visitor center November–March, Wednesday–Sunday, 9:00–4:30; closed Monday–Tuesday. Historic buildings have a separate daily winter schedule, 9:00–4:30, except designated holidays. Thanksgiving November 26 and Christmas December 25, 2026 are closed. These are published operating hours, not confirmation of today's unlocked doors. [1–2]
 
-Winter weather can prevent safe building access; the operator maintains entrance/parking as conditions permit, but does not maintain winter hiking trails. The dynamic alert feed was not fully retrieved. This draft therefore includes no trail extension or assurance of a clear path. Check current operator notices before departure. “a historic road or district pin is not a public entrance.” [3]
+Start at designated Tallgrass Prairie National Preserve visitor parking. Use the short public approach to Spring Hill’s house and barn only where it is open. Check NPS alerts and hours for the visitor center and each building separately before leaving. The general hours page describes daily openings with holiday exceptions; an earlier seasonal schedule in the research file gave a narrower visitor-center window, so this entry does not promise doors or staffing on a particular day. Snow and ice can close or delay access. No trail extension or neighboring ranch access is part of this stop. [1–3,7–9]
 
 ## 2. The story
-**An impressive house was also a system of daily work.** Stephen F. Jones, Louisa Jones and their daughter Loutie arrived in Kansas in 1878. NPS interprets their 1881 house through its service spaces: food moved from a basement kitchen toward the dining room through a pantry, short stairs and a dumbwaiter. Later occupants changed that arrangement. This is modern institutional interpretation, not a recovered servant's diary. It supports a household-work story but does not identify who performed each task. [4]
 
-The dated primary object is L. H. Everts & Co.'s **1887 atlas lithograph**, inspected directly. It names S. F. Jones as proprietor and presents a lavish house, large barn, windmill, smaller buildings, walls, planted grounds and a horse-drawn vehicle. Its emphasis is ownership and order; its small human figures do not supply employee identities. Read it as a public image of a prosperous enterprise, not a measured plan or a neutral account of working conditions. [5]
+In the 1887 state atlas, Spring Hill Farm looks like a place where every job has already been done. The grounds are neat, the buildings are in order, and Stephen F. Jones’s name is printed over the whole scene. The people and horse-drawn vehicle are small. The print tells you whose farm readers were meant to remember. It does not tell you the names of the people who put food on the table or kept hay and grain under cover. [5]
 
-NPS dates the barn to early 1882, rather than simply assigning the house's 1881 date to everything. Its levels accommodated animals, equipment and stored hay/grain. The household and barn together make the stop about repeated labor, not just an owner's architecture. [6]
+The house itself gives you a better place to look. Stephen and Louisa Jones came to Kansas with their daughter Loutie in 1878. In the limestone house, the Park Service describes a basement kitchen, a pantry and a dumbwaiter. Look for the distance a meal had to travel between the kitchen and the table rather than trying to name the person who carried it. Later residents changed the arrangement. At the barn, the hillside gave the builders three levels they could use for different work. The Park Service dates that building to early 1882, after the house, and describes room for animals, equipment and stored feed. [4,6,11]
 
-A later household voice makes that labor visible. The 2004 NPS Cultural Landscape Report records Erma Slabaugh’s recollection that ranch hands tended gardens east of the barn, near the parking lot described in the report. Hazel Slabaugh worked on the ranch, and their family lived in the headquarters house. This is testimony mediated by the report, not an original interview recording. [10]
+Years later, the ranch still had people working close to those buildings. In the account preserved in the 2004 landscape report, Erma Slabaugh remembered ranch hands tending gardens east of the barn. Her family lived at headquarters while Hazel Slabaugh worked on the ranch. The report records her recollection; the original interview, the garden boundaries and the crops are not established here. When you put that memory next to the atlas, Spring Hill stops looking like a house with scenery. It becomes a place where people lived close to the work that fed them. [5,10]
 
 ## 3. Then / now
-**Then:** the 1887 lithograph integrates residence and working buildings in one composed view. **Now:** NPS interprets the surviving house and barn separately as parts of the ranch complex. The artwork permits a broad building-form comparison, not a matched-camera claim. No present-day comparison photograph, exact sightline, measured overlay or safe image-recreation position was verified. The windmill's depiction is historical evidence, not a claim that it survives. [4–6]
+
+The 1887 lithograph presents the place in one composed view. The undated National Park Service aerial shows surviving ranch buildings, including the barn, in a later landscape. Neither is a measured plan, a present access map or a matched view of the gardens. Base a visit on today’s signs, not on either image. [1–6,11]
 
 ## 4. What's still there
 The historic house and barn are interpreted public buildings. NPS identifies an accessible main-level house entrance using a sidewalk/ramp and barn main-floor ramps; that does not establish access to every floor. Do not use ladders, closed stairs or work areas. The concrete parking area west of the barn has gates that close at 4:30. Weather may change the usable approach. [7]
@@ -29,14 +28,13 @@ Start at the visitor center when open to establish that day's admitted buildings
 **Strongest story moment:** reread the 1887 owner-centered image after seeing the work buildings. Its immaculate estate required effort the image barely names. Set the owner's self-portrait beside Slabaugh’s recollection of land worked by ranch hands. If winter closes the buildings, use the digitized original from home instead; no substitute private-property route.
 
 ## 6. Honest gaps and conflicting dates
-The Slabaugh recollection was read in the published report; no underlying audio, payroll, household diary or measured original building plan was inspected. The named household comes from NPS interpretation; the directly read period evidence is the 1887 image. No invented worker quotation. House 1881 and barn early 1882 are separate construction dates. Generic visitor pages contain less-specific daily-opening language; the seasonal schedule governs this draft, subject to current alerts. Same-day access, snow clearance and any temporary building closure remain unverified.
+The Slabaugh recollection was read in the published report; no underlying audio, payroll, household diary or measured original building plan was inspected. The named household comes from NPS interpretation; the directly read period evidence is the 1887 image. No invented worker quotation. House 1881 and barn early 1882 are separate construction dates. Current NPS daily-language and the earlier seasonal visitor-center schedule differ. Recheck center and building notices separately before relying on hours. Same-day access, snow clearance and any temporary building closure remain unverified.
 
 ## 7. Photo record
-Historical image: Valley Center Public Library digital item **185**, *Official State Atlas of Kansas—1887*, L. H. Everts & Co. Record states **No Copyright – United States**. This is a lithograph, not a photograph. Original scan inspected; catalog and image URLs below. [5]
 
-Photo Point (APPROXIMATE):
+**First photograph proposed:** the Park Service’s exact ranch-headquarters aerial, with item credit “NPS Photo” and the agency’s [public-domain reuse notice](https://home.nps.gov/aboutus/disclaimer.htm). The barn, house and surrounding ground are visible; this is not a view of the Slabaugh-era gardens and cannot establish where you may walk today. Date and exact aircraft position are unverified. NPS-served crop converted to WebP without another crop. No Photo Point. [11,12]
 
-Optional field-QC photo: only from an admitted public position if current rules permit, without identifiable visitors. Purpose: document broad surviving forms and actual public approach, not prove exact 1887 alignment. No current photo or reproduction approval beyond the archive's stated rights has been supplied.
+The 1887 Everts atlas item is a lithograph, not a photograph. It stays in the sources as a period depiction, not as a matched image or a first photo. [5]
 
 ## 8. Candidate finds
 Not activated; possible observable building-form details only after field QC. No collecting, entry challenge or quiz.
@@ -57,6 +55,9 @@ Original image: https://valleycenter.digitalsckls.info/files/original/8/185/068_
 
 [10] NPS Cultural Landscape Report, October 2004, Slabaugh recollections and ranch landscape: https://irma.nps.gov/DataStore/Reference/Profile/2186253
 Readable NPS report copy: https://npshistory.com/publications/tapr/clr.pdf
+
+[11] Exact NPS aerial and barn interpretation: https://www.nps.gov/thingstodo/take-a-self-guiding-tour-of-the-ranch.htm
+[12] NPS image reuse policy: https://home.nps.gov/aboutus/disclaimer.htm
 
 ## 10. Locator record
 - Stable name: Tallgrass Prairie National Preserve, Spring Hill ranch headquarters

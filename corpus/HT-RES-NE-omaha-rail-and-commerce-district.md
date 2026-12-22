@@ -1,79 +1,74 @@
-# Omaha Rail and Commerce Historic District, where six railroads fed a wholesale city
-
-Labeled research draft · On Old Ground · Nebraska · Douglas County · December 2, 2026 Pacific
+# Omaha’s Rail and Commerce District — a city in the loading business
 
 ## 1. Trip gate
 
-The visit is a warehouse district, not a single building: roughly nineteen blocks of Omaha's rail-served wholesale quarter, about 74 acres bounded approximately by the Union Pacific main line, 8th and 9th Streets, Jackson Street and 15th Street, with the southeast portion extending south to Pacific Street. Forty-four contributing buildings and one contributing structure stand in the district as nominated, against seven noncontributing buildings. The streets themselves are part of the evidence — original cobblestones and visible rail spurs survive in the rights-of-way. This entry compiles to the district as its own National Register record (NRIS 96000769); the individually listed Union Station inside it is a separate record and a separate catalog entry.
+Start on the public sidewalk at South 11th and Jones, outside the former Bemis Omaha Bag Company. Jones Street gives an exterior reading of the district; it isn't a route into railroad property or into buildings now in private use. Use marked crossings and open sidewalks, and read surviving track from the curb. Union Station is a separate visit and a separate catalog record. [1,2,4]
 
-**Trip gate:** Go for the densest surviving piece of railroad Omaha — cobblestone streets, embedded spur tracks, and the big brick jobbing houses of the wholesale trade standing in one walkable grid.
+## 2. The story
 
-## 2. Story
+At 11th and Jones there is a building that made a part of the freight most people would never have kept: the bag it went in. The first section of the Bemis factory opened in 1887. The building grew in three parts by 1902. The company made and sold sacks for things such as flour and grain. It is easy to see why the sacks disappear from a history of the railroad. They aren't what the buyer ordered. But someone had to make them before the flour could be sent on its way. [4]
 
-Omaha's ground was chosen for it in Washington: the Enabling Act of July 1862 fixed this Missouri River city as the eastern terminus of the transcontinental railroad. The road was completed in 1869, the Missouri River bridge followed in 1872, and from about 1880 the wholesale jobbing trade built the district this entry covers — warehouses and jobbing houses served by six or more railways, handling goods for the whole northern plains trade.
+The upper windows make Bemis look related to the warehouses down Jones, and it is. But not every building did the same job. One made the containers, others held and redistributed goods. The district nomination identifies the Paxton–Gallagher buildings around 10th and Jones as wholesale groceries, hardware and coffee operations. The business had not simply built a large store. It was buying, holding, handling and selling goods to other businesses. A train could bring a large load in. The wholesaler could make up smaller orders and send them out again. At street level the district is a record of the space that took. [1,2]
 
-The nomination names the firms that built it. Paxton & Gallagher, established 1879 at 901–923 and 1001–1011 Jones Street, was the largest wholesale grocer and raised the district's largest buildings. Around it stood McCord-Brady (724 S. 12th, 1892), Parlin, Orendorff & Martin (707 S. 11th, 1887, Canton, Illinois farm implements), International Harvester (701 S. 15th, 1924), the Anheuser-Busch Beer Depot (1215 Jones, 1887), Franz Falk Brewing (1307 Leavenworth, 1886) and John Gund Brewing (1324 Leavenworth, 1909), Skinner Manufacturing (1323 Jackson, 1914 — the world's leading macaroni manufacturer), Bemis Bag (1114 Jones, 1887), Eggerss-O'Flyng (801 S. 15th, 1902), the Peter Pan Bakery (1123 Jackson, 1917), Fairmont Foods (1202 Jones, 1917), Cudahy Packing (1321 Jones), Watson Brothers Transportation (1402 Leavenworth, 1870–1950s) and the Pullman Hotel (1017 S. 10th). Their architects included Thomas R. Kimball, Gilbert S. Underwood, John Latenser, Louis Mendelssohn, George Fisher and Harry Lawrie. Six buildings inside the boundary are individually listed in the National Register: Union Station, Burlington Station, Bemis Bag, Eggerss-O'Flyng, Omaha Bolt Nut & Screw and the Anheuser-Busch Depot Office.
+An Omaha Public Library panorama gives another way to read the blocks. The archive identifies its viewpoint as the top of the old Metz Brewery. At the lower left, rail tracks ran along Leavenworth; behind the Nebraska Moline Plow Company stood a Paxton–Gallagher building. The photograph puts tracks, warehouses and factory roofs near one another in a single view. It doesn't show what an individual car carried or the path of a particular shipment. It does make sense of something that's harder to grasp from a list of addresses: the distance between the place a load arrived and the place someone took charge of it was part of the business. The brewery roof is a historical camera position, not a public stop. [2,3]
 
-The district's working geography is still legible. South 13th Street was built wider than its neighbors as the main route to South Omaha; the original transcontinental right-of-way runs south of the Paxton & Gallagher buildings. After 1945 the trade that built the quarter drained away to trucking and air freight, and the district's period of significance closes there — 1887 to 1945, under Criterion A for Commerce, Industry and Transportation at the local level.
+Walk Jones on an open sidewalk and look for the change from the height of the upper floors to the loading openings near street level. The NPS describes the large warehouses, brick streets and rail-served layout. Some tracks were put into street surfaces to reach individual properties. That is different from the main line taking trains through town. The district needed both: the route that reached Omaha and connections that put goods near the doors where people handled them. There is no need to stand on a rail or go around a closed building to see the relationship. [1,2]
+
+The 10th Street viaduct also matters, though it is no warehouse. The district is divided by it, and the street-level views on either side make more sense once you know the crossings were their own problem. Goods and people had to get where they were going while the railway was still working. Omaha has more than one historic warehouse area; this entry follows the Rail and Commerce district described by the Register, not everything that a modern map groups around the Old Market. [1,2]
+
+The bag factory stayed in use by the company until 1978, according to its separate nomination. The people making sacks were long gone by the time the 2011 photograph in this entry was taken. What the photo can show is the building they worked in, in a later city. It shows the size of the corner building especially well. You don't need architectural terms to read that scale: count the floors, look down Jones, then think about how much of this district existed for goods that were only passing through. [4,5]
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry is the photo set's first frame: the Jones Street corridor looking east from 10th Street in 1996, multi-story brick warehouses lining both sides of the street. The nomination's case for the district is concentration — the wholesale quarter survives as a quarter, streets, spurs and buildings together, rather than as isolated landmarks. Later change is outside this record.
+At designation the district included large commercial buildings, street materials and rail-related infrastructure. Today's reuse is visible in some street fronts, but a photograph or nomination does not establish current tenancy, track status or open doors. The contemporary Bemis Center for Contemporary Arts is in the former McCord–Brady grocery warehouse at 724 South 12th, not the former Bemis bag factory at 11th and Jones. Similar names do not make the buildings interchangeable. [1,2,4,6]
 
 ## 4. Surviving features and access
 
-| | |
-| --- | --- |
-| Stable site name | Omaha Rail and Commerce Historic District |
-| Street address | The Jones, Jackson and Leavenworth Street corridors between the Union Pacific main line and 15th Street, Omaha |
-| Town | Omaha |
-| County | Douglas |
-| Present use | Commercial and warehouse district (as nominated) |
-| What survives | 44 contributing buildings and 1 contributing structure as nominated, including the Paxton & Gallagher buildings, the Skinner Manufacturing building, Bemis Bag and the Anheuser-Busch Beer Depot; original cobblestone street surfaces; visible rail spurs in the rights-of-way; the original transcontinental railroad right-of-way south of the Paxton & Gallagher buildings |
-| Coordinate source and scope | The nomination's §10 UTM figures are a multi-point boundary table for a 74-acre district and cannot be reduced to a single decimal pair; no coordinates are printed in this entry's locator. The district is fixed by its verbal boundary: roughly the Union Pacific main line, 8th/9th, Jackson and 15th Streets, the southeast portion extending south to Pacific Street. |
+| Feature | Where to read it |
+|---|---|
+| Bemis Omaha Bag Company exterior | Public sidewalks at 11th and Jones, when open. |
+| Paxton–Gallagher warehouse frontage | Public street views around 10th and Jones; no interiors needed. |
+| Street paving and visible former spurs | View from sidewalks only; absence or presence at a particular crossing is not guaranteed. |
+| Main line and loading property | Outside this itinerary. |
+| Union Station | Separate catalog stop; no museum access promise in this entry. |
 
 ## 5. Public progression
 
-- Walk the Jones Street corridor from 10th Street, the adopted photograph's vantage, between the warehouse rows.
-- Take in the Jackson and Leavenworth Street blocks — the breweries, the macaroni works and the implement houses among them.
-- Finish at Union Station on the district's edge, documented separately in the catalog's Omaha Union Station entry; the two records cover overlapping ground and are not the same entry.
+1. Begin at the bag factory exterior. Identify the long building faces in the photograph without trying to stand in the camera’s exact spot.
+2. If the sidewalks are open, compare a warehouse frontage along Jones with the factory. Use the public library panorama to put the tracks and warehouse roofs in context.
+3. Stop at a closed sidewalk or unfamiliar crossing. The nomination diagrams and panorama complete the reading from home. [1–5]
 
 ## 6. Gaps and conflicts
 
-- **The nomination's §10 UTM data is a multi-point boundary table**, not a point; the locator is blank rather than reconstructed.
-- **Two Omaha records, not one.** The district record (NRIS 96000769) and the Union Station record are separate listings covering overlapping ground. The much fuller 2016 National Historic Landmark nomination for Union Station sits under different reference numbers (100000870 / 100000871) and is not this record; nothing from it is compiled here.
-- Post-1945 change in the district is outside this record.
+- The old draft attributed an Omaha terminus choice directly to the July 1862 act. This revision does not make that legal claim; the district evidence establishes the later connection of the railroad and the wholesale yards.
+- No active freight movement or named worker is identified from the panorama. No current path through an alley or across operating tracks is established.
+- The city planning department’s 1996 James Krance view remains documented in the nomination photo record. Federal repository hosting alone did not clear reuse of that frame; it is not the proposed first display photograph. [1–3,5]
 
-## 7. Historic photograph
+## 7. Photographs
 
-**Verified first photograph, adopted.** The Jones Street corridor looking east from 10th Street: multi-story brick warehouse and jobbing houses lining both sides of the street in 1996, the wholesale quarter the railroads built. The frame is photograph 1 of 17 of the National Register nomination photo set for the Omaha Rail and Commerce Historic District (NRIS 96000769), held by the National Park Service at NPGallery.
+The proposed lead is PhotoMary’s October 8, 2011 view of the Bemis Omaha Bag Company exterior, licensed by the photographer under CC BY-SA 3.0. It shows one verified contributing factory at the walk’s start, not the whole district, the McCord–Brady warehouse, or a working bag line. The display derivative is resized and converted to WebP without cropping. [2,4,5]
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 96000769 — https://npgallery.nps.gov/AssetDetail/NRIS/96000769 (photo set PDF: https://npgallery.nps.gov/GetAsset/39bfe1a4-43d2-492f-9356-1a542eb54301)
-- Photographer: James Krance, Omaha City Planning Department
-- Date, as the record supports it: Dated by the photo set's caption card: 1996, James Krance, Omaha City Planning Department; the card describes the view as the Jones Street corridor looking east from 10th Street (photograph 1 of 17).
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `ne-omaha-rail-and-commerce-district-2c5b4ff50c.webp` — 1024 × 640 px, 56,510 bytes, SHA-256 2c5b4ff50c376613b963cea71a000149f0eca65be03e0fb5c90d528a7f95728d.
-- Print credit: James Krance, 1996. Omaha City Planning Department photograph, National Park Service, NPGallery — National Register photo set for the Omaha Rail and Commerce Historic District (NRIS 96000769).
+## 8. Optional observation
 
-## 8. Optional observations
-
-A wholesale district is a machine for moving other people's goods, and this one still shows its works: the spurs in the street, the cobblestones under the trucks, the loading faces of the jobbing houses. The railroads picked the town in 1862; the quarter they built is the receipt.
+From the sidewalk, compare the size of a street-level opening to an upper-floor window. Ask whether you are looking at a door for people or an opening that let a load move. When the street view doesn't settle the question, use the nomination instead of guessing. [1,2]
 
 ## 9. Sources
 
-- National Register Nomination, Omaha Rail and Commerce Historic District, NRIS 96000769 — National Park Service, NPGallery, with the nomination photo set (17 photographs, James Krance, Omaha City Planning Department, 1996). Form prepared by Stacey C. Pilgrim, Omaha City Planning Department, March 1996.
-- Cross-reference: Omaha Union Station, individually listed within the district — catalog entry NE-omaha-union-station-workers (NRIS 71000484), a separate record.
+1. https://home.nps.gov/places/omaha-rail-and-commerce-historic-district.htm — NPS district overview.
+2. https://omahalibrary.org/wp-content/uploads/sites/24/2022/01/96000769_Text.pdf — district nomination, including the Jones Street inventories.
+3. https://memories.ne.gov/cdm/compoundobject/collection/opl/id/998/rec/5 — library’s wholesale panorama and archival identification.
+4. https://npgallery.nps.gov/AssetDetail/NRIS/85000066 — separate Bemis Omaha Bag Company nomination.
+5. https://commons.wikimedia.org/wiki/File:Bemis-Building-Omaha-NE.jpg — image, creator, date, license, and object coordinate.
+6. https://www.bemiscenter.org/about — operator history of the former McCord–Brady warehouse.
 
 ## 10. Structured locator
 
-| Field | Entry |
-| --- | --- |
-| Town | Omaha |
-| County | Douglas |
-| State | Nebraska |
-| Latitude | |
-| Longitude | |
-| Stable site name | Omaha Rail and Commerce Historic District |
-| Current site or collection | Omaha Rail and Commerce Historic District, Omaha |
-| Route or collection grouping | Central Plains wave — Omaha rail and commerce corridor |
-| Search lead | Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 96000769 |
+| Field | Value |
+|---|---|
+| District | Omaha Rail and Commerce Historic District, Omaha, Douglas County, Nebraska |
+| Public reading anchor | Public sidewalks at 11th and Jones, former Bemis bag factory exterior |
+| Latitude | 41.253611 |
+| Longitude | -95.931111 |
+| Coordinate basis and scope | Photo record object position matched to the nominated corner; orientation only, not a door, photographer position, or revised app pin [2,4,5] |
+| District register | 96000769 |
+| Bag factory register | 85000066 |

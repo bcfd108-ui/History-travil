@@ -1,112 +1,59 @@
-# Tubac print workers: making a town public on paper
+# The people who put Tubac in print
 
-AZ OP05 • local research draft • checked November 19, 2026 • museum interpretation with a cataloged contemporary newspaper; issue-image review incomplete.
+## 1. The stop
 
-## 1. Trip gate
-
-**Public anchor: Tubac Presidio State Historic Park and Museum, 1 Burruel Street, Tubac, AZ 85646.** The operator publishes Tuesday–Sunday 9 a.m.–3 p.m., **last entry 2 p.m.**, Monday closed. Thanksgiving, Christmas and New Year's Day are closed. Adult admission, age 14+, is $10; youth 7–13 $3; children 0–6 free. No ticket, tour or demonstration booked. [1]
-
-The operator expressly says the park cannot be accessed through **The Barrio neighborhood**. Use the official public visitor entrance at the printed address, not a neighborhood shortcut or historic press-location pin. Buildings, sidewalks and restrooms are described as wheelchair accessible; the underground exhibit is stair-only, with alternative photographs/artifacts available through staff. That underground component is not needed for this printing-history entry. [1]
-
-**A historic road or district pin is not a public entrance.** Stay in admitted public museum areas. No private premises, working print business, staff-only room, storage area or equipment operation is authorized. Demonstration attendance, when offered, is not permission to operate the press.
-
-Winter weather, one-day closures and demonstration staffing were not independently established for a particular visit. If closed, use the newspaper catalog remotely rather than seek an exterior or private substitute.
+The place to see the press is Tubac Presidio State Historic Park and Museum, 1 Burruel Street in Tubac, Arizona. The operator lists Tuesday through Sunday, 9 a.m. to 3 p.m., with last entry at 2 p.m. It closes Mondays, Thanksgiving, Christmas and New Year's Day. Use the public visitor center; the operator says there is no park access through the Barrio neighborhood. The printing exhibit does not require the separate stair-only underground exhibit. A press demonstration isn't promised for any particular visit. [1, 5]
 
 ## 2. The story
 
-**Named historically documented printing/news worker: Edward E. Cross**, identified by the State of Arizona Research Library as the first editor of the Tubac *Weekly Arizonian*. Its collection history identifies **William Wrightson** as publisher and the Santa Rita Silver Mining Company as owner. These are different roles, not evidence that one person performed every task. The first issue is dated **March 3, 1859**. [2]
+Four pages came out of a print shop in Tubac on March 3, 1859. They made up the first issue of the *Weekly Arizonian*. The Library of Congress has cataloged it as volume one, number one. It is an ordinary way to identify a newspaper and a fairly extraordinary thing to be able to say about the first one published in what is now Arizona. Tubac was then in New Mexico Territory. The newspaper’s name spoke of an Arizona that did not yet exist as a separate U.S. territory. It gave readers a way to talk about a place before a later government drew its boundaries. That doesn't mean the paper spoke for everyone living there. [2, 3, 6]
 
-**Contemporary artifact:** the Library of Congress catalogs that exact four-page issue as volume 1, number 1, **LCCN sn82014067**. Indexed bibliographic and rights text was read; direct page retrieval failed, and the newspaper page images/full editorial text were not inspected. No statement is quoted as Cross's firsthand voice. [3]
+Three names, or kinds of names, give this little shop some shape. The State of Arizona Research Library identifies the Santa Rita Silver Mining Company as owner, William Wrightson as publisher and Edward E. Cross as editor. Cross had worked as a printer before he came to the editorship, according to a later park history. Even so, an editor's printed name doesn't tell you who set every line. The company could own the paper without its managers working the press. The publisher had a role distinct from the editor. The people who prepared type, paper and ink can be harder to recover than the people whose names survived in a catalog. No shop payroll or complete roster turned up here. [2, 4]
 
-An older park-history article documents Cross's earlier work as a printer before his editorial career. It is later institutional interpretation, not an apprenticeship record or a current exhibit label. [4]
+The physical press mattered. The Tubac museum says it was made in Ohio and brought to Tubac. Sourcing a machine was only part of the job. A weekly paper also needed somebody to decide what to put onto the next four pages, somebody to prepare the material, and an audience to whom it could be worth sending. That's what the first issue represents even if you never see a sheet go through a press. It is evidence that people put a sequence of separate jobs together and made something they expected others to read. We have the first issue's catalog record, not a view into who did each task on the day it appeared. [2–5]
 
-**Original interpretive voice:** A newspaper turns local work into something that can travel. The person who prepares a page decides what receives space, what counts as news and whose words become part of the record. The press is the visible object; the less visible work is selecting, arranging and publishing. A town's printed voice is therefore not the voice of everyone who lived there. It belongs to particular people and institutions with particular interests.
+Ownership changes the way to read that achievement. The company behind the paper was in the silver business. The library describes the first Tubac run as Republican. The existence of the paper shows that a publisher had a way to put views into circulation; it does not tell us how many people agreed, who's missing from the columns or even who read the first issue. A printed town is a selected town. More people worked, traded and lived in the valley than could fit into any four pages, and those pages were not being chosen on everyone's behalf. [2]
 
-This entry concerns labor and public communication. It contains no operating procedure, equipment instructions or reenactment of the editor's personal conflicts.
+By August the title was appearing in Tucson. The library's chronology distinguishes the new owners, Cross's departure and the Tucson edition of August 4, 1859, under J. Howard Wells. It describes that paper as Democratic. The same name on a newspaper could outlast the editor, the town where it was made, and the political position readers associated with it. It's a good reason to ask for a date and place before calling any issue the voice of Tubac. The Tucson newspaper is part of the story of the title, not another issue from the same Tubac shop. [2]
 
-## 3. Then / now
+It is tempting to end with the press as the hero. The press is what you can go see. But the story is also about the everyday human decisions the machine couldn't make: which information to include, how to present it, and when the pages were ready to go. Those decisions explain why a single-looking title in a library record can contain very different papers over time. Look at what has survived and also at what hasn't: an old machine, an issue record, some names, and no full account of a working week.
 
-The present operator lists an **1859 Washington Press** as a permanent exhibit and identifies it as the press used for Arizona's first newspaper. It says it remains operable. That is an operator provenance claim, not an independent mechanical inspection or proof that a demonstration occurs on every opening day. [5]
+## 3. Then and now
 
-A modern presentation is a modern interpretation. Even with a historic object, today's demonstrator is not an eyewitness to 1859, and a fresh souvenir impression is not an original newspaper. No claim is made that the present gallery reproduces the exact historical workplace, staffing or layout.
+In 1859 the press made material meant to go out and be read. At the Presidio today it helps visitors see how the paper was made. The museum identifies its Washington press as the one used for the early paper and says it still works. That is the operator's attribution; it doesn't make a museum impression into an original newspaper or the present exhibit room into the original pressroom. The story works on a day when no demonstration is running. [5]
 
-The period newspaper's political and commercial connections matter. The State Library chronology later follows the title to Tucson under changed ownership/editorship. Those later publications must not be represented as products of the same Tubac shop or the same editorial voice. [2]
+There is another change of scale. A small shop once made an issue in Tubac; today you can find the description of that issue in a national collection and compare it with the state library's account of the run. The building and the catalog tell different parts of the same story. The first gives you a place to look at a physical instrument. The second lets you distinguish the title at Tubac from its later life at Tucson. Neither establishes who made every page. [2–3, 5]
 
-## 4. What's still there
+## 4. What survives
 
-The public museum offers a verified printing-history display, and institutional catalogs identify surviving newspaper issues. These are complementary sources: one supports a lawful visit; the other supports historical research. Neither gives access to originals in storage. [3,5]
+The Griffin Museum describes a Washington press in its historic exhibits. The public park also includes the later Tubac schoolhouse. They are different buildings and different stories: do not take the schoolhouse in the photograph to be the first printing office. The paper itself has surviving cataloged issues. This account does not promise an original issue on display, an archive appointment or an opportunity to operate the press. [1, 3, 5]
 
-The museum's operator is **Friends of the Tubac Presidio and Museum, Inc.**, operating on behalf of Arizona State Parks and Trails. A state-park designation does not turn every building or neighboring property into public visitor space. [5]
+## 5. Read the place
 
-No worker payroll, compositor's diary, shop roster or named woman print worker was retrieved. Cross's documented role should not erase the hands behind the rest of production, but those hands must not be given invented names or testimony.
+In the public exhibit, try holding two questions apart. What would a machine like this let a town do that it couldn't easily do before? And who got to decide what went on the pages? The first brings you back to the press; the second takes you to Wrightson, Cross, the company behind the paper and the hands that aren't named. If the museum is closed, use the issue record and the state collection chronology from home. There is no substitute stop on private ground.
 
-No current demonstration timetable, original-issue display, take-home print or artifact-handling opportunity is promised. The itinerary works through public interpretation even without a demonstration.
+## 6. What remains uncertain
 
-## 5. Trip-shaped stop progression
+The museum’s permanent exhibits page labels the press 1859, its Griffin Museum page calls it 1854, and a past event description calls it 1858. This story uses 1859 for the newspaper’s first issue, not as a verified manufacturing date for the machine. The first issue’s catalog entry is cited; the page images and the complete editorial were not verified here. Cross isn't quoted. There is no verified date-specific demonstration schedule or original printing-room layout. [2–5, 7]
 
-The public anchor is Tubac Presidio State Historic Park and Museum, 1 Burruel Street, Tubac, which offers a verified printing-history display. The park is operated by the Friends of the Tubac Presidio and Museum, Inc., on behalf of Arizona State Parks and Trails; the designation does not make every building or neighboring property public visitor space. [1][5]
+## 7. Photograph
 
-The paper at the center is the Tubac *Weekly Arizonian*, first issued March 3, 1859. The State of Arizona Research Library identifies Edward E. Cross as its first editor, William Wrightson as publisher, and the Santa Rita Silver Mining Company as owner — three different roles in one small paper. The Library of Congress catalogs that exact four-page first issue as volume 1, number 1 (LCCN sn82014067); its page images and editorial text were not inspected for this dossier, and no statement is quoted as Cross's firsthand voice. [2][3]
-
-An older park-history article documents Cross's earlier work as a printer before the editorship. No payroll, compositor's diary or shop roster was retrieved, and no woman print worker is named in the record — those hands stay unnamed rather than invented. No demonstration timetable or original-issue display is promised; the visit works through the public interpretation. [4]
-
-## 6. Honest gaps and conflicting dates
-
-- Issue metadata was read, but page images and complete editorial text were not. No firsthand quote or unattributed editorial sentiment is invented. [3]
-- “Arizona's first newspaper” refers to the geographic history now presented by the institutions. In March 1859 this location was within **New Mexico Territory**, as Sharlot Hall Museum's history explicitly notes; do not silently imply the later U.S. Arizona Territory already existed. [6]
-- A collection title spanning multiple years can include Tucson publication. The first Tubac issue is the pinned artifact, not every later issue with the same name. [2–3]
-- Object identification is based on the museum's account; repair/restoration history, replaced parts and exact chain of custody were not independently verified. [5]
-- Historic work is distinct from present-day public demonstration. No current schedule or guaranteed staff availability found.
-- Visitor photography/publication permissions, exact doorway coordinates and weather-specific opening remain unverified.
-- The account does not claim that the English-language paper represents Indigenous or Mexican residents. Broader cultural claims require their own sources; no community voice is supplied by inference.
-
-## 7. Photo record
-
-**Historical photograph: GAPPED.** No period photograph of a named Tubac print worker was selected or inspected.
-
-**Separate document-image candidate:** *The Weekly Arizonian*, March 3, 1859, volume 1, number 1, four pages. This is a newspaper facsimile, **not a photograph of the shop**. [3]
-
-- Exact issue URL: https://www.loc.gov/item/sn82014067/1859-03-03/ed-1/
-- Identifier: sn82014067 / 1859-03-03 / ed-1.
-- Selected page/image: blank; image review incomplete.
-- Photographer: not applicable to newspaper; blank for any historical photo.
-- Document creation date: March 3, 1859.
-- Archive rights statement: Library of Congress describes Chronicling America newspapers as public domain or without known restrictions, with assessment responsibility retained by users. [3]
-- Image release: HOLD pending actual image inspection, correct credit and asset selection; no exported illustration.
-- Photo Point (APPROXIMATE): blank.
-- Coordinates: blank.
-
-Modern photographs on the operator's website are separate assets; their rights are not inherited from the age of the press or newspaper.
+Ian Poellet’s April 2019 photograph shows the Old Tubac Schoolhouse inside the Presidio park, a modern view of the place you visit. It does not show the press, the Griffin Museum, the old print shop or the park entrance. The file is [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) and resized for display. [8]
 
 ## 8. Candidate finds
 
-- Find key: blank.
-- Hunt key: blank.
-- Object key: blank.
-- Photo Point key: blank.
-- Route Group key: blank.
+None activated. No press operation, photo waypoint or route is part of the entry.
 
-No questions, answer keys or machinery task. A photographed public object could later support the game only after visibility and permission are checked. The present dossier remains a research reference, not a wall of text followed by a test.
+## 9. Sources
 
-## 9. Source list
-
-[1] Tubac Presidio operator, *Visit*. Full page read November 19, 2026; hours, last entry, holidays, price, address, public-access restriction and accessibility.
-https://www.tubacpresidio.org/visit
-
-[2] State of Arizona Research Library, *The Weekly Arizonian (1859)*. Detailed indexed institutional collection history read; direct page returned 403. Named roles and publication chronology, not issue text.
-https://azmemory.azlibrary.gov/nodes/view/446
-
-[3] Library of Congress, March 3, 1859 issue record. Indexed bibliographic and rights text read; direct page returned 403. Page images uninspected.
-https://www.loc.gov/item/sn82014067/1859-03-03/ed-1/
-
-[4] Tubac Presidio Park, May 31, 2011, *Edward Cross and Arizona's First Newspaper*. Historical park article read/indexed text; later interpretation, not contemporary testimony or current access evidence.
-https://tubacpresidiopark.wordpress.com/2011/05/31/edward-cross-and-arizonas-first-newspaper/
-
-[5] Tubac Presidio operator, *Permanent Exhibits*. Full page read; press display and operator identity. No demonstration schedule established.
-https://www.tubacpresidio.org/permanent-exhibits
-
-[6] Sharlot Hall Museum, *Early Arizona newspapering led to duel at 40 paces*. Indexed institutional history read for the New Mexico Territory distinction only; no duel details or dramatization adopted.
-https://archives.sharlothallmuseum.org/articles/days-past-articles/1/early-arizona-newspapering-led-to-duel-at-40-paces
+1. [Tubac Presidio operator: Visit](https://www.tubacpresidio.org/visit), public entrance and general hours.
+2. [State of Arizona Research Library: The Weekly Arizonian](https://azmemory.azlibrary.gov/nodes/view/446), owner, publisher, editors and relocation.
+3. [Library of Congress: March 3, 1859 issue](https://www.loc.gov/item/sn82014067/1859-03-03/ed-1/), catalog only.
+4. [Tubac Presidio Park: Edward Cross and Arizona’s First Newspaper](https://tubacpresidiopark.wordpress.com/2011/05/31/edward-cross-and-arizonas-first-newspaper/), later park interpretation.
+5. [Tubac Presidio: Permanent Exhibits](https://www.tubacpresidio.org/permanent-exhibits) and [Historic Park and Museum](https://www.tubacpresidio.org/historic-park-museum), exhibit descriptions.
+6. [Sharlot Hall Museum archives](https://archives.sharlothallmuseum.org/articles/days-past-articles/1/early-arizona-newspapering-led-to-duel-at-40-paces), territorial context.
+7. [Presidio anniversary event archive](https://www.tubacpresidio.org/events-1/celebration-of-the-163rd-anniversary-of-the-weekly-arizonian-with-a-printing-press-demonstration), alternative press date, not a current event.
+8. [Ian Poellet’s schoolhouse photograph](https://commons.wikimedia.org/wiki/File:Old_Tubac_Schoolhouse_-_Tubac_Arizona.jpg), own work and item-level license.
 
 ## 10. Locator record
 

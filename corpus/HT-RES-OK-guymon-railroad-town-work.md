@@ -5,17 +5,19 @@ Research draft · Oklahoma OP04 · Dash review pending
 
 ## 2 · The story
 
-### A town moved toward the railroad
+Open the September 8, 1921, Guymon Herald to the front page. It has news about school starting and, in the next column, a number from the local grain elevators: 256 carloads of wheat went out in August. The paper credits D. P. Bissell, the Rock Island agent. You can see the number in the headline and again in the file’s transcription of the article. It is a count the paper reported for one month, not the town’s annual crop or a tally of every train passing through. [7]
 
-The Oklahoma Historical Society places the planned town at Sanford Switch on the Rock Island route. It records an early post office called Sanford and its quick renaming in 1901 for Edward T. Guymon of the Inter-State Land and Town Company. It also names Richard B. Quinn among those who moved a business from Hardesty to the growing railroad town. His *Hardesty Herald* became the *Guymon Herald*. The older town lost much of its commercial activity. The railway shifted where goods and messages were handled as well as the path travelers took. [2–4]
+What reached Bissell as a count had reached other people as work. Local grain dealers had wheat to move. To turn it into a rail shipment, the wheat had to come in, be handled, and be loaded; cars had to be available to take it out. That is how to read the scale of the job, not a claim about the order in which one particular elevator did it. The paper does not give the names of the people on the loading floor or record their hours. It keeps the number and the name of the man who supplied it. Both are worth keeping, and neither tells the whole story. [7]
 
-A reader in Guymon in February 1905 could find the Rock Island schedule in the local newspaper. “Local Freight” appears in the printed timetable heading alongside passenger service. The advertisement is the railway’s published schedule, without independent evidence that every train ran on time. In the December 25, 1913 issue, a Rock Island notice prints “BISSELL, Agent.” Both primary sources were read as archived newspaper-page text. [5–6]
+The town had already changed once because of where the railroad went. The Oklahoma Historical Society places the planned settlement at Sanford Switch, on the Rock Island route. The early post office used Sanford before taking the name Guymon in 1901, for Edward T. Guymon of the Inter-State Land and Town Company. Richard B. Quinn moved his newspaper operation from Hardesty; the Hardesty Herald became the Guymon Herald. The same move that changed the name over the news changed where readers could find a newspaper and where the paper could find customers. Hardesty lost much of its commercial activity, the historical society records. [2–4]
 
-### Two hundred fifty-six loads in August
+The rail line’s early dates do not all agree. The state preservation study puts the extension in 1901; the Oklahoma Historical Society encyclopedia dates the laying of track southwest from Liberal toward Texhoma to 1902. That is not a good reason to pick the neater number. Surveys, trackwork, a first train, and regular service are different events. The surviving newspaper gives a separate check on one of them: by February 1905, the Rock Island was printing passenger and local freight information for readers in Guymon. It advertised a schedule, not proof that its trains always kept it. [2–3,5]
 
-By September 1921, the *Herald* reported a count supplied by D. P. Bissell, the local Rock Island agent. Its headline reads “256 Cars of Wheat in August.” It is a contemporary report with an identified source, and it gives the work a scale without claiming a complete annual total. The article states the monthly figure for Guymon elevators. One shipment could depend on receiving from local growers, keeping grain handled and accounted for, finding cars, and releasing loaded cars to the railroad. That sequence is an interpretation of the freight system. A Bissell diary, station log or individual shipper’s receipt was not found. [7]
+A Christmas Day 1913 issue prints Bissell’s surname and his role in a railway notice. The 1921 front page gives his initials and attributes the wheat figure to him. Read the two together: in one he is the person the railroad names to its customers; in the other he is the person the newspaper turns to for a number. There is no station diary here to fill the intervening years or tell us exactly how he kept the record. The two pages show just enough to put an actual person behind a figure that might otherwise read like a line in a table. [6–7]
 
-The same town later housed a county courthouse, with construction beginning in 1926 in the OHS account. County offices still use the address. The Main Street civic frontage offers a lawful place to read what the newspaper said about a town connected to the agricultural market through its rail agent. [1–2,7–8]
+The place to stop today is the public sidewalk at the county courthouse, not the railroad. The county confirms 319 North Main as the courthouse address. The historic account dates the start of courthouse construction to 1926, after the wheat headline. The 2012 photograph shows the courthouse as an anchor for the visit; it is not an image of Bissell’s depot or a claim that the court took part in shipping grain. Nor does the photograph establish where it is safe to stand today. [1–2,7–8,11]
+
+From the sidewalk, put the two dates next to each other: a newspaper could name the man who counted wheat cars in 1921, and a county courthouse began going up in town five years later. They are separate records of what had gathered around a rail stop: a place for trade and a place for county business. The route does not take you to a loading door or across a track. If you want a single detail to take away, take Bissell’s count, and remember that it began with other people moving wheat. [1–3,7]
 
 ## 3 · Then / now
 
@@ -48,7 +50,9 @@ The same town later housed a county courthouse, with construction beginning in 1
 
 ## 7 · Photo record
 
-**Held candidate · 1957 courthouse.** Repository: Oklahoma Publishing Company Photography Collection, Gateway to Oklahoma History. Exact item: ark:/67531/metadc437946, local control 2012.201.B0276B.0321. Browser pixels inspected: masonry civic building at an angle, repeated windows, a centered doorway and a car at the curb. The repository captions the building as Texas County Courthouse, Guymon, and gives April 12, 1957. Open rights and the location of a present safe matching viewpoint are unverified. Credit if cleared: “Oklahoma Publishing Company Photography Collection, The Gateway to Oklahoma History, 2012.201.B0276B.0321 (ark:/67531/metadc437946), photographer unidentified, April 12, 1957.” Historical depot frame and Photo Point absent. [8]
+**First photograph · courthouse from the east, February 2, 2012.** Ammodramus, own work, CC0 1.0. Resized and re-encoded without crop. This is the public reading anchor, not the historic depot. [11]
+
+**Separate archive hold · 1957 courthouse.** Repository: Oklahoma Publishing Company Photography Collection, Gateway to Oklahoma History. Exact item: ark:/67531/metadc437946, local control 2012.201.B0276B.0321. Browser pixels inspected: masonry civic building at an angle, repeated windows, a centered doorway and a car at the curb. The repository captions the building as Texas County Courthouse, Guymon, and gives April 12, 1957. Open rights and the location of a present safe matching viewpoint are unverified. Credit if cleared: “Oklahoma Publishing Company Photography Collection, The Gateway to Oklahoma History, 2012.201.B0276B.0321 (ark:/67531/metadc437946), photographer unidentified, April 12, 1957.” Historical depot frame and Photo Point absent. [8]
 
 ## 8 · Optional photo-tag observations
 
@@ -66,6 +70,8 @@ A courthouse frontage photo might support a later record of the civic street, af
 8. https://gateway.okhistory.org/ark:/67531/metadc437946/
 9. https://www.hmdb.org/m.asp?m=55267
 10. https://www.guymonok.org/page/parks
+
+11. https://commons.wikimedia.org/wiki/File:Texas_County,_Oklahoma_courthouse_from_E_1.JPG
 
 ## 10 · Locator record
 

@@ -1,90 +1,68 @@
-# Yakima Valley food and labor: a museum stop, not a farm tour
-Local research dossier • Division WA OP03 • checked 2026-11-19 • draft only
+# Yakima Valley food and labor: the school calendar followed the crop
 
-## 1. Trip gate
-**Public anchor: Yakima Valley Museum, 2105 Tieton Drive, Yakima, Washington 98902.** Its own visitor page currently prints **Tuesday–Saturday 10 a.m.–5 p.m.; Sunday noon–5 p.m.**, local Pacific Time. Monday is not listed as an opening day. Adult admission is $8. No booking or purchase was made. The page supplies no separate winter schedule or explicit Thanksgiving exception; ordinary Thursday hours must not be converted into a November 26 holiday guarantee. [1]
+## 1. Where to begin
 
-This is an indoor regional-history visit supported by an operator-documented agricultural collection and published worker histories. It is **not** a promise that a dedicated labor exhibition is currently installed. The museum's annual report dates *Our Stories, Our Lives: Photos of Migrant Labor in the Yakima Valley by Irwin Nash* to **March 2025–spring 2026**. Do not promote that past run into a November 2026 attraction. [2]
-
-The museum remains a useful public interpretation anchor, but if a labor-specific gallery is essential, its current display must be established before committing travel. Digital oral-history reading is a companion, not a substitute advertised as a museum installation. Active orchards, packing plants, farms, homes and labor camps are excluded. No private worksite approach, worker photography or invitation is inferred.
-
-Permanent rule: **“a historic road or district pin is not a public entrance.”**
+Start at the Yakima Valley Museum, 2105 Tieton Drive in Yakima. It collects the bags, boxes and tools of the valley's fruit trade. The fields in this story are elsewhere, and a museum visit gives no access to a farm, packing plant or former camp. The museum's [visitor page][1] lists regular hours Tuesday through Sunday; check the page for the day you plan to go. The [collection page][3] tells you what the museum holds, not what will be on the floor that day.
 
 ## 2. The story
-A food-history visit can begin with a picking bag or apple box, but it should not end with the product. Yakima Valley Museum lists picking bags, packing stands and box-making/lidding equipment in its collection. These objects point toward harvesting, carrying, sorting and preparing fruit for shipment: several jobs hidden inside the apparently simple act of buying an apple. An object alone cannot establish what its operator earned or how a family lived. [3]
 
-**Guadalupe Gamboa's oral history supplies a named family rather than an anonymous workforce.** In Anne O'Neill's interview transcript, headed **April 9, 2004, Olympia**, he names his parents **Arcadio Gamboa and Martina Molina Gamboa**. He recalls the family's move from Texas, early asparagus work near Sunnyside, seasonal travel among crops and the consequences for children's schooling. He distinguishes his family's work for a small grower from recruitment by larger companies. [4]
+Guadalupe Gamboa was too young to cut asparagus when his family first worked near Sunnyside. He remembered playing outside the labor camp and getting bitten by ants. One day he went with a sister to pick up a paycheck. The foreman lived on the farm, but his house was nothing like the quarters where the Gamboas slept. To a child accustomed to bare walls with holes in them, painted walls and what he remembered as linoleum looked beautiful. He asked his sister why they didn't live in a house like that. She told him their family had a good house back in Texas. Someday they would go back. They never moved back. [4]
 
-His concise retrospective observation is: **“So as a child I grew up going from school to school.”** [4] It is not a visitor slogan about picturesque migration. It connects a harvest economy to education, family decisions and unequal opportunities. Read it as one participant's memory, not a statistical description of every worker. His later organizing alongside **Tomás Villanueva**, documented by UW's oral-history project, makes workers historical actors as well as laborers. The project's profile connects their work to the UFW cooperative and hop-worker organizing. [5]
+His parents, Arcadio Gamboa and Martina Molina Gamboa, had come from northern Mexico to the Rio Grande Valley. Arcadio cleared mesquite and worked in citrus and vegetables in Texas. His brother's family brought back word of work in Washington. Guadalupe described traveling as a child in the back of a flatbed truck with a canvas cover. He did not remember the first trip north or give a firm year for it. He distinguished the small grower his family worked for from the larger companies that recruited other families out of Texas. It matters which story this is: the family went where relatives had found work, not where a company recruiter had signed them up. [4]
 
-The photography record offers a second kind of primary evidence. **Irwin Nash** documented farmworker communities and organizing, and WSU Libraries preserves the collection. Images can record collective action and ordinary life, but captions, dates and later identifications need scrutiny. They are not permission to locate the same families or enter the same properties. [6]
+In Gamboa's telling, spring meant asparagus in Washington. The family later went to the Willamette Valley for beans and to California for cotton, then back north. That was also a school itinerary. He remembered starting first grade in Washington and failing it when he could not follow the English spoken in class. His five oldest sisters left school in the upper elementary grades to work. He was second-youngest, and he was able to stay in school. Both outcomes belonged to the same family. [4]
 
-The valley was not an empty agricultural canvas. The **Yakama Nation's own publication of the 1855 treaty**, signed June 9, 1855 and ratified March 8, 1859, provides an essential framework of land and reserved rights. [7] This dossier does not reduce Indigenous food relationships to a prelude to commercial farming, assign a modern parcel's legal status, or offer access to Tribal land. The museum stop and the Nation's own account are distinct voices, not interchangeable authorities.
+An apple-picking bag can make the valley's past look like a single harvest. Gamboa remembered a more divided field of work. He recalled Mexican workers doing much of the stooping work in row crops and white workers, including poor families from the Dust Bowl states, having greater access to orchard jobs. He remembered those jobs as better paid. This was a worker's recollection of what he saw, not a survey showing who worked every farm or what every grower paid. It gives the tools at the museum a harder question than how they worked: who got to use them, and who was sent to cut asparagus instead? [3,4]
 
-## 3. Then / now
-Then, food production joined skilled manual work, seasonal movement, family labor and contested bargaining power. Gamboa's remembered experience makes the school calendar and the crop calendar part of the same household story. [4]
+At the school in Outlook, a teacher Gamboa remembered as Mr. Williams asked him whether he would go to college. College was so far outside his experience that he had to ask what the teacher meant. His father, who had never attended school, kept telling him that an education could give him a choice about how to earn a living. Gamboa finished high school in Sunnyside and went to Yakima Valley Junior College. There he met Tomás Villanueva. The two got involved with the United Farm Workers, bringing what they knew from their own families to a movement they had been following in California. The university's profile also connects their later work to organizing hop workers in Washington. [4,5]
 
-Now, the public museum gathers objects away from their original workplaces, while oral histories and archive photographs let a visitor consider the people behind them. A tool in a case is not an operating demonstration, and a historical photograph is not proof that its location remains accessible. The museum is an interpretation site, **not the documented site of the family's childhood, a particular strike or a labor camp**.
+The story does not run in a straight line from field to classroom and out. Gamboa gained choices his sisters had not had at that age, then used some of them to work with people still in the fields. The stop in Yakima is a place to hold those two facts together. It is also a place in a much older food landscape. In the Yakama Nation's own publication of the 1855 treaty, Article 3 records reserved fishing and gathering rights. A history told through commercial crops is not the whole history of how people fed themselves here. [7]
 
-The comparison should remain specific: what a preserved object reveals about work, and what only testimony or records can reveal about the worker. Do not imply that historical employment conditions remain unchanged today or that one reform ended all inequity.
+## 3. Then and now
 
-## 4. What's still there
-- **A public museum with an agricultural collection:** the operator identifies 243 agricultural objects, including picking and packing equipment. A collection count is not a guarantee that all objects are on display. [3]
-- **Evidence of labor-history interpretation at this institution:** its 2025 annual report documents 46 Nash photographs in a past exhibition. That establishes institutional engagement, not an active exhibition extension. [2]
-- **An accessible published oral-history transcript:** Gamboa's account can be read independently. No audio was played or newly transcribed in this pass. [4]
-- **Museum archival resources:** the annual report requires a research appointment; a standard admission ticket is not an archives appointment. [2]
+In the interview, a spring job near Sunnyside belonged to a route that crossed three states. Today the museum gives you a fixed address from which to start that story. The address is useful precisely because it does not pretend to be a camp, a childhood home or a field where the family worked. Read the first pages of the interview before going in, then see what the objects add that an account of the road cannot. [1,3,4]
 
-Current gallery placement, physical-access accommodations, seating and interior photography rules were not independently verified. Follow museum staff and posted restrictions. No machinery operation, tasting, orchard entry or seasonal picking experience is included.
+The museum lists a device that held nails ready for the box maker and a lidding machine that bowed the lid so fruit would not be bruised in transit. Neither had any job in the field where Gamboa's family cut asparagus. Both show why there is more to this valley's agricultural history than picking. Someone made a box fast enough to keep up; someone packed it; someone shut it without damaging the crop. An object can show a sequence of work without telling us the name or wages of the person who did it. [3,4]
 
-## 5. Trip-shaped stop progression
-1. **Prepare one page of the named history before arrival.** Read the transcript's opening family account, with its date and source. It gives a human scale without pretending to know every worker's life.
-2. **Start in the museum's currently offered agricultural interpretation.** Identify one labeled tool or container that connects a crop to a task. If no relevant display is available, ask about public interpretation rather than requesting entry to storage.
-3. **Bring the work back to the family.** Consider what an object's label can establish about use, then compare it with Gamboa's account of schooling and movement. Keep testimony and material evidence separate.
-4. **Finish with the strongest story moment: workers could organize as well as harvest.** The history is not merely a sequence of machines getting faster. People built institutions and asserted a voice in the conditions under which food was produced. [5]
+## 4. What survives
 
-Optional onsite question: **Which displayed object has a documented connection to a named worker or family, and which parts of its labor history are still unknown?** Do not approach current farmworkers, seek immigration information or photograph people as historical stand-ins. The progression stays inside authorized public interpretation.
+The museum retains agricultural objects including apple-picking bags, packing stands, box forms and lidding equipment. Its annual report also documents a former exhibition of Irwin Nash photographs, *Our Stories, Our Lives*, from March 2025 through spring 2026. The exhibit happened here; its continued installation has not been established. The public Gamboa transcript survives independently of what is on display, as does the Nash collection at Washington State University. The latter is a separate archive, not a room available with a museum visit. [2–6]
 
-## 6. Honest gaps and conflicting dates
-- UW's Gamboa profile calls the linked Anne O'Neill interview an earlier **2003** interview; the transcript's own heading says **April 9, 2004**. Preserve both provenance facts and use the transcript date when quoting that document. [4,5]
-- The Nash exhibition's printed end is spring 2026. A current extension was not found. Older launch articles cannot prove present installation. [2]
-- The museum homepage still promotes *Our Migration Story: Farmworker Families that Settled in Eastern Washington*. Its event link failed to load. Do not treat that teaser as a permanent exhibit or a currently scheduled talk. [8]
-- Gamboa's testimony is recollection, not a wage ledger or an exhaustive account of all ethnic groups and generations in valley agriculture. No present-day legal or pay claims are made.
-- No exact November holiday schedule, visitor-route accessibility assessment or current photograph permission was established. No farm or camp has been cleared for tourism.
-- Yakama treaty context does not establish the status or boundaries of an individual historic labor site. No parcel identification is attempted.
+## 5. A short visit
 
-## 7. Photo record
-**Exact catalog lead:** WSU Libraries Digital Collections, Irwin Nash Photographs, *Protest on behalf of farm workers and grape boycott by Chicano University of Washington students*, digital item **nash/1789**, collection **PC 89, Irwin Nash Photographs of Yakima Valley Migrant Labor**. Indexed catalog metadata dates it **early 1970s**, identifies Nash and prints **In Copyright** rights status. Direct item opening failed; image pixels and all item fields were not independently inspected. [6]
+Read the paycheck episode on the first two pages of the transcript. At the museum, if a picking or packing object is on view, look at the part that tells you where the hands went: a strap, a stand, or the clamp that moved a lid. Then read the label for a worker's name, not just a maker's name. A label may give you enough to picture the task without telling you who did it. That's a good reason to return to the interview rather than try to reconstruct somebody's day from the tool alone. [3,4]
 
-This is an organizing image connected to the wider movement, not a verified image taken at the Yakima museum or an assigned Yakima farm location. Retain the catalog's geographic limits. A modern museum view cannot be aligned to it as a then/now match.
+## 6. What the records don't settle
 
-Rights statement: https://rightsstatements.org/vocab/InC/1.0/
+Anne O'Neill's transcript is headed April 9, 2004. The university's profile describes the linked interview as dating from 2003; the two records disagree. The date printed on the transcript governs references to that document. Gamboa did not identify the grower's exact parcel or the foreman's house. No location has been assigned from his description, and there is no reason to go looking for either. The current arrangement of museum galleries and the availability of a particular artifact were not verified. [2–5]
 
-**Photo Point (APPROXIMATE): unassigned.** Camera coordinates, exact exposure date and location remain blank. No reproduction license was obtained; no photograph was copied into the dossier. Historical recognition of people in public catalog records does not authorize tracing their homes or contacting their families.
+## 7. Photograph
 
-## 8. Candidate finds
-Conditional public-label observations only, not an activated or scored hunt:
-- A currently displayed picking or packing object whose label identifies its task. Find key:
-- A public interpretation label that names a worker or family, if one is actually present. Find key:
+The Library of Congress holds Dorothea Lange's 1939 Farm Security Administration photograph of a boy in a Yakima Valley camp, cataloged as returning for a third hop season. The boy is unnamed in the record. The photograph predates the family years described here and is not a portrait of Gamboa, a picture of the museum or a pin for the camp. [8]
 
-No hardship, discrimination or incarceration material is scored. No active worksite, private home, camp, cemetery or Tribal cultural location is a target. The aim is to notice provenance and the difference between evidence and absence, not to collect objects or photographs of workers.
+## 8. What to look for
 
-## 9. Source list
-[1] Yakima Valley Museum, current visitor information:
-https://yvmuseum.org/visit
-[2] Yakima Valley Museum 2025 Annual Report, especially printed page 5 / PDF page 8 for Nash exhibition dates:
-https://yvmuseum.org/uploads/YVM_AnnualReport_2025_DIGITAL.pdf
-[3] Operator agricultural collection description:
-https://yvmuseum.org/exhibits/agricultural-equipment
-[4] Guadalupe Gamboa interview by Anne O'Neill, transcript headed April 9, 2004:
-https://depts.washington.edu/civilr/Guadelupe_Gamboa_transcript.pdf
-[5] UW Seattle Civil Rights and Labor History Project, Gamboa profile and transcript link:
-https://depts.washington.edu/civilr/gGamboa_interview.htm
-[6] WSU archival image item, indexed metadata only; direct open failed:
-https://content.libraries.wsu.edu/digital/collection/nash/id/1789/
-[7] Yakama Nation's own published treaty text and dates:
-https://yakama.com/about/treaty/
-[8] Museum homepage; event teaser not verified as current programming:
-https://yvmuseum.org/
+If both a picking bag and a piece of packing equipment are displayed, follow an imaginary crate of fruit from one to the other and notice the extra hands it takes to get it out of the orchard. If there is no relevant case open, the first pages of the interview can still make the stop worthwhile. Leave the camps and working fields out of the itinerary.
+
+## 9. Sources
+
+[1]: https://yvmuseum.org/visit
+[2]: https://yvmuseum.org/uploads/YVM_AnnualReport_2025_DIGITAL.pdf
+[3]: https://yvmuseum.org/exhibits/agricultural-equipment
+[4]: https://depts.washington.edu/civilr/Guadelupe_Gamboa_transcript.pdf
+[5]: https://depts.washington.edu/civilr/gGamboa_interview.htm
+[6]: https://content.libraries.wsu.edu/digital/collection/nash/id/1789/
+[7]: https://yakama.com/about/treaty/
+[8]: https://www.loc.gov/pictures/item/2017772736/
+
+1. Yakima Valley Museum visitor information: current published access and address.
+2. Museum annual report, printed p. 5: Irwin Nash exhibition dates.
+3. Museum agricultural equipment collection: apple work and boxing tools.
+4. Anne O'Neill's interview with Guadalupe Gamboa, transcript pp. 1–4: childhood, school and organizing.
+5. University of Washington Gamboa profile: later organizing and transcript provenance.
+6. Washington State University, Irwin Nash collection, item 1789: separate organizing image, in copyright; not reproduced.
+7. Yakama Nation, Treaty of 1855, Article 3: reserved fishing and gathering rights.
+8. Library of Congress, Dorothea Lange, Farm Security Administration, 1939, LC-DIG-fsa-8b34342.
 
 ## 10. Locator record
 - Stable name: Yakima Valley Museum, food-and-labor interpretation anchor

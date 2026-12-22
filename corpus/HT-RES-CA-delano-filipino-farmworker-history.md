@@ -1,97 +1,68 @@
-# HT-RES-CA-delano-filipino-farmworker-history — How a worker heard the news
-Division CA OP05 • Local research draft • Checked November 19, 2026 UTC • ARCHIVE-ONLY / REFLECTION ONLY
+# Delano: what signing a paper meant
 
-## 1. Trip gate
-**Archive-only. No public Delano museum or authorized physical entrance established for this dossier.** NPS's Forty Acres entry explicitly marks it not open to the public and identifies the National Chavez Center as manager. Its listed amenities do not override that restriction. The management link returned 404. No operator winter hours or authorized appointment was obtained. [1,2]
+## 1. Start with a worker's account
 
-A separate NPS heritage essay uses visitor-oriented language about the property. That is not a dated operating calendar and does not resolve the explicit access restriction. Keep both records visible; do not silently choose the more permissive wording. [3]
+Philip Vera Cruz remembered a paper going around while he was working near Delano in 1965. Some of the men were afraid to sign it. He signed, then remembered a co-worker putting his name down after him. Years later, when the interviewer asked whether signing meant joining the union or going on strike, Vera Cruz couldn't fit it neatly into either answer. The paper, in his telling, was less clear than the question. [4]
 
-The Welga Archive offers a public digital transcript and contextual collection records. That is the verified interpretive anchor. No working farm, private residence, historic meeting place, clinic, retirement residence or roadside viewpoint is proposed. A visitor center elsewhere in California is not silently substituted for Delano or used to imply access here.
-
-**Permanent rule: a historic road or district pin is not a public entrance.** No exact worksite route, entrance pin or sensitive address is supplied. No contact, appointment request or upload was made.
+This is an archive-first stop. Read Vera Cruz's account at the Welga Archive. The National Park Service identifies Forty Acres, west of Delano, as a landmark and explicitly marks it **not open to the public**. An essay about its history is not an operating calendar. The photographs and historical records below are not directions to the property, the Filipino Community Hall, an active vineyard, or anyone's home. [1,3,4]
 
 ## 2. The story
-**Philip Vera Cruz's 1971 oral history**, published by the **Welga Archive, Bulosan Center for Filipino Studies**, describes learning about organizing while working near Delano. The transcription identifies the questioner as **Valledor**; this record does not establish a full interviewer name. Vera Cruz recalls signing union-related papers without being certain what action they committed him to, hearing news unevenly, and seeking a meeting. His account gives the process a worker's scale rather than a seamless leadership narrative. [4]
 
-His short phrase **“I'm just trying to start from the beginning”** captures the interview's back-and-forth. The narrator corrects the questioner's proposed sequence; later, he remembers a meeting discussion emphasizing a contract rather than only a wage increase. This directly read transcript is firsthand recollection, not a contemporaneous attendance register or complete recording review. [4]
+The questioner, identified in the transcript as Valledor, kept trying to put things in order. Was it daytime? Was Vera Cruz in the field? Did he hear about the strike first and then go to a meeting? Vera Cruz pushed back. As he remembered it, he had already put his name on a paper. Signing, hearing what had happened, and finding out what the organizers were asking for were not necessarily the same moment. We can follow his account without pretending that it gives us the dates or terms printed on a sheet we haven't seen. [4]
 
-The story lands on the labor of becoming informed and deciding to participate. A strike may appear as a single date in a timeline, but a person at work did not necessarily experience it as one clear announcement. This is an interpretation of the source, not a claim that all Filipino workers knew or chose the same thing.
+There is a small but telling interval between the signatures and a later conversation. A man Vera Cruz calls Ted asks if he remembers what they signed. The transcript has Vera Cruz getting news through somebody he worked with rather than through a notice delivered cleanly to every worker. He also remembers looking for a meeting and describes people coming and going. When Valledor suggests a tighter sequence, Vera Cruz tries to go back and start earlier. His memory doesn't produce a timecard for the strike. It does put us close to what it took to decide where to go and what to believe. [4]
 
-The Delano nexus is explicit. Do not substitute a Salinas photograph merely because it depicts Filipino farmworkers. Community history deserves place-specific evidence, and Filipino organizing should not disappear into a generic account centered only on better-known leaders.
+Later in the interview, Vera Cruz remembers a discussion led by Ben Gines about something a worker could bring back to the next season: a contract. As Vera Cruz recounts the argument, workers had won higher pay in Coachella without a written agreement. If pay could be put up and then brought back down, the next crew would face the same fight. A contract changed what the workers could ask the grower to honor after the picket line was gone. That's the distinction Vera Cruz recalled, not a transcript of Gines's remarks on the night itself. [4]
 
-## 3. Then / now
-- The archive dates the used interview **1971** and its digital addition **March 12, 2018**. Those are not the strike date. [4]
-- A separate Linda Mabalot interview catalog record is dated **March 21, 1978**. Its metadata was read, but no transcript text rendered there; it is not the source of the quotation above. [5]
-- NPS describes the September 1965 Filipino-led strike decision and subsequent cooperation with the National Farm Workers Association. This supplies institutional context, not a replacement for the worker's own chronology. [3]
-- Forty Acres was designated a National Historic Landmark in 2008. Historic recognition does not establish present admission. [1]
-- The archive exhibit places organizing alongside later community support and retirement history. Its historical subject is not an invitation to approach residents or care facilities. [6]
+The institutional record gives the story dates without giving Vera Cruz an itinerary. The National Park Service places the mostly Filipino Agricultural Workers Organizing Committee vote at Delano's Filipino Community Hall on September 7, 1965; the strike began the following day. Larry Itliong and Gines were among the organizers. The National Farm Workers Association joined later that month. The participation of the two organizations mattered, but it was not a single simultaneous walkout and not a movement that began with the better-known leader of the second group. Nor does the hall's vote date settle when Vera Cruz first heard the news or first attended a meeting. [3,4,7]
 
-## 4. What's still there
-**Public digital account:** the published transcript at item 416 is accessible and identifies its source item. No original recording was played. [4]
+Walking off a job could also cost workers their lodgings and meals when those depended on the grower. People were weighing more than a day's pay. In the years after the strike began, the movement built services at Forty Acres, from a service station to a clinic. Later came housing for older workers. The plans for Agbayani Village included shared rooms where people could eat and spend time together, as well as ordinary comforts such as indoor bathrooms and air conditioning. Those details mattered to men who had spent years in labor camps and who could not assume they had savings or family nearby to fall back on. The building history records completion in 1974 and the first residents arriving in February 1975. [3,8]
 
-**Related archival trail:** the Linda Mabalot collection and Agbayani exhibit identify further research material. A catalog description is evidence that a record is described, not proof that its full content has been read or licensed. [5,6]
+Those rooms belong to a later part of the story, not the evening when the paper went around. But the two records put opposite ends of a working life side by side. In one, a man considers what might happen after he signs his name. In the other, a group considers where a man might live when he can no longer work the fields. Neither question is answered by a wage figure alone. [4,8]
 
-**Physical historic property:** Forty Acres remains an identified landmark under separate management; no operational or visitor access is cleared here. [1]
+## 3. Then and now
 
-**Excluded:** active fields, workplaces, housing, retirement or care spaces, former camps, private community interiors and routes reconstructed from interview clues. Publicly readable testimony does not make those places public.
+The hall where the September vote took place and the later Forty Acres service complex are different places. The hall explains where the collective decision was made. Agbayani Village shows what the movement tried to build for older workers afterward. The photo with this entry shows that second place, not the hall, the vote, or Vera Cruz. [7,8]
 
-## 5. Trip-shaped stop progression
+The public record includes Vera Cruz's 1971 interview and the later building survey. Forty Acres became a National Historic Landmark in 2008. That status records why the ground matters; it doesn't grant admission. The digital records are the part a reader can use here. [1,4,8]
 
-This is an archive-only entry: no public visitor address is established, and no physical stop is activated. Forty Acres remains an identified landmark under separate management, but no operational or visitor access to it is cleared here. Active fields, workplaces, housing and former camps are excluded. [1]
+## 4. What survives
 
-What the record holds is Philip Vera Cruz's 1971 oral history, published by the Welga Archive of the Bulosan Center for Filipino Studies. Vera Cruz describes learning about organizing while working near Delano: signing union-related papers without being certain what action they committed him to, hearing news unevenly, and seeking a meeting. The transcript's questioner is identified as Valledor; no fuller interviewer name is established. His phrase for the process — “I'm just trying to start from the beginning” — runs through the interview, in which he corrects the questioner's proposed sequence and remembers a meeting discussion that emphasized a contract rather than only a wage increase. The transcript was read directly; no original recording was played. [4]
+The archive publishes the English transcript from which this story is drawn. Its pauses and disagreements are part of the evidence. The original recording was not heard for this entry. The archive also describes a separate interview from 1978. Don't read an event back into the earlier interview just because it appears in the later item's catalog. [4,5]
 
-The Linda Mabalot collection and the Agbayani exhibit identify further research material; a catalog description is evidence that a record is described, not proof that its full content has been read or licensed. [5,6]
+The Historic American Buildings Survey records the Village as a building with a central courtyard and rooms set around shared spaces. The archive's construction material shows people working to build it rather than a finished complex that arrived all at once. The evidence does not establish present occupancy, operating hours, or a place from which a visitor may take photographs. [6,8]
 
-## 6. Honest gaps and conflicting dates
-- The explicit NPS public-access field conflicts with more general visitor language in another NPS essay. Current operator confirmation was not obtained. [1–3]
-- No winter hours, holiday calendar, indoor public museum alternative or appointment was established.
-- The 1971 transcript contains inaudible text and interviewer/narrator disagreement about the day of participation. No exact attendance date is asserted. [4]
-- The 1978 interview is a different source. It is not merged into the 1971 record to fill missing details. [5]
-- Institutional summaries use differing union formation/renaming dates. This draft does not collapse acquisition, organizational merger and later naming into one event. A detailed legal union chronology remains outside this unit.
-- No full interviewer identity, original audio, signed release or original transcript scan was independently checked for item 416.
-- No current resident, worker or family member was researched. No historical private/worksite clues were converted into directions.
+## 5. How to read the stop
 
-## 7. Photo record
-Selected image: none.
+Open the 1971 transcript and start with the questions about hearing the news. Read through the signatures and the exchange about when he went to a meeting. Then look for the passage in which he distinguishes a wage gain from a contract. The questions give the sequence a shape, but notice where Vera Cruz won't let them decide it for him. [4]
 
-Item 416 describes digitization under fair-use procedures for noncommercial teaching, research, scholarship and reporting. That statement is not a commercial license. Item 16 expressly prohibits commercial use without permission. No archival image, scan, recording or personal document is copied. [4,5]
+Look at the later building record separately. The spaces for eating, resting, and being with other people answer questions the interview does not reach. There is no need to approach a field, a retirement property, or a private interior to make that comparison. [6,8]
 
-The NPS heritage essay credits a photograph to Bobak Ha'Eri under CC-BY-SA-3.0. It is not selected; a photograph's license would not confer physical access or certify a modern public photo station. [3]
+## 6. What the record doesn't settle
 
-Archive image ID:
+The transcript contains inaudible portions and differences between the sequence proposed by Valledor and the sequence Vera Cruz remembered. The form, its terms, the full interviewer name, and the exact date Vera Cruz first attended a meeting are not established here. He speaks for himself, not for every worker in the fields. The transcript and its original audio are not cleared as reusable media by this entry. The current public-access restriction controls; no tour, appointment, or lawful exterior approach has been verified. [1,4,5]
 
-Photographer / creation date:
+## 7. First photograph
 
-Rights / commercial reuse permission: no selected media; not established for the archival account.
+James W. Rosenthal photographed the Paulo Agbayani Retirement Village from the southeast in 2012 for the Historic American Buildings Survey. The survey’s color frame (CA-2878-D-21) shows the low roofs and the grounds around the Village. It is a later record of the property, not a picture of the strike or a present-day entrance guide. [8]
 
-Photo Point (APPROXIMATE):
+The September 24, 1965 photograph of pickets at the Filipino Community Hall is a useful historical record, but its NPGallery listing marks reproduction as restricted. It is not the image used in this entry. [9]
 
-Photo coordinates:
+## 8. Finds
 
-## 8. Candidate finds
-**None. Reflection only.** No game, stamp, score, strike reenactment, workplace observation, private-address search or next-stop unlock.
+None. This is a reading stop, not a hunt, worksite observation, or reenactment.
 
-Find key:
+## 9. Sources
 
-Next-stop key:
-
-Field verification:
-
-## 9. Source list
-Sources opened/read November 19, 2026. Item 416's published transcription was read directly. Item 16 supplied metadata only; no audio was played.
-
-[1] NPS, Forty Acres, California: explicit public-access restriction and management, updated December 19, 2022. https://www.nps.gov/places/000/forty-acres.htm
-
-[2] National Chavez Center, management link reached from NPS: returned 404; no access evidence. https://chavezfoundation.org/national-chavez-center
-
-[3] NPS, The Forty Acres, CA: historical context and generic visitor language, updated July 25, 2024; not an operating calendar. https://www.nps.gov/places/the-forty-acres.htm
-
-[4] Welga Archive, Philip Vera Cruz Oral History, 1971, item 416, published transcription and rights statement. https://welgadigitalarchive.omeka.net/items/show/416
-
-[5] Welga Archive, Philip Vera Cruz Oral History Transcript, Interview 2, Linda Mabalot, March 21, 1978: metadata and rights, no transcript body retrieved. https://welgadigitalarchive.omeka.net/items/show/16
-
-[6] Welga Archive, Agbayani Village at Forty Acres, Primary Resources: archival leads, not a site-access page. https://welgadigitalarchive.omeka.net/exhibits/show/agbayani-village/avpr
+1. [National Park Service, Forty Acres place record](https://www.nps.gov/places/000/forty-acres.htm), access restriction and property management.
+2. [National Chavez Center link](https://chavezfoundation.org/national-chavez-center), no visitor access confirmed from this link.
+3. [National Park Service, The Forty Acres](https://www.nps.gov/places/the-forty-acres.htm), history of strike risks and services, not permission to visit.
+4. [Welga Archive, Philip Vera Cruz Oral History, 1971](https://welgadigitalarchive.omeka.net/items/show/416), directly read transcription; not an attendance record.
+5. [Welga Archive, Linda Mabalot's 1978 interview](https://welgadigitalarchive.omeka.net/items/show/16), separate metadata record.
+6. [Welga Archive, Agbayani Village primary resources](https://welgadigitalarchive.omeka.net/exhibits/show/agbayani-village/avpr), construction evidence.
+7. [National Park Service, Filipino Community Hall](https://www.nps.gov/places/000/filipino-hall.htm), meeting and date; [Workers United](https://www.nps.gov/articles/000/workers-united-the-delano-grape-strike-and-boycott.htm), strike sequence.
+8. [Historic American Buildings Survey, Paulo Agbayani Retirement Village](https://www.loc.gov/pictures/item/ca3947/), construction, design, and opening.
+9. [NPGallery, pickets outside Filipino Community Hall](https://npgallery.nps.gov/AssetDetail/113483d4-5404-4175-934d-caa9371f9e7e), September 24, 1965; restricted image.
 
 ## 10. Locator record
 - Stable name: Delano Filipino farmworker organizing — hearing the news
@@ -111,4 +82,4 @@ Sources opened/read November 19, 2026. Item 416's published transcription was re
 - Physical-property manager: National Chavez Center, per NPS [1]
 - Repository: Welga Archive, Bulosan Center for Filipino Studies
 - Entrance scope: no physical entrance cleared; public digital reading only
-- Status: LOCAL DRAFT; not field-checked, uploaded, published, route-activated or QC-approved
+- Status: Review draft; no field verification, publication, route activation, or QC approval

@@ -13,21 +13,12 @@ The November 10, 2026 agency rules page says areas are closed unless posted open
 **A historic road or district pin is not a public entrance.** No habitat, shore, pond, archaeological site, restricted building or operational location is a destination in this dossier. Winter road conditions, exact approach accessibility and live gate status were not verified. The agency warns that hazardous conditions can close roads, particularly in fall and winter. [1] No route, driving duration or winter alternative is activated.
 
 ## 2. The story
-**Start with the living community, not an empty wilderness.** The Burns Paiute Tribe's own published history identifies its people primarily as descendants of the Wadatika Band of Northern Paiutes. It recounts forced removal, return to a landless situation, survival and continuing cultural preservation. In its own words: **“Our elders are our most precious ‘cultural resource’”**. The quotation preserves the wording while using single quotation marks inside the excerpt. This is a living Tribal account, not a vanished-culture preface to federal management. [4]
 
-**Original interpretive proposition:** conservation has a human history because places are protected through work, memory, institutions and continuing obligations. A refuge's founding date cannot be treated as the beginning of people's relationship with its landscape.
+The Burns Paiute Tribe identifies its people primarily as descendants of the Wadatika Band. Its history tells of forced removal, return without land, and the work of keeping culture alive. It's a history of people who are still here. A date on a refuge sign isn't the beginning of their relationship with the Harney Basin. [4]
 
-The Friends of Malheur historical profile by Peter Pearsall identifies **George M. Benson**, beginning federal refuge service in 1918, as a game warden who preferred the title refuge protector. It describes bird banding with local children, his taxidermy work and the museum dedicated to him in 1953. This is a community organization's historical synthesis, not Benson's own diary. His wife **Ethel** appears in the household account; her work and personal perspective are not supplied in sufficient detail to reconstruct. [5]
+George M. Benson began working for the refuge in 1918. The Friends of Malheur say he preferred to be called a refuge protector. Their account describes him banding birds with local children and preparing specimens; the museum dedicated to him opened in 1953. An indexed 1949 report names Gladys Howe as an incoming clerk around the time Benson retired. The excerpt confirms her name in the record, but it doesn't tell us what her workday was like. [5, 6]
 
-A contemporary administrative record adds a different kind of human evidence. An indexed 1949 narrative signed by Superintendent **J. C. Scharff**, dated May 20, reports Benson's January 31 retirement and identifies incoming clerk **Gladys Howe**. Direct download failed, so the available indexed passage is a primary-record lead with limited inspection, not a fully checked facsimile. No doubtful OCR wording is quoted. [6]
-
-**A fully read named primary voice:** in a December 29, 2020 reflection published by Friends of Malheur, Refuge Manager **Jeff Mackay** wrote, **“During the past year Refuge personnel have stepped-up taking on additional duties”**. His account specifically credits **Suzanne McConnell** with performing administrative duties during a vacancy. These are dated observations about 2020, not current staffing facts or information for visiting work areas. [7]
-
-This makes a useful interpretive contrast: the popular image is birds and open space; the human record also contains patient observation, clerical work and responsibilities passed between people. The worker does not disappear merely because the visitor came for wildlife.
-
-**Original visitor narration:** Ask what it takes to keep caring for a place after the founding proclamation has been signed. Someone watches, records, maintains and teaches; someone keeps the paperwork moving. And the place already belongs to histories that a federal institution cannot replace. A good visit should make those relationships more visible without demanding access to every part of the landscape.
-
-The entry is not a guide to the 2016 occupation. No tactical chronology, occupied-building route, operational infrastructure or access to sensitive locations is included.
+The paperwork is part of the story, too. In a 2020 reflection, refuge manager Jeff Mackay credited Suzanne McConnell with taking on administrative work during a vacancy. A person at the refuge might see birds, water and open sky. The records show the people whose work lets visitors come back and see them again. [7]
 
 ## 3. Then / now
 - **Tribal continuity:** use the Tribe's own account of endurance and current preservation work, not a story ending with removal. [4]

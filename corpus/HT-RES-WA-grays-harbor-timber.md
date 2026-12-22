@@ -1,116 +1,66 @@
-# Grays Harbor timber: the people behind the machinery
+# The work behind the Polson house
 
-WA OP05 • Local research draft • November 19, 2026 • No upload, contact, route activation or approval.
+## 1. Start on Riverside Avenue
 
-## 1. Trip gate
+Some of the hemlock floorboards in the Polson house run from one wall to the other. The National Register nomination records boards thirty feet long in the living room. Before they were part of a family's wedding gift, that wood had to come out of a forest, through a mill and into the hands of carpenters. The records tell us where the lumber came from and name the man who directed the building crew. They don't supply the names of everyone who made the floor possible. [1]
 
-**Public interpretive anchor: Polson Museum, 1611 Riverside Avenue, Hoquiam, Washington 98550.** Operator publishes Wednesday–Saturday 11–4, Sunday noon–4; closed Monday–Tuesday and major national holidays. Admission: families $15, adults $5, students $3, members/under five free. Telephone 360-533-5862. No separate winter calendar or exact holiday exceptions established. This is a published schedule, not a same-day opening confirmation. [1]
+Start at the **Polson Museum, 1611 Riverside Avenue, Hoquiam, Washington**. The museum posts Wednesday through Saturday 11 a.m.–4 p.m. and Sunday noon–4 p.m., with closures on major national holidays. Check the operator's page before going; those are published hours, not confirmation that a particular room or exhibit is open today. Use the museum's posted entrance and open public spaces. Neither the old logging camp nor an active mill belongs on this stop. [2]
 
-The nonprofit Polson Park and Museum Historical Society operates the museum; the city owns and maintains the mansion and main grounds. The campus includes residential apartments and restoration activity: ownership does not imply visitor entry. [1]
+## 2. A house, a cookhouse and a newspaper route
 
-**Permanent rule: a historic road or district pin is not a public entrance.** Use the named museum arrival destination, not an old logging-camp or mill pin. No travel time, field-verified doorway, step-free route, winter trail clearance or parking arrangement is certified. Keep outdoor viewing to daylight and currently open public museum areas. This dossier provides no functioning-mill, logging-road, rail-yard, dock or private-forest access.
+Robert Polson gave the house to his nephew Arnold and Arnold's bride. Seattle architect Arthur Loveless drew it; master builder Ben Brunstad directed company carpenters who put it together. The nomination says the wood came from Polson-owned mills. It records cedar on the outside and continuous hemlock underfoot. A floor can make the work of a mill tangible without showing how a single shift was run. We can name the architect and the builder here. We cannot read a crew roster in the grain. [1]
 
-## 2. The story
+The house is one end of a timber story. A photograph in the University of Washington's collection opens another. Clark Kinsey photographed a mess-hall crew for National Lumber and Manufacturing Company in Grays Harbor County around 1920. The catalog identifies cooks and waitresses among the crew and supplies no individual names. This wasn't taken in the Polson mansion, and National Lumber was not yet Polson's operation on the archive's approximate dating. The university dates the sale to Polson to 1927. Keeping the two companies apart leaves the picture useful for what it actually shows: the people hired to feed a working camp had a crew of their own. [3]
 
-The useful starting contrast is a museum inside a timber family's house and a community whose work extended far beyond the people named on company signs. The Polson mansion dates to 1924; its Railroad Camp exhibit building was constructed in 2008–09 to evoke an earlier locomotive shop, not moved intact from the woods. [1] The interpretation should keep both households and machines in frame.
+A locomotive shop and a camp kitchen both had to be ready for other people to do their jobs. Only one of those trades typically leaves behind a machine large enough to fill a museum building. At the Polson, the newer shop gives large logging artifacts a place to stand. The Kinsey catalog gives a reader a way to bring the cookhouse workers into the same visit without pretending the museum owns the photograph or has it on a wall. [2, 3]
 
-**Named primary voice:** in Jill Freidberg's May 2025 interview, longtime local journalist John Hughes recalled growing up among union organizers: **“I grew up in this household steeped with folk music and unionism.”** His childhood memory puts organized labor at the kitchen table, not only at a strike line. Fellow journalist Doug Barker recalled arriving during financial distress before the spotted owl became the dominant public story. These are published retrospective interview excerpts, not contemporary mill records. Text was read; embedded recordings were not played. [2]
+The region's arguments over work were carried by more than mill crews. Historian Aaron Goings's account of the 1912 strike follows workers across occupations and describes women and children in the April 7 parade. The IWW History Project reproduces a parade photograph credited to the Polson Museum. It is evidence of families in one recorded event, not a warrant to say every household took the same side. And it belongs to a different time than the mess-hall photograph or the building of Arnold's house. [4]
 
-A photograph provides a second doorway into labor. UW catalogs Clark Kinsey's circa-1920 photograph of the National Lumber and Manufacturing Company's mess-hall crew in Grays Harbor County, identifying cooks and waitresses among its subjects. The people are not individually named in the retrieved description. Feeding a camp belongs in the timber story as surely as hauling its logs. That last statement is this dossier's interpretive emphasis, not an identification of an unseen person's job. [3]
+John Hughes remembered a later Grays Harbor from the inside of his family's house. In an interview with Jill Freidberg in 2025, he described two uncles who were union business agents and a household where unionism and folk music went together. He also remembered getting a newspaper route at nine. A big Sunday paper meant pumping up the tires on his bicycle before hauling it around. The detail belongs to his childhood, not to a logging memoir, but it says something a photograph of a mill cannot: the harbor was a place where children had their own rounds and adults' work was already part of what they heard and saw. [5]
 
-Historian Aaron Goings's UW-hosted research connects the region's lumber work with organizing by mill hands, longshore workers, sailors and camp waitresses. His account of the 1912 strike includes women, children and multilingual community gatherings. This is scholarly synthesis, not a unanimous community voice; its quoted oral-history witnesses have not been independently heard here. [4]
+Hughes became a reporter and then editor at the Aberdeen paper he had carried. Doug Barker joined the paper in 1984. Looking back, Barker said the timber business was already in trouble when he arrived, before the spotted owl dominated the public argument. He distinguished independent mills without timberland from larger companies that had their own land and more room to maneuver. In the same interview Hughes remembered children and teenagers among the people at a 1990 protest on Hoquiam's Sixth Street Bridge. These are two journalists' recollections, not a complete account of why jobs went away. They are a reason not to end the story at a machine or a single explanation for its silence. [5]
 
-The strongest story is therefore not that every household agreed. It is that timber wages, risk and political conflict entered ordinary family life. A visit should ask whose work becomes visible in an engine display and whose does not.
+## 3. The house stayed; the shop was built again
 
-## 3. Then / now
+The mansion is the surviving Arnold Polson house. The older house of Arnold's father, Alex, is gone. The nomination describes the surviving grounds and notes that the father's house had already been razed; the museum locates its rose garden at that former house site. There is no second mansion to visit. The city received the property in 1976, and the historical society runs the museum. [1, 2]
 
-- **Then:** the historic Railroad Camp supported Polson's logging operation north of Hoquiam. **Now:** the museum's shop-style exhibit is a later reconstruction of an industrial setting, not the original camp or a working-mill tour. [1,5]
-- **Then:** a mess-hall crew served National Lumber, not automatically Polson. UW says National operated 1920–27 and was sold to Polson in 1927. Keep the companies and photograph dates distinct. [3]
-- **Then:** labor conflict filled public streets. **Now:** a credited strike-parade photograph can help explain community participation, but no matched modern street viewpoint or surviving assembly-place entrance is established. [4]
+The large building called the Railroad Camp Locomotive Shop is another kind of survivor. The museum built it in 2008–09 to evoke the shop at Polson Logging Company's camp north of Hoquiam and house its large artifacts. It is not that old shop moved to town. A person standing in it, if it is open, can get a sense of the space the equipment needs without standing on the camp's original ground. [2]
 
-This is thematic then/now interpretation, not a verified photographic pair. No vanished camp, mill foundation or industrial property is a suggested stop.
+## 4. What you can see
 
-## 4. What's still there
+The mansion, where open, is the direct link to the building record. The museum also describes gardens and outdoor machinery at its Riverside Avenue site. Follow the posted access at the time of the visit; the museum's collection can include things not out on display. The restoration shop, residential apartments, remote forest property and former industrial sites are not part of this stop. No machinery access, operation or step-free route is promised. [2]
 
-**Museum admission:** the house museum and whatever exhibit spaces staff have actually opened that day. A current display inventory or machinery demonstration has not been verified.
+## 5. One useful way to look
 
-**Conditional outdoor visit:** museum grounds and designated displays. A legacy operator page describes machinery and a replica blacksmith shop; it is historical exhibit evidence, not proof every listed item remains in the same position or accessible now. [6]
+Start with the house and pick a single piece of it: the shingles, the entrance trim or the floor if that room is open. Then read the university's mess-hall catalog entry. One source follows lumber into a building and names a master builder. The other keeps a kitchen crew in the record even though its members aren't named there. Both help answer what it took for a timber town to work. If the museum is closed, the two records still make a good short reading together. [1, 3]
 
-**Restricted or unverified:** restoration workshops, apartments, offsite forest preserve, former railroad camps, active industry, waterfront working property and private land. No admission or public-path entitlement is inferred for any of these. Do not climb, operate, touch controls or enter machinery. Stay outside work barriers.
+## 6. What the record leaves open
 
-## 5. Trip-shaped stop progression
+- The nomination dates construction to 1923; the museum gives 1924. The sources do not settle a start-versus-completion explanation. The floorboard measurement above refers to the living room in the nomination; an operator description mentions longer boards without assigning them to the same room. [1, 2]
+- No individual mess-hall worker was matched to a name, and open reuse rights for the Kinsey and parade images were not established. These two records are references, not the display photo. [3, 4]
+- The interview records personal memories of the regional downturn. It cannot settle how much any one business decision, market condition or public policy contributed. No visit to the bridge or the old camp is implied. [5]
 
-Suggested editorial sequence only, not an activated route or timed tour:
+## 7. Photograph
 
-1. **Begin at museum admission.** Establish which rooms and industrial exhibits are open and what the visit permits. If mobility needs cannot be met, do not improvise an alternate entrance.
-2. **Read the house as evidence.** Consider the distinction between a surviving owner's residence and the worker households not preserved on the same scale. This is a question to investigate, not a claim about a particular domestic servant.
-3. **Move to the accessible industrial display, if open.** Choose one labeled object. Ask what labor surrounded its use, without turning the stop into an operating demonstration.
-4. **Bring the camp kitchen into the picture.** Read the archival mess-hall record alongside the industrial object. Do not claim the photograph shows this museum site or people employed by the same company at that moment. [3]
-5. **End with Hughes's household memory.** In a permitted quiet stopping place, read the short quotation in §2. The final thought is how a wage dispute can become family culture, and how the loss of work can unsettle more than a balance sheet.
+**Arnold Polson House, now the Polson Museum, Hoquiam, August 2009.** The view shows the shingled mansion and its entrance from the grounds, not the historic logging camp or its workers. Photograph by **Joe Mabel**, own work, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), from the [photographer's file record](https://commons.wikimedia.org/wiki/File:Hoquiam,_WA_-_Arnold_Polson_House_03.jpg). Full frame resized and converted to WebP; no crop. [6]
 
-If the museum is closed, keep the archive reading and defer the visit. Do not substitute an unscheduled mill drive or private logging road.
+## 8. Optional observation
 
-## 6. Honest gaps and conflicting dates
+If the room is open, look for a board that runs the width of the floor. The nomination identifies the material as hemlock. An exhibit label may tell you more about how the house was built; the board itself does not tell you which worker cut it. No photo, location sharing or contribution is required. [1]
 
-- Current homepage is the operating source. Legacy pages still describe exhibit plans in future tense; neither a search crawl date nor an old project's proposed date proves completion. The current Railroad Camp subpage returned an error. [1,5]
-- “Major national holidays” is not a precise November–December exception calendar. No contact made to resolve it. [1]
-- Hughes and Barker speak as journalists/community observers, not as representative voices of every timber worker. HistoryLink explicitly labels these People's Histories unverified by its editors. Their recollections of causes and outcomes must not be converted into a settled monocausal explanation of industry decline. [2]
-- No named camp cook's or waitress's first-person testimony was read. The photograph's unnamed people remain unnamed. [3]
-- Indigenous land and resource histories require the relevant Tribal communities' own accounts; this bounded draft does not substitute a non-Tribal narrator for them.
-- Exact public entrance, parking, accessibility, current river-edge conditions, offsite preserve access and a complete current exhibit list remain gaps. No coordinates inferred.
+## 9. Sources
 
-## 7. Photo record
+1. [National Register nomination, F. Arnold Polson House and Alex Polson Grounds](https://npgallery.nps.gov/GetAsset/8825fa1d-82bb-457c-8f4e-de2d1cc01654), sections 7–8; [NRIS 79002533](https://npgallery.nps.gov/AssetDetail/NRIS/79002533).
+2. [Polson Museum](https://polsonmuseum.org/), address, posted hours, grounds and building histories.
+3. [University of Washington Libraries, Clark Kinsey, mess-hall crew](https://digitalcollections.lib.washington.edu/digital/collection/clarkkinsey/id/295/), CKK0299 / PH Coll 516.2240, catalog description.
+4. [Aaron Goings, *Red Harbor*, University of Washington IWW History Project](https://depts.washington.edu/iww/red_harbor.shtml), 1912 strike and April 7 image caption.
+5. [Jill Freidberg, interviews with John Hughes and Doug Barker](https://www.historylink.org/File/23321), HistoryLink, posted June 16, 2025. Published excerpts, not an independent review of the recordings.
+6. [Joe Mabel, Arnold Polson House 03](https://commons.wikimedia.org/wiki/File:Hoquiam,_WA_-_Arnold_Polson_House_03.jpg), original image, field labeled “Object location” and license.
 
-**Selected archival lead:** *Mess hall crew, National Lumber and Manufacturing Company, Grays Harbor County, Washington, approximately 1920*. Clark Kinsey; UW Libraries Special Collections; order **CKK0299**; negative **C. Kinsey 2240**; **PH Coll 516.2240**. Catalog describes an 11×14-inch black-and-white silver-gelatin photograph. Direct page extraction required JavaScript; indexed institutional metadata was read, but image pixels were not inspected. [3]
+## 10. Locator
 
-**Secondary community image lead:** April 7, 1912 strike parade, captioned men, women and children; credited by UW to Polson Museum. Accession, photographer and exact present-day vantage unresolved. [4]
-
-Photo Point (APPROXIMATE):
-
-No matched modern image, geolocation, safe camera position or reuse permission established. UW requests reproduction/permission inquiries; do not treat age or institutional custody as a reuse license. HistoryLink's text-license notice explicitly excludes images; its audio reuse terms were not established. [2,3] No media downloaded or republished.
-
-## 8. Candidate finds
-
-Observation candidates only; no hunt, scores, collecting, machinery operation or search of industrial land activated.
-
-- A museum label distinguishing original machinery from a reconstructed setting. Answer:
-- A permitted exhibit naming a worker, family member or service occupation rather than only a company. Answer:
-- A credited photograph whose company and date can be distinguished from the museum's own building. Answer:
-
-Future onsite question: What published collection or exhibit best preserves the voices of camp cooks, waitresses and workers' families? Not asked.
-
-Reflection stop: consider what happened to household confidence when familiar work became uncertain. No reenactment of injury, eviction or protest; no casualty-based scoring.
-
-## 9. Source list
-
-[1] Current museum operator homepage, hours, admission and campus: https://polsonmuseum.org/
-
-[2] Primary published interview excerpts, Jill Freidberg, John Hughes and Doug Barker, posted June 16, 2025: https://www.historylink.org/File/23321
-
-[3] UW Libraries institutional photograph catalog: https://digitalcollections.lib.washington.edu/digital/collection/clarkkinsey/id/295/
-
-[4] Aaron Goings, UW IWW History Project, *Red Harbor*: https://depts.washington.edu/iww/red_harbor.shtml
-
-[5] Legacy operator Railroad Camp description, undated plans not completion proof: https://mail.polsonmuseum.org/building2.htm
-
-[6] Legacy operator grounds description: https://mail.polsonmuseum.org/grounds1.htm
-
-[7] Current Railroad Camp link attempted, inaccessible during this check: https://polsonmuseum.org/railroad-camp
-
-## 10. Locator record
-
-- Stable name: Grays Harbor timber labor and community — Polson Museum interpretive anchor
-- Town: Hoquiam
-- Latitude:
-- Longitude:
-- Coordinate source:
-- Coordinate scope:
-- NRHP:
-- HMdb:
-- ARK:
-- Archive ID: UW CKK0299; C. Kinsey 2240; PH Coll 516.2240 [3]
-- Register URL:
-- CFR/spec:
-- Operator: Polson Park and Museum Historical Society; main mansion and grounds owned/maintained by City of Hoquiam [1]
-
-Museum address is not a field-verified entrance pin. Archive identifiers locate records, not visitor access. No numeric register identifier verified; operator's historic-site wording is not evidence of National Park Service management.
+- Catalog slug: `WA-grays-harbor-timber`; existing entry, not a new site.
+- Visit anchor: Polson Museum, 1611 Riverside Avenue, Hoquiam, Grays Harbor County, Washington.
+- House reference: **46.978889, −123.879167 (approximate)**. The photographer's file record labels this the object's location; it is not a survey, camera point, public doorway, parking point or route coordinate. No separate access coordinates asserted. [6]
+- Register: NRIS **79002533**, Arnold Polson House and Alex Polson Grounds. [1]
+- Camp labor archive reference: CKK0299 / PH Coll 516.2240. Does not locate the museum or a public camp entrance. [3]

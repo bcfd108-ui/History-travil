@@ -1,23 +1,23 @@
-**1 · Trip gate** — Provine Service Station by Hydro is an exterior photo stop. The owner-affiliated history and NPS welcome exterior visits. Use only a clearly open off-road visitor approach. The business interior and upstairs are closed to ordinary visits. No seasonal hours are posted. Skip for unsafe approach, weather, barriers or signs. Checked Nov. 19 Pacific [1–3].
+**1 · Trip gate** — Provine Service Station by Hydro is an exterior photo stop. The owner-affiliated history and NPS welcome exterior visits. Use only a clearly open off-road visitor approach. No ordinary interior visit is verified. Skip for unsafe approach, weather, barriers or signs. A nearby roadside park project does not establish current station parking. [1–3,12].
 
 # Hydro — Lucille Hamons and the work under the bay
 Research draft · Oklahoma OP04 · Dash review pending
 
 ## 2 · The story
 
-### The right to stay beside the road
+Start with the roof over the pumps. It is not a separate canopy. It is the second floor of the building, carried out over the bay on two tapered supports. A driver who pulled under it stopped directly beneath the station’s living quarters. The office was downstairs. That arrangement, still visible from outside, is the reason the National Register singles out this little building south of Hydro. [1,4]
 
-The National Register nomination says Carl Ditmore bought the land in December 1928, erected the station in 1929, and leased it to Transcontinental Oil that year. Carl Ethel bought the property in July 1929. According to the nomination, the 1930 right-of-way sale was for five dollars with a covenant that the station would be left undisturbed. W. O. and Ida Waldroup renamed the station Provine after the 1934 sale. The nomination gives the documentary sequence and records; the original conveyance and covenant were not inspected. [4]
+Carl Ditmore bought the ground in December 1928. The nomination dates construction to 1929 and records a lease to Transcontinental Oil that April, followed by a sale to Carl Ethel in July. Ethel was already facing a problem every roadside business depends on somebody else to solve: who controls the ground between the door and the traveler? In 1930 he sold a right-of-way to the state for five dollars. The nomination says the agreement called for leaving the station undisturbed. That account comes from the nomination, not from a deed read for this entry. The building remained, and W. O. and Ida Waldroup bought it in 1934 and gave it the Provine name. [4]
 
-By 1941, the Hamons family had taken over. The living quarters above the open vehicle bay put the household directly over the business. A traveler could drive beneath the projecting floor to buy fuel. The family could live where the road brought them work. The historic register treats the combination of dwelling and station as a reason the property matters. [1,4]
+The Hamons family took over in 1941. Look back at the floor above the bay and picture the distance between getting home and going to work: in this building, the two were stacked. But selling gasoline was only part of the business. When reporter Dave Hoekstra asked Lucille Hamons about the people who used the stop, she remembered keeping canned goods for cotton pickers. She talked about cooking hams and about tents. The published interview gives us her own account of work that a photograph of the pumps would never show. The people buying food were not all motorists passing straight through. Some had come to work the harvest. The station put food within reach as well as fuel. [4–5]
 
-### Work done after dark, and after the interstate
+The lodging side left something you can look up today: the Smithsonian holds a neon sign from Hamons Court. The sign belongs to the story, but it does not mark a second stop on this visit. It documents a business that did more than fill tanks. A sign addressed people still moving; a cabin let some of them stop. A can of groceries made sense for a different kind of customer again. The business answered several needs in one place, and each meant a different job for the people keeping it open. [5–6]
 
-In journalist Dave Hoekstra’s published account of his interviews, Lucille Hamons remembered, “I’d keep canned goods for those cotton pickers.” Her description goes on to recall baking hams and people camping in tents. This was roadside grocery and food work alongside selling fuel. Hoekstra had seen her operating the station in 1991 and returned with a notebook in 1996. His article is the source of the published first-person quotation. [5]
+In 1971 a completed section of Interstate 40 cut the station off from direct access to the through traffic. The register records a switch from Phillips 66 to Conoco at about that point. The National Park Service describes regulars who still found their way to the cooler. Those details tell different sides of the same change: the supplier could change, customers who knew the way could still come, but the station could no longer depend on the same stream of drivers arriving at the pumps. The building had survived the earlier right-of-way deal. This time it stayed put while the traffic moved. [1,4]
 
-The 1971 interstate rerouting cut the station off from direct access to the main flow of motorists. NPS describes regular customers who still found their way to the beer cooler. The nomination records the switch from Phillips 66 to Conoco gasoline. Hoekstra also records that Hamons closed her tourist cabins in the early 1980s and quotes her explanation: “It got to be too much.” Read that line from a lawful place outside. The landmark is a business whose operator made repeated choices about what one person could keep running. [1,4–5]
+Hoekstra first saw Hamons working there in 1991 and returned to interview her in 1996. By her account she had already shut the tourist cabins in the early 1980s because the work had become too much. That is not a story of everything disappearing on the day the interstate opened. It is a business getting smaller one decision at a time. The interview does not tell us how many rooms she cleaned on any given day, or when the last cabin guest checked out. It tells us that she recognized when one part of the business was no longer something she could keep going. [5]
 
-The Smithsonian preserves a Hamons Court neon sign. It is a distinct object in a national collection. It helps establish the lodging business through an actual artifact while the present drive-up stop is the surviving station. [6]
+From an open visitor spot off the road, you can take in both ends of that story without entering the building. Look low first, where a driver would have stopped under cover. Then look at the row of windows above. Those are the parts that make it possible to see the station as a place to live and make a living, not just a photograph of an old pair of pumps. The pumps in the 2016 lead image are part of the exterior as photographed then; the image does not establish which equipment is original or what is present today. The upstairs is not part of the visit. If the approach is blocked or you cannot get clear of traffic, keep driving and read the story at the Route 66 museum in Clinton. [1–4,10–11]
 
 ## 3 · Then / now
 
@@ -51,7 +51,9 @@ The Smithsonian preserves a Hamons Court neon sign. It is a distinct object in a
 
 ## 7 · Photo record
 
-**Held candidate · National Register survey attachments.** Repository: National Park Service National Register, Provine Service Station, reference 97000803, asset 067ba694-5efe-4bec-8fa4-b927c93f0a34. The attachment PDF opened with fragmentary OCR. Individual frame-level camera credit, date and reuse rights were not established. No individual frame in this asset is adopted. Asset locator credit: “National Park Service, National Register of Historic Places, NRIS 97000803, photographic attachment asset 067ba694-5efe-4bec-8fa4-b927c93f0a34.” A historic/modern matched frame and Photo Point are absent. [8–9]
+**First photograph · exterior in 2016.** Batterup55, Wikimedia Commons, October 17, 2016. CC BY-SA 4.0. Resized and re-encoded as WebP; no crop. The upper living quarters project over the bay, with the Lucille’s sign to the right. Not evidence of today’s parking or the age of the pumps. [11]
+
+**Separate historical hold · National Register survey attachments.** Repository: National Park Service National Register, Provine Service Station, reference 97000803, asset 067ba694-5efe-4bec-8fa4-b927c93f0a34. The attachment PDF opened with fragmentary OCR. Individual frame-level camera credit, date and reuse rights were not established. No individual frame in this asset is adopted. Asset locator credit: “National Park Service, National Register of Historic Places, NRIS 97000803, photographic attachment asset 067ba694-5efe-4bec-8fa4-b927c93f0a34.” A historic/modern matched frame and Photo Point are absent. [8–9]
 
 ## 8 · Optional photo-tag observations
 
@@ -69,6 +71,9 @@ After a field check of the lawful standing area, the potential observation is th
 8. https://npgallery.nps.gov/AssetDetail/NRIS/97000803
 9. https://npgallery.nps.gov/GetAsset/067ba694-5efe-4bec-8fa4-b927c93f0a34
 10. https://www.okhistory.org/sites/visit-route-66
+
+11. https://commons.wikimedia.org/wiki/File:Provine_Service_Station_aka_Lucille%27s_Place.jpg
+12. https://hydrooklahoma.com/route-66
 
 ## 10 · Locator record
 

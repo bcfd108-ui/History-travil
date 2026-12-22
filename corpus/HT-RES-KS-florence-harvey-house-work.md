@@ -1,16 +1,16 @@
-**1. Trip gate — Short daylight walk from legal street parking to the public frontage at Third and Marion, Florence. Exterior view only from clear lawful sidewalk. The operator directs visitors to arrange interior tours and posts no ordinary opening hours. Read remotely if the frontage is obstructed, icy or otherwise unsafe. Operator page checked November 19, 2026. [1–3]**
+**1. Trip gate — Short daylight walk from legal street parking to the public frontage at Third and Marion, Florence. Exterior view only from clear lawful sidewalk. The operator directs visitors to arrange interior tours and posts no ordinary opening hours. Read remotely if the frontage is obstructed, icy or otherwise unsafe. Operator page rechecked December 21, 2026. [1–3]**
 
 # Florence Harvey House — The work on both sides of the pass-through
 
 ## 2. The story
 
-**Before the train came through.** In 1878 Fred Harvey began operating the hotel for the rail trade. The hotel appears as the Clifton in local and registration accounts. Its rooms supported longer stays, while the meal operation followed passing trains. The 1879 enlargement and the size of the hotel described in local histories concern a complex larger than the surviving building. [2–4]
+**Start at the dishpan.** At Third and Marion, look at the building that survived, then picture a wash tub in the larger hotel south of the tracks. Phebe Amelia Lofgren was too small to reach it. The Florence Historical Society’s account says she stood on an upturned dishpan and washed alongside her mother. It puts her pay at 75 cents a week and her mother’s at $16–17 a month. Those are remembered figures, not a payroll we can check. [2]
 
-**Matilda Thomas remembers the dishes.** Florence Historical Society’s published local history identifies Thomas as a teenager who worked there in 1880. She remembered Harvey telling her “don't throw the dishes so hard or you'll break them.” These words are her reported recollection of his speech, printed in a later local account. The source also names John Hess as head pastry cook and Mary Kusick as a housekeeper. The warning to one worker conveys the pressure of service more directly than a promotional menu. The original interview record has not been established. [2]
+**The clock belonged to the railroad.** The Clifton opened in 1876 to feed and lodge Santa Fe travelers. The National Register nomination records a January 1, 1878 agreement under which the railroad would stop its mainline passenger trains for two meals a day in Florence. The rooms could hold people overnight; the kitchen had to be ready when the train arrived. The building was enlarged in 1879. What you see at the corner is not the full hotel. [2–4]
 
-**Who could reach the tub.** The same local account identifies Phebe Amelia Lofgren as having helped her mother wash dishes. It describes an inverted dishpan used as a step and reports different wages for child and mother. The historical society's retelling says Lofgren received 75 cents per week and her mother $16–17 a month. No payroll confirms either figure here. The account places preparation, cleaning and family income on the other side of the dining-room door, where the passenger generally did not look. [2]
+**A warning over the dishes.** The local account names Matilda Thomas, sixteen when she worked here in 1880, and recalls Harvey cautioning her not to bang the dishes. It also puts John Hess at the pastry bench and Mary Kusick in housekeeping. The original Thomas interview has not been found; it’s a memory passed down in the society’s published history, not a transcript. [2]
 
-**The rooms moved, too.** The nomination reports the last train meal on March 31, 1900 and the transfer of operations to Newton. Portions of the complex had different fates. The section preserved by Florence’s historical society was moved across the tracks and continued in residential and boarding-house use. The surviving remnant belongs to the history without standing at the original rail-side site. [2–4]
+**The building crossed the tracks.** The last train meal is recorded on March 31, 1900. A section of the hotel moved north of the railway and was used as a rooming house; other parts went elsewhere. The nomination says the surviving section may be original Clifton fabric, but which end was original is disputed. From the sidewalk, the honest connection is that this building once belonged to the hotel, not that it still stands where passengers got off. [2–4]
 
 ## 3. Then / now
 
@@ -78,4 +78,4 @@ No offered tag. A future voluntary exterior submission requires a human field ch
 
 ## Connected ground — The Harvey Houses on the Santa Fe Line
 
-This surviving section of the Clifton Hotel was the Fred Harvey Company's first house with sleeping rooms, taken under contract on January 1, 1878 — the second year of a system that went on to run eating houses and hotels along the Santa Fe at La Junta, Clovis, Winslow, and dozens of other stops.
+The Florence Historical Society identifies the Clifton as the first Harvey house to offer lodging as well as meals. The January 1, 1878 contract is documented in the National Register nomination. The building on the corner is only a moved section of that larger hotel. [2–4]

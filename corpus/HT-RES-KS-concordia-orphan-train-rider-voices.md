@@ -1,14 +1,14 @@
-**1. Trip gate — Drive up to the Morgan-Dowell Welcome Center at the National Orphan Train Complex, Concordia, for staffed public museum interiors only. The operator closes November 25–28, 2026, and lists December 1 reopening. Confirm ordinary hours before travel and use the virtual tour if closed or approaches are icy. Quiet reflection. Operator checked November 19, 2026. [1,2]**
+**1. Trip gate — Drive up to the Morgan-Dowell Welcome Center at the National Orphan Train Complex, Concordia, for staffed public museum interiors only. Confirm the operator’s posted hours and holiday notice before leaving. Use the virtual tour if closed or the approaches are icy. Quiet reflection. Operator notice checked December 19, 2026 UTC; it does not establish a particular day’s opening. [1,2]**
 
 # Concordia — Paul Young and the depot that keeps his story
 
 ## 2. The story
 
-**A train to Clyde, a car to Concordia.** On October 13, 1911, sixteen children arrived in Clyde with Children’s Aid Society agents B. W. Tice and Anna Laura Hill, according to the museum’s reconstruction. Boyd and Louise Clithero drove from Concordia for the placement and brought two-year-old Paul Young home by car. Their grocery business and Paul’s later schooling link him to Concordia. His birth parents and the circumstances that sent him west remain unknown. The locality matters. The placement occurred in Clyde, and the museum’s present Concordia depot dates to 1917. [2,3,6]
+In Concordia in 1912, the Clithero family was moving across town. Paul, who had come to live with them the year before, did not want to leave his neighbor Norman Lewis. When Louise asked if he might like a sister, he reportedly said, “No mama, but I would like a little Norman.” The museum preserves the line from the November 6 Blade-Empire. The original newspaper page remains unverified here. What the line gives us is small and specific: the boy had made a friend, and adults were about to change where he saw him. [3]
 
-**A child's own request.** In November 1912 the family moved within Concordia. In the newspaper passage preserved by the museum, Paul was upset at leaving his friend Norman Lewis. Asked about gaining a sister, he reportedly answered, “No mama, but I would like a little Norman.” Those are Paul’s reported words via the museum’s quotation of the November 6 Blade-Empire item. The original issue was not inspected. Read it as a small, second separation visible in a child’s own language. [3]
+A year earlier, the journey had ended for him in two stages. The museum’s account places the children’s arrival and Paul’s placement in Clyde in October 1911. Boyd and Louise Clithero came there from Concordia and took him home by car. In Concordia they ran a grocery, and Paul later went to high school there. The record does not name his birth parents or explain why he was sent west. A placement date is not a record of consent, a formal adoption, or what it felt like to be in the household. [3]
 
-**What the placement paperwork could see.** The January 13, 1911 Jefferson County Tribune item in the Kansas Collection transcription describes placement at Oskaloosa and the program’s claimed monitoring. The Kansas Collection also reproduces a Children’s Aid Society placement card. The Blue Rapids Times source and an arrival photograph from February 25, 1908 document a different placement setting. The museum says the Blue Rapids paper named the local committee and receiving families. These records explain the administrative machinery without supplying a placement agreement for Paul or showing what the Clitheros’ household felt like to him. [4,5,7]
+At the museum, a placement card and the account of an arrival in a different town show what the organizations tracked: who traveled and who received children. They do not speak for Paul. The building you see is a 1917 depot, six years later than his placement. It is where people have chosen to keep stories like his, not where he got off a train. After reading the administrative record, come back to Norman. A child remembered as one name on a list also had a person he wanted to take along. [2–7]
 
 ## 3. Then / now
 
@@ -37,12 +37,13 @@ The depot represents the regional passenger railroad era and is itself surviving
 
 - The museum’s rider chronology and both quoted newspapers reach us through its published account. Original Clyde and Concordia issue images, Paul’s individual placement card, any formal adoption record and his birth family are outstanding. The Blue Rapids newspaper clip did not open in the web reader. The museum’s artifact page and photograph catalog were readable, so the article details are attributed to the museum. [3,5,8]
 - The operator uses 1854–1929 for the movement. A Kansas Collection contributor uses 1854–1930 and estimates 150,000–200,000 children, while Cloud County Tourism gives an estimated 250,000 through 1929. These are published endpoints and estimates with their own scope and counting assumptions. None affects Paul’s dated placement. [1,9,10]
-- The current operator front page supplies the dated holiday override and a reopening date. A complete operator-issued regular-hours grid and the railcar’s ordinary access were not verified. Confirmation during staffed hours is important before making a special trip. [1,2]
+- The operator front page posts a Christmas/New Year closure notice without a printed year; no date-specific access is promised here. A complete operator-issued regular-hours grid and the railcar’s ordinary access were not verified. Confirmation during staffed hours is important before making a special trip. [1,2]
 
 ## 7. Photo record
 
-- **Blue Rapids arrival, February 25, 1908 — National Orphan Train Complex 2021.20.1.** The museum identifies the children and agents collectively on the rear of the car. It documents a different train, town and year. No Photo Point. [5]
-- **Concordia Union Pacific depot — National Register documentation.** The property record documents the 1917 structure. The operator offers current interpretive photographs and a virtual tour. No authenticated period frame for Paul’s Clyde arrival or lawful camera alignment at a matched angle was established. No Photo Point. [2,3,6]
+**The museum in the restored Concordia depot**, Paulmcdonald, July 31, 2013. [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/); reduced in size and converted to WebP without cropping. The roof sign identifies the museum. This is a view of the 1917 depot in its museum use, not the Welcome Center entrance, the Clyde platform, or a view of Paul. No Photo Point. [11]
+
+The museum’s Blue Rapids arrival photo, February 25, 1908 (2021.20.1), is a different town, date and group. It remains a source reference only, not a reproduction or a substitute. [5]
 
 ## 8. Optional photo-tag observations
 
@@ -60,6 +61,8 @@ Quiet reflection only. No activity or photo-tag proposal.
 8. https://www.newspapers.com/clip/73042017/blue-rapids-placement/
 9. https://www.cloudcountytourism.com/national-orphan-train-complex/
 10. https://kancoll.org/articles/orphans/orphan_t.htm
+
+11. Paulmcdonald, National Orphan Train Museum, own photograph dated July 31, 2013. Item-level CC BY-SA 3.0, visually inspected. https://commons.wikimedia.org/wiki/File:National_Orphan_Train_Museum.JPG
 
 ## 10. Locator record
 

@@ -1,14 +1,18 @@
-**1. Trip gate — Drive up to Oklahoma Historical Society’s staffed Fort Gibson Historic Site visitor entrance, 907 N Garrison. Tuesday–Saturday 10–4:30 Central, closed November 26–27, 2026. Quiet witness inside the authorized interpretation area. Skip outdoor approaches when unsafe and read remotely during closures. Operator checked November 19. [1,2]**
+**1. Trip gate — Drive up to Oklahoma Historical Society’s staffed Fort Gibson Historic Site visitor entrance, 907 N Garrison. Check current hours and holiday closures before driving. Stay within the public interpretation area when the site opens it. [1,2]**
 
 # Fort Gibson — A destination one detachment could not reach
 
 ## 2. The story
 
-**Before the route was imposed.** The Cherokee Nation’s history places forced removal after a long struggle against Georgia and the United States. Principal Chief John Ross’s September 28, 1836 protest told Congress, “We are denationalized; we are disfranchised.” The words are read in NPS’s published transcription, with the Smithsonian’s separate transcription as a cross-check. The Cherokee Nation gives the decision its own political context. The protest makes clear that a fort’s supply records tell only one side of the history. [3–5]
+If you come to Fort Gibson looking for the place where John Drew’s Cherokee detachment ended its forced journey west, you will find the place the government intended it to end. That is not where the people actually stopped. The difference matters here, where an address in military records can make a long and uncertain journey look like a simple line on a map. [6,7]
 
-**The fort in a register of movement.** The National Archives describes Fort Gibson as the western military staging point and identifies records of letters received there. John Drew led the final removal detachment, for which Fort Gibson had been assigned as the place to disband. NPS records that low water stopped its steamboat short; people continued overland and disbanded at Tahlequah. The planned destination and actual end of travel are distinct. The agency account is a named-detachment source, while original travel logs and lists remain separate archival work. No alternative embarkation, settlement or burial location becomes a destination here. [6,7]
+Start with a document written before that journey. In September 1836, Principal Chief John Ross appealed to Congress against the Treaty of New Echota. He wrote, “We are denationalized; we are disfranchised.” It was an argument about who had the right to speak for the Cherokee Nation, not a request for better travel arrangements. Read his protest alongside the Cherokee Nation’s account of its own history. Both change how the fort looks: the records of the people ordered to move and those of the government moving them do not tell the same story. [3–5]
 
-**What the fort can show.** The fort’s present public interpretation contains multiple phases of occupation and reconstruction. The reconstruction helps explain a garrison’s organization. It does not put a named Cherokee detachment at a precise modern doorway. HABS documents surviving military buildings, including the headquarters and barracks. The reflection is on the public interpretation threshold and begins with the Cherokee political voice. [1,2,8,9]
+Fort Gibson was a western staging point for the military. The National Archives lists copies of letters received at the post among the records that can help researchers trace removal. Such records can tell you what officials expected and what they knew. They do not necessarily tell you who was on a particular wagon, who helped them when they stopped, or where each family went after disbanding. Even the archives’ inventory warns that there is no comprehensive list of everyone involved in the Cherokee removal. [6]
+
+Drew led the last detachment. According to the National Park Service, it was supposed to disband at Fort Gibson, but the water was too low to reach it by steamboat. The boat put in near the mouth of the Illinois River. From there, the people continued on foot and by wagon to Tahlequah, where the group disbanded. The National Park Service identifies the area around the landing as Cherokee country before the forced removal: the people from the East were arriving in a place that already had Cherokee communities and history. [7]
+
+At the historic site, take a moment to sort the buildings by what they can tell you. The log stockade is a reconstruction. The headquarters in Fred Q. Casler’s 1934 photograph is a separate building that the architectural survey dates to 1845, after Drew’s detachment. Look at the stonework and the long porch in the photograph, but do not look there for Drew’s arrival. The fort is worth visiting precisely because the written orders, the route people actually took, and the buildings that remain can be held in view without making them tell the same story. [1,2,7–10]
 
 ## 3. Then / now
 
@@ -30,11 +34,11 @@ Historic location: Fort Gibson’s military station and correspondence system; D
 
 ## 6. Honest gaps and conflicts
 
-The original Drew itinerary, survivor list and complete western records remain uninspected. The Federal Archives inventory is a locator. The visitor-center display specific to Drew and individual interior offerings need onsite confirmation. November 26–27 closure is dated. [1,6,7]
+The original Drew itinerary, survivor list and complete western records remain uninspected. The Federal Archives inventory is a locator. The visitor-center display specific to Drew and individual interior offerings need onsite confirmation. [1,6,7]
 
 ## 7. Photo-adoption record
 
-Library of Congress HABS OK-26, Fort Gibson Headquarters Building, item ok0026. HABS advisory says government-made images have no known restrictions while copied images may have restrictions. Specific frame pixels, photographer, date and exact item-level open status were not verified. Public credit held. The architectural record is not a period image of removal. No verified then/now pair or Photo Point. [8]
+Proposed first photograph: Fred Q. Casler’s March 3, 1934 northwest view of the 1845 headquarters, HABS OK-34-4, photograph 2 (129453p). The named HABS survey exposure is not a copied photograph; the Library of Congress notes no known restrictions for government-made images. Inspected JPEG and uncropped WebP supplied. No photograph of the removal, modern repeat view or Photo Point. [8,10]
 
 ## 8. Optional photo-tag observations
 
@@ -52,6 +56,8 @@ Quiet reflection only.
 8. https://www.loc.gov/item/ok0026/
 9. https://npgallery.nps.gov/AssetDetail/NRIS/66000631
 
+10. https://www.loc.gov/resource/hhh.ok0026.photos/?sp=2 (individual HABS photograph)
+
 ## 10. Locator record
 
 | Field | Value |
@@ -66,7 +72,7 @@ Quiet reflection only.
 | National Register reference | 66000631 [9] |
 | HMdb marker ID | |
 | Archives West ARK | |
-| Archive collection identifier | Library of Congress HABS OK-26 [8] |
+| Archive collection identifier | Library of Congress HABS OK-34-4 [8] |
 | Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/66000631 |
 | Governing CFR/agency specification | |
 | Official manager/operator | Oklahoma Historical Society [1] |

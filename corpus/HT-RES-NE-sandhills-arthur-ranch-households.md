@@ -1,24 +1,20 @@
-**1. Trip gate — November 19, 2026 county check. County lists Arthur County Library in the present courthouse Mon–Fri 2–5 p.m. MT. Confirm staffing, holidays and winter travel before departure. The old courthouse and jail are exterior views from confirmed public ground. No ranch approach. [1,2,9]**
-
 # Arthur County Sandhills — a ranch household and the cost of distance
 
-DRAFTED · Nebraska OP03 · Pending independent Dash QC
+## 1. Trip gate
+
+In Arthur, start at the courthouse square. The 1914 courthouse stands on Marshall Street between Fir and Elm. Use the public sidewalk for the exterior; don't count on the historic interiors being open. The library is in the present courthouse on the same block. The county posts weekday hours of 2–5 p.m. Mountain, while the state library directory describes generally unstaffed access when the courthouse is open, 8 a.m.–noon and 1–4 p.m. weekdays. Check before making the drive, especially on holidays. No ranch visit is part of this stop. [1,5,8,10]
 
 ## 2. The story
 
-### Getting supplies was work
+There was a pack pony to bring back whatever the household needed. In a 1938 Federal Writers’ Project account of Harry Haythorn Sr., the writer says Mrs. Haythorn made supply trips to Ogallala. The trading point lay forty miles away, as the account remembers it. One round trip took a day. That is a recollection, not a measurement of any modern road, and the words aren't hers. The file lists Mrs. Lyle Reader as informant and gives us a third-person account, not a transcript of the rider. Still, it records who went for the provisions and what she used to carry them home. [3]
 
-In the Federal Writers’ Project interview file headed Harry Haythorn Sr., the narrative says “Mrs. Haythorn often rode in to Ogallala for provisions.” The typed interview write-up names her as Emma Augusta Gilpin and dates the marriage to 1891. It describes a pack pony and describes Ogallala as the nearest trading point, forty miles from the early ranch household near Arthur. Treat the figure as a reported recollection. The household was expected to cover distance to obtain supplies, and someone had to make the trip. The file names Mrs. Lyle Reader as informant on its header sheet. The sentence is from the writer's third-person account, with no separate transcript of Emma or Harry speaking. [3]
+The rest of the account follows Harry through a livery and feed business and cattle work before he established his own ranch. It recalls years when the household spent summers in Farm Valley and winters at Alkali Lake. Those were places to work and live, not stops on a tour. Forty miles to buy provisions tells us something that an acreage figure doesn't: even a household that could work cattle and keep horses still depended on what someone could fetch from town. [3,4]
 
-The file also describes Harry's work for cattle operators before he began ranching for himself. It names seasonal moves between Farm Valley and Ainsli Lake. The recorded choices point to a household organizing people, animals and supplies across separate places. A 1940 published county account describes how later purchases, marriage and the departure of some Kinkaid claimants consolidated holdings. It is a retrospective account of economic change, useful alongside the family file. It supplies no basis for turning any private claim, ranch or provisioning route into a visit. [3,4]
+By 1913, some of the people living in what became Arthur County wanted county business closer at hand. The National Register nomination traces that dispute over where people were to take official matters. The county's account reproduces a March newspaper appeal for a separate county. The following year the commissioners contracted with A. T. Geyer to build a courthouse with a fireproof vault. They accepted it in October. The vault mattered enough to be part of the contract, even though the whole building had just two rooms. [2,5]
 
-### The records came closer to the ranches
+The building doesn't tell you whose papers survived. The state archives' Arthur County inventory lists county clerk records starting in 1914 and a later court docket for delayed birth registrations. Those are descriptions of groups of records, not individual entries. If you're reading this story at the library, use the inventory to ask a narrower question: what year, which office, and what kind of record? For the Haythorn supply trips, the interview file tells more than the courthouse paperwork does. For the vault, it is the other way around: the nomination identifies the county commissioners’ record it used to trace the contract and acceptance. Both are ways into the same place, but you can't use one to fill a hole in the other. [3,5,6]
 
-The county says its boundaries were established in 1887 and the county was formally organized in 1913. It quotes a letter published in the *Hustler* on March 13, 1913 calling for two counties. The National Register nomination dates the two-room courthouse to 1914 and records a contract to A. T. Geyer for the building with a fireproof vault. For scattered households, a small local public office meant records could be brought to a nearer county seat. The state finding aid for RG283 now points to court, clerk, assessor and other records. It is an inventory and carries no guarantee that a named family's claim or complete story appears in it. [2,5,6]
-
-### A short walk, a long comparison
-
-The old courthouse's modest size gives the story a physical scale. Compare the official building close at hand with the distance the interview describes for obtaining supplies. Access to the modern library and access to the old building are separate. The current itinerary can be read from a library table, the open public walkway, or from home. [1–3,5]
+Stand where you can see the small building without leaving the public sidewalk. If the east wall is visible, the concrete vault projects from it. The wood siding and roof make the building look almost domestic, but that heavy addition tells you what it was built to keep safe. There is no known entry tying Mrs. Haythorn to that vault. The connection is the distance: the interview records what it took to keep one household supplied; the courthouse records where residents chose to bring some of the work they had been doing farther away. [3,5,6]
 
 ## 3. Then / now
 
@@ -46,11 +42,11 @@ The first county courthouse entered service in 1914 and the adjacent jail follow
 
 ## 7. Historical photo records
 
-The county history includes an image of the older county building. The register nomination provides architectural documentation and property context. Period ranch photographs tied to a verified public viewpoint and any visually matched repeat position were not established. No Photo Point. [2,5,7]
+The lead photograph shows the First Arthur County Courthouse from the north on July 29, 2010. Ammodramus released the original into the public domain. It shows the public reading stop, not the Haythorn ranch, Mrs. Haythorn, or the vault on the east wall. The county image stays a source lead, not a reused photo. No ranch photo or repeat position established. [2,5,7,11]
 
 ## 8. Field-only proposed observations
 
-Field-only candidate: from a cleared public walk, compare the scale and form of the two courthouse buildings with the nomination. No ranch-facing hunt. Answer key:
+From the public sidewalk, compare the wood-frame original with the present brick courthouse. If the original’s east wall is visible, look for the concrete vault projecting from it. The nomination describes the vault; the north-view lead is not evidence of its appearance. No ranch-facing hunt. [5,11]
 
 ## 9. Sources
 
@@ -64,16 +60,20 @@ Field-only candidate: from a cleared public walk, compare the scale and form of 
 8. https://www.nlc.nebraska.gov/Scripts/Libraries/BasicLibraryData.asp?libcode=NE0013
 9. https://www.timeanddate.com/worldclock/%405693294
 
+10. https://visitkeithcounty.com/explore/surrounding-area/arthur-county/ — area visitor bureau confirms public-facing location of the original courthouse
+11. https://commons.wikimedia.org/wiki/File:Arthur,_Nebraska_old_courthouse_from_N.JPG — original photo, maker and rights
+12. https://www.worldrecordacademy.org/2023/7/worlds-smallest-courthouse-world-record-in-arthur-nebraska-423290 — approximate public point, cross-checked against the Register street segment; not relied on for history
+
 ## 10. Structured locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Arthur County Library and First Arthur County Courthouse public reading stop |
 | Public anchor | First Arthur County Courthouse |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source |  |
-| Coordinate scope |  |
+| Latitude | 41.5699 |
+| Longitude | -101.6903 |
+| Coordinate source | Publisher’s mapped point for first courthouse, matched by street segment to NPS and visitor bureau [5,10,12] |
+| Coordinate scope | Approximate exterior orientation at courthouse square, not a surveyed entrance or ranch location; no app pin change |
 | National Register reference | 89002241 (First Arthur County Courthouse and Jail) [7] |
 | HMdb marker ID |  |
 | Archives West ARK |  |

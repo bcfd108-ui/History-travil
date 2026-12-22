@@ -1,116 +1,75 @@
-# Long Beach oil workers: Allan Grant’s household wage decision
+**1. Before you go.** Start with Allan Grant’s interview online. If you are already in Long Beach, the Historical Society of Long Beach has a separate public gallery at 4260 Atlantic Avenue. Check its own visiting page for hours and holiday closures. A gallery visit is not an archive appointment, and no Grant exhibit is promised. There is no oil-field or industrial access on this stop. [1–4]
 
-CA OP06 • local research draft • checked November 19, 2026 • narrow historical worker account, not an industry survey or industrial tour.
+# Long Beach oil workers: What the extra pay bought
 
-## 1. Trip gate
+## 2. Story
 
-**Current mode: digital archival reading; optional separately verified public history-gallery visit.** The Historical Society of Long Beach (HSLB), **4260 Atlantic Avenue, Long Beach, California 90807**, publishes these visiting hours: Tuesday/Wednesday/Friday 1–5 p.m.; Thursday 1–7 p.m.; Saturday 11 a.m.–5 p.m.; closed Sunday/Monday. Its page includes a Wednesday November 11 closure, but no current Thanksgiving/Christmas schedule was established. Regular hours do not guarantee holiday or same-day opening. [1]
+Allan Grant took a job in the oil fields after his father died. The work paid a little more than the job he was leaving. He needed that difference. As the oldest child, he had been brought up to look after the family if anything happened to his father. In the interview he gave decades later, he remembered taking stock with his mother: his pay could cover groceries for his brothers and sisters, but it could not cover their shoes. He had to find another way to earn a living. [3, printed pp. 19–22]
 
-Research is a different gate. HSLB requires an advance request and confirmation, with no same-day or walk-in research. The research page specifies Tuesday–Friday and at least 48 hours’ notice, $40 per day for nonmembers, free for members. The visiting-hours page also lists Saturday under research hours, creating an unresolved inconsistency: do not promise Saturday research. No request, appointment, payment or contact was made. [1–2]
+This was the Signal Hill area, where the edge of Long Beach had been transformed by oil. In the May 1923 panorama, derricks fill the view. You can pick out tanks, low buildings and roads between them. The image predates the work Grant dates to 1928. It shows the scale of the industry in the area, not his worksite or the people he worked alongside. That distinction is the reason to put it beside his story: there was room for a great many rigs in one picture, but the question that stayed with him was whether the pay went far enough. [3, 6, 7]
 
-HSLB is a public local-history institution, not the verified custodian of the Grant interview. That transcript is publicly available from California State Archives. No oil-worker exhibition, relevant object or archive retrieval is promised at HSLB. [3]
+Grant had worked for Union Tool before going into the fields. He remembered night work with hot steel that would become oil-well tools. In one story the foreman took over a difficult piece, then spoke up to the superintendent when Grant was blamed for spoiling it. Grant remembered the foreman taking responsibility for the mistake. That happened at the tool plant, not beside a derrick. It tells us something about Grant’s previous job and his opinion of the man who stood up for him. It does not tell us who supervised him in the fields. [3, printed pp. 18–20]
 
-**A historic road or district pin is not a public entrance.** No extraction site, refinery, private building, working facility, yard or industrial road is included. If the gallery is closed, use the transcript; do not substitute a historic industrial location. Threshold accessibility, admission policy for the gallery and holiday exceptions remain unverified.
+He had also hoped to earn a degree and considered agricultural research if he could not get started farming. His father’s death changed the order of those plans. He remembered turning to sharecropping because the family needed food and his wages had not covered what they needed. Later, he recalled that a leasing partner’s failure and the bills it left behind pushed him into farming on his own. Neither move requires a story about striking it rich. The interview records one household trying to keep going when the options it already had did not add up. [3, printed pp. 20–21]
 
-## 2. The story
+The historian and the person remembering do not have all the same tools. Grant could remember what he told his mother and how much he needed those few extra cents. When the interviewer suggested 1924 or 1925, Grant put the oil-field move in 1928. In the next passage he worked backward through his schooling and jobs and gave about 1927 for part of that earlier sequence. That is enough to follow the changes in work. It is not a dated payroll entry. There is no need to turn the uncertainty around the year into uncertainty about everything else he said, or to turn everything he said into proof of a date. [3]
 
-**Named firsthand source: Allan Grant**, interviewed by Dale E. Treleven on April 29–30 and May 1, 1991 for California State Archives, through UCLA’s Oral History Program. Selected portions of the transcript were directly downloaded and read. In session 1, printed pages 19–20, Grant recalls taking oil-field work in the Signal Hill/Long Beach area after his father’s death because he needed higher earnings. He corrects the interviewer’s proposed mid-1920s date to **1928**. He then explains that supporting siblings required more than food, and that the need to cover clothing helped move him toward sharecropping. [3]
+## 3. Then and now
 
-This is a brief, retrospective worker-and-household passage within a much longer interview centered on Grant’s later public life. It does not establish a typical oil worker’s income or experience, exact employer, tenure, job classification or daily work routine. No direct quotation is reproduced: the manuscript’s literary-rights statement requires written permission for quotation for publication. [3]
+**Then.** The city’s preservation context records the rush of work and speculation following the oil discovery at Signal Hill. The photograph documents the visible growth of the field by May 1923. Grant’s interview describes what drew one wage earner into that industry later in the decade and what drew him away again. The photograph, the city history and the interview are evidence at different scales. None identifies his derrick, his home or his route to work. [3, 6, 7]
 
-**Original interpretive voice:** An oil boom can look enormous in a skyline photograph and very small in a household budget. This story begins with that difference. A slightly better wage mattered, yet the test of its value came at home. The useful question is not what one worker produced, but what his earnings could actually sustain. Leaving a job can be as revealing as taking it.
+**Now.** The California State Archives hosts the interview transcript. The Historical Society in Long Beach has a gallery and its own research collections, including city-manager files that cover part of the oil era. These are separate institutions and separate reasons to stop. The public gallery is an optional place to start with city history; the state transcript is where this particular story can be read. You do not need to enter a work yard or find an oil installation. [1–4]
 
-Grant is one voice, not a stand-in for every worker, woman, immigrant household or community affected by oil. The next historical depth would come from other publicly released worker and household records, not from extrapolating his later prominence backward into the experience of an entire workforce.
+## 4. What survives and how to see it
 
-## 3. Then / now
+| Place or record | What it can tell you |
+|---|---|
+| California State Archives transcript | Read the first session, especially printed pages 19–22. The interview was recorded in 1991. This entry uses the transcript, not a recording or a period payroll. [3] |
+| Historical Society of Long Beach public gallery | Use the ordinary public entrance during posted hours. No promise of an oil exhibit, interview file, household object or accessible threshold. [1, 4] |
+| Historical Society research room | Appointment only. Check the research page; do not treat gallery hours or Saturday hours as permission to walk into the archives. [1, 2] |
+| City and labor archive leads | Local government files and a labor finding aid give ways to learn about other people and institutions. The underlying records were not read here, and the union listing does not connect Grant to Shell. [4, 5] |
+| Documented oil field | A historical landscape represented by the archival photograph, not part of the visitor route. [6, 7] |
 
-Then: Grant’s remembered late-1920s livelihood choices. Now: a digital state-archive transcript supplies evidence for private reading; a separate Long Beach history organization offers a general public gallery and appointment-based research. [1–3]
+## 5. A short visit
 
-The narrator’s phrase linking Signal Hill and Long Beach is retained as regional language, not converted into a precise municipal or workplace locator. This dossier does not reconcile jurisdiction from that sentence. Neither historic industrial visibility nor current existence of equipment makes a location publicly accessible.
+Open the panorama first. Spend a moment on the little buildings, tanks and open spaces between the derricks, not just the skyline. Then read Grant’s account of leaving Union Tool and talking with his mother about what the extra money bought. The transcript is the stop that matters. If the gallery is closed, or if it has a different exhibition when you go, there is still something here you can read in full without asking to see a collection or stepping onto a worksite. [1–4, 6]
 
-## 4. What's still there
+## 6. Gaps and conflicting records
 
-Verified surviving evidence: the publicly hosted oral-history manuscript. Audio was not heard. HSLB’s collection guide separately identifies city-manager files from 1923–1953 addressing topics including oil discovery, and written/oral local-history collections. Those are collection-level leads, not examined employment records or proof that HSLB holds Grant’s original interview. [3–4]
+Grant names the area, not a company, lease, rig number, precise wage or routine. His account can stand on its own without treating his circumstances as typical of the people who worked the field, or treating his recollection as evidence for how other families made ends meet. The steel-plant incident belongs to the previous job. Where the gallery’s published research hours include Saturday but the research procedure lists weekday appointments, do not promise Saturday access. The field and image camera position remain unpinned. The archive’s publication-quotation terms are respected: no verbatim interview text is reproduced. [1–5]
 
-The University of Houston finding aid identifies **Minutes of the Shell Oil Unit Long Beach Local 128 Oil Worker International Union**, collection **2006-005a**, **Box 11, Folder 28**. The actual minutes were not retrieved. This is a future corroboration lead, not evidence connecting Grant to Shell or that local. Houston is not a California visitor anchor. [5]
+## 7. Photograph
 
-No surviving garment, tool, pay envelope, worker residence or current display has been identified for this particular person. No present-day industrial operation is described.
+Derricks and buildings across the Long Beach oil field, May 1923, before Grant’s recollected employment. [Library of Congress, Prints and Photographs Division, pan.6a18292](https://commons.wikimedia.org/wiki/File:Long_Beach_oil_field,_California,_May,_1923_LCCN2007660412.tif), [U.S. public domain](https://www.loc.gov/item/2007660412/#rights-and-access). Resized to 1,440 pixels wide and converted to WebP without cropping.
 
-## 5. Trip-shaped stop progression
+The Library of Congress identifies the subject and date. This display derives from its intermediary roll-film scan, not the separately numbered original-print scan. It shows the Long Beach oil field as landscape context. It does not show Grant in his employment. The Long Beach Public Library’s worker image LBPL_9236a is a research lead only; an item-level reuse basis was not established. [6, 8, 9]
 
-The public anchor is the Historical Society of Long Beach's public gallery, 4260 Atlantic Avenue, with the interview itself read digitally through the California State Archives. No garment, tool, pay envelope, worker residence or current display has been identified for the man in this entry. [3–4]
+## 8. Optional observation
 
-Allan Grant was interviewed by Dale E. Treleven on April 29–30 and May 1, 1991, for the California State Archives through UCLA's Oral History Program. In the portions read for this dossier, Grant recalls taking oil-field work in the Signal Hill/Long Beach area after his father's death because he needed higher earnings — correcting the interviewer's proposed mid-1920s date to 1928. Supporting his siblings required more than food, he explains; covering clothing helped move him toward sharecropping. No direct quotation is reproduced here: the manuscript's literary-rights statement requires written permission for quotation for publication. The passage is a brief worker-and-household window inside a much longer interview centered on Grant's later public life, and it does not establish a typical oil worker's income, employer or routine. [3]
+What does the photograph establish that a paycheck could not? What does Grant’s account establish that the photograph could not? Read both without treating the photograph as a worksheet or an invitation to find an old derrick. No submission, field check or personal location is needed. [3, 6]
 
-The Historical Society's collection guide separately identifies city-manager files from 1923–1953 addressing topics including oil discovery. A further lead — minutes of the Shell Oil Unit Long Beach Local 128, Oil Workers International Union, at the University of Houston (collection 2006-005a, Box 11, Folder 28) — was identified by its finding aid only; the minutes were not retrieved, and nothing connects Grant to Shell or that local. [4][5]
+## 9. Sources
 
-## 6. Honest gaps and conflicting dates
+1. [Historical Society of Long Beach: Visiting hours and gallery address](https://hslb.org/visit/contact-us/).
+2. [Historical Society of Long Beach: Research at HSLB](https://hslb.org/research/research-at-hslb/).
+3. [California State Archives: Allan Grant oral history, first session](https://archives.cdn.sos.ca.gov/oral-history/pdf/grant.pdf#page=30). Interview by Dale E. Treleven, 1991. Printed pp. 18–22 for the work sequence, pp. 20–21 for sharecropping.
+4. [Historical Society of Long Beach: Collection highlights](https://hslb.org/research/collection-highlights/).
+5. [University of Houston: Shell Oil Unit Long Beach Local 128 minutes, finding aid](https://findingaids.lib.uh.edu/repositories/2/archival_objects/383431).
+6. [Library of Congress: Long Beach oil field, May 1923, LCCN 2007660412](https://www.loc.gov/item/2007660412/).
+7. [City of Long Beach: Historic Context Statement](https://www.longbeach.gov/globalassets/lbcd/media-library/documents/planning/historic-preservation/historic-context-statements/lb-historic-context-statement#page=85).
+8. [Commons: Exact Library of Congress roll-film scan, pan.6a18292](https://commons.wikimedia.org/wiki/File:Long_Beach_oil_field,_California,_May,_1923_LCCN2007660412.tif).
+9. [Long Beach Public Library: Maier No. 3 worker photograph, research lead](https://lbpl.contentdm.oclc.org/digital/collection/p17164coll3/id/6713/).
+10. [American Heritage directory: Gallery map reference](https://www.americanheritage.com/content/historical-society-long-beach-museum-research-center).
 
-- Grant corrects an interviewer’s 1924–25 suggestion to 1928; nearby educational/employment recollections also use approximate sequencing. Preserve the explicit correction without assigning an exact start date or resolving every surrounding year. [3]
-- The preceding workplace anecdote is **not** automatically an oil-field incident. The transcript transitions from a prior job into oil-field employment; this dossier does not move earlier events into the oil workplace.
-- Exact employer, tenure, job title and wage amount remain unknown. “A few cents more” is not a usable wage table. No present labor or economic conclusion follows from one recollection.
-- Public museum hours are verified but specific winter holidays and temporary closures are not. Saturday archive eligibility conflicts across operator pages. [1–2]
-- No specific artifact availability or current oil exhibit is verified. No claim that Grant’s record is at HSLB.
-- Rights statement says no interview restrictions, yet separately requires permission for publication quotations. “Unrestricted research” is not unrestricted republication. [3]
-- Women’s paid and unpaid labor, racial inclusion/exclusion and other household experiences remain substantive evidence gaps; no representativeness claim is made.
+## 10. Locator
 
-## 7. Photo record
-
-**GAPPED.** No item-level historical worker photograph was selected or visually verified. A general image of derricks cannot establish who worked there, what they earned or whether Grant appears.
-
-- Exact photo ID:
-- Creator:
-- Exposure date:
-- Subject identification:
-- Rights/license:
-- Photo Point (APPROXIMATE):
-- Latitude:
-- Longitude:
-
-HSLB’s research terms distinguish buying a photograph from rights to reproduce it. Publication requires its specified agreement and applicable fees; no rights were obtained. [2] No repeat-photo location is inferred from industrial silhouettes, roads or machinery. Photo release remains HOLD.
-
-## 8. Candidate finds
-
-Find key:
-Hunt key:
-Object key:
-Photo Point key:
-Route Group key:
-
-No field activation. Possible private reading prompt: distinguish a remembered year, an interviewer’s estimate and a document’s publication/interview date. No work location, private family detail or current worker is a clue.
-
-## 9. Source list
-
-[1] https://hslb.org/visit/contact-us/ — operator visiting and research hours read; regular schedule, address and November 11 notice. Winter holiday opening not inferred.
-
-[2] https://hslb.org/research/research-at-hslb/ — operator research requirements, charges and rights terms read; Tuesday–Friday restriction conflicts with Saturday listing in [1]. No form submitted.
-
-[3] https://archives.cdn.sos.ca.gov/oral-history/pdf/grant.pdf — California State Archives manuscript downloaded; title/rights pages and selected session-1 passages directly read, especially printed pages 19–20. Allan Grant interviewed by Dale E. Treleven, April 29–30 and May 1, 1991. Original audio not heard; no technical passages adopted.
-
-[4] https://hslb.org/research/collection-highlights/ — operator collection-level descriptions read; actual city-manager records not inspected.
-
-[5] https://findingaids.lib.uh.edu/repositories/2/archival_objects/383431 — institutional finding-aid entry retrieved through indexed text; minutes themselves not read. Collection 2006-005a, Box 11, Folder 28. No record requested.
-
-## 10. Locator record
-
-- Stable entry name: Long Beach oil workers
-- Town: Long Beach
-- Division/dossier: CA / HT-RES-CA-long-beach-oil-workers
-- Public anchor: Historical Society of Long Beach public gallery, with separate California State Archives digital reading
-- Printed street address: 4260 Atlantic Avenue, Long Beach, California 90807 [1]
-- Permanent public entrance: institution’s public gallery at operator-listed address; precise doorway/accessibility not verified, no historic worksite substitution
-- Latitude:
-- Longitude:
-- Coordinate source:
-- Coordinate scope: no printed public-door coordinate recovered; no geocoding
-- Historic institution/district pin: omitted; not a visitor entrance
-- NRHP number:
-- HMdb ID:
-- ARK:
-- Archive ID: grant.pdf is a source filename, not a proven accession; separate unexamined research lead 2006-005a, Box 11, Folder 28 [5]
-- Official register URL:
-- Governing CFR/spec: HSLB visitor/research and reproduction terms; no unverified CFR assigned
-- Operator: Historical Society of Long Beach; California State Archives hosts the digital primary source
-- Visitor boundary: public gallery and separately confirmed research only; no industrial, extraction, refinery, private or work route
-- Rights gate: quotation publication permission and photo licensing unresolved; HOLD
-- Release state: LOCAL DRAFT; digital reading ready, gallery holiday/accessibility and archive appointment gates open; no upload, contact, approval or activation
+| Field | Value |
+|---|---|
+| Stable entry | Long Beach oil workers, CA-long-beach-oil-workers |
+| Public anchor | Historical Society of Long Beach public gallery, 4260 Atlantic Avenue, Long Beach, Los Angeles County, California [1] |
+| Latitude | 33.83387 |
+| Longitude | -118.18492 |
+| Coordinate source and scope | Approximate institutional map point from [10], corroborated by street address [1]. Not a surveyed door, parking instruction, workplace or photo point. |
+| Historical worksite | Not established; no coordinates or route. |
+| Interview custodian | California State Archives [3], separate from the gallery manager [1]. |
+| Photograph | Library of Congress LCCN 2007660412; exact scan pan.6a18292 [6, 8]. |

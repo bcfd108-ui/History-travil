@@ -5,11 +5,13 @@ Research draft · Oklahoma OP05 · Fred → Dash
 
 ## 2 · Story
 
-The opening program belongs to April 18–19, 1929 in the Coleman Theatre’s archive. The organ had arrived February 21, the operator reports. A theatre program depended on people working behind a visible show: the ticket desk, the stage, sound and projection. The program is a physical record of the opening; its full internal page text failed in the online reader, so the dossier uses its catalog date and does not assign individual opening-night jobs. [2–3]
+On a Wednesday in January 1990, the marquee at the Coleman Theatre was blank. The last feature had been *We’re No Angels*. Manager Serita Turner told the local paper that the old movie operation had closed after a change in ownership. In a companion story, city administrative assistant Sue Valliere described a less visible job: someone had to keep the heat on. The city was still waiting for the deed, but an architect had warned that letting the temperature swing could damage the plaster. Closing a theatre didn’t mean you could stop tending the building. [4]
 
-Another workday appears in a January 4, 1990 clipping, which names **Serita Turner** as the manager who described the last feature film before the shutdown. The contemporary headline says, “Coleman shows its last movie.” The paper’s report concerns the close of the old film operation. NPS documents public and private restoration work after the 1989 donation. The operator now advertises performances and makes clear that the original Wurlitzer again accompanies some films. The headline shows what a work stoppage could feel like on the day it happened. The marquee did light up again. [1,3–5]
+Look up from the sidewalk on North Main. This was Miami’s stretch of Route 66 when George Coleman opened the theatre in April 1929. The road brought people past its doors, but what happened inside took more than a projector. There were talking pictures, vaudeville acts and a live orchestra. The theatre’s own records date the arrival of the Wurlitzer to February 21, before the opening. Its opening-night program survives in the theatre collection. The program dates the event; it doesn’t give us a complete list of the people who made the show run. [2–3,5]
 
-The building’s surviving room layout and organ made the restoration more than a cosmetic facelift. The operator describes a ballroom left unfinished in 1929 and subsequently used for set construction and by Charles Banks Wilson for large works. His story supplies another named user of the building, without assuming any ordinary visit will enter that room. [3]
+Keeping the house alive meant finding new uses for it, too. The theatre says its unfinished ballroom became a place to build stage sets and a space where Charles Banks Wilson could paint works too large for his studio. The original organ can again accompany selected silent films. Those are continuations of the work, not a claim that the theatre ran without interruption or that the organ plays on every tour. [3,5]
+
+The photograph looks back from inside the auditorium. A chandelier hangs over rows of seats and the broad curve of the balcony. It is a later federal archival image, not a photograph of the last screening. From the public sidewalk, compare the marquee today with the one Pam Keyes described in 1990. If an ordinary tour is available, look up at the plaster that was worth keeping warm. [1,4,8–9]
 
 ## 3 · Then / now
 
@@ -29,21 +31,24 @@ NPS describes the building's architectural detail and current operation, and the
 
 ## 7 · Historic photo record
 
-Held candidate. Oklahoma Historical Society via Gateway, ark:/67531/metadc1552263, Coleman Theatre photograph. The record surfaced as a dated twentieth-century frame. Pixels, photographer, exact date and open rights were not independently checked. Credit held pending verification: Oklahoma Historical Society via The Gateway to Oklahoma History, ark:/67531/metadc1552263. No Photo Point or matched image. [7]
+Proposed first photograph: exact Coleman auditorium, Federal Highway Administration byways record, NAID 7719443. NARA publishes the same frame; the item metadata says public domain. The separate Oklahoma Historical Society photo remains unadopted. No Photo Point or visitor photography invitation. [7–9]
 
 ## 8 · Optional photo-tag observations
 
-Possible exterior marquee detail as a voluntary submission candidate after lawful field check and Gene’s authorization. No activated contribution path.
+No contribution path. Follow the operator’s camera policy; no interior photography activity.
 
 ## 9 · Source list
 
 1. https://thecolemantheatre.org/contact-us-tours/
 2. https://gateway.okhistory.org/ark:/67531/metadc2573258/
 3. https://thecolemantheatre.org/about-us/
-4. https://gateway.okhistory.org/ark:/67531/metadc2572898/m1/1/ocr/
+4. https://gateway.okhistory.org/ark:/67531/metadc2572898/ (January 4, 1990 clipping; scanned page)
 5. https://www.nps.gov/places/coleman-theatre.htm
 6. https://npgallery.nps.gov/AssetDetail/NRIS/83002114
 7. https://gateway.okhistory.org/ark:/67531/metadc1552263/
+
+8. https://catalog.archives.gov/id/7719443 (federal byways photo)
+9. https://text-message.blogs.archives.gov/2021/04/06/taking-a-walk-on-the-red-carpet-theaters-in-the-national-register-of-historic-places/ (official publication of exact frame)
 
 ## 10 · Locator record
 

@@ -1,15 +1,17 @@
-**1 · Trip gate** — Elk City Museum Complex, 2717 W Third Street. Staffed interior Mon–Sat 9–5 Central. Sundays closed between Labor Day and Memorial Day. City closes Thanksgiving Thursday and Friday and Dec. 24–25. Check weather and closure notices. Operator verified Nov. 19 Pacific [1].
+**1 · Trip gate** — Elk City Museum Complex, 2717 W Third Street. Use signed museum parking and the front entrance. Check the city’s current hours and holiday closures before leaving; no highway shoulder stop. [1]
 
-# Elk City — the work under the new highway
-Research draft · Oklahoma OP06 · Fred → Dash
+# Elk City — before the pavement went down
+Cleanup candidate · Oklahoma OP06 · Fred → Dash
 
 ## 2 · Story
 
-On September 4, 1958, the *Elk City Journal* reported a planned start to East Elk City paving. It named Jess Reagan, superintendent for Peter Kiewit Sons, and distinguished work on the stabilized base from underpass, grading and drainage work by other firms. Its headline reads “Paving Start Due On ’66 Elk East.” The report relayed what the superintendent expected as work progressed. It does not establish that the date was met. [2]
+The paving hadn't started yet. That was the news in the *Elk City Journal* on September 4, 1958. The paper had talked to Jess Reagan, the superintendent for Peter Kiewit Sons, about the work east of town. There was an underpass the paper said had just been finished, and there was still a road to make. The story distinguished the stabilized base from grading and drainage. The work did not all belong to one contractor, and the date readers saw in print was an expectation, not an opening notice. [2]
 
-Oklahoma SHPO’s roadbed study quotes the 1926 state highway designation and explains the changing paving standards and successive alignments. Compare that study with the September article. Highway work did not amount to one moment of painting a new number. Drainage and grade had to be ready before paving, and firms handled different portions. The paper says the underpass east of town had just been completed. The workers’ names and exact modern survival of the reported component sites remain open. [2–3]
+That distinction is a useful way into the story. A finished highway hides the order of the jobs that made it. Grading shapes the ground; drainage gives water somewhere to go; the prepared base supports the pavement. A contractor can finish an underpass without finishing the road that will carry traffic past it. The newspaper catches that in-between moment, when one part of the job was visible and the road people were waiting for was still a worksite. [2]
 
-The city’s Museum Complex interprets the road. Its restored settings and replicas serve as interpretation. The historic construction zone is distinct and offers no independent verified visitor footing in this record. [1,3]
+The state's roadbed survey gives that local news a longer view. The historic alignment changed as the highway was paved and widened. East of Elk City, for example, the survey maps a stretch paved in concrete in 1931. Its Elk City sheets also mark the east and west ends of the I-40 bypass, which opened in October 1970. Route 66 continued through town after the bypass opened. The new interstate didn't erase the town road; it gave through traffic a different way past. None of those milestones establishes the day the particular paving Reagan discussed was accepted for traffic. [3,5]
+
+Start on West Third Street at the city museum complex, not on a highway shoulder. Its galleries are a place to look at the tools, vehicles and roadside businesses that made the road part of everyday life across eight states. Put the 1958 front page next to that interpretation and ask a smaller question: what had to be ready before a single mile could open? That's a different story from following a numbered shield. The museum is today's visitor stop; the newspaper's east-side work is the subject. No surviving piece of that specific job is identified here as a place to pull over. [1–3,5]
 
 ## 3 · Then / now
 
@@ -21,7 +23,7 @@ Public interior — city museum galleries. Public exterior — designated visito
 
 ## 5 · Trip-shaped stop progression
 
-Start in the museum’s Route 66 interpretation. Read the original headline in the newspaper OCR and make a short ordered list of jobs before a car could drive on the work. **Strongest story moment — The road was still a worksite.** Read the reported grading and drainage sequence from a permitted gallery, then look at the route that visitors now know as a road. [1–3]
+Start in the museum’s Route 66 interpretation. Compare the 1958 front page and the state’s two Elk City alignment sheets from the museum visitor area. Look for the jobs that came before paving and the difference between a road through town and a bypass. No assumed exhibit or roadside stop. [1–3,5]
 
 ## 6 · Honest gaps and conflicting dates
 
@@ -29,7 +31,7 @@ The report’s planned and projected dates are expectations. Opening notice, fin
 
 ## 7 · Historic photo record
 
-Historic worksite photograph absent. No inspected image showing the named September 1958 work with item-level rights and matching public footing. No Photo Point. [2–3]
+No verified photograph of the September 1958 work. Proposed first image: Highsmith’s 2020 photograph of the modern museum, cropped to its identifying sign and trim. It does not depict the worksite or mark an entrance. [6–7]
 
 ## 8 · Optional photo-tag observations
 
@@ -41,6 +43,10 @@ Draft only. No exterior observation or contribution proposed for historical work
 2. https://gateway.okhistory.org/ark:/67531/metadc2080383/m1/1/
 3. https://www.okhistory.org/shpo/docs/rt66roadbed.pdf
 4. https://www.elkcity.com/elk-city-newspapers/
+
+5. https://www.okhistory.org/shpo/docs/rt66roadbed.pdf#page=89 (maps 55–56, historic alignments and bypass context)
+6. https://www.loc.gov/pictures/item/2020743845/ (LC item 2020743845, photo identity and date)
+7. https://wwws.loc.gov/rr/print/res/482_high.html (photographer dedication and credit)
 
 ## 10 · Locator record
 

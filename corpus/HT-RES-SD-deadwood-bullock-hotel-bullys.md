@@ -1,30 +1,35 @@
 # HT-RES-SD-deadwood-bullock-hotel-bullys — Breakfast behind Deadwood's hotel frontage
-Division Historic Restaurants Wave 05 • Research draft • Checked December 3, 2026
+Division Historic Restaurants Wave 05 • Research draft • Checked December 21, 2026
 
-Bully's serves breakfast and lunch inside the Bullock Hotel at 633 Main Street in Deadwood, behind one of the mining town's mid-1890s commercial frontages. Highsmith's frame shows the whole relationship in one view: the BULLOCK HOTEL sign, the arched street bays, 633 over the door, and the upper lodging windows above the commerce. Bully's hours are its own — the entry separates its meal service from Seth's Cellar bar hours and makes no claim of continuous service since the 1890s. The Bullock's ghost lore is not used anywhere in this entry.
+Look up from the doorway at 633 Main Street. The big sign says Bullock Hotel. Above it, tucked beneath the roof, the stonework says Ayres Block and carries the date 1895. Those names aren't a mistake. The building has held a hardware business and a hotel under the same roof, and at one point both were operating at once.
 
 ## 1. Trip gate
-The visit is as a restaurant customer: Bully's at the Bullock Hotel, 633 Main Street, Deadwood, SD 57732, an operating restaurant with current public service verified on December 3, 2026. Posted hours: Monday–Tuesday 7–11 a.m. for breakfast; Wednesday–Sunday 7 a.m.–3 p.m. for breakfast and lunch. The stop is the public restaurant during the published meal service; Seth's Cellar follows separate access and hours.
+Start on the public sidewalk at 633 Main Street, Deadwood. For the restaurant, use the posted entrance during meal service. The [Deadwood visitor directory](https://www.deadwood.com/business/hotels-motels/bullys-at-the-bullock-hotel-2/) lists Monday and Tuesday mornings for breakfast, and Wednesday through Sunday for breakfast and lunch. Check the listing before you go; holiday exceptions haven't been confirmed. The cellar and lounge keep separate schedules. You don't need to go inside to read the two names on the front.
+
 
 ## 2. The story
-Deadwood's preservation inventory records the Bullock Hotel on Main Street and puts it in the mid-1890s commercial development of the mining town. Its multi-story frontage gave street-level commerce a different scale from the lodging above. Highsmith's view makes the relationship clear by showing both the sidewalk doorway and upper window pattern.
+In 1876, Sol Star and Seth Bullock opened a hardware store on this site. The [city preservation report](https://mccmeetingspublic.blob.core.usgovcloudapi.net/deadwoodsd-meet-04fffb9fe00e4e05b1a47e9205fb6551/ITEM-Attachment-001-34c0d8ecc03144f3bc1b5a215c0272f4.pdf#page=1) follows the property from a wood storefront on Main Street to a brick warehouse behind it. When fire crossed Main Street in 1894, the storefront burned. The warehouse survived. The report points to its iron shutters on Wall Street. That's a separate part of the property from the hotel front in the photograph.
 
-Bully's is current food service within the hotel. The visitor directory separates it from Seth's Cellar and gives the two spaces different schedules. The restaurant's existence is evidence of continued commercial use on this ground, not proof that its name or management can be traced to the hotel's first hotelkeepers.
+The sandstone for the hotel took a detour. The city's account says it came out of nearby Boulder Canyon, went to Sturgis to be cut and dressed, and rode a train from there to Deadwood. Look at the thin, rough surfaces laid in rows across the front, then at the shaped blocks around the arches. The difference is a way to see what that work bought.
+
+George Ayres bought the hotel in 1904. According to the report, he ran a hardware store downstairs while travelers slept upstairs. It was not simply a story of one business replacing another. At the same time, people came through the street bays to buy supplies and through the hotel to get a room. Bully's brings people through the front for a different reason today. The big openings below and the repeating room windows above still show how the same building could serve both Main Street and the people passing through.
+
 
 ## 3. Then / now
-**Then:** the historic street façade separates lower commercial openings from upper lodging windows — the frame shows the front elevation of the Bullock Hotel with its arched street bays and upper masonry; the archive title's age ranking is not adopted. **Now:** Bully's restaurant during food service, the present customer use.
+**Then:** the city records a wood-front store, a surviving brick warehouse, a stone hotel and, under Ayres, a hardware shop with lodging upstairs. **Now:** the front still carries both names. Highsmith photographed the stone hotel frontage, not the original wood-front shop or the interior of today's restaurant.
+
 
 ## 4. What's still there
-- Historic Bullock Hotel façade — the site or documented historical frontage; public approach only
-- Bully's restaurant during food service — current restaurant operation and location; public dining footprint during service
-- Arched ground-floor bays and upper brick hotel in the archive view — visually matched in the holding archive image; compare from the lawful public route where visible
+The hotel front has broad street-level arches, upper windows and the two signs. On Wall Street, the city identifies the old brick warehouse and its iron shutters; look only where visible from the open sidewalk. Bully's is current dining service; the public visit doesn't extend to work areas, guest floors or neighboring storefronts.
+
 
 ## 5. Trip-shaped stop progression
-1. **On Main Street:** Approach along Main Street and use the posted hotel or restaurant entry.
-2. **In the restaurant:** Limit the visit to the meal-service area. The live Deadwood Chinese-community entry anchors at Adams Museum, on Sherman Street.
+Start with the paired names on Main Street. Follow the roofline down to the stone arches and compare the street-level openings with the narrower hotel windows. If the public sidewalk along Wall Street is open, look for the different brickwork and shutters from there. The route does not enter a service area, cellar or private passage.
+
 
 ## 6. Honest gaps and conflicting dates
-The photograph does not date interior fittings or show the current restaurant identifier. The restaurant's published breakfast and lunch service must not be confused with cellar bar hours or a claim of continuous service since the 1890s. The Bullock's ghost lore is not used anywhere in this entry.
+The sign carries 1895; the city staff report lists 1894 as the construction year in its header and April 1896 for the grand opening in its narrative. Those are different pieces of evidence, not a single exact build date. The Library of Congress title calls this Deadwood's oldest hotel; this story doesn't use the age ranking or infer a date for the photo from the sign. No continuity is claimed between today's restaurant name or furnishings and the first hotel. Ghost lore isn't evidence and is not part of this stop.
+
 
 ## 7. Photo record
 **First photograph:** *Bullock Hotel, Deadwood* — Carol M. Highsmith, Library of Congress (LC-DIG-highsm-15971). What the frame shows, from the desk's inspection, December 3, 2026: the front elevation with the BULLOCK HOTEL sign, arched street bays, the Ayres Block 1895 frontage and 633 over the door. The archive title's age ranking is not adopted. The subject test this frame passes on that basis.
@@ -50,6 +55,8 @@ What a visitor can check against the record, on site:
 [3] Virtual Deadwood directory — dated community directory confirming public breakfast and lunch services: https://virtualdeadwood.com/places/bullys-at-the-bullock-hotel
 [4] Library of Congress Highsmith record — holding photograph record, title and asset identity: https://www.loc.gov/item/2011634164/
 [5] Library of Congress — the Highsmith collection's reuse and rights information: https://www.loc.gov/collections/carol-m-highsmith/about-this-collection/
+[6] City of Deadwood Historic Preservation staff report, Case 240198, October 1, 2024: https://mccmeetingspublic.blob.core.usgovcloudapi.net/deadwoodsd-meet-04fffb9fe00e4e05b1a47e9205fb6551/ITEM-Attachment-001-34c0d8ecc03144f3bc1b5a215c0272f4.pdf#page=1
+[7] Deadwood visitor directory, current meal-service check: https://www.deadwood.com/business/hotels-motels/bullys-at-the-bullock-hotel-2/
 
 ## 10. Locator record
 - Stable name: Bully's at the Bullock Hotel

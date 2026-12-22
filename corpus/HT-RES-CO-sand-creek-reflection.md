@@ -11,16 +11,16 @@ No reservation, research appointment, current road-condition check, physical ent
 **Permanent rule: a historic road or district pin is not a public entrance.**
 
 ## 2. The story
-**Cinnamon Spear Kills First** publishes her own family connection in *My Relatives at Sand Creek* (November 29, 2014). She names **Ellen and Arthur Brady** as survivors and explains why writing this history matters to her as their descendant. Her essay remembers learning with elders in 2004 and challenges the suggestion that the past should simply be forgotten. Her concise declaration is the opening: **“It’s time for us to tell our stories.”** This is a descendant's self-published account, not a transcript recorded in 1864. Graphic passages and physical directions are deliberately not reproduced. [5]
+Cinnamon Spear Kills First names Ellen and Arthur Brady in her essay *My Relatives at Sand Creek*. They survived the massacre. She writes as their descendant, and she remembers standing with elders in 2004 as they told the history. The names are a better place to start than a map: this is a story people have carried in their families, not one that ended when a historic site was established. [5]
 
-A separate Tribal publication puts remembrance in community hands. Rosemary Stephens's May 15, 2021 *Cheyenne & Arapaho Tribal Tribune* report describes **Fred Mosqueda and Chester Whiteman** gathering names through oral history, research and interviews for a monument. Mosqueda explicitly cautions that its list cannot include everyone who died. That makes the work of remembering visible without turning a list into a final casualty census. The monument discussed is in Oklahoma, not a feature promised at the Colorado visitor center. [6]
+Remembering names is also patient work. In the *Cheyenne & Arapaho Tribal Tribune*, Rosemary Stephens reported how Fred Mosqueda and Chester Whiteman used interviews, oral history and other records to gather names for a monument. Mosqueda warned that the list could not include everyone who died. The monument is in Oklahoma, not outside the Colorado visitor center. Its distance from Sand Creek is one reason to read the account rather than look for the monument on a Colorado visit. [6]
 
-In a published 2023 interview, **Kaden Walksnice**, who identifies himself with the Northern Cheyenne Nation, describes reconnecting with identity and supporting younger generations. **Cinnamon Kills First** connects remembrance to land, resources and a voice in present-day policy. These are their stated experiences and priorities, not an invitation to participate in ceremony or a statement on behalf of every Tribal citizen. The edited text was read; no video/audio review is claimed. [7]
+In a 2023 interview with Rocky Mountain PBS, Kaden Walksnice of the Northern Cheyenne Nation spoke about reconnecting with his identity and why younger people need elders alongside them. Kills First spoke about what remembrance should change now: who has a say about ancestral land, where resources go, and whose voice reaches policymakers. Hearing them separately matters. Neither is there to stand in for every descendant. [7]
 
-Contemporary sovereignty is not merely an epilogue. The Tribal Tribune's September 2022 legislative report documents a vote concerning **Chris Tallbear's** park-representative nomination and discussion of engagement across multiple federal sites. This is evidence of a government conducting its own business, not a current 2026 officeholder directory. [8]
+If you visit, start with the published accounts and use the visitor information center only if the National Park Service confirms it is open. The modern building in the photograph is a place to ask a ranger a question; it is not the historic village or the appointment-only research center in Eads. If the door is closed, the reading still stands on its own. [1–2, 5–7]
 
 ## 3. Then / now
-- **November 29, 1864:** the massacre of Cheyenne and Arapaho people anchors these accounts. This draft does not reproduce tactics, graphic descriptions or competing numerical totals. [5–7]
+- The massacre of Cheyenne and Arapaho people is the loss behind these accounts. [5–7]
 - **2014:** a descendant publishes family memory and her own reason for telling it. [5]
 - **2021:** Tribal reporting documents community remembrance and the limits of the surviving name record. [6]
 - **2022–2023:** legislative reporting and published descendant interviews demonstrate ongoing government and community concerns. [7,8]
@@ -54,11 +54,9 @@ The strongest moment is recognizing that these are living people asking to be he
 - Current object display, specialist access and reuse permissions remain open. Historic event notices do not establish today's access.
 
 ## 7. Photo record
-Selected image: **none**. Archive image ID: . Photo Point (APPROXIMATE): . Coordinates: .
+Proposed first image: the modern visitor information center, credited by the operator as NPS Photo. The source does not give an exposure date. It is not the historic village or the research center in town. Public domain as credited; the agency’s mark appears incidentally on the building only. [2,10]
 
-Kills First refers to a family photograph, but no reuse clearance or independent original-image record was established. The Tribal Tribune identifies photographers and explicitly requires prior permission for reprinting photographs, stories or other material. Public publication does not grant commercial reuse or permission to reproduce ceremony. [5,6]
-
-No images downloaded into this deliverable, no screenshots of people repurposed, and no then/now photo station assigned. Visual work remains gated on item-level provenance, permission and an independently verified public location.
+Family and Tribal Tribune photographs remain link-only for lack of reuse clearance. No Photo Point is proposed. [5,6]
 
 ## 8. Candidate finds
 **None. Reflection only.** No hunt, scoring, clue, reenactment, artifact search, tracing of movements or cemetery challenge.
@@ -77,6 +75,8 @@ Optional private reflection: What changes when descendants describe what the his
 [7] Amanda Horvath, edited firsthand interviews, November 29, 2023, Rocky Mountain PBS: https://www.rmpbs.org/news/rocky-mountain-pbs/descendants-of-sand-creek-massacre-survivors-speak
 [8] Tribal Tribune, September 30, 2022, legislative report: https://cheyennearapahotribaltribune.wordpress.com/2022/09/30/special-session-of-the-ninth-legislature-called-by-the-cheyenne-and-arapaho-tribes-governor/
 [9] Dennis Zotigh, Smithsonian/NMAI, May 23, 2023, treaty account and attributed governmental statement: https://www.smithsonianmag.com/blogs/national-museum-american-indian/2023/05/23/an-important-treat-to-the-cheyenne-and-arapaho-tribes-has-been-put-on-display-in-the-national-museum-of-the-american-indian/
+
+[10] NPS, image-use policy: https://www.nps.gov/aboutus/disclaimer.htm
 
 ## 10. Locator record
 - Stable name: Sand Creek Massacre National Historic Site, Visitor Information Center; digital reflection fallback.

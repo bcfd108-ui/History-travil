@@ -1,62 +1,59 @@
-# Union Pacific Depot, Cheyenne, the last grand depot of the transcontinental railroad
+# Cheyenne’s Union Pacific Depot: the railroad on Capitol Avenue
 
-Labeled research draft · On Old Ground · Wyoming · Laramie County · December 1, 2026 Pacific
+On Old Ground · Wyoming · Reviewed December 20, 2026 Pacific
+
+The workers digging the new depot's foundations walked off the job three days after they began. They wanted higher wages. The depot that later rose over those foundations put a clock tower at the foot of Capitol Avenue. Today you can read the railroad's place in Cheyenne from the plaza. It takes a second look at the stone to see the workers in the story. [1, 2]
 
 ## 1. Trip gate
 
-The depot stands at 15th Street and Capitol Avenue in Cheyenne, ten blocks south of the Wyoming State Capitol it faces up the avenue, and it is a working public building — the depot anchors a plaza and museum ground in the center of the city. It is a National Historic Landmark, and the nomination's claim for it is national: the last of the grand nineteenth-century depots remaining on the transcontinental railroad.
-
-**Trip gate:** Go for the cathedral of the line — Van Brunt & Howe's Richardsonian Romanesque stone depot of 1886–87, the grandest surviving room the first transcontinental railroad built for its passengers.
+Start at Depot Plaza, 121 West 15th Street. The city-facing stone front and tower are visible from the plaza; the museum inside is ticketed and keeps its own hours. The [museum](https://www.cheyennedepotmuseum.org/) lists weekdays 9 a.m.–5 p.m., Saturday 9 a.m.–3 p.m. and Sunday 11 a.m.–3 p.m. It lists closures on December 24–25 and December 31–January 1. Check before making a special trip. The station visit isn't access to the tracks, rail yard, shops or tower. [3]
 
 ## 2. Story
 
-Cheyenne was a creature of the Union Pacific from 1867, and its first depot was a frame building on this site. The present depot replaced it as the railroad's statement at the territory's capital: designed in 1885–86 by the Boston firm of Van Brunt & Howe and constructed in 1886–87, a stone Richardsonian Romanesque building with a three-story center block and clock tower, 350 feet long by 53 feet wide overall (NHL Nomination §§7–8). The nomination's significance statement is the entry's spine: this is the last of the grand nineteenth-century depots remaining on the transcontinental railroad — the others of its class on the first transcontinental route are gone. The building grew with the railroad: the east wing was added in 1922, and the nomination's significant dates run 1887, 1922, 1923 and 1929 within a period of significance of 1886–1929. The depot's ground is one acre at 15th Street and Capitol Avenue, facing the Wyoming State Capitol ten blocks north — depot and capitol set on the same avenue as the city's two poles, railroad and state.
+Stand back far enough to see the red and buff stone together. Both colors came from quarries near Fort Collins, Colorado. Union Pacific sent blocks to Cheyenne on flatcars in March 1886. The landmark nomination, which draws on the local newspapers, identifies the first digging crew as railroad section hands and local laborers. After the walkout, contractor J.F. Coots brought his own crew and hired people in Cheyenne. The builders laid a temporary track around the foundation pit so small cars could move stone and mortar to where people needed them. It was a railroad job before there was a waiting room. [1, 2]
+
+Passengers and the railroad's office workers got different parts of the same building. Van Brunt & Howe's design put waiting rooms on the main floor and offices above. The public rooms opened in 1887. The tower at the center of the street front was already there, but the four-faced clock wasn't installed until January 1890. Walk a little way up Capitol Avenue and look back at the clock, then look the other way toward the statehouse. The view puts two centers of power on one street. The depot came before the Capitol was completed, not after it. [1, 2]
+
+The east wing helps explain why the depot looks so balanced now. It wasn't there when passengers first used the building. In 1922 Union Pacific had it built for a kitchen and dining room, returning to Colorado stone to match the earlier work. It means the two wings do not tell the same story even though they look like they do. Later changes to the entrance and interior followed in 1929. [1, 2]
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry shows the depot's long stone front and clock tower as the nomination documents them. The building the photograph records is the building that stands: the depot survived the diesel era and the end of Union Pacific passenger service at Cheyenne to become the city's plaza and museum anchor, its train room and tower intact — the rare grand depot whose present use still turns on the building itself.
+The first depot on this ground was a wood-frame building. This stone one is the 1886–87 replacement, not the 1867 building. The passenger depot eventually took on a new job: the restored building houses the museum and stands at the south end of today's Depot Plaza. The lead photograph shows the plaza-facing front in 2011, not the original 1887 footprint or evidence of present-day opening. [1, 4, 5]
 
 ## 4. Surviving features and access
 
-| | |
-| --- | --- |
-| Stable site name | Union Pacific Railroad Depot, Cheyenne |
-| Street address | 121 W. 15th Street at Capitol Avenue, Cheyenne (Laramie County) |
-| Town | Cheyenne |
-| County | Laramie |
-| Present use | Depot plaza and museum building in central Cheyenne |
-| What survives | The 1886–87 stone depot complete: three-story center block, clock tower, 350-foot length, with the 1922 east wing |
-| Coordinate source and scope | The nomination prints a single UTM reference — Zone 13, easting 515590, northing 4553390. UTM is a grid reference rather than a latitude/longitude point, so no decimal pair is printed in this entry's locator; the grid reference stands here as the record's own locator. |
+- **Place:** Union Pacific Railroad Depot, at Capitol Avenue and 15th Street in Cheyenne, Laramie County.
+- **Look for:** the alternating sandstone, gabled center block with tower, and the east wing pairing with the older west wing.
+- **Public stop:** city-facing plaza and museum admission areas only. No rail operations access assumed, and no claim of a step-free tour of every room.
+- **Locator:** the nomination's UTM point (Zone 13, 515590 E / 4553390 N) is the historic record reference, not the public entrance. No coordinates changed. [1, 3]
 
 ## 5. Public progression
 
-- The anchor of the corridor's Wyoming stem: Cheyenne's landmark depot reads against the standard-plan depot at Douglas, the district depot at Laramie and the moved depot at Centennial.
-- Pairs with Ogden Union Station across the state line — the two great surviving head houses of the first transcontinental route in this corridor.
-- For the visitor, the depot and its plaza come first; the Capitol avenue walk is the second half of the ground.
+Start on the plaza before going inside the museum. Compare the clock with the wings, then turn back to see the Capitol Avenue alignment. This entry reads one building; the separate Cheyenne railroad community entry is not a substitute. [1, 3]
 
 ## 6. Gaps and conflicts
 
-- **The nomination is a Landmark nomination, and its superlative is the record's own:** "the last of the grand 19th-century depots remaining on the transcontinental railroad" is the NHL documentation's claim, printed here as the record's, not independently re-surveyed for this entry.
-- The 1867 frame predecessor on the site is documented in the nomination's narrative; no fabric of it is claimed to survive.
+- The landmark nomination inventories an overall 350 feet; the museum gives 331 feet. The methods aren't reconciled, so no exact length is used in the walking story or caption. [1, 2]
+- The nomination treats this as the last of the grand nineteenth-century depots on the transcontinental route. That is the nomination's classification, not a fresh survey or a claim about every station on the line. [1]
+- The older Richard Collier frame is specifically attributed in the National Park Service photo set; archive hosting does not prove a waiver or federal employee authorship. It remains reference only. [6]
 
-## 7. Historic photograph
+## 7. Photo record
 
-**Verified first photograph, adopted.** The Cheyenne Union Pacific Depot across the plaza to its north: the full 350-foot stone front with its gabled center block, arcaded wings and clock tower. The photo set's caption card gives the view as south, looking at the northwest front of the building at 121 W. 15th Street, and notes the plaza is outside the NHL boundary. The frame is a page render from the National Historic Landmark nomination photo set for the Union Pacific Railroad Depot (NRIS 73001934), held by the National Park Service at NPGallery, the set's embedded images being corrupt in the digitized file.
+Smallbones’s [May 2011 original](https://commons.wikimedia.org/wiki/File:Cheyenne_WY_UP_depot.JPG) shows this depot across the plaza. Creator's own work released under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The image is resized and converted to WebP, not cropped. The source file’s description and its embedded timestamp differ on the day, so the credit uses month and year only. [5]
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 73001934 — https://npgallery.nps.gov/AssetDetail/NRIS/73001934 (photo set PDF: https://npgallery.nps.gov/GetAsset/c29a4f2a-c035-4944-9bfa-2cf2ab52d091)
-- Photographer: Richard Collier
-- Date, as the record supports it: Dated by the photo set's caption card: February 24, 2005, Richard Collier.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `wy-cheyenne-union-pacific-depot-b868e1aa63.webp` — 1024 × 822 px, 59,472 bytes, SHA-256 b868e1aa637adb2d7f6cd419065282bd08a4350f669e0430a5f46da1a0347dcb.
-- Print credit: Richard Collier, 2005. National Park Service, NPGallery — National Register photo set for the Union Pacific Railroad Depot, Cheyenne (NRIS 73001934).
+## 8. Optional observation
 
-## 8. Optional observations
-
-Most railroad towns got a depot; Cheyenne got an argument — that the transcontinental's capital deserved stone, a tower and 350 feet of front. The nomination's superlative is strong language for a federal form, and the building on Capitol Avenue still makes the case without help.
+Find the change from red stone to buff around an arch, then look for the same pairing on the later wing. Matching those colors was part of making the 1922 addition look like it belonged to the older station. [1, 2]
 
 ## 9. Source packet
 
-- National Historic Landmark Nomination, Union Pacific Railroad Depot (Cheyenne), NRIS 73001934 — National Park Service, NPGallery, with the nomination photo set.
+1. [National Historic Landmark nomination, NRIS 73001934](https://npgallery.nps.gov/GetAsset/c5026766-be82-4f33-9cb0-f3fbc1df31fc), §§7–8, especially printed pp. 3 and 21–22. Construction, materials, local reporting and building changes.
+2. [Cheyenne Depot Museum, construction](https://www.cheyennedepotmuseum.org/construction). Construction chronology, clock, wings and measurement conflict.
+3. [Cheyenne Depot Museum, current access](https://www.cheyennedepotmuseum.org/). Address and hours, checked December 20, 2026 Pacific.
+4. [Cheyenne Depot Museum, renovations](https://www.cheyennedepotmuseum.org/renovations). Conversion, restoration and plaza.
+5. [Smallbones, exact original](https://commons.wikimedia.org/wiki/File:Cheyenne_WY_UP_depot.JPG). Author, license, frame and dated metadata.
+6. [NPS nomination photo set](https://npgallery.nps.gov/GetAsset/c29a4f2a-c035-4944-9bfa-2cf2ab52d091). Collier inventory, archival reference only.
+Sources opened December 20, 2026 Pacific.
 
 ## 10. Structured locator
 

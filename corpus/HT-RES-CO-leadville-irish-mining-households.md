@@ -16,15 +16,16 @@ This is a public museum anchor for contextual interpretation, not a verified ded
 
 ## 2. The story
 
-**One-minute hook:** a mining town depended on more than miners. Who washed clothes, prepared food and kept a household functioning while public memory concentrated on the people who became wealthy?
+The laundry had a name: Centennial State. You can find it under “Laundries” in the 1888 Leadville directory, in a short list between the listings for justices of the peace and lawyers. The directory puts it among the ordinary businesses of a Colorado mining town. It does not tell you who stood over the washing or what anyone took home at the end of the week. [6]
 
-The **Rocky Mountain Irish Roots Collective** publishes a biography of **Rosa Sullivan**, identifying her as Irish-born in 1852. Its account describes work as a laundress at the household's laundry business and additional restaurant work as a waitress and dishwasher. The biography also records domestic abuse and her death in 1892. [2] This is a community-published historical account, not Rosa's own testimony. Its underlying newspaper and record citations are not individually linked in the entry, so the employment details require original-record confirmation before expanded publication.
+The Rocky Mountain Irish Roots Collective puts a person beside that entry. Its researchers identify Rosa Sullivan as an Irish immigrant who washed clothes at Centennial State Laundry, a business they say her husband owned. They also describe her serving tables and washing dishes at a restaurant whose name they do not give. The business listing and the biography answer different questions. One puts the laundry in town in 1888; the other describes Rosa's work. The directory by itself cannot confirm that she worked there that year, and neither source tells us how her day divided between the two jobs. [2, 6]
 
-Keep Rosa's labor in view without making her death a spectacle. No home location, crime reconstruction or asserted private feelings are needed to recognize that her household history belongs in the story of a mining economy.
+A customer could put down a bundle of clothes and think about the time it would be ready. For the person who took the bundle, that was the start of the job. We do not have Rosa's order book or a record of what she was paid. But putting the laundry and the restaurant in the same account changes what counts as a working life in Leadville. The mining economy needed people who could put food on a table and get clean clothes back to a customer. Those were jobs in their own right, not just what happened when miners came home.
 
-A named contemporary community voice adds an interpretive frame. In the RMPBS *Colorado Experience* transcript, **Kathleen Fitzsimmons** says: **“In Leadville, our demographic has always been a community of immigrants.”** The program also gives space to **Gloria Perez** discussing family provision and access to basic resources in the contemporary immigrant community. [3] Those are distinct present-day perspectives, not nineteenth-century testimony or proof that every immigrant group had the same experience.
+The Collective's account also records domestic abuse and Rosa's death in 1892. Her working life deserves more than a line leading up to that death. The record is uneven: the laundry had a place in the business directory, while the name of the restaurant where she is reported to have worked has not come down to us in these sources. That difference tells us what the sources can show, not which of her jobs mattered more. [2, 6]
 
-**Original interpretation:** the shift worth making is from a town populated by fortunes to a town sustained by work. A miner's wage and a household's care are connected but not interchangeable. Recovery of a woman's name should open questions about her work and agency, rather than make her another anonymous illustration of hardship.
+The National Mining Museum now occupies former school buildings. It is not Rosa's laundry or restaurant, and its surviving 1899 high-school architecture is later than her lifetime. This is a place to see how the town tells the story of mining, then read the directory alongside it. The museum and the handful of businesses on that old page give you two ways to see the same town. At one, you can learn what people took out of the ground. At the other, you can begin to see the work that kept a town above it going. [1, 6, 7]
+
 
 ## 3. Then / now
 
@@ -60,29 +61,19 @@ Allow daylight for arrival and departure. No winter road clearance, walking dist
 
 A firsthand nineteenth-century statement by Rosa was not located. The named household source is explicitly community-published secondary research. Do not upgrade it to primary testimony. The modern filmed speakers are primary voices for their own interpretations and experiences only.
 
-The Collective's biographies contain abbreviated sourcing; original census, employment, marriage and newspaper records need checking before detailed reconstruction. Its generic female-image filename is not an identified portrait. [2]
+The Collective's biographies contain abbreviated sourcing; the digitized 1888 directory listing confirms the laundry business only. Original census, employment, marriage and newspaper records need checking before detailed reconstruction [6]. Its generic female-image filename is not an identified portrait. [2]
 
 The PBS synopsis and speakers use differing scales and timeframes when describing immigration. No total population, mortality percentage or sweeping migration chronology is adopted here. [3] The exact relationships between famine episodes, intermediate destinations and individual families require person-specific evidence.
 
 An apparent Mining Heritage Trust article link returned an image-only page, not a readable paper. A local-library history page returned an error. Neither is represented as inspected evidence. The older Healy House announcement supplies a historical exhibition date, not an alternative current opening. [5]
 
-Museum holiday hours, image permissions, a dedicated Irish-household display and original Rosa documentation remain open. No access failure is filled with cemetery or private-property directions.
+Museum holiday hours, permissions for photographs of indoor displays, a dedicated Irish-household display and original Rosa employment documentation remain open. No access failure is filled with cemetery or private-property directions.
 
 ## 7. Photo record
 
-**Photo Point (APPROXIMATE):**
+**Proposed first photograph:** Jenette Purdy’s photograph shows the former school buildings that house the National Mining Hall of Fame and Museum, not Rosa, her home or her workplace. The National Archives record gives a 1995–2013 date range and identifies the image as public domain. [8]
 
-Historical household image title:
-
-Creator/date:
-
-Archive image ID:
-
-Rights/reproduction permission:
-
-No verified Rosa Sullivan portrait or household photograph was found. The biography page's repeated generic female-image label is not sufficient identification. [2] No image was downloaded, and no then/now pair is proposed.
-
-Museum photography rules and publication permissions were not established. A present-day photograph of a display would document interpretation, not the original household setting. PBS publication does not make film stills or archival inserts free to reuse. Preserve creator credits and investigate item-level rights before any later image selection.
+No identified portrait or then-and-now pair is available. The repeated generic illustration in the Collective biographies is not evidence of Rosa’s appearance. [2]
 
 ## 8. Candidate finds
 
@@ -105,6 +96,12 @@ Reflection prompt: Whose work becomes invisible when a mining town is remembered
 [4] Rocky Mountain Irish Roots Collective, historical-record gateway; metadata/scope only. https://www.rockymountainirishrootscollective.org/historical-records
 
 [5] CU Denver College of Liberal Arts and Sciences, September 21, 2023 institutional notice of exhibition opening; historical notice, not current visitor gate. https://clas.ucdenver.edu/deans-notes/2023/09/21/james-walshs-research-irish-immigration-leadville-celebrated-two-events
+
+[6] Ballenger & Richards’ 1888 Leadville city directory, classified list under “Laundries,” digitized transcription. Confirms the business name in the directory, not Rosa’s employment. https://ldsgenealogy.com/CO/books/Ballenger-Richards-annual-Leadville-city-directory-1888-part-19.htm
+
+[7] National Mining Hall of Fame and Museum, history of the former school buildings. https://mininghalloffame.org/about-us/
+
+[8] Jenette Purdy, National Scenic Byways Program photograph, National Archives 7722442. The file and original finding-aid caption are preserved at https://commons.wikimedia.org/wiki/File:Top_of_the_Rockies_-_National_Mining_Hall_of_Fame_and_Museum_-_NARA_-_7722442.jpg. Archive record: https://catalog.archives.gov/id/7722442
 
 ## 10. Locator record
 

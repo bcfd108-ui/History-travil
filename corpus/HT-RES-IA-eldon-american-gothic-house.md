@@ -1,14 +1,20 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** House grounds, public exterior only, dawn to dusk when safely passable. Visitor center Wed–Sat 10–4 and Sun 1–4, last admission 3:50, with holiday closure dates. House interior by prearranged groups of ten or more, excluded from the ordinary visit. [1, 13]
+**1. Trip gate · Dec. 19, 2026 Pacific.** House grounds, public exterior only, dawn to dusk when safely passable. Visitor center Wed–Sat 10–4 and Sun 1–4, last admission 3:50, with holiday closure dates. House interior by prearranged groups of ten or more, excluded from the ordinary visit. [1, 13]
 
 # Eldon — The window that made it into the painting
 
-Iowa OP03 · Research draft for Dash
-
 ## 2. Story
 
-**A deed before the painting.** Eldon’s little house had mortgage and business history long before it became a famous backdrop. The federal nomination describes an 1881 transfer involving mortgage assumption and records a candy and novelty business in the Dibbles' history in 1897. The state interpretation gives 1887 as its first recorded Dibble ownership date [11]. Those details tell us what kinds of records remain to test. They also return the building to a small railroad town where people borrowed, traded and made a home. The original deed book pages are still held for verification. [2, 3]
+Look up before you look for the pitchfork. In the white gable over the porch is a window shaped like a church window, with a pointed arch where an ordinary sash might end in a straight line. The porch is broad enough to pull your eye back down. That is the scale of the real house in Eldon: a porch, a little upper story, and a surprisingly emphatic window. Grant Wood took the window to Chicago in a painting. The people who actually lived under it stayed in Iowa. [2–4, 6]
 
-**How Wood described the two people.** The Art Institute's 1930 painting used Grant Wood’s sister Nan and his dentist, Byron McKeeby, as models. The operator and museum identify the small Eldon building as the architectural source. In a 1941 letter Wood described the figures as “small town folks, rather than farmers.” The words come from a published letter transcription. The museum uses a farmer-and-daughter reading in its educational material. Wood's remark supplies a distinction worth hearing while the real upper window is in sight. His models and the resident household are separate. [4–6]
+The house already had a long working life when Wood saw it. The center dates the original section to 1881–82 and identifies Charles and Catherine Dibble with it. The nomination takes the reader through a mortgage transaction and names a candy and novelty business in the family's history in 1897. The state history puts the first recorded Dibble ownership at 1887, which is not the same claim as dating the surviving building. Those dates should not be collapsed into a clean title history. It is enough here to know that the little white structure was a piece of ordinary property in a railroad town before it became a recognizable American image. By 1917 Gideon and Mary Hart Jones had bought it; the state identifies them as the residents when Wood painted it. They are not the two figures on the board. [2, 4, 11]
+
+Eldon itself helped bring the artist to the window. The center traces the visit to a local art program: Edward Rowan invited Wood to exhibit, and John Sharp took him out for a drive. Wood asked to stop and sketch the house. The story makes better sense in a town that was putting on exhibitions and offering art classes than it does as the tale of an artist appearing out of nowhere. The Smithsonian holds a 1930 study of the house in oil on paperboard. Turn the work over and there is a landscape on the other face; on the house side, the architecture is already a subject in its own right. The study does not tell us where to stand for a precise recreation, but it gives us something firmer than a recollected view through a car window. [4, 14]
+
+In the finished painting, Wood added two people who did not live there. His sister Nan and his dentist, Byron McKeeby, supplied the faces. In the Art Institute's account they stand in for a farmer and his daughter; in a 1941 letter Wood described the figures in terms of small-town life rather than farming. The labels tell you what he and others saw in the figures, not whose front porch they actually used. Look at the upright pitchfork and the narrow, repeating verticals in the picture. Then look above the real porch at the window. The association is Wood's work, not evidence that the Joneses stood outside with a fork or that the artist reproduced the elevation unchanged. [5, 6, 15]
+
+There is also a story about what the window could do when nobody was looking up at it. The center reports that the hinged opening was used to get furnishings to the upper floor when the turn in the interior stair was too tight. That is the center's account of how the house worked, not a reason to presume a particular family hoisted a particular bed. The location of the Gothic windows at both ends of the original section is another reason not to assume the front opening you see from the lawn was the one used. Where the windows came from and why the builders chose them are still open questions. [4]
+
+The Art Institute put the painting on view in 1930 and retains it under accession 1930.934. The trip to Eldon is to see a house, not that painting. If all you have time for is a turn through the grounds, you can still see the difference: a practical building with one striking detail, and an artist who knew which detail to keep. [1, 6, 15]
 
 ## 3. Then and now
 
@@ -41,6 +47,8 @@ Start with the small upper window from the public viewing area. In the open visi
 
 **Actual-house modern side view.** Repository — Wikimedia Commons. Exact item — American Gothic House - side view.jpg. Rights basis — CC0 1.0. Inspected pixels show the white side wall, low wing, side windows, shingled roof and walk. The painted front window is out of frame. Printed credit — Ser Amantio di Nicolao, “American Gothic House - side view,” Wikimedia Commons, July 19, 2024, CC0 1.0. Draft adoption for the side elevation only. No verified historical pair or Photo Point. [12]
 
+**Current lead: front elevation, October 22, 2014.** Eric Friedebach, CC BY 2.0 via Wikimedia Commons; existing resized WebP. The intact gable and pointed front window can be read clearly. This is a modern photograph of the house, not Wood’s vantage or a 1930 scene. [16]
+
 ## 8. Optional photo-tag observation
 
 Pending field review and Gene’s authorization. A voluntary photograph of the pointed window from the designated public grounds is a candidate after a human confirms exact stance and visibility. Reading and trip planning need no account, location share or contribution.
@@ -50,7 +58,7 @@ Pending field review and Gene’s authorization. A voluntary photograph of the p
 1. https://americangothichouse.org/hoursadmission
 2. https://npgallery.nps.gov/GetAsset/b149f84d-1618-400d-83a2-d297e9a3eedb/
 3. https://history.iowa.gov/visit/historic-sites/american-gothic-house
-4. https://americangothichouse.org/the-painting
+4. https://americangothichouse.org/house
 5. https://catalog.davisart.com/Promotions/SchoolArts/PDF/8_09-letter-from-grant-wood.pdf
 6. https://www.artic.edu/assets/f85bee6b-d18b-5577-a9e6-f429421b4654
 7. https://www.mycountyparks.com/county/wapello/Park/American-Gothic-House-Center
@@ -60,6 +68,9 @@ Pending field review and Gene’s authorization. A voluntary photograph of the p
 11. https://history.iowa.gov/media/269/download
 12. https://commons.wikimedia.org/wiki/File:American_Gothic_House_-_side_view.jpg
 13. https://americangothichouse.org/new-page-2
+14. https://americanart.si.edu/artwork/sketch-house-american-gothic-33607
+15. https://archive.artic.edu/homer_exhb/assets/Rsrc_001087.pdf#page=65
+16. https://commons.wikimedia.org/wiki/File:American_Gothic_House_in_Eldon,_Iowa_-_50872351807.jpg
 
 ## 10. Locator
 
@@ -68,10 +79,10 @@ Pending field review and Gene’s authorization. A voluntary photograph of the p
 | Stable site name | American Gothic House |
 | Town | Eldon |
 | Public anchor | American Gothic House Center, 300 American Gothic Street, Eldon |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
+| Latitude | 40.92139° N (approximate) |
+| Longitude | 92.21361° W (approximate) |
+| Coordinate source | National Register nomination §10: 40°55′17″ N, 92°12′49″ W [2] |
+| Coordinate scope | Historic property center; not the visitor entrance, a camera stance, or a survey |
 | National Register reference | 74002291 [10] |
 | HMdb marker ID | |
 | Archives West ARK | |

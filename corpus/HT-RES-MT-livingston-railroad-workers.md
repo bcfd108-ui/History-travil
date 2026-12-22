@@ -1,96 +1,56 @@
-**1. Trip gate — Yellowstone Gateway Museum, Tue–Sat 10–5. Archive by appointment. Depot Museum closed for the season. Recheck weather and operator exceptions before travel. No rail property access. [1,4]**
-
 # Livingston railroad workers: the railway as a household livelihood
 
-Checked 19 November 2026. Local research dossier only. Public museum interpretation, not an operating-rail visit. No yard, track, shop-floor, private-home or right-of-way itinerary.
+Livingston, Park County, Montana
 
+## 1. Trip gate
 
-**November anchor: Yellowstone Gateway Museum**, 118 W. Chinook St., Livingston, MT 59047. The county operator currently publishes **Tuesday–Saturday, 10 a.m.–5 p.m.; Sunday and Monday closed**, local Mountain Time. General admission is $10. Research-center access is separately **by appointment only**; buying museum admission does not authorize archival access. [1]
+Start at the **Yellowstone Gateway Museum, 118 W. Chinook Street**. Park County lists museum hours Tuesday–Saturday, 10 a.m.–5 p.m. The research center is appointment only. Check for holiday and winter exceptions before you go. The 1902 Livingston Depot is a different building with a seasonal museum; its 2026 museum season ended September 4. Event use at the Depot does not mean its galleries are open. [1–4]
 
-**Do not promise the Depot Museum this winter.** Its operator gives the specific 2026 museum season as **May 26–September 4**, Monday–Saturday, 10–5. The building is a restored 1902 Northern Pacific station. [2] Its FAQ describes the off-season as event use while the museum is closed. An event ticket, office opening or rentable room is not evidence that rail exhibits are open. [3] The operator's address is **200 W. Park St.** [4]
-
-The county's current hours page does not print a separate winter reduction, but older newsletters surfaced Thursday–Saturday winter schedules. Use [1] as the current published schedule, not those archived schedules. Thanksgiving-week exceptions and weather closures were not verified; do not assume a Thursday opening on November 26. Recheck the operator before a date-specific trip. No contact or booking has been made.
-
-**Permanent rule: “a historic road or district pin is not a public entrance.”**
+The county museum is the public stop. No worker's home, track, yard, shop floor or right-of-way is part of this visit. Outdoor exhibit and doorway conditions have not been checked in person.
 
 ## 2. The story
 
-This stop asks what railroad employment meant after the train had left the station. Montana Historical Society's published account draws on named oral histories, including **Rose F. Toscano**, interviewed by **Julia Katherine Keffer on May 29, 1997**, catalog **OH 376-009**. It reproduces her recollection of **“the best pay in town”** for women. That five-word excerpt is a firsthand recollection mediated through the historian's article; the original recording was not heard here. [5]
+In one photograph, Natalina Indendi Parisi and Hazel Cole are dressed for a formal portrait. In others, the Montana Historical Society notes, women working the engines wore heavy boots and coveralls. Look first at the difference, not for a contradiction. A person could put on good clothes to sit for a picture and spend the rest of the week where coal dust and grease made good clothes useless. Both women cleaned engines for the Northern Pacific in Livingston during World War I. The portrait gives us their names; the account of the roundhouse gives us their work. [5]
 
-A second named source is **Natalina Indendi Parisi, 1981 interview, OH 376-015**, interviewer unidentified. [5]
+By the time Natalina entered the roundhouse, her father’s generation had already worked on rail extensions, in the yards and in the shops. Wartime shortages opened jobs that had overwhelmingly gone to men. Natalina joined the crew that cleaned engines, greased wheels and worked the turntables. She left in 1921, when she married fellow railroad employee Marco Parisi. Her colleague Bertha Grimm Gonder stayed. It is not necessary to fit either woman's choice to a single explanation about all women who took the jobs. Their routes into the work were different, and so were their reasons to stay or leave. [5]
 
-A separate museum finding aid records another working family: **Warren McGee** began as a Northern Pacific brakeman in Livingston in 1936, returned after wartime service, became a conductor in 1946 and retired in 1975. His father Howard had worked as an engineer. Warren later donated extensive historical material. This is the museum's biographical account, not an interview quotation from McGee. [6]
+Gonder came to Montana after her husband died. She had nine children. In the Historical Society’s account, friends and family offered to take some of them, but she wanted to keep the household together. She spent the family's savings on train tickets and found railroad work in Livingston in 1918. Her work included cleaning engines and helping tend them in the roundhouse. In time her earnings bought a house. One of her sons went into the shops and later became an assistant foreman. His mother, according to the same account, never received a promotion. She retired with a pension in 1948. The comparison is small and sharp: within one family the railroad supplied a home, two working lives and very different paths up the job ladder. [5]
 
-Together, the sources change the scale of the story. A railway could be a tourist's brief arrival but a resident's working lifetime. For a family, wages, occupational continuity and childcare could matter more than the elegance of a waiting room. That is this dossier's interpretive proposition, not a claim that every employee shared the same opportunities or experience.
+A second war made an opening for another daughter of a railroad worker. **Rose F. Toscano** began in June 1943 as a messenger, then moved to the machine room. That meant a comptometer, a mechanical office calculator, not the engine shop. When historian Julia Katherine Keffer interviewed her in 1997, Toscano remembered the Northern Pacific offering women “the best pay in town.” The words in the Historical Society's article are hers; the longer account is the institution’s edited presentation of the evidence. The original recording was not heard here. [5,7]
 
-The University of Montana separately catalogs Keffer's 1998 anthropology thesis, *Changing patterns of everyday living in Livingston Montana: Oral histories of women who worked for the railroad*, repository item **4887**. Its full-text download failed during this pass. The catalog confirms the research exists; it does not authorize inventing further testimony or page citations. [7]
+Toscano married in 1948 and did not leave her job at marriage. She left later, after having two sets of twins in two years. She remembered that the railroad offered maternity leave when other employers did not. That detail says something different from the rate of pay. A family deciding whether one person can keep a job needs to know whether that job will still be there after a child arrives. In the same article, the historian describes other women returning to offices or the yard once their children were in school. Those are separate lives, not one path every worker took. [5]
 
-When steam gave way to diesel, the change reached down to the shop floor. The county collection guide describes a 1957 building with tracks raised about three feet so workers could get beneath the locomotives. Compare that design with the tasks recalled by engine wipers. One generation turned steam locomotives on the roundhouse turntable. Another worked underneath diesels. The guide dates demolition of the last three roundhouse stalls to 1983. [9]
-
-The dates depend on which facility closed. A university study places the depot and maintenance-yard closure in 1979, while the Historical Society places shop closure in 1986. The county guide dates railroad arrival to 1882 and the start of shop construction to 1883. The university study gives 1883 for arrival. Contemporary operating notices are still needed to resolve the different scopes. [5,9,10]
+The McGee family supplies a parallel from another kind of job. County archive staff record that Warren McGee started as a brakeman at Livingston in 1936, returned after wartime service, became a conductor in 1946 and retired in 1975. His father Howard was an engineer. Warren later donated records that give the museum a way to show railroad work beyond the public timetable. We know those career dates from the county’s finding aid; we have not supplied his words or invented conversations between those generations. [6]
 
 ## 3. Then / now
 
-**Then:** rail labor was daily employment and household income, documented through named recollections and employee-created collections. **Now:** the museum is a place to interpret that labor without entering its historic or contemporary workplaces. These are different sites and different kinds of access.
+The shop floor changed under these families. The county archive describes a 1957 shop building whose rails stood high enough for workers to work underneath diesels. The steam roundhouse and turntable in Natalina’s story did not remain a fixed backdrop to every later career. The archive guide dates demolition of the final three roundhouse stalls to 1983; the Historical Society dates closure of the shops to 1986. A university study’s 1979 date uses depot and maintenance-yard language. Those dates should stay attached to the different facilities and events they describe until operating notices settle the overlap. [5,9–10]
 
-Rather than trying to duplicate a historic pose, consider how a named-worker photograph changes what you notice in a transportation display.
-
-The Depot survives as a restored station and seasonal museum, not as evidence that an operating railroad welcomes visitors. [2] No original camera position, present-day alignment or publicly accessible view into former shops is established.
+At the county museum now, a caboose or a railway label can get you into the story, but it cannot stand in for those different jobs. If you see a photograph, check whether the people are passengers, workers or relatives. If you read about a shop, notice whether it is a room for engines or for office machines. The phrase “machine room” alone could send you looking for the wrong sort of work. [5,8]
 
 ## 4. What's still there
 
-The county museum advertises permanent transportation interpretation, particularly railway history, and an original Northern Pacific caboose among its outdoor exhibits. [8] That is evidence of the collection, **not** a guarantee that the caboose is open inside, snow-free or accessible during this winter visit. The indoor museum is the chosen public anchor.
+The county museum’s transportation collection includes railway interpretation and a Northern Pacific caboose. It does not promise indoor access to the caboose or a specific worker's portrait on display. The restored Depot, with its own seasonal exhibit, preserves the passenger side of the story across town. Neither building is used here to infer current access to a former workplace. [2,8]
 
-The Depot's operator documents the restored station and its rail exhibit, *Rails Across the Rockies*. [2] It remains a separate, seasonal option, not an additional November interior stop. Do not improvise access through another tenant or an event entrance.
+The county also holds photographs, operational records and employee records. Some personnel material is restricted for 75 years from creation. The guide describes the holdings; it is not permission to see everything in a box or to reproduce a photograph. [9]
 
-The museum also preserves a substantial railroad archival collection. Its finding aid warns that sensitive employee/personnel material is restricted for 75 years from creation. [9] This dossier uses published descriptions, not private employee files. Archive custody does not imply a publicly displayed object or unrestricted reproduction.
+## 5. Trip notes
 
-## 5. Trip-shaped stop progression
+Read the Historical Society article before going, then use the museum's public displays as they are. The names to keep handy are Indendi Parisi, Cole, Gonder, Toscano and McGee. No collection request is required to make sense of the visit. If the museum is closed, read the article and the county’s records online rather than substituting a walk along the railroad. [1,5–6,9]
 
-1. **Before arrival:** read the short named-worker account [5]. Bring its source citation, not a presumed recording or an invented transcript.
-2. **Inside the open county museum:** begin with transportation interpretation. Keep the visit inside currently admitted public areas; there is no connecting railway route in this plan.
-3. **Look for the human record:** if an employee photograph or labor label is actually displayed, distinguish its date, author and named subject from the general story. If none is displayed, use the published source rather than claiming an exhibit omission without checking.
-4. **Finish with the strongest story moment:** return to Toscano's valuation of the job. Consider a railroad not only as a machine that moved visitors, but as an employer whose pay entered a family's everyday decisions. This conclusion needs no trackside view.
+## 6. What the record does not settle
 
-**Onsite question for the visitor to consider:** Does the interpretation let me distinguish passenger experience from the experience of the people whose work made it possible? No outreach to staff or former workers has been undertaken.
+The county guide separates 1882 rail arrival from shop construction beginning in 1883; the university study gives 1883 for arrival. Neither claim is silently substituted for the other. Keffer's thesis landing page establishes the research and its title, not a transcript page or a quotation. Exact staff schedules, workplace access, temporary displays and door-level coordinates were not verified. [7,9–10]
 
-Allow a flexible single-museum visit, not a timed circuit. If holiday or weather access cannot be confirmed, the source-reading version stands on its own. Do not replace a closed museum with a yard, shop or private residence.
+## 7. First photograph
 
-## 6. Honest gaps and conflicting dates
+No first photo is attached. The closest verified item is Carol M. Highsmith’s 2022 view of the old Northern Pacific emblem on the Livingston Depot, LC-DIG-highsm-71593. The Library of Congress records no known publication restrictions and the collection declares her photographs public domain. The download timed out before the photograph could be inspected, so the lead remains open. It is an architectural detail, not a portrait of the workers, a view of the county museum or an access point. [11–12]
 
-The Depot's specific September 4 closing date is more precise than its generic contact-page May–September description. Its FAQ's approximate mid-September off-season language is not a later opening guarantee. [2–4]
-
-The county museum's current published hours and archived winter newsletters differ. This dossier identifies the discrepancy instead of importing an old seasonal timetable. Exact holiday opening, temporary exhibit arrangement, outdoor accessibility and parking conditions remain unverified. [1]
-
-Original Toscano and Parisi recordings/transcripts were not obtained. The Historical Society's quotations are mediated excerpts; Keffer's thesis landing page was read, but its PDF fetch failed. [5][7] Further details about wages, union provisions or individual careers should be checked against underlying testimony before expansion.
-
-No employee is assumed to have worked in the public Depot building simply because they worked for the railroad. Neither historic workplace ownership nor present access to it has been established. No generalized Indigenous account is inserted without an appropriate published Tribal source; this bounded labor dossier is not a complete account of regional land history.
-
-## 7. Photo record
-
-**Candidate:** Natalina (Indendi) Parisi and Hazel Cole portrait, **Whithorn Collection, Yellowstone Gateway Museum, 2006.044.8833**, identified in the Historical Society article. Exact exposure date and photographer are not supplied in the read caption. [5]
-
-**Rights:** the caption supplies courtesy credit, not a public-domain or reuse license. Rights remain unresolved; no image is copied into this file. Metadata/caption reviewed, not a full-resolution image inspection.
-
-**Then/now:** a portrait does not identify a lawful public camera point. No pose recreation, current photo alignment or workplace approach is proposed.
-
-Photo Point (APPROXIMATE):
-Current comparison photo:
-Current photo rights:
+The separate portrait of Natalina and Hazel, Whithorn Collection **2006.044.8833**, is named in the Historical Society article. Its courtesy credit does not establish reuse rights. No portrait bytes are included. [5]
 
 ## 8. Candidate finds
 
-Conditional observation prompts only; no items to collect or machinery to touch:
-
-- A currently displayed railway transportation label: note whether it names an employer, worker or passenger.
-- A named-person photograph, **only if actually displayed**: distinguish its archival date from today's display date.
-- An explanation of work rather than travel, **if present**: compare it with the published oral-history excerpt.
-
-These are not claims that specific exhibits were physically inspected. No outdoor or operating-rail target is required. Keys remain empty pending field verification and separate editorial review.
-
-Find 1 key:
-Find 2 key:
-Find 3 key:
+No object, hunt or photo point activated. A historic image is not an instruction to reproduce a viewpoint.
 
 ## 9. Source list
 
@@ -113,6 +73,10 @@ Find 3 key:
 [9] Yellowstone Gateway Museum, *Northern Pacific Railway, Burlington Northern Railroad, Amtrak, and Other Railroads Collection Finding Aid*, revised 2021; archive restrictions, not visitor admission: https://www.parkcountymt.gov/ygm/Northern-Pacific-Railway-Burlington-Northern-Railroad-Amtrak-and-other-railroads-finding-aid.pdf
 
 [10] Montana State University study, railroad consolidation and land grants. https://scholarworks.montana.edu/server/api/core/bitstreams/bc3382f3-5299-4346-b1e3-0dbbc21c7857/content
+
+[11] Library of Congress, Carol M. Highsmith, Livingston Depot architectural detail, LC-DIG-highsm-71593: https://www.loc.gov/item/2023698230/
+
+[12] Library of Congress, Highsmith collection rights and credit: https://wwws.loc.gov/rr/print/res/482_high.html
 
 ## 10. Locator record
 

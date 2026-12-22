@@ -7,11 +7,41 @@
 
 ## 2. Story
 
-The City of Amory traces the town’s layout to an 1887 railroad survey. Look at that statement together with the workers that a company magazine named four decades later. The September 1928 *Frisco Employes’ Magazine* lists “Engineer E. JACOBS, fireman SPARKS” on a Birmingham–Amory extra with engine 4141. The item goes on to tally the work in ton-miles and the fuel in tons of coal. It is a railroad company record measuring performance, with the two employees’ names attached. It preserves who was responsible on one run but offers neither worker’s own account. The same issue groups runs by subdivision and shows Amory among several routes worked by distinct crews. [4][5]
+### A picture on a kitchen counter
 
-In 1916 E. D. Gilmore financed the Gilmore Sanitarium. The state designation and the city’s museum history agree that the current building housed it. The hospital successor opened in 1961. The old facility then housed nursing-home residents for several years. “Sanitarium” is the historic institution’s title in both sources, and the cited files do not establish a diagnosis, a facility for involuntary confinement, or a precise patient admission rule. No patient is identified without a verified public first-person record. The train records and the medical institution describe different kinds of work in the same growing town. Neither is a substitute for the other’s records. [1][3][5]
+The photographs had already been scanned when a young photographer from Amory came looking for them. In a first-person account in the Mississippi Free Press, the photographer describes sitting at the kitchen counter with their mother and going through a copy of the digital collection. A picture might have come with little more than a name or a date. The mother recognized people the photographer did not and thought about who in town might want to see them. The pictures had survived; some of the knowledge needed to read them was still sitting beside the screen [7].
 
-Before the museum opened, the Bicentennial Committee took up a city museum as part of Project ’76. The City says the Gilmore Foundation deed went to the Amory Arts Council in February 1976 and the museum dedication followed June 27. A later gallery annex opened in 2007. That sequence shows where to draw a line between the 1916 facility, the adaptive reuse and the added display space. The civic effort preserved a local building and turned it into a place that could hold the town’s material evidence. [1][3]
+The photographer was looking at the work of Bonny Parham, who had written and made pictures for the local paper. Parham donated boxes of negatives, prints and newspaper clippings to the Amory Regional Museum. The account says an archivist digitized the collection in 2019 with grant support. There is a useful distinction between those jobs. Making a photograph, publishing it in a paper, saving the negative, scanning it and identifying the people in it may each fall to somebody different. Keeping the boxes meant a later reader could return to the image. It did not tell the reader everything Parham or her neighbors had known at the time [1, 7].
+
+### Work before the pictures got here
+
+Parham's son, Doug Cuthbert, recalled that she could leave the newspaper office to make him dinner and then go back to finish putting the paper together. In the same account a colleague, Wilson, remembered her taking readers' calls herself. She was reporting on the same people she might meet on the street the next day. That was one of the daily consequences of being the local newspaper. A face in the paper could belong to a neighbor with his own account of the event, and the photographer was the person he might call about it [7].
+
+The photographs show something of how she worked with the tools available. A 1975 frame of Wallace Flurry shows the paper's makeshift portrait setup, with a plain sheet mounted against the office wall. The reporting describes Parham doing much of her own developing and printing and later teaching coworkers in the darkroom. A print of the public pool being cleaned gives the city employees that usually worked outside the attention of a crowd a place in the record. These photographs do not show her working in the museum. They came from the newspaper and went into the museum later. Keeping those settings straight helps us see what each workplace contributed [7].
+
+There is a harder question here than whether the camera preserved the town. Whom did the newspaper consider worth showing? The Mississippi Free Press account describes Parham seeking everyday stories in Black neighborhoods that the paper had often neglected. It reproduces her photograph of the West Amory High School class of 1968 and identifies Johnny Thomas at the West Amory Community Center in 1969. The class picture is not evidence about who attended the sanitarium, or a claim that a single photographer could make the paper's coverage complete. It is a dated record of particular people and places that a later reader can see because someone took the picture and the museum took the collection [7].
+
+### Before there was a museum
+
+The place that now keeps those records was built for a different job. Mississippi's historic-property entry puts the Gilmore Sanitarium here from 1916 until the replacement Gilmore Memorial Hospital opened in 1961. The building has two stories. The city identifies E. D. Gilmore as the person who built the facility and records its subsequent use as a nursing home from 1961 to 1965. The state describes the nursing-home years as roughly five. The records agree on the sequence: hospital, nursing home, vacancy. They don't establish a patient's diagnosis, the daily work of an individual nurse, or the rules under which somebody was admitted [1, 3].
+
+That limit matters because the name “sanitarium” can suggest a particular kind of care to a present-day visitor. It is the institution's historic name here. Use the records to distinguish the hospital at this address from the later hospital, rather than guessing at the nature of treatment. In the same way, don't assign a date or former use to an interior wall because it looks old. The museum adapted the building, and the city dates a gallery annex to 2007. The old shell and the later rooms do not necessarily tell the same part of the building's history [1, 3].
+
+The city's account dates a decision by the Bicentennial Committee to pursue the museum to August 1974. It puts the deed from the Gilmore Foundation to the Amory Arts Council in February 1976 and the museum dedication on June 27 that year. It also reports a 1975 state registry milestone; the state's property record gives May 20, 1986 for Mississippi Landmark designation. The different labels and dates are worth leaving visible. A decision to make a museum does not itself transfer a deed; an opening does not date the original building; and the city's reference to the earlier registry does not move the recorded landmark designation [1, 3].
+
+### Two names in a column
+
+Amory's railroad work can be read here without pretending the old hospital was a station. A railroad trade record gives us a detail the photographs on the kitchen counter don't: who the company named for a particular run. The earlier dossier transcribes a September 1928 Frisco employee magazine notice naming engineer E. Jacobs and fireman Sparks on a Birmingham–Amory extra with engine 4141. It puts those names alongside measures of freight work and coal. The referenced page has not been freshly reopened, so keep the names tied to that earlier transcription rather than giving them a biography or inferring that either man used this building [4–5].
+
+Putting the two kinds of records next to each other shows what reading a town takes. The company's magazine cared about an assignment and the performance of a train. A newspaper photograph could keep a picture of people whose work might never require them to sign a train sheet. A museum collecting the paper's negatives kept some of that second kind of evidence within reach. The photograph of the pool crew does not make the workers' own words available any more than the engine number tells us what Sparks said on that run. It gives the next reader another place to start, and another set of questions to bring [1, 5, 7].
+
+Both records also show the value of naming the person who made them. An employee magazine is not a conductor’s diary, and a collection handed down by its photographer is not a census of the people it depicts [5, 7].
+
+### What to look for now
+
+Start at the city's signed museum entrance during confirmed staffed hours. The South Third Street visitor address and the old property's inventory address are not interchangeable instructions for finding a door. No railroad yard, hospital interior or former camera location belongs to this stop. Look for how the museum distinguishes the building that housed the sanitarium from the material it now collects. The city's account and the state's property record can be read before a visit; so can the article with Parham's photographs. The article's reproduced frames are not a promise that they are on display or that the underlying collection is available for walk-in research [1–3, 7].
+
+On the way out, keep the picture of the kitchen counter in mind. The building had once been kept in use by people caring for patients, and was later kept standing by people who made it a museum. In the account of the scans, another bit of the town survives because someone recognizes a face. That is not work a scan can finish on its own. It is one of the reasons to keep a local collection somewhere the community can still find it [1, 3, 7].
 
 ## 3. Then and now
 
@@ -35,7 +65,7 @@ Start at the museum’s signed public entrance when open. Ask what exhibits are 
 
 ## 7. Historical photo records
 
-No adopted historical photo of the Gilmore building. The Rayburn Collection’s 1913 postcard shows the town from a separate vantage. Its repository marks it public domain with a request to contact the archive for publication. Neither a same-site frame nor a pixel- and reuse-verified substitute has been adopted. Photo Point fields remain empty. [6]
+No adopted historical photo of the Gilmore building. The Rayburn Collection’s 1913 postcard shows the town from a separate vantage. Its repository marks it public domain with a request to contact the archive for publication. Neither a same-site frame nor a pixel- and reuse-verified substitute has been adopted. Photo Point fields remain empty. [6] The Mississippi Department of Archives and History property record and Mark Hilton’s April 2017 former-sanitarium exterior (marker 102610, photograph 2) are specific leads. Neither supplies a verified reuse grant here. Parham’s reproduced town photographs are not cleared for reuse and are not a first photo of the site.
 
 ## 8. Optional observations
 
@@ -49,6 +79,8 @@ If you are already inside the staffed public museum, an optional dated note on w
 4. https://www.cityofamoryms.gov/print/pdf/node/41
 5. https://sgcld.thelibrary.org/lochist/frisco/magazines/fem_1928_09/fem_1928_09_21.pdf
 6. https://egrove.olemiss.edu/rayburn/163/
+
+7. https://www.mississippifreepress.org/telling-every-story-intimate-photographs-and-antics-of-bonny-parham-in-amory-miss/ — firsthand reading of the digitized collection, interviews and reproduced Parham photographs. No reuse grant established.
 
 ## 10. Structured locator
 

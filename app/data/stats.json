@@ -1,7 +1,7 @@
 {
   "generatedFrom": "corpus dossiers (~/workspace/history-travel/corpus + home-bench root)",
-  "filesSeen": 1118,
-  "sitesConverted": 1111,
+  "filesSeen": 1119,
+  "sitesConverted": 1112,
   "perState": {
     "AL": 12,
     "AK": 5,
@@ -9,7 +9,7 @@
     "AR": 31,
     "CA": 36,
     "CO": 32,
-    "CT": 8,
+    "CT": 9,
     "DE": 2,
     "FL": 3,
     "GA": 8,
@@ -53,37 +53,37 @@
     "WI": 15,
     "WY": 31
   },
-  "withCoordinates": 259,
+  "withCoordinates": 302,
   "coordinateKinds": {
-    "locatorFields": 249,
-    "printedPair": 10
+    "locatorFields": 291,
+    "printedPair": 11
   },
-  "withAnyLocatorId": 787,
-  "withNrhp": 451,
-  "withHmdb": 111,
-  "blankCoordinates": 852,
-  "reflection": 296,
-  "view": 815,
+  "withAnyLocatorId": 765,
+  "withNrhp": 441,
+  "withHmdb": 103,
+  "blankCoordinates": 810,
+  "reflection": 255,
+  "view": 857,
   "reflectionSignals": {
     "slug": 48,
-    "candSec": 194,
-    "preamble": 138,
-    "gate": 76
+    "candSec": 162,
+    "preamble": 125,
+    "gate": 68
   },
   "formatVariants": {
-    "boldSection1": 304,
+    "boldSection1": 257,
     "altLocatorScheme": 14
   },
-  "sec8ApparatusSeen": 378,
-  "sec8BulletsSeen": 708,
+  "sec8ApparatusSeen": 334,
+  "sec8BulletsSeen": 591,
   "sec8QuestionPromptsDropped": 11,
-  "sec8FieldLinesDropped": 51,
-  "candidateFindsSurfaced": 19,
-  "sitesWithCandidates": 8,
-  "townsRecorded": 955,
-  "emptyAccess": 14,
-  "emptyStory": 0,
-  "unmappedSectionsCarried": 491,
+  "sec8FieldLinesDropped": 46,
+  "candidateFindsSurfaced": 16,
+  "sitesWithCandidates": 7,
+  "townsRecorded": 891,
+  "emptyAccess": 51,
+  "emptyStory": 2,
+  "unmappedSectionsCarried": 675,
   "collisions": [
     "bayhorse: corpus (R02) vs corpus",
     "cataldo-mission: corpus (R02) vs corpus",

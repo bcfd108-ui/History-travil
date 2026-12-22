@@ -3,17 +3,19 @@
 **HT-RES-LA-northwest-louisiana-history-museum · Louisiana OP01 · Labeled research draft · November 20, 2026 Pacific**
 
 ## 1. Trip gate
-Use the public museum entrance at 800 Front Street Tuesday–Saturday, 10 a.m.–4:30 p.m., with last ticket at 4 p.m. Closed Sundays, Mondays and state holidays. Use the signed inland street approach in passable weather. Checked November 20, 2026. [1]
+Enter the Northwest Louisiana History Museum at **800 Front Street, Natchitoches**, through the entrance it shares with the Louisiana Sports Hall of Fame. The Louisiana State Museum lists Tuesday–Saturday, 10 a.m.–4:30 p.m., with last ticket at 4 p.m. It closes Sundays, Mondays and state holidays; check its posted holiday dates before making a special trip. This is a ticketed indoor stop with elevator access. [1]
 
 ## 2. Story
-When historian Sue Eakin asked Clementine Hunter about washing clothes, Hunter remembered, “if it was sunshine, you see we washed under a tree.” She went on to describe work she remembered from women in her family: pounding the washing, boiling it and using a rubboard. This passage comes from a 1974 interview transcript credited to Meredith Melançon and the Sue Eakin Papers at LSU Alexandria. The published transcript flags inaudible stretches and editorial reconstruction from Eakin’s unpublished writing. Hunter’s attributed words carry the story, with that qualification visible. [2]
+Clementine Hunter remembered the laundry starting at the water source. Someone lowered a bucket on a rope, hauled it back up and carried the water to the wash. In a 1974 interview, she told historian Sue Eakin how her mother and others used round cypress blocks to beat clothes before boiling them and working them against a rubboard. If the sun was out, Hunter remembered washing under a tree. [2]
 
-The Northwest Louisiana History Museum says it displays twelve original works by Hunter, including ten about life at Melrose Plantation. Hunter lived and worked for much of her life at Melrose. National Museum of Women in the Arts describes her shift into painting later in life and gives material details about the surfaces and paints she used. A painting preserves what Hunter selected and remembered. Its choices of color, scale and placement can carry as much meaning as an inventory of the work she did. The interview provides a way to read those choices from the artist’s side without turning a painting into a measured diagram or a photograph. [1–3]
+Eakin had asked her about a wash-day picture. Hunter could tell her what the picture alone could not: how the water came up and how the washing moved from one tool to the next. Later in the interview she described a woman heading home with a bundle of dry clothes on her head while another woman was still washing. Both are in the same scene, but one has finished and one still has a trip to make. [2]
 
-The museum is a later collecting and exhibition site. Hunter’s workplace and the place she remembered in the recorded conversation are separate from these galleries. Her words let a visitor think about everyday work and who gets to represent it. The opportunity here is to spend time with originals that the operator says are on view, wherever the museum has currently installed them. [1–3]
+Hunter lived and worked for much of her life at Melrose Plantation. She began painting in the 1940s, by then a grandmother. The National Museum of Women in the Arts describes her first painting as a Cane River baptism made on a window shade with paints a visitor left behind. She painted at night after work in the plantation house, making pictures on whatever surfaces she could find. In the interview, she described working with her paints on her lap rather than at an easel. [2–3]
+
+At the museum, look for what Hunter chooses to make easy to notice: who carries something, who is still at work, and who has a moment to stop. The museum lists original works about Melrose. A painting on display need not be the wash-day picture for her account to change how you see it. [1–3]
 
 ## 3. Then and now
-The historic experiences described by Hunter belong to the Cane River area, including her childhood and her years at Melrose. The lawful anchor is the staffed museum at 800 Front Street. The museum presents her work; this dossier requires no plantation approach or visit to an archive. The modern building incorporates Louisiana’s sports museum and regional history museum. [1–3]
+The work Hunter remembered took place in the Cane River area. The gallery is in a later museum building downtown, not at her home or workplace. The photograph shows that shared museum building and its street entrance; it does not show Hunter, Melrose Plantation or a scene she painted. [1–4]
 
 ## 4. Surviving features and access
 - Signed public entry and Hunter gallery when open — ticketed, staffed interior.
@@ -24,10 +26,10 @@ The historic experiences described by Hunter belong to the Cane River area, incl
 Start at the staffed museum entry and ask where Hunter’s originals are displayed that day. Read the short wash-day recollection before looking at the works about Melrose. Finish with **What she chose to remember about work**. Hold the tasks in the interview beside the scenes and objects present in the gallery, even when the particular wash-day picture is elsewhere. Admission to the physical museum is governed by the operator; History Travel reading and planning are free. [1–3]
 
 ## 6. Gaps and conflicts
-The museum’s listed display count was checked November 20, 2026, and may rotate. The article’s illustration of Wash Day #2 belongs to the Alexandria Museum of Art and is not asserted to be on view in Natchitoches. The 1974 recording was not obtained; the published transcript identifies its transcriber and manuscript collection and discloses editorial reconstruction. Hunter calls her birthplace Chopin in the interview; Eakin’s question suggests Cloutierville, while institutional biographies use broader regional descriptions. Leave a precise birthplace and coordinates blank. [1–3]
+The Louisiana State Museum lists twelve Hunter originals, including ten about life at Melrose, on its museum page. A particular work or gallery arrangement is not guaranteed. The article illustrates the conversation with *Wash Day #2* from the Alexandria Museum of Art; that is not evidence that the same painting is on display here or that it is the exact picture Eakin showed Hunter. The published interview credits Meredith Melançon’s transcript and the Sue Eakin Papers at LSU Alexandria. Some inaudible stretches were filled from Eakin’s unpublished writing; the original audio was not checked for this entry. Hunter names Chopin when asked about her birthplace; Eakin’s question references Cloutierville. No precise birthplace or coordinates are assigned. [1–3]
 
 ## 7. Historical photo records
-No adopted historical photograph. The paintings are original artworks, distinct from documentary photos. The interview article reproduces images from several collections; those images were not accepted as reuse-cleared museum or site views. No historical or modern repeat frame or Photo Point.
+First photograph: Larry Rowland’s August 21, 2015 exterior view of the shared downtown museum, looking toward the entrance from across the brick street. CC BY 2.0. The Commons copy was cropped and contrast-adjusted before this further resize and WebP conversion. No historical photograph, repeat frame or Photo Point is assigned. The paintings are artwork, not documentary photographs of the museum or the events Hunter describes. [4]
 
 ## 8. Optional photo-tag observations
 Optional reading observation only: compare the scale of tools and people in a Hunter painting currently displayed. No score, task, or active contribution.
@@ -36,6 +38,8 @@ Optional reading observation only: compare the scale of tools and people in a Hu
 1. https://louisianastatemuseum.org/museum/louisiana-sports-hall-fame-northwest-louisiana-history-museum
 2. https://www.bayoubrief.com/2019/01/11/clementines-hunters-chapter-1-in-her-own-words/
 3. https://nmwa.org/art/artists/clementine-hunter/
+
+4. https://commons.wikimedia.org/wiki/File:Louisiana_Sports_Hall_of_Fame,_Natchitoches,_Louisiana.jpg
 
 ## 10. Structured locator
 - Stable site name: Northwest Louisiana History Museum — Clementine Hunter

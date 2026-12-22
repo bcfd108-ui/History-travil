@@ -1,4 +1,4 @@
-**1. Trip gate — November 19, 2026 Stuhr check. Winter visitor hours Tue–Sun 10 a.m.–4 p.m. CT. Closed Thanksgiving Nov. 26, with 3 p.m. closing the day before. Railroad Town exterior in winter when conditions permit, interiors only for designated programming. No active rail property. [1,2]**
+**1. Trip gate — Winter visitor hours Tue–Sun 10 a.m.–4 p.m. CT. Closed Christmas Day and New Year’s Day; 3 p.m. closing Christmas Eve and New Year’s Eve. Railroad Town exterior in winter when conditions permit, interiors only for designated programming. No active rail property. [1,2]**
 
 # Grand Island railroad workers — reporting for duty
 
@@ -6,19 +6,21 @@ DRAFTED · Nebraska OP03 · Pending independent Dash QC
 
 ## 2. The story
 
-### A name in a single line
+### The town where you went to find out
 
-An August 5, 1926 issue of the *Ord Quiz* reports on L. H. Gerharz, briefly a Union Pacific helper, who went to Grand Island “to report for duty and will be sent to some other point.” The digitized period newspaper makes a small movement of labor visible. It names a person and a reporting point, and leaves the new assignment unspecified. It does not say he entered the machine shop, how long he stayed, or what he was paid. Seen as a place to report rather than merely a place to pass through, Grand Island was part of a system that moved workers as well as freight and passengers. [3]
+L. H. Gerharz was going to Grand Island to find out where he would work next. The *Ord Quiz* put the news in one sentence in August 1926. He had been a Union Pacific helper for a few weeks, had gone to Grand Island on Sunday to report, and was to be sent somewhere else. The paper didn't name the next place. It didn't even give him a first name. There was enough in that line for an Ord reader to know why he was leaving, not enough for a reader now to follow him. [3]
 
-A federal oral history with William Klostermeyer connects his family's move to Grand Island around 1939 to a machinist uncle helping his father find a new job. His recollection gives a second named voice for how households found industrial work. The portion read calls the destination a machine shop but does not establish it was a Union Pacific workplace. These two records belong side by side with their limits visible. [3,4]
+Read a little farther down that column and there's another person going to Grand Island for work. Anna Parkos was headed there to do office work for a wholesale company. The paper could name her destination and employer. It couldn't tell its readers the same about Gerharz's next assignment. Put those two lines together and the city looks different from a dot on a passenger timetable. It was a place people went to begin a job and a place they sometimes passed through on the way to one. [3]
 
-### Looking for the work behind the train
+A photograph in this entry has its own clock. John Vachon took it in the Grand Island depot in October 1938. A man reaches toward the clock from the ticket window. There is a large scale on the waiting-room floor, with its face turned toward the camera. The caption doesn't name the man or say what he was doing to the clock. It is tempting to make him the clerk, or to turn the picture into Gerharz's Sunday arrival. The photograph came twelve years after the newspaper item. It brings you into a room a depot needed; it does not tell you which room a particular helper reported to. [8]
 
-An Omaha Public Library postcard catalog indexes the Grand Island Union Pacific shop buildings and dates construction to 1880–83. The direct item URL redirected to the repository homepage. Treat the date as a catalog lead. The Huntington catalogs a September 1922 agreement between the Union Pacific system lines and the Shop Employes' Association. It establishes the existence and scope of a system agreement, with company names and a catalog call number. The text of the agreement and a direct tie to Gerharz were not retrieved. No wage or shift conditions are inferred from the title. [5,6]
+### A brother who knew where there was work
 
-### The public place to read it
+William Klostermeyer remembered a move in the other direction: his family went to Grand Island to stay. His father had been a machinist in a trucking company shop in Omaha. A strike interrupted that work in the late 1930s. William's uncle, also a machinist, was already working in Grand Island and suggested his brother come out for a job. William remembered moving about 1939, when he was around four. He is telling the story of how Grand Island became home, not giving the name of a shop from its payroll. He doesn't call the new employer Union Pacific. [4]
 
-Stuhr's Railroad Town interprets a working-era town with relocated and interpreted components. It gives readers a public place to think about labor without approaching the former Union Pacific shops. During winter the operator generally offers exterior access, with interiors limited to specific programming. The main museum visitor spaces supply an indoor alternative and the newspaper scan supplies a remote one. [1,2,7]
+Neither account needs the other one to prove a railroad job. Gerharz's tie to Union Pacific is in the paper. The Klostermeyers' tie to a machine shop is in an interview recorded decades after the move. What the two stories share is the moment before the work starts: someone has to know where to go and who can send them on. The newspaper knew that Gerharz had reported; William remembered the uncle who told his father there was another place to work. What happened after that is much better documented for the family than it is for the helper.
+
+At Stuhr Museum, the Railroad Town depot gives that small piece of the story somewhere to land. The museum describes the schedules, telegraph office and luggage area it interprets there. You can think about what each was for without guessing that the museum building is the room in Vachon's photograph. In winter, if the depot interior isn't open, the old newspaper and photograph are enough. Start with the line about a man going to report, then see how much of the journey that one line leaves out. [1,3,7–9]
 
 ## 3. Then / now
 
@@ -62,6 +64,9 @@ Field-only candidate: identify one exterior working-town feature from a marked S
 5. https://memories.nebraska.gov/cdm/singleitem/collection/opl/id/311/rec/164
 6. https://www.huntington.org/collections/lib-381638
 7. https://stuhrmuseum.org/explore/railroad-town/
+
+8. https://old-digitalcollections.nypl.org/items/01c0cc40-ea85-013e-0d42-0242ac110002 — John Vachon, exact 1938 Grand Island depot photograph, NYPL item 59125237.
+9. https://stuhrmuseum.org/map/ — museum’s Railroad Town depot interpretation, not the original Grand Island work site.
 
 ## 10. Structured locator
 

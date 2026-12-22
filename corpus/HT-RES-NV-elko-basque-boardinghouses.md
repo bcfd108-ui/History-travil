@@ -1,102 +1,70 @@
 # Elko Basque boardinghouses: the work behind the shared table
 
-Division NV • OP02 • Local research draft • Checked 19 November 2026
-
-Museum/archival interpretation, not a restaurant booking or boardinghouse tour. No private homes, ranches, kitchens, resident rooms, upload or contact.
+Elko, Nevada
 
 ## 1. Trip gate
 
-**Independent public institution: Northeastern Nevada Museum, 1515 Idaho Street, Elko, NV 89801.** The operator publishes **Tuesday–Saturday 9 a.m.–5 p.m.; Sunday 1–5 p.m.; Monday closed**. Its explicit holiday closures include **Thanksgiving Day, Christmas Eve, Christmas Day and New Year's Day**, as well as Easter Sunday and Independence Day. [1] This is the winter public anchor, not an assumption that a historical hotel admits sightseers.
-
-Current museum admission is **$15 general adult**, with separate resident and concession rates. [2] The state tourism page still gives $8; use the operator's price rather than the older tourism figure. [3] No ticket was purchased. Exact holiday-adjacent opening, weather disruption, parking availability and step-free entrance were not independently confirmed; plan daylight arrival if useful without inventing an outdoor-only access condition.
-
-**Archives are a separate gate:** the museum's research page says **appointment only**, with archivist availability Wednesday–Saturday 9–5. [4] General museum opening does not guarantee research access or retrieval of a boardinghouse record. No appointment or materials request was made. The operator's main contact number is **775-738-3418**. [1]
-
-If the desired document or current opening is unavailable, use the published worker/family voice below as the visit's context or an online fallback. Do not move the interpretive stop to a restaurant kitchen, a private upstairs room or a working ranch.
+Start at the Northeastern Nevada Museum, 1515 Idaho Street. It is a public museum, not one of Elko's old boardinghouses. The museum lists Tuesday through Saturday opening from 9 a.m. to 5 p.m. and Sunday from 1 to 5 p.m., with Mondays and listed holidays closed. Its archives are appointment-only, separate from the galleries. The visit makes sense even without an archive appointment: the interview and the history below are available to read before or after you go. No display tied to the named families is guaranteed. [1–4]
 
 ## 2. The story
 
-**One-minute hook:** a welcoming table is something people make, repeatedly. Behind “family style” are hours of preparation, shared household tasks and a language in which guests can feel at home.
+Scott Ygoa remembers the work before anyone sat down. In a 2023 PBS Reno interview, he described growing up hearing Basque at family gatherings and watching his parents cook from scratch for company. His words were simple: “time went into meals.” Everyone helped, and then everyone came to the table. He was describing his own household, not claiming to remember Elko in 1910. But he was speaking as someone who grew up with that practice and later carried on a business that had also made room for people at a shared table. [5]
 
-**Scott Ygoa**, identified as the Star Hotel & Bar's owner in PBS Reno's *FoodNotes* segment dated **September 1, 2023**, gives a firsthand account of his Elko upbringing and hospitality work. In the published transcript he remembers Basque spoken around family meals, cooking from scratch, and everyone's participation. His concise formulation is **“time went into meals”**. [5]
+In the early twentieth century, two people particularly associated with that business were Pedro and Matilde Jauregui. The historian Gloria Pilar Totoricagüena names them in her account of the Star Hotel, built in 1910. The owners' later application to the city also gives 1910 and dates an expansion to 1912. In the same application they describe what the place had been for herders: somewhere to live in winter, with shared meals announced by a bell. The expansion date comes from that account; it is not a claim that the original plans have been found. [6, 8]
 
-This is a named operator's household recollection, not an anonymous claim that Basque hospitality happened effortlessly. It is also a contemporary account looking backward, not a recorded interview with the earliest boardinghouse cooks. Transcript text was read; the video and audio were not played.
+Think about winter from the point of view of a worker returning to town. In a separate public television interview, Ygoa explained that sheep bands spent summers in the Ruby Mountains and described the seasonal pattern that brought herders back toward town. The Star offered a place in that annual movement: not just a place to eat on the way through, but a place where a worker could stop and stay. Speaking a familiar language mattered there. It could make the difference between merely finding a room and spending the winter among people you could talk with. That is what a boardinghouse could do that a bed by itself could not. [6, 8–9]
 
-**Original interpretation:** an abundant meal can hide the work that made abundance possible. This entry asks visitors to notice that work without treating a present-day family or restaurant staff as a living exhibit. It is distinct from the Buffalo sheep/radio dossier: the center here is domestic and hospitality labor, language around a table and the transition from boarding to restaurant service.
+From the other side of the table, someone had to make that promise hold up, night after night. A bell is memorable. Keeping a place ready for people to sleep and eat takes more time, and much of that work is harder to name. The city file preserves the bell and the building. Ygoa's memory makes the time people put into a meal visible. Neither is a payroll ledger, and neither tells us who cleaned which room or cooked a particular meal in 1912. Keeping those distinctions makes the people in the story more real, not less. Nobody needs a made-up cook with a made-up line of dialogue when we have an actual family member telling us what made a meal happen. [5, 8]
+
+The Star wasn't the whole story. Totoricagüena names Gregoria and Domingo Sabala at the Overland, and Anastacio and Jeanne Viscarret at the Nevada Hotel. Her account follows the houses through changes in ownership and use, and also preserves a name connected to kitchen work: Ana Mari Arbillaga, who cooked at the Nevada Dinner House after the Nevada Hotel changed hands in 1985. She belongs to another house and a later period, not to the Star's opening crew. The detail matters because it measures what is often missing. We remember a house by the sign out front, and a history of the building may know the name of almost everyone who bought it. That still doesn't tell us everyone who made a living keeping the place going. [6]
 
 ## 3. Then / now
 
-Gloria Pilar Totoricagüena's **2004** essay published by **Eusko Ikaskuntza** places Elko's boardinghouses in the growth of the Basque community. It identifies **Pedro and Matilde Jauregui** with the Star's construction in **1910**, and separately discusses other hotel families. It names **Ana Mari Arbillaga** in connection with cooking at the Nevada Dinner House after the Nevada Hotel's 1985 sale. [6] These are community-published historical attributions, not direct quotations from those workers.
+**Then:** The Star was both a business and a place to live. The building, shared table and seasonal labor belonged to the same arrangement. Other Basque houses in Elko had their own families and histories. Saying that Elko had a tradition of boardinghouses doesn't make them interchangeable. [6, 8–9]
 
-In the 2023 interview, Ygoa describes the Star as a restaurant and recalls boarders remaining until several years earlier. [5] Do not turn that relative date into a precise final-boarding year, or a 2023 ownership statement into verified 2026 business status. No current restaurant access or hours were checked because no restaurant visit is being proposed.
+**Now:** Ygoa's 2023 interview describes the Star as a restaurant and remembers boarders still living there until several years earlier. That gives us a lived transition rather than an exact last night of boarding. The operator identifies the business with its Basque history today, but this entry does not offer a tour of the building or turn a working dining room into an exhibit. The public history stop is at the separately operated museum. [1, 5, 10]
 
-The museum is a separate institution, not a relocated boardinghouse. Its regional history role supplies context, while the oral account supplies the particular family perspective. State tourism mentions Basque cultural artifacts there, but no specific kitchen object, named-worker display or transcript was verified onsite. [2,3]
+There is a difference between seeing a table and seeing the work around it. A museum label may help you learn when a house stood or who owned it. The interviews offer something different: a recollection of what people did together and why they gathered. Neither source has to do the other's job. Read them together and the table is no longer just the decorative part of an old story. It is where seasonal work, an immigrant language and the labor of hosting all meet.
 
 ## 4. What's still there
 
-- **Public, scheduled museum interior:** the Northeastern Nevada Museum galleries within the operator's opening and holiday rules. [1,2]
-- **Controlled research access:** its Library and Archives, appointment only. [4]
-- **Published firsthand account:** the PBS Reno transcript, available remotely. [5]
-- **Historical context:** the Basque scholarly/community essay, dated and not a current directory. [6]
-- **Not established:** an accessible original boardinghouse kitchen, public bedrooms, an open historic family residence, or permission to tour any ranch or restaurant work area.
-
-A current business occupying an old building need not offer historical interpretation. Museum admission does not authorize entry elsewhere.
+The Star's building history appears in the city redevelopment packet, including the applicant's report of the early enlargement and a later loss of the balcony. A plan to restore a facade in that packet does not establish which work was completed or the date a feature disappeared. The Star and the Northeastern Nevada Museum remain distinct addresses. The museum offers public galleries and separately arranged archive access; the PBS interviews and published historical essay can be read from anywhere. No original kitchen, boarding room, object in a particular gallery or archived payroll is promised. [1–6, 8–10]
 
 ## 5. Trip-shaped stop progression
 
-1. **Enter through the verified institutional gate.** Choose museum opening rather than a historic hotel pin. Add archive research only if separately arranged and the item is confirmed available.
-2. **Start with what a record can show.** If a relevant public label or document is actually available, note whether it records the proprietor, cook, cleaner, resident or diner. Do not preassign an artifact that may not be displayed.
-3. **Bring in the voice.** Read the brief published recollection alongside the evidence. Distinguish remembered family cooperation from documentation of paid workplace duties.
-4. **Deep layer:** compare how a boardinghouse, a family home and a later restaurant distribute work. These categories can overlap without being identical; do not invent staff numbers, wages or gender assignments.
-5. **Strongest story moment:** finish with the table temporarily empty in your imagination, then ask whose work had to happen before people could gather around it. The payoff is recognizing hospitality as labor, not consuming a “traditional” dish as proof of understanding.
-
-This progression needs no restaurant meal, kitchen access or staged family performance. It is a suggested interpretive sequence, not a booked tour or activated route.
+1. Use the museum's published visitor information rather than a historic boardinghouse address as the trip anchor.
+2. Start with one name. At the museum or while reading the essay, see whether the record identifies someone as an owner, a cook, a boarder or a family member. Those are different relationships to the house, even when a person had more than one.
+3. Read Ygoa's two accounts together. One brings you to a family meal; the other explains the year's rhythm from the perspective of a family that knew herding.
+4. Finish with Arbillaga's name. Her brief appearance in the historical account makes it easier to notice other people whose work is there, even when no surviving source has supplied their names.
 
 ## 6. Honest gaps and conflicting dates
 
-The firsthand voice is a modern owner and family member; a historical cook's full firsthand account remains an evidence gap. A Basque Museum oral-history search surfaced a timed summary about an Elko family's cooking and housekeeping work, but direct retrieval failed and the narrator's full identity was not resolved. It is not promoted into this dossier's evidence. [7]
-
-The 2004 essay's then-current owners are not current owners by default. [6] The PBS interview's relative dates are not precise business milestones. [5] No payroll, work schedule, menu ledger or translation-service record was inspected. The account supports language used in family gatherings, not a documented paid translator role.
-
-Museum admission prices conflict with the tourism page. The research page prints a phone number differing from the museum's main number, so use the main operator contact route for any later authorized clarification rather than silently “correcting” source text. [1,3,4] No outreach occurred.
-
-Basque experience is not uniform across households, regions or generations. Where future sources concern discrimination or loss, treat them reflectively rather than using them as a game obstacle.
+No contemporary construction contract was examined. The 1910 and 1912 dates are attributed to the sources that print them. The last year of lodging is unverified, and the photographs or the layout of an upstairs room cannot settle it. The transcribed household memory cannot establish historical staff numbers, who was paid, or which languages were used in every house. There is a potentially relevant Basque Museum oral-history record; the narrator and item must be verified before using it as a second historical voice. [5–9]
 
 ## 7. Photo record
 
-**Historical candidate:** the Eusko Ikaskuntza essay captions an image **José Sarasua, owner of the Star Hotel, Elko, 1980**. [6] Caption text was read; original image pixels, photographer, repository accession and reproduction terms were not independently verified. A depicted owner's name is not a photographer credit.
-
-**Contemporary media candidate:** the PBS segment is identifiable as *FoodNotes*, season 1 episode 3, September 1, 2023. [5] A program thumbnail or video frame is not licensed for reuse simply because its transcript is public. No frame was extracted.
-
-**Photo Point (APPROXIMATE):**
-
-Blank. No printed public camera position, legal matched viewpoint or verified then/now pair was established. A present museum image would show interpretation, not the historical boardinghouse setting. No photographs were downloaded or reproduced.
+First photo pending. A 1918 photograph credited to the Northeastern Nevada Museum shows the Star Hotel, but the reproduction does not establish original publication status or item-level reuse rights. Modern exact-subject Flickr candidates are marked all rights reserved or noncommercial. The PBS video is a source for testimony, not an image license. A museum exterior is not the hotel. No image has been substituted. [11–14]
 
 ## 8. Candidate finds
 
-**Inactive document-reading prompt:** if an actual public record is available, which kind of worker does it name, and which work does it leave unnamed?
-
-**Answer:**
-
-**Possible onsite research question:** what publicly accessible source can distinguish boardinghouse ownership from the daily labor of feeding and housing residents?
-
-No required food purchase, private-family interview, restaurant entry or answer key. No domestic-work roleplay or mock accent. Reflection replaces scoring if material introduces exclusion, bereavement or loss. Do not seek cultural objects or markings on ranch land.
+No field find activated. If a record names only the proprietor, notice what it can tell you about a boardinghouse and what it leaves open about the people who made it run.
 
 ## 9. Source list
 
-[1] Museum operator contact, address, hours and enumerated holiday closures. https://www.museumelko.org/contact
-
-[2] Museum operator admission and regional interpretive remit. https://www.museumelko.org/
-
-[3] State tourism description of cultural holdings and conflicting older admission figure. https://travelnevada.com/museums/northeastern-nevada-museum/
-
-[4] Museum Library and Archives, separate appointment-only rule. https://www.museumelko.org/research
-
-[5] PBS Reno *FoodNotes*, Scott Ygoa interview, published September 1, 2023; transcript read, audiovisual content not played. https://www.pbs.org/video/the-star-hotel-bar-basque-dining-57hwwj/
-
-[6] Gloria Pilar Totoricagüena, Eusko Ikaskuntza, May 21, 2004, historical/community account and image caption. https://www.eusko-ikaskuntza.eus/en/solasaldiak/the-basques-of-the-great-basin-elko-nevada/ea-0255015001I/
-
-[7] Unresolved research lead only: indexed Basque Museum oral-history summary; direct retrieval failed, not used for narrative claims. https://basquemuseum.eus/listen/bmcc-oral-histories/?oral_history_id=19466&person_id=19465
+- [1] [Northeastern Nevada Museum: address and hours](https://www.museumelko.org/contact).
+- [2] [Northeastern Nevada Museum: visitor information](https://www.museumelko.org/).
+- [3] [Nevada tourism: museum collections](https://travelnevada.com/museums/northeastern-nevada-museum/).
+- [4] [Northeastern Nevada Museum: archives](https://www.museumelko.org/research).
+- [5] [PBS Reno, FoodNotes: Scott Ygoa interview, 2023](https://www.pbs.org/video/the-star-hotel-bar-basque-dining-57hwwj/).
+- [6] [Gloria Pilar Totoricagüena, The Basques of the Great Basin: Elko, Nevada, 2004](https://www.eusko-ikaskuntza.eus/en/solasaldiak/the-basques-of-the-great-basin-elko-nevada/ea-0255015001I/).
+- [7] [Basque Museum oral-history lead, not used as evidence](https://basquemuseum.eus/listen/bmcc-oral-histories/?oral_history_id=19466&person_id=19465).
+- [8] [City of Elko Redevelopment Agency, Star Hotel applicant history, packet PDF page 17](https://cms4files.revize.com/elko/04-27-21%20Complete%20RDA%20Agenda%20Packet.pdf#page=17).
+- [9] [Vegas PBS, Outdoor Nevada: Welcome to Elko, Ygoa interviews](https://www.pbs.org/video/welcome-to-elko-jwhgts/).
+- [10] [Star Hotel operator history](https://www.elkostarhotel.com/our-story).
+- [11] [1918 photo reproduction and museum credit; not a license](https://aboutbasquecountry.eus/2015/01/21/recorriendo-las-sendas-de-los-colonos-vascos-un-investigador-vasco-en-el-oeste/).
+- [12] [Robby Virus, 2012 photo, all rights reserved](https://www.flickr.com/photos/25229906@N00/9366551227/).
+- [13] [Skip Moore, 2012 photo, all rights reserved](https://www.flickr.com/photos/skipmoore/52616031690/).
+- [14] [Maggie Osterberg, 2011 Star Bar photo, CC BY-NC-SA 2.0, not cleared for this use](https://www.flickr.com/photos/mediawench/6226503755/).
 
 ## 10. Locator record
 

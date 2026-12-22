@@ -1,74 +1,69 @@
-# Butte-Anaconda Historic District, the copper nation's landmark landscape
+# Butte-Anaconda Historic District: The hill, the tracks and the furnace
 
-Labeled research draft · On Old Ground · Montana · Silver Bow and Deer Lodge Counties · December 1, 2026 Pacific
+On Old Ground · Montana · Internal review draft · December 20, 2026
 
 ## 1. Trip gate
 
-The district is three living communities and the railroad between them — Butte, Walkerville and Anaconda, joined by the Butte, Anaconda & Pacific line across the Deer Lodge Valley. At 9,774 acres with 7,910 resources, it is the nation's largest National Historic Landmark district by resource count, and it is not a site but a landscape: headframes over neighborhoods, mine yards inside a city, a smelter town at the valley's other end. The visitor reads it from the hill and the streets together.
-
-**Trip gate:** Go for the whole copper nation — the Richest Hill on Earth and its smelter city in one landmark boundary, gallus headframes standing over a working city's streets.
+Start on a public sidewalk in Uptown Butte, not at the pin in the middle of a district map. On Alaska Street, look up at the old public buildings and the upper-floor windows of the neighboring apartments. Then look toward the mining hill. Over the roofs stand the steel frames that once lowered and raised people and material. There is a whole working day in the distance between those windows and those towers. Later, in Anaconda, the stack lets you read the other end of that day. Neither view requires entering an industrial site.
 
 ## 2. Story
 
-Butte's national prominence as a copper-producing center was recognized early: the city was designated a National Historic Landmark in 1961, and a 1972 nomination defined a 2,720-acre uptown boundary with a period of 1864–1922 (Revised NHL Nomination, Introduction). The nomination this entry is built on is the boundary-revision document that rethought the landmark whole: it expands the district to 9,774 acres and inventories 7,910 resources, of which 6,015 contribute — 5,975 buildings, two sites, 37 structures and one object — making Butte-Anaconda the nation's largest National Historic Landmark in terms of resource count. The district takes in three communities — Butte (population 34,000 in the nomination), Walkerville (700), the birthplace of Butte mining and the site of its first labor strike, and Anaconda (9,000), the company town Marcus Daly founded in 1883 as the smelting center for Butte's ore — plus the Butte, Anaconda & Pacific Railroad, the industrial artery between them. Its period of significance is 1876–1934, opening with Daly and the Walker Brothers' purchase of the Alice Mine in Walkerville in 1876 and running through the copper empire's maturity: the Anaconda Mine purchase of 1880, the founding of Anaconda and its Lower Works smelter in 1883, and the building of a mining civilization whose landmarks the nomination itemizes — the gallus headframes and mine yards (the district's alternate name of record is "Headframes and Mine Yards in Butte"), the Anaconda smelter stack, more than 20 labor meeting halls, the Hennessey Building, the Clark Mansion, Cass Gilbert's Metals Bank, and Socialist Hall. The headframes — called Gallows or Gallus frames in Butte — became universal after 1900, looming over the immigrant working-class neighborhoods that congregated around them on the hill.
+Marcus Daly did not start with the stack. In 1876 he and the Walker brothers bought into the Alice Mine in Walkerville, above Butte. In the landmark nomination, that purchase begins the district's period of national significance. It is a useful beginning for a traveler, too. Follow the story from the mining camp rather than the mansion: shafts and ore, the need to treat the ore, a rail line to carry it, and housing for people needed on every shift. The country west of the hill would eventually carry part of the load. [Revised landmark nomination, Sections 7–8](https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000438.pdf)
+
+By 1883 Anaconda had been founded around Daly's smelting works. That does not make it another name for Butte. Extracting and treating the ore were different jobs, done in different places. The railroad beside the valley tied them together. For the miner on Butte Hill, a load had left the yard when it went downhill; elsewhere it became the incoming material for another crew. The ore traveled farther than most of the workers had to travel between home and their shift. In the enlarged landmark boundary the railroad matters as much as those end points. Without it, the smelter and the hill look like unrelated stops on a map.
+
+The steel structures still standing over the neighborhoods are called gallus frames locally. They are the top of a much longer vertical workplace. The shaft and most of the underground routes are invisible from the sidewalk. That is why the headframes are easy to mistake for sculpture. In the nomination, they are read with the mine yards around them: machinery, shops and places where a crew could get the hoist or another piece of equipment working again. The operations left much more than the tallest thing one could pick out on the skyline. The [federal engineering survey of the Stewart Mine](https://www.loc.gov/item/mt0097/) records that yard in photographs and measured documentation.
+
+Work also had an address away from the shaft. The federal engineering survey photographed the Miners' Union building and former rooming houses as part of the same Butte district, not as an architectural curiosity detached from the mines. A miner could rent a room, cross town to work and take part in a union without leaving that cluster of buildings. Look up one story from street level and imagine rooms that could be let separately, not one grand upstairs household. That is a way to read the building; it is not a claim that any particular tenant lived in the windows in today's photograph. [National Park Service labor history theme study, district profile](https://www.nps.gov/articles/000/upload/Labor_History_in_US-Theme_Study-Final-revised.pdf#page=340); [Library of Congress engineering survey](https://www.loc.gov/item/mt0040/).
+
+The places where people met are part of why the original landmark was reconsidered. The expanded documentation inventories labor halls as well as copper-company property. Walkerville was both early mine ground and a place of early collective labor action. In Butte, the 1917 Granite Mountain–Speculator disaster exposed the human cost of working below the surface. At the scale of one household, it meant the wait for someone who should have come back uphill or down it. The district's public account also records how Chinatown lost many of its wood buildings, while the Mai Wah and Wah Chong Tai premises survived. A city block now full of masonry can hide what was once beside it. [National Park Service district history](https://www.nps.gov/places/butte-anaconda-historic-district.htm)
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry shows the district's signature landscape: a gallus headframe and its mine yard on the Butte hill, the frame standing over the neighborhood streets as the nomination describes. Butte today is that photograph's city still — the headframes kept as the skyline of a living town, Walkerville above it, and the BA&P corridor running west to Anaconda and the stack. No other entry in this wave is a place of this scale; the district is a region that happens to have one boundary.
+Then: a furnace town, mine yards and a railroad were links in the same operating system. People lived close enough to the workings that the towers appeared above ordinary streets. Shops, rented rooms and meeting halls answered different needs from the machinery. Put only the mines on the map and you lose the towns that kept them running.
+
+Now: the neighborhood windows and the towers still share a skyline, even where the equipment no longer runs. The new lead photograph shows the established street and residential face of the district in 2023, not a mining era scene or a panorama of all three places. Ellen Crain's 2003 nomination photograph is a better source for comparing headframes across the hill; it remains an archival reference, not a cleared display image in this return. A surviving tower is not evidence that the original underground working is safe or open.
 
 ## 4. Surviving features and access
 
-| | |
+| What you can identify | What the ground allows |
 | --- | --- |
-| Stable site name | Butte-Anaconda Historic District |
-| Street address | Butte, Walkerville and Anaconda, joined by the BA&P corridor (Silver Bow and Deer Lodge Counties) |
-| Town | Butte |
-| County | Silver Bow |
-| Present use | Three living communities within a National Historic Landmark district |
-| What survives | 7,910 inventoried resources (6,015 contributing) across 9,774 acres: headframes and mine yards, uptown Butte, Walkerville, Anaconda and its smelter ground, the BA&P railroad |
-| Coordinate source and scope | The nomination locates the district by its boundary across two counties and three communities rather than by any center point. No decimal pair is printed in this entry's locator; the district boundary in the nomination is the record's own locator. |
+| Uptown Butte streets and upper stories | Read the exteriors from public sidewalks; a landmark listing does not open an interior. |
+| Public Archives, 17 W. Quartz St., Butte | An optional public research stop in a former fire hall. Confirm access with the county's published information before making it the point of the trip. |
+| Butte and Walkerville headframes | Look from established public streets where legal and safe. Do not enter fenced mine yards or approach shafts. |
+| Rail corridor and Anaconda smelter landscape | Read the valley links from legal public approaches. A railway line on a landmark map is not a trail. Use the separate designated stack viewpoint, not the enclosed industrial grounds. |
+
+[Butte-Silver Bow Public Archives](https://co.silverbow.mt.us/149/Archives) · [Montana FWP, Anaconda Smoke Stack State Park](https://fwp.mt.gov/stateparks/anaconda-smoke-stack)
 
 ## 5. Public progression
 
-- The corridor's summit: every other Montana entry in this wave is a part of the world this district explains — the copper economy that built the railroads, the smelter and the towns.
-- Pairs with the Anaconda Stack entry: the stack is a separately listed resource of the same copper system, 26 miles west at the corridor's other end.
-- For the visitor, the hill comes first — headframes and mine yards — then Walkerville, then the valley run to Anaconda.
+Make one good stop in Uptown and let the hill orient you. Read one storefront or apartment building from the pavement, then turn to the mine skyline and see how quickly the city meets its workplace. If the hill is hard to see in winter weather, the street still tells the housing and labor part of the story. Take the valley leg to Anaconda as a second stop if time and conditions allow, rather than trying to follow the tracks from one end to the other.
 
 ## 6. Gaps and conflicts
 
-- **"Headframes and Mine Yards in Butte" is this district's own alternate name,** printed in the nomination's Section 1 — not a separate listing; route material that carried it as an unconfirmed separate record is resolved by the record itself.
-- **Two landmark boundaries exist in the record's history:** the 1972 nomination's 2,720 acres (period 1864–1922) and this revision's 9,774 acres (period 1876–1934). This entry follows the revised nomination throughout and prints the earlier figures only as history.
-- Resource counts are the revised nomination's; the district is a living city, and its fabric has continued to change since the survey.
+The National Park Service records the first designation in 1961 and updated documentation in 2006. The early Butte-centered 2,720-acre boundary is history, not the outline used here. Counts in the revised nomination are survey counts, not a current inventory of standing or accessible buildings. “Headframes and Mine Yards in Butte” is an alternate name in the revised nomination, not another catalog entry. This account does not invent a common entrance, an open mine yard or a historically authentic route across active or restricted land.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** The Butte mining district looking east: the gallus headframes of the Original Stewart and the Kelley No. 1 and 2 mines standing over the hill's neighborhoods, St. Mary's Church and the Parrot shops at the right, the Continental Divide in the background — photograph 18 of the NHL photo set, per its caption card. From the National Register nomination photo set for the Butte-Anaconda Historic District (NRIS 66000438), held by the National Park Service at NPGallery.
+Warren LeMay (w_lemay), Alaska Street, Butte, July 29, 2023. The former public building now identified as the Butte–Silver Bow Law Enforcement Center and the O’Rourke Apartments are visible. [Exact photograph and attribution](https://commons.wikimedia.org/wiki/File:Alaska_Street,_Butte,_MT_-_53782489859.jpg) · [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Resized and converted to WebP without cropping. Camera location is part of the photograph record, not the district locator.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 66000438 — https://npgallery.nps.gov/AssetDetail/NRIS/66000438 (photo set PDF: https://npgallery.nps.gov/GetAsset/9ecb5fd7-e392-42a7-a16e-94df0f020422)
-- Photographer: Ellen Crain
-- Date, as the record supports it: Dated by the photo set's caption card: May 29, 2003, Ellen Crain; file at the Butte Silver Bow Public Archives.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `mt-butte-anaconda-historic-district-a9221aee9c.webp` — 1024 × 720 px, 77,790 bytes, SHA-256 a9221aee9c106a9538355ebcf03bb08992b6329df28a4071616b420d3998a34d.
-- Print credit: Ellen Crain, 2003. National Park Service, NPGallery — National Register photo set for the Butte-Anaconda Historic District (NRIS 66000438).
+## 8. One thing to look for
 
-## 8. Optional observations
-
-Landmark districts are usually a street or a campus. This one is an economy: mines, mills, a railroad, a smelter, three towns and the labor halls where the whole thing argued with itself. The nomination's own list of what's significant — headframes next to Socialist Hall next to a copper king's mansion — is the most complete sentence anyone has written about Butte.
+From a public sidewalk, pick one tower and work down its silhouette until the roofs in front block the view. The buildings that erase the lower part of the tower from sight are the point of the exercise. This is not a landscape in which people lived somewhere else and came out to a mill gate. On the hill, industry and neighborhood are in the same view.
 
 ## 9. Source packet
 
-- National Register / NHL Nomination (boundary revision), Butte-Anaconda Historic District, NRIS 66000438 — National Park Service, NPGallery, with the nomination photo set.
+- [Revised NHL nomination, NRIS 66000438](https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000438.pdf), Sections 7–8 and boundary description: industry, labor, architecture and extent.
+- [National Park Service district profile](https://www.nps.gov/places/butte-anaconda-historic-district.htm): designation context, working conditions, Chinatown and preserved sites.
+- [Historic American Engineering Record, Butte Historic District](https://www.loc.gov/item/mt0040/): measured and photographic evidence of the street fabric.
+- [Butte-Silver Bow Public Archives](https://co.silverbow.mt.us/149/Archives): optional public research stop and street address.
 
 ## 10. Structured locator
 
 | Field | Entry |
 | --- | --- |
-| Town | Butte |
-| County | Silver Bow |
-| State | Montana |
-| Latitude | |
-| Longitude | |
 | Stable site name | Butte-Anaconda Historic District |
-| Current site or collection | Cities of Butte, Walkerville and Anaconda |
-| Route or collection grouping | Northern Rockies corridor — Butte–Anaconda copper ground |
-| Search lead | Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 66000438 |
+| Town and counties | Butte, Walkerville and Anaconda; Silver Bow and Deer Lodge counties, Montana |
+| Reference point | 46.014442, −112.537758: published Alaska Street photograph viewpoint, an orientation point for Uptown only |
+| Boundary authority | Revised NHL nomination, Section 10; no single district entrance or centroid |
+| Catalog pin | Unchanged; viewpoint above is not a routing instruction |

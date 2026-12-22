@@ -16,15 +16,11 @@ Named firsthand community memory, independent public museum interpretation and d
 
 ## 2. The story
 
-**One-minute hook:** A neighborhood is more than its buildings. It is who fed you, who looked after the younger children, and whether you could move elsewhere without hostility.
+In Leonard Waites’s Albuquerque childhood, there was a way to get a warm tortilla: a neighbor boy brought one over, and the Waites children supplied the butter, slipped out of their own kitchen. If you didn’t eat at home, Waites told interviewer Ellery Washington in 2023, you ate at somebody else’s. In the family’s two-bedroom house, older siblings looked after the younger ones. One baby slept in a drawer. What might look like want from the outside is also, in his telling, a picture of how much care there was to go around. [4,7]
 
-**Directly read primary testimony:** **Leonard Waites**, interviewed by **Ellery Washington on June 20, 2023**, appears in Columbia's *I See My Light Shining: Oral Histories of Our Elders*. Printed pages **4–7** describe his Albuquerque childhood, siblings caring for one another, shared food and a later move into a predominantly white neighborhood. His concise description is **“We all took care of each other”**. This is published transcript evidence; audio was not heard. [4]
+He remembered being happy in Kirtland Addition, where being called indoors felt like punishment. Moving to the predominantly white Northeast Heights meant learning a different neighborhood. His father found someone willing to sell him a house; Waites remembered bringing their belongings over at night. He heard from his father that neighbors held a meeting, but he did not know its outcome. That is a son’s recollection, not a record of the meeting or a claim about what every neighbor thought. [4,7]
 
-Waites recalls the family moving at night and learning from his father of a neighborhood meeting. That latter detail is remembered family reporting, not something established here from meeting minutes. His account supports the contrast between everyday belonging and exclusion without locating any household for visitors. [4]
-
-**A distinct community-history voice:** **Dr. Natasha Howard**, author of *Black Placemaking*, explains her project as an effort to document South Broadway's Black community through oral histories and digital interpretation. She presents a racially mixed neighborhood with Black businesses, organizations and civic life, shaped partly by housing restrictions. This is Howard's published research and project rationale, not a substitute for Waites's different neighborhood memories. [5]
-
-**Interpretive synthesis:** Lead with the social world people built, not just with what discrimination denied them. The record can hold food, affection and agency alongside exclusion. Neither one narrator nor one neighborhood stands for every Black Albuquerque experience.
+Read Waites’s account for Kirtland Addition. Dr. Natasha Howard’s work on South Broadway gives you a different part of the city: a racially mixed neighborhood where Black residents established businesses, organizations and civic life. The Albuquerque Museum is a public place to begin the reading, not a substitute for either neighborhood. The history here starts with a child who knew which kitchen would feed him. [1,5,7]
 
 ## 3. Then / now
 
@@ -63,7 +59,7 @@ This is a reflective sequence, not a question, test, reenactment or list of hous
 
 ## 7. Photo record
 
-**Historical image selected:** none. **Image archive ID:** blank. **Rights holder/permission:** unresolved for any prospective image. No image copied.
+**Public reading anchor:** Albuquerque Museum entrance, photographed September 25, 2024 by Kenneth C. Zirkel, CC BY 4.0; resized and converted to WebP, uncropped. This is the modern museum, not Waites’s home, either historical neighborhood or a view of the exhibition. [8]
 
 **Primary document:** Columbia transcript identifier **a098c000010QewU**, English download, 38-page PDF, narrator Leonard Waites, interviewer Ellery Washington, session 1. Relevant transcript text directly read; this is not a claim of watching a video or comparing audio. [4]
 
@@ -89,6 +85,10 @@ Museum policy permits non-flash personal photography subject to posted restricti
 
 [6] Albuquerque Museum, During Your Visit, photography policy, directly read: https://www.cabq.gov/artsculture/albuquerque-museum/plan-your-visit/during-your-visit
 
+[7] Columbia Center for Oral History Research, Leonard Waites interview record: https://eldersproject.incite.columbia.edu/interviews/leonard-waites
+
+[8] Kenneth C. Zirkel, original photograph and item-level license: https://commons.wikimedia.org/wiki/File:Entrance_to_the_Albuquerque_Museum_of_Art_and_History.jpg
+
 ## 10. Locator record
 
 - Stable name: Albuquerque Black community — published oral history and independent museum reflection.
@@ -106,6 +106,6 @@ Museum policy permits non-flash personal photography subject to posted restricti
 - CFR/spec: blank; no legal access determination.
 - Operator: City of Albuquerque, Albuquerque Museum. [1]
 - Entrance: operator-described public main entrance with power-assist doors; no site test. [3]
-- Rights: public reading does not confer image/transcript republication permission; none obtained.
+- Rights: public reading does not confer republication rights for the interview or exhibition; the separately sourced museum exterior is licensed CC BY 4.0. [8]
 - Winter status: published regular/holiday schedule; no live arrival verification.
 - Release state: local draft only; no upload, outreach, visit authorization or route activation.

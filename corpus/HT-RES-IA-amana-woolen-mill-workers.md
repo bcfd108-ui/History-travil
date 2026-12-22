@@ -1,63 +1,50 @@
-**1. Trip gate · November 20, 2026:** Drive up to the ordinary public Warped & Woven Mill Mercantile, 794 48th Avenue. Operator lists Mon–Sat 9–5 and Sun 11–5. Confirm holiday postings and safe exterior footing. Production at 796 is outside this walk; factory tours require advance booking and a minimum group. [1–2]
+## 1 · Visitor brief
 
-# Amana — The weaver who went out to buy wool
+Start at the **Warped & Woven Mill Mercantile, 794 48th Avenue, Amana, Iowa**. The operator lists regular hours of 9 a.m. to 5 p.m. Monday through Saturday and 11 a.m. to 5 p.m. Sunday; check holiday postings before a special trip. Use the customer entrance and only the exterior paths open to visitors. The mill at 796 is a working production facility, not an extension of the shop floor. The operator lists advance arrangements for groups, and even a scheduled tour does not guarantee moving looms. You do not need a production visit to read this stop. [1–2]
 
-*Iowa OP02 research draft for Dash.*
+## 2 · Story — The weaver who bought the wool
 
-## 2. Story
+One of Helene Schmieder’s jobs was to buy wool. She was young and the farmers she called on were not all ready to do business with her. In the recollection historian Peter Hoehnle drew on for his account of Amana’s reorganization, one of them refused to sell to a woman. She kept doing the work and earned suppliers’ confidence. To see how far she had come, start at the other end of the transaction, inside the mill. She was twenty-one when she went to work at a loom over her father’s objection, according to Hoehnle. The mill manager, Peter Zimmermann, brought her into the office and eventually trusted her to represent the mill to the people who supplied it. [6]
 
-### The mill had to earn outside money
+It can sound like a promotion from manual work into a nicer room. What happened in 1933 makes that too simple. When Zimmermann died in February, business manager Arthur Barlow took charge. He depended on Schmieder because she understood what happened in the mill’s different departments. Hoehnle describes her as running the place in practice while Barlow looked for a permanent replacement. That was not necessarily her formal title. It was the work of keeping different pieces of a business going at once. Later she served as assistant manager and became the first woman on the Amana Society’s board. [6]
 
-The Amana Colonies’ textile business had roots in the Community of True Inspiration’s earlier mills. The Amana tourism account dates the Main Amana mill to 1860 and the start of work on the millrace to 1867. This was a community industrial undertaking, with wool bought and cloth sold beyond the villages. A historian trying to read the buildings should keep separate the date a mill business began and the ages of its different surviving structures. The federal photograph of the boiler and dye houses, for example, captions the smokestack’s construction as 1901–02. [3–5]
+The operator’s history tells the beginning a little differently. It remembers Helene, later Helene Schmieder Rind, telling the manager that the office was the kind of place where she would like to work. In that telling, he remembered and later hired her as his assistant. Both accounts put her in the office and both record a young woman whose work mattered after the manager’s death. The mill’s account does not independently establish the precise order of her first assignments. Neither account gives us the exact loom, office window, or farmhouse where the conversation happened. [6,13]
 
-### A job could move from the loom to the farm gate
+Her career belonged to a bigger change. The Amana Society had organized much of life and work communally. The end of that arrangement in 1932 closed communal kitchens and changed who worked for a wage and where. Hoehnle describes women taking office and mill jobs, while others continued gardening in a new commercial arrangement or worked at home. The woolen mills were facing low sales; the study says they kept operating on shortened shifts for a time so people could still earn something. The transition did not open the same door to everybody. One of the records Hoehnle quotes is a letter from Barlow to Carl Hess, a broom maker in Homestead. Hess’s shop was to close for the time being. The letter is about a different shop, not a termination notice from this mill. [6–7]
 
-Historian Peter Hoehnle reports the oral history of Helene Schmieder Rind. At twenty-one she started in the mill as a weaver despite her father’s objections. Manager Peter Zimmermann made her an assistant and sent her to buy wool from area farmers. One farmer initially refused to “sell wool to a skirt,” in the recollection transmitted by Hoehnle. She won over suppliers. After Zimmermann died in February 1933, business manager Arthur Barlow relied on her knowledge across departments, and she effectively ran the mill while he sought a manager. She later served as assistant manager and became the first woman on the Society’s board. [6]
+The mill’s own account remembers another worker who stayed with one stage of the job. Helen Leichsenring spent much of her working life at an industrial sewing machine attaching the binding to blankets. The operator puts her time at the mill at 67 years and says her daughter Ramona worked alongside her late in that span. That recollection offers a useful opposite to Schmieder’s movement between departments. One woman learned enough of the whole operation to take charge; another did work that every finished blanket needed, again and again. The source does not give us their timecards. It gives us the finishing operation and a mother and daughter who worked it. [13]
 
-The mill’s own published history remembers Rind asking for office work and being hired as an assistant. It also names Helen Leichsenring, who spent most of her reported 67 years attaching bindings to blanket edges with an industrial sewing machine, and her daughter Ramona, who later worked with her. This is an operator account. It introduces the labor behind a finished blanket while leaving payroll dates and original interviews open. [13]
+The historic photograph here doesn’t show either woman. It shows the boiler and dye houses, low masonry buildings beside a tall chimney. That’s why it belongs with their story. From the shop, a blanket can seem to be the product of a loom and a pair of hands. The buildings remind you how much else had to work: raw wool coming in, water power, carding, dyeing, weaving, finishing, and stock going out. The National Park Service documents that sequence at Amana, along with the mills’ reliance on wool brought in from far beyond the Society’s own flocks. The chimney is as much part of the story as the loom. [5,11,14]
 
-### The Great Change changed the workday
+## 3 · Then / now
 
-In 1932 the reorganization of Amana’s communal system rearranged both the place and payment of work. Hoehnle traces the closure of communal kitchens and the ways women moved into paid work, including at the mills. The same study transcribes Barlow’s April 27, 1932 letter to Carl Hess, a Homestead broom maker. Barlow wrote that the “new system will go into effect next Monday morning.” Hess’s shop was to close for the time being. This letter concerns a different worker and shop. Read it alongside Schmieder’s trajectory to see how the same reorganization created openings and shut others. [6–7]
+**Then:** Main Amana’s textile works turned raw wool into goods for use and sale. A millrace supplied early water power. Later buildings and repairs belonged to different stages of the working site. The dates attached to the opening of the business, the Main Amana mill, the millrace, and the chimney are not interchangeable. [3–5,14]
 
-## 3. Then / now
+**Now:** begin on the customer side at 794 48th Avenue. The operator lists the production building next door at 796. Some of the wider mill complex is used for hospitality, and the district’s National Register record includes the mill. Neither a hotel entrance nor a place on the edge of a loading driveway is a substitute for the signed public approach. The old HABS angle is historical evidence, not a direction to stand where the photographer stood. [1–5,10]
 
-| Historic place | Ordinary anchor today |
-|---|---|
-| Main Amana woolen mill, boiler and dye works at the east end of the village. [3–5] | Warped & Woven Mill Mercantile, 794 48th Avenue. Short walk from the permitted customer approach to the ordinary storefront. No purchase required by the research itinerary. [1–2] |
-| Mill offices and floor where Schmieder worked, exact rooms unverified. [6] | Read the documented work history inside the ordinary retail space when open or from lawful exterior ground. The production address is separate. [1–2] |
+## 4 · What is here, and what stays out of the visit
 
-## 4. Surviving features
+- **Public on posted hours:** the mercantile and its signed customer approach. A purchase is not part of the history stop. [1]
+- **Look from permitted ground:** where the building fabric is visible, look for the difference between the long work buildings and tall utility forms. This item does not promise a present-day match to the survey’s southeast frame. [4–5]
+- **Outside this visit:** the service yard, production floor, machinery, dye or boiler rooms, and historic camera position. An arranged tour has its own rules. [1–2,5]
 
-- **Public interior on posted hours.** Mercantile visitor space. [1–2]
-- **View from lawful exterior.** Mill complex from the customer approach, where signs and footing allow. Specific historic facade sightline and current fabric match remain for a field check. [1,3–5]
-- **Access controlled.** Production, dye and machinery areas. Operator tours are a separate advance-booked activity. No service route or loading lane visit. [1–2]
+## 5 · A short visit
 
-## 5. Trip-shaped stop progression
+Start at the mercantile and look at the photograph before looking for a loom. Follow the roofs down from the chimney and think about all the operations that sat between a bundle of wool and a finished edge. Read Schmieder’s story there. If the shop is closed, the picture and the histories carry the stop without going around the side. If the shop is open and machinery is not running, you’ve still reached the right place. What the story adds is a sense of how a worker learned to move through that chain of jobs, from weaving to buying wool to keeping the plant at work. [1–2,5–6,13–14]
 
-1. Arrive at the signed mercantile entrance. Keep the trip to ordinary customer circulation. [1–2]
-2. Compare the HABS frame with what is visible from public circulation. The chimney and utility spaces make the work of heating and finishing visible alongside the better-known loom. [4–5]
-3. **Story landing — The weaver who knew every department.** At the mercantile, read how Schmieder’s early work at the loom led to sourcing wool and managing the plant. Read remotely if the gate or weather makes an ordinary visit impractical. [1,6]
+## 6 · Gaps and conflicts
 
-## 6. Gaps and conflicting evidence
+No original personnel file, pay sheet, or named workroom for Schmieder was obtained. Her recollection was read through Hoehnle’s study, not in an original recording. The operator’s account supports the office and transition but tells her early work in a different order. No precise year for the HABS exposure is asserted; the caption dates the chimney, not the photograph. The differing date signals in an older digitized newspaper citation did not support an additional staffing or production claim. [5–9,11–13]
 
-- Hoehnle places a weaving job before the move into the office. The operator account emphasizes Rind’s earlier wish to work in an office and her eventual hiring as assistant. No original personnel record was retrieved to resolve the precise sequence. [6,13]
-- Exact loom, workroom and purchasing ledger for Schmieder are unlocated. Her interview is cited in the historical study. The original transcript and audio were not retrieved. The Hess letter is quoted from the study’s transcription. [6–7]
-- A Daily Iowan archive result supplied a managerial employment claim but its path dates July 30 while its printed page identifies January 30, 1935. The attempted date-matched January file was inaccessible through the retrieval tool. No job count or universal claim follows from it. [8–9]
-- The district nomination identifies the woolen mill and shop and lists a 1975 photograph. No separate building-level listing was established. Construction sequence by structure remains open. [4–5,10]
-- LOC catalog open for the survey returned HTTP 403. The digital HABS image was retrieved through Commons and visually checked. The separate caption PDF endpoint was inaccessible through the retrieval tool. [5,11–12]
+## 7 · First photograph
 
-## 7. Historical photo record
+*Amana, Woolen Mill, Boiler House and Dye House, from southeast*. Historic American Buildings Survey, IA-99-10, HABS IOWA,48-AMA,7-10. Library of Congress, Prints and Photographs Division. The frame number is visible at the top of the scan. The subject is the boiler/dye side of the actual mill, not a production room or the public doorway. The exposure is undated here. [5,11–12,15]
 
-**Draft photo adoption — actual mill.** Library of Congress, Prints and Photographs Division, HABS IA-99-10, call number HABS IOWA,48-AMA,7-10, digital item **ia0136.photos.067863p**. Federal HABS photograph, U.S. public domain as marked on the Commons reproduction. Inspected pixels show the tall masonry stack, adjoining low masonry buildings and rooflines, a round tank-like structure, and a snow-lined lane. HABS caption says view from southeast. **Credit: Library of Congress, Historic American Buildings Survey, HABS IOWA,48-AMA,7-10, “Amana, Woolen Mill, Boiler House and Dye House, from southeast,” photographer unidentified, undated (documentation compiled after 1933).** Liz Jandoli is listed as transmitter. [5,11]
+## 8 · Optional photo tags
 
-No matched current frame. The old lane has no verified public repeat stance. No Photo Point proposed.
+None. There is no approved historic camera match from public ground.
 
-## 8. Optional photo-tag observations
-
-Held pending field verification and Gene’s authorization. Possible subject is visible masonry mill fabric from the ordinary lawful storefront approach. Visitor participation is voluntary and pending review. Reading and planning require no account, location or contribution.
-
-## 9. Sources
+## 9 · Sources
 
 1. https://amanawoolenmill.com/pages/contact
 2. https://amanawoolenmill.com/pages/woolen-mill-tours
@@ -69,26 +56,28 @@ Held pending field verification and Gene’s authorization. Possible subject is 
 8. https://dailyiowan.lib.uiowa.edu/DI/1935/di1935-07-30.pdf
 9. https://dailyiowan.lib.uiowa.edu/DI/1935/di1935-01-30.pdf
 10. https://npgallery.nps.gov/AssetDetail/NRIS/66000336
-11. https://www.loc.gov/pictures/item/ia0136.photos.067863p
-12. https://tile.loc.gov/storage-services/master/pnp/habshaer/ia/ia0100/ia0136/data/ia0136cap.pdf
-
+11. https://tile.loc.gov/storage-services/service/pnp/habshaer/ia/ia0100/ia0136/photos/067863pv.jpg
+12. https://tile.loc.gov/storage-services/master/pnp/habshaer/ia/ia0100/ia0136/data/ia0136data.pdf
 13. https://amanawoolenmill.com/blogs/news/the-herstory-of-the-amana-woolen-mill
+14. https://www.nps.gov/places/amana-woolen-mill.htm
+15. https://wwws.loc.gov/rr/print/res/114_habs.html
+16. https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=794%2048th%20Ave%20Amana%20IA%2052203&benchmark=Public_AR_Current&format=json
 
-## 10. Locator record
+## 10 · Locator
 
-| Field | Verified value |
+| Field | Value |
 |---|---|
-| Stable site name | Amana Woolen Mill — Main Amana |
+| Stable site name | Amana Woolen Mill, Main Amana |
 | Town | Amana |
 | Public anchor | Warped & Woven Mill Mercantile, 794 48th Avenue |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
+| Latitude | 41.79738 (approximate) |
+| Longitude | -91.86506 (approximate) |
+| Coordinate source | Census address-range geocoder, 794 48th Ave match, TIGER/Line 84397480 [16] |
+| Coordinate scope | Address range at visitor-side street only; not a door, camera position or production access |
 | National Register reference | 66000336, Amana Colonies district [10] |
 | HMdb marker ID | |
 | Archives West ARK | |
-| Archive collection identifier | HABS IA-99, frame IA-99-10 [5] |
+| Archive collection identifier | HABS IA-99, photo no. IA-99-10 [5,11–12] |
 | Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/66000336 |
 | Governing CFR/agency specification | |
-| Official manager/operator | Amana Woolen Mill / Warped & Woven Mill Mercantile |
+| Official manager/operator | Amana Woolen Mill and Warped & Woven Mill Mercantile |

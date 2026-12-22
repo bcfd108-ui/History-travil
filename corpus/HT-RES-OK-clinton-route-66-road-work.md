@@ -1,8 +1,8 @@
 # Clinton: the road made the work, then moved it
-Oklahoma Division · OP01 · DRAFTED for independent QC · desk checked November 20, 2026 · not released
+Oklahoma Division · OP01 · DRAFTED for independent QC · desk checked December 17, 2026 · not released
 
 ## 1. Trip gate
-**Public interpretive anchor:** Oklahoma Route 66 Museum, 2229 West Gary Boulevard, Clinton, OK 73601, off I-40 Exit 65. Oklahoma Historical Society (OHS) posts Tuesday–Saturday, 9 a.m.–5 p.m. Central, $10 adults, $30 for a family of up to six and Nov. 26–27 / Dec. 24–25, 2026 closures. The City independently corroborates address and exit. Recheck OHS before travel; its closure information governs. The museum interprets the route and is not the Kobel business or the old road surface. [C1–C2]
+**Public interpretive anchor:** Oklahoma Route 66 Museum, 2229 West Gary Boulevard, Clinton, OK 73601, off I-40 Exit 65. Check the Oklahoma Historical Society (OHS) visit page for current hours and holiday closures before driving. The City independently corroborates address and exit. Recheck OHS before travel; its closure information governs. The museum interprets the route and is not the Kobel business or the old road surface. [C1–C2]
  
 **Optional view stop:** City-maintained McLain Rogers Park, accessible only by an ordinary public approach that is open on arrival. National Park Service (NPS) locates the historic east gate at South 10th Street and Bess Rogers Drive. Observe from within a lawful park area, not from a travel lane. The desk sources do not establish seasonal hours, a safe observation spot at the gate, accessible path or after-dark permission. Omit the park if the ordinary gate or safe approach is unclear. **Kobel’s Y: archive-only; no visit pin, no entering, no pulling onto its frontage.** [C3–C5]
 
@@ -42,7 +42,7 @@ The museum exhibition is not surviving highway fabric. NPS describes the park’
 ## 7. Photo record
 | New candidate ID | Repository / item | Pixels inspected | Rights and print credit | Result |
 |---|---|---|---|---|
-| OK-CLINTON-PH-01 | Wikimedia Commons, [Route66MuseumClintonOK.jpg](https://commons.wikimedia.org/wiki/File:Route66MuseumClintonOK.jpg), [pinned metadata 1058166375](https://commons.wikimedia.org/w/index.php?oldid=1058166375&title=File%3ARoute66MuseumClintonOK.jpg), [original](https://upload.wikimedia.org/wikipedia/commons/1/12/Route66MuseumClintonOK.jpg) | Yes, original portrait 557 × 619 viewed Nov. 20; upright Route 66 shield-themed museum sign on a pale pole against clouds and sky, with a roadside commercial strip behind it. Sign/identity illustration, not directions to an entrance or a verified current condition. | File-level public-domain dedication by author, with unrestricted-use fallback. Print credit: “Wikimedia Commons, item Route66MuseumClintonOK.jpg, Calan, capture date not verified (original upload 2005), public domain.” No implied museum endorsement. | **Rights/pixels documented for QC**; no public release. |
+| OK-CLINTON-PH-01 | Wikimedia Commons, [Route66MuseumClintonOK.jpg](https://commons.wikimedia.org/wiki/File:Route66MuseumClintonOK.jpg), [pinned metadata 1058166375](https://commons.wikimedia.org/w/index.php?oldid=1058166375&title=File%3ARoute66MuseumClintonOK.jpg), [original](https://upload.wikimedia.org/wikipedia/commons/1/12/Route66MuseumClintonOK.jpg) | Yes, original portrait 557 × 619 viewed Nov. 20; upright Route 66 shield-themed museum sign on a pale pole against clouds and sky, with a roadside commercial strip behind it. Sign/identity illustration, not directions to an entrance or a verified current condition. | File-level public-domain dedication by author, with unrestricted-use fallback. Print credit: “Wikimedia Commons, item Route66MuseumClintonOK.jpg, Calan, capture date not verified (original upload 2005), public domain.” No implied museum endorsement. | **Proposed first photo.** Original downloaded and visually rechecked Dec. 17; 557 × 619 WebP, no crop or upscaling. Not live. |
 | OK-CLINTON-PH-02 | NPS NRHP item **04000523**, [registration form](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/04000523_text), sec. 8, p. 12, undated Y Service Station and Café archival photograph | Yes, PDF page 12 rendered and inspected, not a stand-alone reproduction master. The halftone shows several people near a parked vehicle in front of a tall Y sign and a low building; the nomination caption identifies workers and locates tourist courts at right. No names inferred. | Credit in nomination is Oklahoma Route 66 Museum, Clinton, Oklahoma. No photographer/reuse grant found. Prospective print line if granted: “Y Service Station and Café at Neptune Park, undated, courtesy Oklahoma Route 66 Museum, Clinton, Oklahoma.” A federal host does not make the embedded image federal public domain. | **HOLD**. No embedding. |
 
 ## 8. Candidate finds
@@ -57,6 +57,8 @@ None activated. A possible future photograph of the Art Deco east-gate lettering
 - **C6** ODOT [Oklahoma’s Historic Route 66: Commission actions](https://www.odot.org/memorial/route66/index.htm) (agency designation chronology).
 - **C7** Oklahoma SHPO [Oklahoma Route 66 roadbed documentation](https://www.okhistory.org/shpo/docs/rt66roadbed.pdf) (historical mapping; not live roads).
 - **C8** [Commons file metadata and dedication](https://commons.wikimedia.org/w/index.php?oldid=1058166375&title=File%3ARoute66MuseumClintonOK.jpg) for OK-CLINTON-PH-01.
+
+- **C9** [OHS museum opening history](https://www.okhistory.org/about/pressrelease?id=1196) (1995 opening, distinct from Kobel site).
 
 ## 10. Locator record
 - **Address-only visit anchor:** Oklahoma Route 66 Museum, 2229 West Gary Boulevard, Clinton, OK 73601. Published operator address, not a historic-road pin (C1–C2).

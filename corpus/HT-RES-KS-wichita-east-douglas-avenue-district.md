@@ -1,78 +1,70 @@
-# East Douglas Avenue Historic District, Wichita's main street and its 1914 Union Station
-
-Labeled research draft · On Old Ground · Kansas · Sedgwick County · December 2, 2026 Pacific
+# Wichita — The street that had to make room for trains
 
 ## 1. Trip gate
 
-The visit is a commercial avenue: East Douglas Avenue from the 400 through the 800 blocks in Wichita, with parts of the 100 block of North Francis and the 200 block of South Commerce — 26.73 acres holding 39 contributing buildings, five contributing structures and six noncontributing buildings, three of the buildings already individually listed. The district is Wichita's historic commercial core, anchored at its east end by the railroad ground: the elevated tracks, the 1887 Rock Island Depot and the 1914 Union Station at 701 East Douglas, the district's key contributing resource and this entry's anchor. This entry compiles to the district as its National Register record (NRIS 04000777) documents it.
-
-**Trip gate:** Go for the avenue a cattle town argued over and a railroad crowned — a hundred years of Wichita commerce in five blocks, ending at the Union Station that settled the argument.
+Walk East Douglas Avenue in downtown Wichita, between the 400 and 800 blocks, with the former Union Station at 701 East Douglas as the eastern landmark. This is a public-sidewalk visit, not a promise of terminal access. The station is a reused building; its doors, plaza events and tenants do not set the terms for walking the avenue. Stay out of the rail right-of-way, and use the marked crossings. [1, 4, 5]
 
 ## 2. Story
 
-Wichita's commercial geography was a feud before it was a fact. Darius Munger platted the town's first ground north of Douglas Avenue; William Greiffenstein bought south of him and set out to make Douglas Avenue the main street — promoting the Arkansas River bridge that fixed Douglas as the cattle route through town, giving away lots to businesses that would build on it, and serving as mayor from 1878 to 1885 through what his supporters called the Douglas Avenue years. The "Douglas Avenue Crowd" beat the "North Enders"; the intersection of Main Street and Douglas became the point from which Wichita's addresses are numbered, and it has been the heart of the city since.
+Stand on Douglas and look along the storefronts before you look up at the old station. The street belonged to merchants before it had that grand front at the east end. The best trace of their work is still at ground level: the deep glass where a shop had to catch the eye, the narrow doorway alongside it, and a different order of windows above. A building did not need to fill a block to make its living here. It needed enough frontage for people to notice what was for sale. The federal nomination calls this the two-part commercial block. Once you see the break between the lower and upper floors, you can read it down the street. [1]
 
-Railroads made the avenue permanent. The Santa Fe's first depot stood at the northwest corner of Douglas and Santa Fe, and by the late 1880s the depots of the Santa Fe, the Rock Island and the Frisco all stood on Douglas Avenue. Trains blocked the street so regularly that citizens proposed a single station for all three lines. Union Station rose at 701 East Douglas on the site of the former Santa Fe passenger depot — a three-story Beaux Arts building of concrete, stone and terra cotta, its front a strict symmetry of full-height coupled columns and arched openings under a fully articulated Ionic entablature — and opened on March 7, 1914, cementing Douglas Avenue's claim. Beside it stands the Rock Island Depot of 1887 (711 East Douglas), Queen Anne with Richardsonian Romanesque trim, individually listed on April 23, 1973. The elevated railroad tracks themselves are contributing structures.
+Getting trade onto Douglas was a deliberate choice. Wichita's earliest townsite grew north of the avenue, while William Greiffenstein promoted commerce farther south. In the nomination's account, he offered lots to people who would build on Douglas. The Arkansas River bridge helped pull cattle traffic onto the street, and a business could follow that traffic instead of waiting for it to come north. The early contest was not between two finished downtowns. It was over where merchants and travelers would stop next. The nomination preserves a contemporary recollection of the ambition: a line of business between the bridge and the railroad. At Main and Douglas, west of the stretch listed for this entry, the intersection eventually became the reference for numbering Wichita's addresses. [1]
 
-The buildings between tell the avenue's two booms. Most of the extant fabric is two-part commercial block — storefront level below, narrower-windowed upper zone above, flat roofs — built first in the Victorian 1880s and then rebuilt in the Classical Revival of the 1910s and 1920s, Wichita's second boom, when the city stood as a wholesale distribution, meatpacking and milling center. Architects named in the record include Louis S. Curtiss and J. T. Long. Urban-renewal demolitions, especially south of Douglas, cut the historic core down to what this district bounds; the period of significance runs 1887–1945, the significant dates 1886–87 and 1912, under Criterion A for Commerce (with individual resources for Transportation) and Criterion C for Architecture.
+That commercial line did not stay still. In the 500 block the Carey Hotel had become a landmark by the time the nomination's 1888 street view was taken. The Wichita photo archive identifies another view by a less imposing subject: the Richland building at 405 East Douglas under construction. One image makes the street look established; the other catches the point when there was still an unfinished building to look past. Before turning these views into a single story about architectural survival, consider how much ordinary trade they contain without naming the people who did it. The records fix buildings and addresses much more reliably than they recover the clerk behind a window. [1, 6]
+
+At the east end, rail service helped build the same street it interrupted. Santa Fe, Rock Island and Frisco stations had gathered along Douglas. Separate depots meant transfers took more than changing platforms, and trains crossing at street level regularly stopped road traffic. The joint station and raised tracks addressed both problems. The old Rock Island depot at 711 East Douglas remained distinct from the new terminal next door. One is a smaller late-nineteenth-century depot with a different scale and detail; the other is a formal entrance with paired columns meant to receive travelers for multiple lines. Seen together, they make the change legible without asking one building to stand for Wichita's whole rail history. [1, 2, 3]
+
+The opening survives in the record as more than one date. The nomination and the terminal's history put the dedication on March 7, 1914. The Wichita Eagle notes preserved by Wichita State report a banquet and public opening coverage, and then record the official timetable opening just after midnight on March 8. The railroad's own later annual report also gives March 8 for the start of operations. The dates describe different things: the building being shown and celebrated, and passengers entering the new schedule. The word opening need not mean the same event on both pieces of paper. The railroad's annual report dates the start of construction earlier than the local history's July 1912 groundbreaking; this account does not treat either date as a full construction log. [1–3, 7]
+
+The photography from the following decade catches what the railroad did not replace. The nomination reproduces a westward view from 1922 with streetcars, automobiles and people using the same avenue. Retailing and wholesale trade filled in adjoining blocks during Wichita's next growth period. The same storefront pattern continued through buildings whose upper floors carried a different architectural vocabulary from the Victorian ones farther down the street. Rail was one reason for that concentration, not the only thing a crowd out shopping would have seen. [1]
+
+The district on the register is smaller than the commercial ground that once surrounded it. Vacant lots and parking lots at the edges partly mark later removal rather than original open space. A useful way to finish the walk is to turn from the columns and look back: consecutive shopfronts tell one piece of the story, and missing blocks tell another. Wichita needed a way to get both trains and people through the same street. The storefronts are still the best evidence of why the street mattered enough to solve that problem. [1]
 
 ## 3. Then and now
 
-The nomination photograph adopted with this entry shows the district's anchor on December 30, 2002: Wichita Union Station from the north, its columned front over the brick drive, the elevated track structure crossing before it. The nomination's case is that the avenue's core survives as a core — anchors and small blocks together — despite the demolitions at its edges. Later change is outside this record.
+The tracks and the depots fixed the eastern end of an avenue that carried shoppers, freight and passengers. Today's exterior still lets you read both scales: small shop bays and the terminal's larger, higher opening. The owner and Wichita planning records identify the Grand Terminal at 701–703 East Douglas as a former train station now used for commercial space. This is not a station-service guide. The register district includes more than this building and reaches past it. [1, 4, 5]
 
 ## 4. Surviving features and access
 
-| | |
-| --- | --- |
-| Stable site name | East Douglas Avenue Historic District |
-| Street address | East Douglas Avenue, 400–800 blocks; part of the 100 block of N. Francis and the 200 block of S. Commerce, Wichita |
-| Town | Wichita |
-| County | Sedgwick |
-| Present use | Commercial district (as nominated) |
-| What survives | 39 contributing buildings, 5 contributing structures and 6 noncontributing buildings as nominated, including Wichita Union Station (701 E. Douglas, 1910–12, opened 1914, Beaux Arts, key contributing), the Rock Island Depot (711 E. Douglas, 1887, individually listed 1973), the elevated railroad tracks, brick sidewalks in the 400–600 blocks and historic brick pavers on N. Mead and S. Commerce |
-| Coordinate source and scope | The nomination's §10 UTM references are a nine-point boundary table (Zone 14S) for a 26.73-acre district and cannot be reduced to a single decimal pair; no coordinates are printed in this entry's locator. The district is fixed by its verbal boundary along East Douglas Avenue as described above. |
+- East Douglas public sidewalks: commercial fronts with distinct lower shop and upper stories. Individual businesses and their hours are outside this visit.
+- 701 East Douglas: the former Union Station exterior. Look for paired columns and tall arches. Do not infer access from a propped door or a tenant sign.
+- 711 East Douglas: the older Rock Island Depot. Read it distinctly from Union Station and keep off railway structures. [1, 4, 5]
 
-## 5. Public progression
+## 5. A short visit
 
-- Start at Main and Douglas, the address origin of Wichita, and walk east through the 400 and 500 blocks of two-part commercial fronts.
-- Take the 600 block for the avenue's second-boom Classical Revival rebuilding.
-- Finish at the railroad ground: the elevated tracks, the 1887 Rock Island Depot, and Union Station at 701 East Douglas.
+Start on East Douglas at the 400 block. Find the line above eye level where the shopfront gives way to the upper floor; pick it out again as the width and materials change. At the depot end, compare the two railroad buildings from the sidewalk. Starting instead at the station also works: the large front is the easy landmark, and the commercial blocks explain why this arrival mattered. [1]
 
 ## 6. Gaps and conflicts
 
-- **District record, station anchor.** Union Station is a key contributing resource inside this district, not the district itself; this entry compiles to the district record. The station's construction dates print as the record carries them — 1910–12 in the building inventory, opened March 7, 1914.
-- **The boundary is a survival line.** The district's edges are demolition edges — parking lots and vacant lots left by 1960s–1980s clearance, as the nomination's boundary justification states. The historic commercial core was larger than the district that survives.
-- The nomination's §10 UTM data is a nine-point boundary table, not a point; the locator is blank rather than reconstructed.
+Dedication and scheduled service dates are separate, and construction start dates differ as described above. The nomination describes the historic surviving core, not a current door-by-door tenant survey. It supplies a boundary table, not a single visitor pin. The previously adopted 2002 Doug Hintzman nomination frame credits a named photographer and City-held negatives; federal hosting alone does not establish public-domain status. The frame remains in the private source record with no new clearance. [1–5, 7]
 
-## 7. Historic photograph
+## 7. Photographs
 
-**Verified first photograph, adopted.** Wichita Union Station, 701 East Douglas Avenue, looking south on December 30, 2002: the Beaux Arts front with its full-height coupled columns, tall arched windows and Ionic entablature, the elevated railroad track structure crossing in the foreground. The frame is photograph 15 of 18 of the National Register nomination photo set for the East Douglas Avenue Historic District (NRIS 04000777), held by the National Park Service at NPGallery.
-
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 04000777 — https://npgallery.nps.gov/AssetDetail/NRIS/04000777 (photo set PDF: https://npgallery.nps.gov/GetAsset/56adf168-5d60-4449-957b-c707809c8f95)
-- Photographer: Doug Hintzman
-- Date, as the record supports it: Dated by the nomination's photograph list: December 30, 2002, Doug Hintzman; the list describes photograph 15 as looking south towards 701 E. Douglas; negatives held by the City of Wichita, Wichita-Sedgwick County Metropolitan Area Planning Department.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `ks-wichita-east-douglas-avenue-district-a10531de99.webp` — 1024 × 559 px, 40,852 bytes, SHA-256 a10531de99fad8ea977e585b12ab07b3dcea109cf3798db56f597f8612c14a8d.
-- Print credit: Doug Hintzman, 2002. National Park Service, NPGallery — National Register photo set for the East Douglas Avenue Historic District, Wichita (NRIS 04000777).
+Lead proposed: Ty Nigh, Wichita's former Union Station, June 10, 2009, CC BY 2.0, resized to WebP. A night exterior of one district contributor, not a period image, current conditions, or a panorama of the district. The separate Wichita archive and nomination photographs remain source links, not new adopted files. [1, 6, 8]
 
 ## 8. Optional observations
 
-Greiffenstein's dream, as his supporter wrote it down, was to see Douglas Avenue "from the bridge to the Santa Fe depot lined with business." He got the avenue; the railroads got the east end of it; and the Union Station — built by all three lines together because their trains kept blocking his street — is the feud's monument.
+Notice how many small shop bays fit between intersections, then look at how much width the station takes to make one entrance. No contribution, account, location sharing or camera stance is required.
 
 ## 9. Sources
 
-- National Register Nomination, East Douglas Avenue Historic District, NRIS 04000777 — National Park Service, NPGallery, with the nomination photo set (18 photographs, Doug Hintzman, September 30 and December 30, 2002).
+1. [National Register nomination, 04000777, §§7–10](https://npgallery.nps.gov/NRHP/GetAsset/e1b789ed-9630-4f99-87e5-c26379e94205).
+2. [Union Station operator history](https://ictunionstation.com/union-station-history/).
+3. [Wichita State, Tihen Notes from the 1914 Wichita Eagle, March 7–8](https://specialcollections.wichita.edu/collections/local_history/tihen/pdf/eagle/Eag1914.pdf#page=7).
+4. [Union Station management, address and current use](https://ictunionstation.com/).
+5. [Wichita preservation agenda, 701–703 East Douglas](https://www.wichita.gov/AgendaCenter/ViewFile/Agenda/_11092026-3379#page=23).
+6. [Wichita Photo Archives, East Douglas view with Richland under construction](https://www.wichitaphotos.org/searchresults.asp?offset=70).
+7. [Wichita Union Terminal Railway Company 1975 annual report, item 1.2](https://www.stb.gov/wp-content/uploads/R-1/THE%20WICHITA%20UNION%20TERMINAL%20RAILWAY%20CO._1975.pdf#page=6).
+8. [Ty Nigh photo and item-level license](https://commons.wikimedia.org/wiki/File:Wichita_Kansas_Former_Train_Station_(3616104314).jpg).
 
-## 10. Structured locator
+## 10. Locator
 
-| Field | Entry |
+| Field | Value |
 | --- | --- |
-| Town | Wichita |
-| County | Sedgwick |
-| State | Kansas |
-| Latitude | |
-| Longitude | |
-| Stable site name | East Douglas Avenue Historic District |
-| Current site or collection | East Douglas Avenue Historic District, Wichita |
-| Route or collection grouping | Central Plains wave — Wichita commercial core |
-| Search lead | Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 04000777 |
+| Stable site | East Douglas Avenue Historic District |
+| Town and county | Wichita, Sedgwick County, Kansas |
+| Public reading anchor | East Douglas public sidewalk near Union Station, 701 East Douglas |
+| Latitude | 37.685947° N (photo-record vicinity) |
+| Longitude | 97.328921° W (photo-record vicinity) |
+| Coordinate source and scope | Ty Nigh item [8], camera geotag; for approximate vicinity only, not a crossing, current standing instruction, entrance or boundary. Owner [4] confirms the street address. |
+| National Register | 04000777; [district record](https://npgallery.nps.gov/AssetDetail/NRIS/04000777) |

@@ -1,4 +1,4 @@
-**1. Trip gate — Remote reading. UCLA’s reading room is conditional on researcher eligibility and material availability. Closed November 26–29. No workplace, public exterior or winter field stop proposed. [1–5]**
+**1. Trip gate — Remote reading. UCLA’s reading room is conditional on researcher eligibility and material availability. No workplace, public exterior or winter field stop proposed. [1–5]**
 
 # Los Angeles garment workers: Hope Mendoza Schechter and the value of a working day
 
@@ -9,23 +9,25 @@ CA OP04 • Local research draft • checked November 19, 2026 UTC • digital-f
 
 **Separate possible research anchor:** UCLA Library Special Collections, Ahmanson-Murphy Reading Room, A level of Charles E. Young Research Library, one level below its lobby. The operator says materials are available to researchers aged 18 and over, with a registered LSC user account and material requests. No appointments are taken; seating is first-come, with specified UC/fellowship priority. This is individual collection research, not a family-tour or group-reading venue. [2–4]
 
-The dated operator calendar was actually read: Library Special Collections is listed 10 a.m.–5 p.m. November 16–20 and November 23–25, 2026; closed November 26–28. Sunday November 29 is also closed. These are reading-room hours, not the longer Research Library building hours. Future winter dates require a fresh calendar check. No material request, registration, seating, retrieval or original recording access was arranged. [5]
+Check UCLA’s Library Special Collections hours rather than the longer Research Library building hours if you are planning separate research. No material request, registration, seating, retrieval or original recording access was arranged. [5]
 
 **A historic road or district pin is not a public entrance.** This draft activates no physical trip: a public institutional location is documented, but an individual collection visit still requires the operator’s research process and confirmation that the desired material is available. Digital access supplies the complete proposed reading experience without travel.
 
 ## 2. The story
 
-**Firsthand worker voice:** Hope Mendoza Schechter, interviewed by Virginia Espino, session 1, November 19, 2009. In PDF pages 12–13 she recalls entering garment employment after leaving school, low piecework pay, a collective approach to the union, subsequent dismissal and then becoming a union organizer. Her remembered declaration is **“We don't have to put up with this.”** Treat the account of retaliation as her retrospective testimony, not an independently adjudicated finding about a named employer. [1]
+Around two in the afternoon, as Hope Mendoza Schechter remembered it, she and the other women walked out of the shop. They did not go home. They went together to the union office, where she told someone what the shop paid them. She had left school to work; now she was asking why a day at the sewing machine could end with less than the minimum wage. [1]
 
-The same session includes household sewing for her mother and sisters (PDF page 4). That joins paid industrial work to the skill and unpaid work supporting a household. Exact employment years are not established by these passages; the interviewer’s suggested age and Schechter’s distinction between initial work and union employment must not be collapsed into a single dated event. The PDF’s 2017 export stamp is not the interview date. [1]
+She already knew how to sew. In another part of the interview she remembers making clothes for her family. At home, the finished garment was something her mother or sisters could wear. At the shop, a finished piece was a unit of pay. If the rate on each piece was low enough, a worker could spend the day sewing and still come up short. Schechter did not name the shop or give figures that would let us reconstruct a paycheck. She did remember getting the other women to come with her. [1]
 
-**Original interpretive voice:** Clothing carries evidence of skill while often concealing the person who supplied it. This entry follows the shift from making something to naming what the maker deserves. A worker’s decision to speak is history too. The point is not to dress up as a seamstress, reproduce a work quota or turn hardship into a game. It is to hear how one woman understood the relationship between a household, a paycheck and collective power.
+In her telling, the union got a contract that improved pay and brought a health plan. She lost her job. She recalled the owner making her dismissal a condition of signing. Those two things belong in the same paragraph. The agreement mattered to the women who stayed, and the woman who brought them to the union desk could no longer earn her living at that shop. This is what she told interviewer Virginia Espino in 2009, not what a surviving contract or an employer’s record says. [1]
 
-A separate institutional frame is available in the Natural History Museum of Los Angeles County’s online *The 1933 Garment Workers’ Strike*, presented by interpreter Diana Sanchez. Its text explicitly places marginalized communities and labor justice at the center. This is contextual interpretation, not Schechter’s testimony or evidence that she participated in that 1933 strike. The embedded video was not watched. [6]
+The next job drew on something she had learned in the first one. She recalled taking work in nonunion shops and figuring out which woman the others already trusted. It was that woman, not an organizer coming in from outside, who could persuade coworkers to act together. In a later interview session, Schechter could still name the downtown streets where she did this work, among them Los Angeles, Wall and Maple. She could not remember the factory names. The transcript gives us a district and a way the work was done, but not a door we can point you to. [1]
 
-Hope Mendoza Schechter’s testimony concerns her own working life. A separate generation of workers left a record of what it took to challenge employers across the same regional industry. In an account published with attorney Julie Su, Sirilak “Jim” Charasri remembers boarding a plane to the United States: “I wanted to see this beautiful country.” On arrival, workers slept and sewed in the same El Monte apartment complex. The labels on the clothing connected those rooms to retailers elsewhere. [7]
+When the union hired her as an organizer, it sent her to a program at Harvard. She remembered the long days and, with particular relish, looking up what a split infinitive was after an instructor pointed one out. She had gone into the shops without a high school diploma. After the course she started taking classes at night. The girl who left school for a sewing job did not simply trade a machine for a desk. She kept learning how to do the new job. [1]
 
-Su describes Thai workers joining Latino garment workers in a lawsuit and a broader campaign. Meetings were part of the work. Buppha “Kaew” Chaemchoi remembered, “Our attorney wanted us to be in charge.” Read those words beside Schechter’s account. One woman recalled the moment she spoke up at work. Another described what happened when workers themselves had to make repeated decisions about a case. These women did not all work for the same employer or take part in the same action. The quotations are published recollections, not an independently examined recording or court transcript. Quiet documentary reading only. [1,7]
+Los Angeles had garment strikes before and after the shop walkout she describes. The Natural History Museum’s account of the 1933 strike gives you another way into that history, but does not put Schechter in that strike. Neither does the much later El Monte case belong to her biography. Sirilak Charasri and Buppha Chaemchoi described garment work and worker-led meetings in their own published accounts. They were dealing with a different employer and a different kind of coercion. Read them for what they remember, not as interchangeable illustrations of Schechter’s life. [1,6,7]
+
+Start with the transcript and the short stretch where the women decide to leave together. Then turn to the later session, where the organizer remembers the streets but not the firms. The library in the photograph is the building where UCLA houses Special Collections. It isn't a garment shop and it doesn't stand in for one. It is the institution that has kept this account available to read. [1,2,8]
 
 ## 3. Then / now
 
@@ -54,10 +56,12 @@ The transcript's selected pages are searchable and readable; the original audio 
 - The transcript references another oral history at Bancroft; that separate record was not retrieved and must not be conflated with UCLA’s sessions.
 - Session 1 is dated November 19, 2009; later sessions extend into 2010. The 2017 filename/export context does not revise those dates. [1]
 - No appointment was made; UCLA’s current policy explicitly says it does not take reading-room appointments. Original-material availability remains separate from opening hours. [3–5]
-- Winter holiday dates beyond those expressly checked remain open. No exact entrance coordinate or printed street address was recovered for this draft.
+- No exact entrance coordinate is asserted. Research availability is not guaranteed by an open building. [2–5]
 - Reproduction rights, donor conditions and original audio availability remain unresolved. Reading a public transcript is not a license to republish it.
 
 ## 7. Photo record
+
+**First photograph:** the exterior of UCLA’s Charles E. Young Research Library, photographed October 11, 2019 by Beyond My Ken. UCLA locates Library Special Collections in this building. The photo shows the research library, not Schechter, her workplace, or the reading-room door. CC BY-SA 4.0; uncropped, resized and converted to WebP. No Photo Point. [2,8]
 
 The UCLA-hosted chapter reproduces a 1995 photograph of the El Monte sewing room, credited to the California Department of Industrial Relations, printed p. 17. It documents that later case. It is not a picture of Schechter or her workplace. Caption checked; original negative, reuse rights and any lawful contemporary viewpoint unverified. No Photo Point. [7]
 
@@ -81,11 +85,13 @@ No field find. Possible private source-reading exercise: identify narrator, inte
 
 [4] https://www.library.ucla.edu/about/programs/center-for-oral-history-research/ — operator access explanation read; online versus mediated research access distinguished.
 
-[5] https://calendar.library.ucla.edu/hours — current dated calendar read for November 15–29, 2026, using Library Special Collections rows rather than general building hours.
+[5] https://calendar.library.ucla.edu/hours — operator’s current hours calendar; use the Library Special Collections row.
 
 [6] https://nhm.org/stories/1933-garment-workers-strike — operator’s online-story text retrieved; linked video not watched, no physical exhibit or museum visit promised.
 
 [7] https://www.aasc.ucla.edu/resources/untoldstories/UCRS_Thai_Garment_Workers.pdf
+
+[8] https://commons.wikimedia.org/wiki/File:2019_UCLA_Charles_E._Young_Research_Library.jpg — creator’s exact photograph and item-level license.
 
 ## 10. Locator record
 

@@ -1,5 +1,5 @@
 # HT-RES-WY-medicine-lodge-public-interpretation — Living voices, not a vanished people
-Division WY OP06 • Local research draft • Checked November 19, 2026 UTC • REFLECTION ONLY; WINTER INTERIOR ADMISSION UNRESOLVED
+Division WY OP06 • Story refresh • Verified December 20, 2026 UTC • REFLECTION ONLY; WINTER INTERIOR ADMISSION UNRESOLVED
 
 ## 1. Trip gate
 **Published public address: Medicine Lodge Archaeological Site, 4800 Co Rd 52, Hyattville, WY 82428.** The operator lists park hours daily 6 a.m.–10 p.m.; headquarters Monday–Friday 8 a.m.–4 p.m., with some busy-season weekends. **Interpretive cabins close October 31–April 30**, with advance arrangements needed for unlocking. Seasonal water service is reduced October–April. A broadly year-round park is not proof of an open exhibit door or cleared pavement. [1]
@@ -9,13 +9,15 @@ Division WY OP06 • Local research draft • Checked November 19, 2026 UTC • 
 No outreach or reservation was made. Use the published material as the fallback until the operator confirms the intended day's public interpretation, accessibility and any holiday closure. This assignment does not substitute a rock-face visit when an interior is unavailable. Fee amount, current road conditions, snow clearance and sensory accommodations were not verified.
 
 ## 2. The story
-The central change is who gets to explain what the place means. A visitor can learn archaeological dates and still leave with the mistaken impression that the people belong only to the past. This stop instead starts with publicly shared voices of living people.
+At the red barn north of Hyattville, the room to make time for is the last one. After the scenes and sound of the Medicine Lodge Cultural Experience, the people on the screens aren't figures in a reconstruction. They're talking in their own voices. [2]
 
-**Robyn Rofkar**, identified as an enrolled Eastern Shoshone member working at the Eastern Shoshone Cultural Center, consulted on the installation and contributed voice work. In Hannah Habermann's July 2024 report, Rofkar encouraged learning as a form of respect: **“come visit and come learn about our culture.”** The same account identifies **Shane Doyle**, an enrolled Apsáalooke member, among the recorded speakers. Their public contributions are the basis for this dossier, not a claim that they authorized this project or every possible interpretation. The report was read; the full exhibit recordings were not independently heard. [2]
+Robyn Rofkar, an enrolled Eastern Shoshone member who works at the Eastern Shoshone Cultural Center, helped shape the exhibit and voiced parts of it. She also appears in the final room. When Wyoming Public Media spoke with her after the opening, she wanted people to come and learn rather than assume they already understood. The same report names Apsáalooke educator Shane Doyle among the people heard in the exhibit. Neither speaks for every nation with ties to this place. We read the interviews and reporting, not a complete recording of the exhibit. [2]
 
-**Ivan Posey**, identified in Andrew Rossi's May 2024 reporting as Central Wyoming College's tribal education coordinator and a participant in developing the experience, discussed the importance of retaining knowledge across generations. His published words include **“When older people move on, we lose a whole library of knowledge.”** That is a firsthand published account of why cultural continuity matters, not permission to extract stories, reproduce ceremonies or decode protected imagery. [3]
+Ivan Posey, then Central Wyoming College’s tribal education coordinator, gave a reason for doing the work: when an elder dies, a whole body of knowledge can go with them. His account is about relationships between generations, not about identifying a figure on a cliff. An animation, a dig record and someone telling you what a place means today are different kinds of evidence. The exhibit matters because it makes room for the third. [2–3]
 
-**Original interpretive frame:** the ending should change the visitor's tense from “they were” to “people are.” The point is not to master somebody else's cultural knowledge during a short visit. It is to recognize both ongoing presence and the limits of what has been shared publicly.
+There's a second kind of work worth noticing. After floods and snowmelt damaged the separate History Cabin, the state crew lifted the building, raised its foundation, replaced lower logs and put in a new floor. The park announced it would reopen in June 2025. A cabin that's been repaired isn't proof the Cultural Experience is open, and neither building is the cliff. If the exhibit door is closed, stay with the published voices rather than treating the rock face as a substitute. [1,5]
+
+There is nothing here to collect, solve or prove with a photo. Listening, and leaving without taking anything, is a complete stop.
 
 ## 3. Then / now
 - The park interprets a long human history, but this dossier does not turn archaeological sequences into an asserted single Tribal identity or a reconstructed ceremony.
@@ -53,7 +55,7 @@ If the interior gate fails, end with the published account remotely. Do not add 
 - No artwork meanings, precise cultural locations or claimed “safe” photography locations are inferred from photographs.
 
 ## 7. Photo record
-**Public-building candidate only:** Habermann's article credits her photograph of the Cultural Experience sign on a red building. It documents the new facility, not a verified camera station. Rights are not cleared for project reuse. [2]
+**Lead photo held.** Hannah Habermann’s published photograph shows the sign at the correct red-barn Cultural Experience, but we did not find an item-level reuse grant. Stock imagery of the sign is not a free substitute. Commons licenses some photographs of the archaeological site, not necessarily of the exhibit; none is used as a proxy for this room or as an invitation to document protected cultural imagery. State archive Medicine Lodge Creek photographs expressly require reuse permission. [2,8]
 
 The operator's 2025 release captions History Cabin photographs as **1980** and **2025**. Individual photographer/archival identifiers and reuse terms were not established. They are not photographs of the same facility as the new Cultural Experience. No image copied. [5]
 
@@ -83,6 +85,7 @@ No collection or movement of natural or cultural material. No visitor-supplied s
 5. Wyoming State Parks, Grand Reopening of Medicine Lodge State Archaeological Site's Interpretive History Cabin, May 21, 2025. https://wyoparks.wyo.gov/index.php/news-medicine-lodge/2128-grand-reopening-of-medicine-lodge-state-archaeological-site-s-interpretive-history-cabin
 6. WyoHistory, Medicine Lodge field-trip page; conflicting legacy access guidance, not adopted. https://www.wyohistory.org/field-trips/medicine-lodge-archaeological-site
 7. Wyoming Game and Fish, seasonal closures notice; search-indexed evidence only, full page 403. https://wgfd.wyo.gov/news-events/seasonal-closures-commission-owned-and-operated-lands-are-approaching
+8. Wyoming State Archives, Medicine Lodge Creek collection item captions and rights statements. https://spcrphotocollection.wyo.gov/luna/servlet/view/all/where/Wyoming%2C%2BBig%2BHorn%2BCounty%3B%2BMedicine%2BLodge%2BCreek%2BSite
 
 ## 10. Locator record
 - Stable name: Medicine Lodge Archaeological Site — public Cultural Experience interpretation candidate.

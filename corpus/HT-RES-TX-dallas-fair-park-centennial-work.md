@@ -5,7 +5,11 @@ Research draft · Texas OP07 · Fred → Dash
 
 ## 2 · Story
 
-**“Texas welcomes the world.”** Dallas’s 2007 designation report quotes Secretary of Commerce Daniel Roper’s opening statement. When the Texas Centennial Exposition opened June 6, 1936, the report says, the Hall of State was unfinished. Around the main vista, architects and builders had already turned a state fairground into a centennial complex. The slogan is an invitation to see what the builders created and what the fair set apart. [3–4]
+When the Texas Centennial Exposition opened in June 1936, the Hall of State at the end of the main vista wasn't finished. Visitors can still see the recessed front that Dallas's designation report credits to Donald Barthelme. Inside, Eugene Savage and assistants Reveau Bassett and James Buchanan Winn Jr. worked on murals. The marble floor incorporated stone from San Saba. The finished hall still lets you see some of the work behind a fair that announced it was welcoming the world. [3–4]
+
+Another hall was dedicated on Juneteenth. The federally funded Hall of Negro Life was planned with the Negro Advisory Committee and built by Cross Construction Company to a design by George Dahl. The African American Museum's account identifies the displays and the murals by Aaron Douglas. The pavilion made room for Black achievement at a fair held in a segregated society. It was later torn down. [3–6]
+
+You can look across the Esplanade at the surviving Hall of State. You cannot see the lost hall in that view. The fair left an uneven record: masonry and murals in one place, records and photographs to read for the other. [2–6]
 
 ## 3 · Then / now
 

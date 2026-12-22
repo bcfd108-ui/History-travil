@@ -1,60 +1,48 @@
-**1. Trip gate — Quiet witness at the public state museum in staffed hours, Wednesday–Saturday 9 a.m.–5 p.m. and Sunday 1–5 p.m. Central, closed state holidays including November 26–27, 2026. Check weather and operator notices before travel. Ground floor and visitor center provide the accessible option. Use remote reading when closed. [1,2]**
+**1. Visit** — Kaw Mission State Historic Site, 500 North Mission Street, Council Grove. The Kansas Historical Society lists free admission, Wednesday–Saturday 9 a.m.–5 p.m. and Sunday 1–5 p.m. Central, with state holidays closed. The visitor center and lower level are the accessible options described by the site; films cover the upper story and other stops. Use the official visitor page for changes before setting out. [1]
 
-# Council Grove’s Kaw Mission — two records of the same years
-
-Kansas OP01 · Draft research for Dash · November 19, 2026
+# Council Grove’s Kaw Mission: A school in a much larger story
 
 ## 2. The story
 
-### Read the Nation before the institution
+From North Mission Street, the building is easy to take for a large old house. The walls are pale limestone, and two stone chimneys stand above the porch. In Douglas Kulp's photograph the trees frame the front and a side at once. Look above the porch rather than at the door: there is a whole floor over the rooms most people will first see on a visit. That upper floor mattered. It is where boys lived in four dormitory rooms while the Kaw Mission was a school. The building you can visit and the place those children knew occupy the same ground. They are not the same experience. [1,4,6,13]
 
-The Kaw Nation’s published history describes the 1846 reduction of Kaw territory and the subsequent 1859 treaty that removed the town of Council Grove from Kaw lands. On the effects of treaties intended to remake the people’s economy and settlement, the Nation writes, “The results were devastating to the tribe.” It also documents the later removal to Indian Territory, federal reorganization and current language revitalization. This is the Nation’s own public account. It frames the visit to the museum without turning places of treaty activity, community life or loss into destinations. [3]
+To understand why the school stood here, put the map back before the building. The Kaw Nation's history begins well before Council Grove. Its account describes Kanza territory across much of what became Kansas and a series of treaties that cut that territory down. The 1846 treaty confined the people to a smaller reservation that included the place where Council Grove stands today. Land for a school and the money promised for education were part of a wider federal effort to change how the Kanza lived. The Nation describes the loss of land and independence as central to this period. It is the right place to start, because the school's own papers tell you what church and government wanted, not what the Kanza wanted. [3,4,6]
 
-### Why this house had dormitories
+The next dates belong to the stone building. The Methodist Episcopal Church, South, made an agreement with the federal government in 1850. The building was complete by February 1851, and classes began in May. Thomas Sears Huffaker directed the school. The state's archival account describes work in ordinary academic subjects alongside agriculture and Christian instruction. The layout brought study and sleeping together under one roof. An institutional account can say what was to be taught and where the boys were housed. It cannot tell you how a particular child felt about a lesson or about being away from home. No recovered letter or interview in these sources lets us put words in one of their mouths. [4–6]
 
-The 1971 preservation nomination describes an 1850 agreement between the federal government and the Methodist Episcopal Church, South, and the completion of a stone school building by February 1851. Classes began in May under Thomas Sears Huffaker. The state archives’ photograph description identifies four upstairs dormitory rooms and lists academic subjects, farming and Christianity among the institution’s goals. The nomination records a separate department for white children in part of the building and says it continued after the federal government withdrew financial support in 1854. These documents record institutional design and what staff and government prescribed. An original signed agreement, attendance ledger and firsthand published account of a child at the school were not retrieved. [4–6]
+There are several numbers in the record. One describes about fifty places intended for Kanza boarders. Another puts average annual attendance near thirty. The state photo catalog describes roughly thirty boys, ages six to seventeen, moving into the mission. These are not three rival counts of one event. One is about the space planned, one summarizes attendance, and one is a description of occupancy in an archive caption. Imagine asking the person at the desk for the size of the building, who was there on a given day, and which children lived upstairs. Three questions, three kinds of evidence. There is no year-by-year register in the sources used here to put those figures together. [4–6]
 
-Nomination and operator numbers describe different things. The school was designed to house 50 male Kanza boarders, while the nomination reports average attendance of about 30 students a year. The photograph record says approximately 30 boys aged six through seventeen moved into the school. A building’s intended capacity, annual average attendance and the archive caption’s approximate number of occupants should stay distinct. [4–6]
+The school for Kaw boys ended in 1854. The state archive describes cost as a reason; the nomination records an end to federal support and says a separate department that served white children continued. That is an important distinction in a building where one address can conceal more than one history. It also makes the phrase “the school closed” too simple. What stopped in 1854 was this institution's instruction for Kanza boys. The surviving accounts do not tell us what happened next to each pupil, and the later uses of the building cannot answer that question. [4–6]
 
-### A separate commercial record in town
+For the Kaw Nation's story, 1854 is a point along the way, not the ending. The Nation says the 1859 treaty removed Council Grove itself from Kaw lands. It also describes the federal removal that followed, over objections, to what was then Indian Territory. The modern Nation is not an afterword to the school. It governs itself today and describes work to pass on the Kanza language to younger people and adults. That makes the Nation's account more than a second take on an old building: it follows families and a people past the dates posted at the museum. [3,14]
 
-The Kansas Historical Society operates the Last Chance Store in conjunction with the Mission visitor center. It describes the 1857 building as a venture of Northrup & Chick, a mercantile firm looking to supply travelers and traders. The wood and stone of a commercial place answer different historical questions than the dormitory. A separate scheduled shop visit can follow the museum reading through public town streets. Any account of loss stays witness-only. The two state venues support a day in town through ordinary admission and street access. [1,7,8]
+When the public museum is open, start with the visitor center rather than trying to guess what a room above you was used for. The state offers films for places that cannot be reached by an accessible museum route. You can use the ground-floor account and the images to understand the relationship between the school and its upper rooms without assuming that every room is open. Give yourself time for the Nation's version as well as the physical room. The house can show you where a school stood. What happened around it, and what the Kanza carried on afterward, needs the larger record. [1,3,5]
+
+There is another useful stop in town, but it is a different story and a different building. The Last Chance Store was a commercial venture on the Santa Fe Trail, supplying people on the road. If the operator is offering access, it can show how freight and buying worked in Council Grove while the Mission asks a very different question about whose plans shaped the town. Seeing the two in a single outing does not make them one institution. A closed store is no reason to seek a side door, and nothing about this local trip turns other Kanza lands or private ground into visitor sites. [1,7,8]
 
 ## 3. Then / now
 
-The stone school building now houses a public state museum. The operator identifies the visitor center and lower level as its accessible options and provides films for areas without that access. The second-story spaces, other site properties and historical sites tied to the Nation have distinct statuses. This progression stays with the main public museum. [1,3,5]
+The school opened to Kanza boys in 1851. The Kansas Historical Society now operates the surviving stone building as a state historic site. The 2012 photograph shows the building long after the dormitories served the original school. A porch, a chimney or a window can help you recognize the same place, but the photo does not tell you what the first pupils saw out those windows or which parts of the grounds are open today. [1,4–6,13]
 
-## 4. Surviving features and present access
+## 4. What survives and what you can visit
 
-| Feature | Public access class |
-|---|---|
-| Kaw Mission visitor center and lower level | Staffed public interior during operating hours. Accessible per operator. |
-| Mission upper level | Public interior only if staff opens it. Operator provides film and identifies the level as not ADA compliant. |
-| Stone Mission exterior | View from open operator-signed approach when site and paths are safe. |
-| Last Chance Store | Separately scheduled public tour. See site operator. |
-| Treaty, removal, Tribal community and ceremonial ground | Documentary witness only. Outside this itinerary. |
+The surviving limestone Mission is the anchor. During staffed hours, use the visitor center and lower level. Let staff and signs establish which upper rooms are open; use the film in place of stairs if you prefer. View the outside from the signed public approach. The Last Chance Store is separately managed as a visitor stop with its own arrangements. This entry does not direct people to treaty, removal, residential, burial or ceremonial ground. [1,3,7]
 
-## 5. Public trip-shaped progression
+## 5. A visit in two readings
 
-1. Start at the public Mission visitor center. Read the Nation’s account before the state’s institutional narrative. Use the accessible film where helpful. [1,3–5]
-2. Compare the design capacity and actual attendance records. Read about the institution’s different uses of the building in the same period. [4–6]
-3. **Strongest story moment — What the roster cannot say.** In the public museum, or remotely, place the published attendance figure beside the Nation’s description of what the treaties did. The institutional number can place children in the building. The Nation’s account carries their history beyond the school. [3,4,6]
+Start at the visitor center. From an open path, find the upper windows in the photograph and picture the building with a separate living floor. Once inside, compare what the institution counted with what the Nation's history records. If you have time, add the separate Last Chance Store only through its public access arrangements. When the museum is closed, the same reading works from the linked records and the photograph without visiting the grounds. [1,3,4,7,13]
 
-## 6. Honest gaps and conflicting dates
+## 6. What the record does not settle
 
-- The 50 designed places and the two separate approximately 30 descriptions answer different questions. No named or year-by-year original roster can reconcile them here. In its archive description the state calls the school too costly to maintain. The nomination also records withdrawal of federal support and the continuing department for white pupils. No funding ledger or direct student narrative was retrieved. [4–6]
-- The NPS Last Chance place article uses a private ownership description, while the state operator describes a 2015 donation and its current management. Use the current state operator for ownership and appointments. The Kansas Historical Society’s state-holidays link returned HTTP 403. The operator’s Plan Your Visit page and Kansas official holiday calendar were readable and supply the basis for the holiday dates. [1,2,7,8,11]
-- The alternate early Kaw Mission photo page returned three lines with no usable item description during direct access. The 1961 nomination photo and separate Kansas Memory views were readable as records. [6,9,10]
+The planned places, attendance and estimated residents do not identify the same children. The funding termination and cost descriptions are compatible, but no financial ledger was recovered to show the precise decision. No first-person pupil account or original attendance register was located here; that does not mean one cannot exist. The 1961 image is an archival evidence reference, not permission to republish it. Site operator information governs current access, not the ownership or access described in an earlier National Park Service write-up of the other stop. [1,4,6–9,12]
 
 ## 7. Historical photo record
 
-NPGallery preserves a 1961 property photograph credited to Kansas State Historical Society Staff, described as a view from the southwest showing the west front and south side. Kansas Memory item 228848 records several views. Surviving roof and facade are identifiable, but vegetation, the current public approach and any permissible exact or approximate matching camera position have not been established. No Photo Point. [6,9]
+**Kaw Methodist Mission, Council Grove, September 29, 2012.** Douglas Kulp photographed the surviving limestone building with the porch and chimneys framed by mature trees. This is the exact building but a modern view, not a picture from the school's operation or a verified repeat-photo location. The photographer's Flickr image has a documented [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) license review on the exact Commons file. The web image keeps the whole frame, resized and converted to WebP. Older photos at NPGallery and Kansas Memory remain references. [6,9,13,15]
 
-## 8. Field-only proposed observations
+## 8. Optional observation, public approach only
 
-Quiet witness at the public museum or remotely.
-
-Answer key:
+Compare the upper windows with the porch line in the 2012 image. Which floor do you read first when approaching the house, and which one mattered to the children who lived there? The visitor-center film and the archive description can help distinguish an observed feature from an inference about how the building was used. No camera position or matched location is asserted.
 
 ## 9. Sources
 
@@ -70,6 +58,10 @@ Answer key:
 10. https://www.kansasmemory.gov/item/447249
 11. https://www.kansashistory.gov/p/state-holidays-and-inclement-weather/18659
 12. https://npgallery.nps.gov/NRHP/AssetDetail?assetID=1280d8e5-d469-415f-80b2-7471848dc6ef
+13. https://commons.wikimedia.org/wiki/File:Kaw_Methodist_Mission_(8216617541).jpg (Douglas Kulp photograph, exact item, credited CC BY 2.0 with Flickr license review).
+14. https://www.kawnation.gov/kanza-timeline/ (Kaw Nation's own chronology).
+15. https://www.flickr.com/photos/90514652@N08/8216617541 (photographer’s original item).
+16. https://www.nps.gov/places/kaw-mission-state-historic-site.htm (independent place identification and public address).
 
 ## 10. Structured locator
 

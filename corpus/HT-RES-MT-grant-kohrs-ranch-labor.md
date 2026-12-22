@@ -1,93 +1,67 @@
-**1. Trip gate — Winter public hours 9–4:30 daily except Thanksgiving, December 25 and January 1. Start at the visitor center. Bunkhouse access follows posted conditions, ranch house by staffed tour only. Recheck winter footing before walking outdoors. [1–5,8]**
+# Grant-Kohrs Ranch: The kitchen that fed the bunkhouse
 
-# Grant-Kohrs Ranch: the people who kept everyone fed
+On Old Ground · Deer Lodge, Montana
 
-Research draft • Montana Division OP02 • checked 2026-11-19 • local research only; not approved, published, booked, or field-verified.
+## 1. Trip gate
 
+Start at the Grant-Kohrs Ranch National Historic Site visitor center at **251 Grant Circle** in Deer Lodge. On the public walk to the home ranch, make time for Bunkhouse Row. The big house tells part of the story. The cabins where the hands waited to eat tell a different part.
 
-**Viable winter public-history candidate, subject to daily conditions and holiday closures.** Start at the National Park Service visitor center, not a work gate. NPS prints the physical address **251 Grant Circle, Deer Lodge, MT**; its ZIP is printed as “5722,” apparently incomplete, so it is not silently corrected here. **266 Warren Lane is the separately labeled mailing address**, not the nominated visitor entrance. Operator telephone: **406-846-2070 ext. 250**. [1]
+The ranch is still a working property. Follow the marked visitor approach and posted closures. The main ranch house requires an escorted tour; sign up at the visitor center rather than assuming a place. The [park’s planning information](https://www.nps.gov/grko/planyourvisit/basicinfo.htm) and [Superintendent’s Compendium](https://www.nps.gov/grko/learn/management/compendium.htm) give the seasonal rules. All park areas are closed Thanksgiving Day, Christmas Day and New Year's Day. In winter, check the day's conditions before setting out on foot. A tour or a demonstration is not needed for this story to make sense.
 
-Published winter hours for the visitor center/historic area are **9 a.m.–4:30 p.m., Mountain Time**, Labor Day–Memorial Day. The compendium closes all park areas on **Thanksgiving, Christmas Day, and New Year's Day**. The basic-information page's generated holiday table misleadingly displays regular hours for those holidays; follow the explicit closure rule, not that table. [2][3]
+## 2. Story
 
-Main-house entry requires an escorted tour. Tours are free, limited in size, and require visitor-center signup; this research has not verified a particular winter departure or available place. Grounds admission does not guarantee a house tour. [3][4] NPS describes seasonal demonstrations, not a guaranteed November chuckwagon, branding, or haying program. [5]
+As a boy visiting the ranch in the early 1900s, J. H. Gehrmann knew where to look for something to eat. It wasn't in the formal rooms of the big house. He and the other boys went to the ranch hands' kitchen. Many years later, writing to the Montana Historical Society, he remembered the man who fed them: “Sam always had a pie for us.”
 
-Use daylight and allow return before the parking gate locks. Winter ice/snow and building-specific closures remain day-of checks. No restricted working area, livestock approach, railway access, or cross-pasture shortcut is part of this proposal. **a historic road or district pin is not a public entrance.**
+That sentence survived in a letter dated November 19, 1974, excerpted in the [Park Service’s ranch history notes](https://npshistory.com/publications/grko/hrs/endnotes.htm). There is a long distance between the kitchen and the letter. The words are Gehrmann's, written long after his childhood visits, not those of Ham Sam, the Chinese cook he remembered. The letter tells us where the boys went and what they remembered getting. It doesn't tell us how Ham Sam came to work here, what he called himself, or what he thought about boys appearing at the door.
 
-## 2. The story
+The ranch housed people with different places at the table. The history names Ham Sam in the hands’ kitchen and Wilhemenia in the ranch house. That distinction is easy to miss if the visit starts and ends with the owner’s parlor. A ranch could be one business and still have separate kitchens. Someone had to buy or put by what they used, prepare the food, and do it over again when the crew returned. The memory of a pie survives because it meant something to a child. The rest of the work did not stop on days nobody wrote a letter about it.
 
-Begin with a kitchen, not a cattle king. **Ham Sam**, a Chinese cook, fed the bunkhouse crew; **Wilhemenia** cooked in the ranch house. [6]
+The building gives us another way to read that work. In the [Park Service’s account of the sitting room](https://www.nps.gov/places/bunkhouse-sitting-room.htm), it began as one of Johnny Grant’s early cabins. Kohrs and John Bielenberg later incorporated it into the row of workers’ rooms. Its doorways let the hands move from their sleeping quarters toward the dining room without going out into the weather. At the front door there was a basin where a person could wash up. Inside, a small stove warmed the room and could keep coffee hot. A cook’s gong could tell men who were already in the room when it was time to eat.
 
-Named primary witness **J. H. Gehrmann** wrote to the Montana Historical Society on **November 19, 1974**: **“Sam always had a pie for us.”** Recalling childhood visits beginning in 1904, he remembered boys seeking food at the ranch-hands' kitchen. This is an owner's relative remembering workers, not Ham Sam speaking. The historical study reproduces the letter excerpt; original manuscript and ledger images were not inspected. [6]
+None of that makes the cabin a photograph of the particular day the boys came by. But it gives the recollection a place to live. Look at the doorways. There was somewhere to come in, somewhere to set down wet gear, somewhere to wait while another person finished the meal. The layout makes more sense when you see it as housing for people with work to do than when you see it as a collection of old buildings.
 
-The small domestic detail changes the question: not merely who owned the cattle, but who made daily life possible? Cooking, fuel, washing, repairs, and feeding people were work, even when the landscape was quiet. That is the interpretive thesis of this dossier, not a claim that one remembered pie represents every worker's experience.
+The little ice house nearby holds a different clue. The [park brochure](https://www.nps.gov/grko/planyourvisit/text-only-park-brochure.htm) identifies an added room there as Ham Sam’s summer home. It also records a later change: when refrigeration came in 1935, the ice house was turned to storing horse gear. That does not tell us that he occupied the space in 1935, or give us a date for the boys’ visit. It tells us that his connection to the place was both a job and, at least seasonally, a room of his own. That small room is worth remembering alongside the much larger house.
 
-The observer's explanation of Ham Sam's assigned name does not establish his preferred identity. Do not invent his dialogue or perform an accent. [6] The strongest story includes the silence left when records preserve employer-family memories more readily than workers' own accounts.
+By 1937, the vocabulary of ranch work was changing again. In an account quoted by the [Park Service’s landscape history](https://www.nps.gov/articles/000/grant-kohrs-landscape-ranching-history.htm), writer Charles Morrow Wilson described cowboys doing jobs people might otherwise associate with farmhands. His account put a truck and mechanical equipment in the same landscape as horse-drawn hay wagons. The machines did not arrive in a single sweep, and the old jobs did not all end together. Some kinds of work changed right in front of the house. Food still had to be ready for the people doing it.
 
-Charles Morrow Wilson saw the ranch in 1937. He described “a crew of cowboys who have learned to double as farm hands.” Warren’s tractor, mechanical thresher and irrigation improvements changed the skills the hands needed. Read Wilson alongside the cooks’ letters. His article, quoted by NPS, names the changing occupation. The correspondence locates people within the household that fed it. The original magazine page remains unexamined. [11]
+There are better-documented owners in the ranch record than there are cooks. That doesn't make the cook less important. It does require us to say who is remembering whom. Here, a boy’s memory left a name, a kitchen, and a reason to walk past the main house before leaving.
 
-## 3. Then / now
+## 3. Then and now
 
-Then: ranch hands ate, slept, repaired gear, and socialized in Bunkhouse Row. The NPS brochure dates that assemblage to 1907–1930s and identifies an added room at the ice-house/tack-room building as Ham Sam's summer home. It also explains the ice storage's conversion after refrigeration arrived in 1935. These are layered buildings, not a single frozen year. [7]
+Then, the hands could come in from the ranch, wash, and wait for a meal under the same roof as their sleeping rooms. The [NPS bunkhouse bedroom record](https://www.nps.gov/places/bunkhouse-bedroom.htm) notes later changes to the floors, roof and walls. The row you visit is the result of work spread across years, not a building returned to one exact morning.
 
-Now: the visitor can encounter a working ranch preserved and interpreted by NPS, including worker accommodation and barns. The operator explicitly invites self-guided bunkhouse visits, including in winter. [8] That does not prove today's displayed furniture belonged to the named cook, that his room is open, or that a particular kitchen arrangement dates to his employment.
+Now the sitting room is arranged for visitors to read. In the lead photograph, ropes and clothing frame an open door, with the ranch house visible through it. On a visit, that view is useful even if nothing happens in the room. It shows how close two different worlds of a working ranch could be. The display is not evidence that any garment or piece of gear shown belonged to Ham Sam or to a particular hand.
 
-The comparison is between documented functions and surviving public interpretation, not a verified matched photographic pair. An optional house tour can provide a household contrast without allowing the owner's rooms to consume the whole visit.
+The [park’s historic buildings guide](https://www.nps.gov/grko/planyourvisit/historic-buildings.htm) includes the bunkhouse among the visitor buildings. Whether a given door is open still depends on conditions and staffing. The story works from outside if the interior is closed.
 
-## 4. What's still there
+## 4. What survives and how to see it
 
-- **Public visitor approach:** NPS describes an asphalt trail of about a quarter mile between the visitor center and historic area, with gradual inclines and closer accessible parking available. Surface description is not a winter snow-clearance or individual-accessibility guarantee. [9]
-- **Self-guided interpretation:** bunkhouse, Draft Horse Barn, and Thoroughbred Barn are specifically promoted by the operator. Follow doors, barriers, and staff directions on the day; operating livestock work takes precedence. [8]
-- **Guided interior only:** the Ranch House. Do not enter independently if a door happens to be open. [3]
-- **Documented feature, entry not established:** Ham Sam's summer room. Mention the association; do not supply a door-level route or presume interior access. [7]
-- **Excluded:** railway right-of-way, wastewater facilities and other Special Use Zone areas; museum storage without authorized arrangements; corrals, work spaces, or animal areas not designated for visitors. [3]
+| Place | What to look for |
+| --- | --- |
+| Visitor center | The posted hours, walk to the home ranch and sign-ups for escorted house visits |
+| Bunkhouse Row | Connected rooms, surviving cabin fabric and the separate places for sleeping, eating and sitting |
+| Ice house and tack room | A change of use over time; Ham Sam’s summer room is documented, not promised open |
+| Main house | A separate household from the hands’ quarters; follow the escorted-tour rule |
 
-This dossier stays in the home-ranch visitor circuit. The operator describes separate west-side trail hours and access arrangements, but those are not an extension automatically activated by this stop. [10]
+Stay on visitor paths. Neither the railway right-of-way nor the ranch’s active work areas belongs to this walk.
 
-## 5. Trip-shaped stop progression
+## 5. Visit in this order
 
-**Suggested compact visit, not a surveyed route or timed reservation:**
+1. At the visitor center, check whether the bunkhouse and approach are open.
+2. From the row, look at the link between the rooms before looking at individual objects. If the sitting room is open, find the door toward the house and look back through it.
+3. From permitted ground, read the ice house as both a work building and a place with living quarters. If the weather turns, keep the rest for the brochure.
 
-1. At the visitor center, check winter footing, which worker-life rooms are open, and whether a house tour is practical. Begin with Ham Sam and Wilhemenia as the people to keep in mind.
-2. Follow the designated visitor approach into the historic area. Notice the distinction between visitor circulation and work areas; do not approach an animal for a photograph. [8][9]
-3. Visit an open barn only where invited. Treat animal care and equipment as labor context rather than a demonstration promised for today.
-4. If available, take the house tour as a contrast in domestic space. If unavailable, omit it without improvising access.
-5. **End at the publicly accessible bunkhouse interpretation**, indoors only if open. Read Gehrmann's brief recollection and ask who is absent from the written record. The strongest moment is not the biggest room: it is imagining the meal that made another day's work possible, while admitting we have not recovered the cook's own words.
+## 6. What the record does not settle
 
-If the bunkhouse is unavailable, finish the reflection at an open public interpretive location identified by staff. No substitute incursion into the summer room or working kitchen.
+Gehrmann’s original manuscript was not inspected. The history’s excerpt does not establish Ham Sam’s preferred name, wages or full term of employment. The surviving rooms have changed, and the photograph documents an exhibit rather than an occupied bunkhouse. No current tour departure, ice-house entry or accessible route condition is implied.
 
-## 6. Honest gaps and conflicting dates
+## 7. Lead photograph
 
-- Primary evidence is **a published transcription/excerpt of a retrospective letter**, plus the historian's description of account records. No worker-authored diary, interview, or Chinese-language name has been verified for Ham Sam.
-- The historian explicitly cautions against overreading sparse labor accounts. Do not convert an absent monthly entry into unemployment, a precise wage, or a definitive headcount. [6]
-- Closure prose/compendium and generated holiday hours disagree; explicit closure governs this draft. [2][3]
-- Physical-address ZIP appears truncated; mailing and physical addresses are different. [1]
-- Winter tour times, live staffing, room inventory, weather, and current closures were not independently confirmed. Old page update dates limit confidence in details.
-- No claims that all rooms are barrier-free. Published paved approach is useful but does not resolve every threshold or winter hazard. [9]
-- No archival image has yet been established as an exact historical frame of this proposed public vantage.
+[NPS / C. Tongish, Bunkhouse Sitting Room](https://www.nps.gov/places/bunkhouse-sitting-room.htm). Present-day interpretive display; capture date not supplied. The Park Service credits this image as its own. It is public domain in the United States under the [NPS ownership policy](https://www.nps.gov/aboutus/disclaimer.htm). The served NPS frame was resized and encoded to WebP without additional crop.
 
-## 7. Photo record
+## 8. One thing to look for
 
-**Photo Point (APPROXIMATE):**
-
-Leave blank: no surveyed or source-printed exact photo point established.
-
-Operator image candidates on the historic-buildings page: **“Bunkhouse on clear winter day”**, credited NPS, and a view of the draft-horse barn through a bunkhouse window, credited **NPS Photo/Ken Larson**. Captions and descriptive text were read; image pixels, original date, asset identifier, and item-specific rights were not verified. They are current interpretive references, not proven historical matching frames. [8]
-
-The directions page captions an entrance photograph **NPS Photo/Bruce Wright**. It may help a future entrance check, but no exact camera location is established. [1]
-
-No photograph downloaded or reproduced here. NPS credit alone is not a completed rights review for every embedded image or underlying collection item. Check item provenance and current recording rules before reuse or organized photography. No drone or private-area viewpoint proposed.
-
-## 8. Candidate finds
-
-**Unscored public interpretation prompts; answers deliberately blank.**
-
-- In an open visitor exhibit, what evidence shows that feeding the crew was sustained work rather than an occasional meal? Answer:
-- Which displayed feature distinguishes shared worker accommodation from the household interpretation? Answer:
-- What does a label actually say about an object's provenance, and what remains unknown? Answer:
-
-Onsite question, only if staff are available: **Does the collection preserve Ham Sam's own name or words, or evidence from another cook that can be read alongside the family's recollection?** No contact has been made.
-
-Reflection stop: whose work is named, whose work survives only through someone else's memory, and what should remain a question? Do not score identities, hardship, or missing voices; no touching, collecting, food handling, or livestock interaction.
+Notice where the waiting happened. A person could be done with one set of chores and still be waiting on someone else's work. That is about as good a reason to stop in the bunkhouse as any object in the room.
 
 ## 9. Source list
 

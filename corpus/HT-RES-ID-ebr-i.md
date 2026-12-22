@@ -2,13 +2,13 @@
 Research draft • Division ID OP08 • Checked 2026-11-19 UTC • Local QC only
 
 ## 1. Trip gate
-**November disposition: CLOSED FOR REGULAR PUBLIC MUSEUM VISITS; archive/virtual alternative only.** INL's dated May 20, 2026 announcement explicitly sets the 2026 public season as May 22 through Labor Day, daily 9–5, free admission. Its museum landing page still displays opening-season language. Read the dated seasonal announcement with that page, not the landing-page hours in isolation. No November special opening was verified. [1–2]
+**Closed for regular winter visits.** The regular 2026 museum season ran May 22 through Labor Day. INL announced a one-day exception for **Saturday, December 19, 2026, 9 a.m.–3 p.m. Mountain time**. Self-drivers do not need to register; the optional free INL bus requires registration. Check the dated announcement for any change. On other winter dates use the [virtual tour](https://inl.gov/ebr/) unless INL announces another opening. [1–2,15]
 
-The December 20 special openings announced in 2024 and 2025 are past, date-specific exceptions, not permission to visit in December 2026. Do not roll either event forward. A future opening requires a fresh operator announcement. [3–4]
+The December 20 openings in 2024 and 2025 do not carry forward. December 19 is the 2026 celebration date; December 20 is the historical anniversary, not a second museum opening. [3–4,15]
 
 The public museum is on US 20/26 between Idaho Falls and Arco; this is not the Idaho Falls headquarters or general INL badging office. INL's visitor page separates the museum from controlled-facility visits. Do not interpret public highway access as permission to enter other desert-site facilities. [2,5]
 
-No current pavement, snow, gate, parking, restroom, step-free route or door condition was field-verified. Do not offer a winter parking-lot substitute or roadside photo pull-off. Use published museum material remotely now; future field access stays gated on current official opening and the signed museum entrance. No registration, email, reservation or outreach was performed.
+No current pavement, snow, gate, parking, restroom, step-free route or door condition was field-verified. Do not offer a winter parking-lot substitute or roadside photo pull-off. When the museum is closed, use the published material remotely. In-person access requires a current official opening and the signed museum entrance. No registration, email, reservation or outreach was performed.
 
 ## 2. The story
 Four lightbulbs are an unusually modest object to carry a major industrial turning point. On December 20, 1951, EBR-I demonstrated usable electricity from nuclear energy; the following day it supplied the building and parking-lot lights. The visitor story is peaceful power becoming visible in familiar objects, not a technical recipe. INL's published museum account distinguishes this experiment from a modern commercial power station. [6]
@@ -27,16 +27,16 @@ Land context must not begin with the laboratory. The Shoshone-Bannock Tribes' ow
 The building's physical survival lets a future visit move from a broad technological claim to small, checkable details: who did the work, what object is original, and how the event was recorded. That is the proposed interpretive comparison, not a claim that any display was personally inspected this season.
 
 ## 4. What's still there
-- **Seasonal public museum:** EBR-I's visitor building and interpreted exhibits during announced opening only. November regular season is over. [1]
+- **Seasonal public museum:** EBR-I's visitor building and interpreted exhibits during announced openings only. INL's December 19, 2026 notice is a one-day indoor museum exception, not the start of a winter season. [1,15]
 - **Interpreted interior:** Control-room exhibit and lightbulb/signature display described in INL's visitor guide. Follow current staff direction and barriers; historic equipment is not a practical operating lesson. [8]
 - **Separate controlled facilities:** Other INL buildings, campuses, reactors and service roads are not included. The general badging process is not an invitation to explore or a substitute museum entrance. [5,10]
-- **Archive-only today:** Published first-hand interview and museum/history materials. These support reading, not physical access. [7–8,11]
+- **Remote option when closed:** Published interviews and museum history support reading without physical access. [7–8,11]
 - **Unverified:** Exact permanent visitor doorway, accessible approach and safe repeat-photo station. No location is promoted to public access merely because a map or register identifies it.
 
 **Permanent entrance rule: a historic road or district pin is not a public entrance.** No fence crossing, off-road approach, barrier bypass, artifact removal, or inspection of unattended industrial equipment belongs in this experience. The public museum designation does not override seasonal closure.
 
 ## 5. Trip-shaped stop progression
-This is a **conditional interpretive sequence**, not an activated Route Group or November itinerary.
+This is a **conditional interpretive sequence**, not an activated Route Group or a promise of admission.
 
 1. **Before any future trip:** Recheck the dated museum season/special-opening notice. If it is closed, finish the sequence remotely. Do not substitute a nearby facility.
 2. **At the authorized visitor entrance, when open:** Let staff establish current visitor circulation. Introduce the question: what would count as convincing evidence that the experiment worked?
@@ -44,13 +44,13 @@ This is a **conditional interpretive sequence**, not an activated Route Group or
 4. **At the bulb/signature exhibit, if currently accessible:** Distinguish displayed original artifact from replica bulbs, and look at how later recognition changes the wall's story. [8]
 5. **Strongest final moment:** Hold the photograph of four ordinary lights against the people credited for making them glow. End with the difference between a demonstration, a preserved artifact and a usable public power system. This closing emphasis is editorial judgment, not an operator-prescribed tour.
 
-For November, the same question can be answered with the interview and captioned historic photograph at home. No on-site completion badge or hunt is offered.
+When the museum is closed, the same question can be answered with the interview and captioned historic photograph at home. No on-site completion badge or hunt is offered.
 
 ## 6. Honest gaps and conflicting dates
 - **Time of day:** INL's cultural-resource history and Susan Stacy's history give **1:23 p.m.**; INL's fact sheet gives **1:50 p.m.** Do not silently reconcile these. Use December 20, 1951 without a precise time until original log evidence is compared. [10–12]
 - **Milestones are not interchangeable:** Museum text places final shutdown in December 1963; decontamination/public access belongs to 1975; the register catalog date is October 15, 1966. These describe different events, not necessarily contradictory dates. [2,10,13]
 - **Interview bibliography trap:** An ISU summary lists the Koch interview as December 2001. The actual PDF page footer reads **November 2001**; cite the inspected publication itself. [7,14]
-- **Public-hours ambiguity:** Undated daily hours on the landing page do not erase the dated 2026 closing season. No special 2026 winter opening or current outdoor admission was verified. [1–4]
+- **Public-hours limit:** INL announced December 19 only, from 9 a.m. to 3 p.m. Mountain time. The notice does not establish outdoor admission, current road conditions, accessibility, or the opening of any other facility. [1–4,15]
 - **Oral evidence scope:** Published interview text read; original audio/video and complete editorial record not reviewed. INL links a Nuclear Pioneers video, but retrieval failed; no quotation is taken from it. [2,7]
 - No exact entrance coordinate, current field photograph, step-free access audit, independent visitor count or local Tribal interview established. No weapons pathways, restricted-facility approaches or reactor operating instructions are included.
 
@@ -86,6 +86,7 @@ No operational-controls challenge, radiation search, collection activity, restri
 [12] INL fact sheet: https://factsheets.inl.gov/FactSheets/ExperimentalBreederReactorI.pdf
 [13] NPS register catalog: https://npgallery.nps.gov/AssetDetail/NRIS/66000307
 [14] ISU historical summary/bibliography, cross-check only: https://tig.iri.isu.edu/ViewPage.aspx?id=604&rebuild=true
+[15] INL, December 14, 2026 announcement: https://inl.gov/news-release/ebr-i-marks-75-years-of-nuclear-innovation-with-public-celebration/
 
 ## 10. Locator record
 - Stable name: Experimental Breeder Reactor No. 1 / EBR-I Atomic Museum.
@@ -103,4 +104,4 @@ No operational-controls challenge, radiation search, collection activity, restri
 - Register URL: https://npgallery.nps.gov/AssetDetail/NRIS/66000307
 - CFR/specification: **blank**; no technical standard or access authorization inferred from historic designation.
 - Operator: Idaho National Laboratory / Battelle Energy Alliance for U.S. Department of Energy, Office of Nuclear Energy. [2]
-- Field/access gate: CLOSED regular season for November; special opening unverified; remote research ready, no activated visit.
+- Field/access gate: regular winter visitation closed; date-limited public museum exception announced for December 19, 2026, 9 a.m.–3 p.m. Mountain time; no activated route or outdoor access. [15]

@@ -1,101 +1,59 @@
-# La Junta Harvey House workers: the people behind a passenger's welcome
+# La Junta’s Harvey House: the work before dinner
 
-CO OP06 • local research draft • November 19, 2026 • current mode ARCHIVE-ONLY • no railway or former-lodging stop.
+## 1. The stop
 
-## 1. Trip gate
-
-**Independent seasonal public anchor: Otero Museum.** The operator's dated 2026 season ran June 1–September 30, Monday–Friday, 1–4 p.m.; last tour starts at 4. Admission is $5, with accompanied children 12 and under free. Tours are guided; the operator suggests one to two hours. Off-season visits depend on volunteer availability and advance arrangements. **No arrangement has been requested or confirmed. November is therefore archive-only, not a walk-in museum visit.** [1]
-
-The tourism authority prints **706 W 3rd St, La Junta, CO 81050**. Its undated schedule marks Tuesday closed, conflicting with the operator's dated summer listing. Do not use that page to infer winter opening. [2] The operator identifies the main building at Third Street and Anderson Avenue. Its P.O. Box is a mailing address, not a public entrance. [1]
-
-**A historic road or district pin is not a public entrance.** No former hotel, lodging, depot, platform, track, yard, railway workplace or private property is included. A future museum visit requires its own confirmed date, public admission arrangements and accessibility check. Exact door coordinates, winter-weather closure practice and holiday exceptions remain unverified. A closed museum is not permission to inspect its grounds or exterior exhibits.
+Read this one from the archive for now. The Otero Museum at Third Street and Anderson Avenue is the local public museum, but the operator’s dated walk-in season ended September 30, 2026. Off-season opening depends on volunteers and advance arrangements; no opening was arranged or verified. Its mailing address is not an entrance. The old Harvey House is not a stop, and this story does not direct you onto railroad grounds. [1–2]
 
 ## 2. The story
 
-**Named firsthand witness: Delbert “D. K.” Spencer**, author of the published reminiscence *Fred Harvey Hotel – La Junta, Colorado, 1941–43*, within the Santa Fe Railway Historical and Modeling Society's compilation. PDF physical pages 2–7 were read. He recalls joining the hotel's storeroom staff as a teenager, and remembers the waitresses treating him like a younger brother. He identifies **June**, daughter of baker **Ernest Stangl**, as a lunchroom waitress. This is a named coworker's recollection, **not June's own testimony**; no female first-person account was established. [3]
+By the time the late train came in, the trout was gone. Delbert Spencer remembered a dining-car steward asking for it at La Junta. The steward had put in an order for the evening meal, but the earlier stops in the workday had used up the supply. The two men had words, and the steward threatened to report Spencer. As Spencer later told it, actor Edward Arnold was sitting in the dining car and saw the exchange. The disagreement passed; Spencer said he and the steward eventually became friends. It is a story about a train, a famous passenger and one very ordinary problem: a man with an order to fill does not necessarily have the thing somebody ordered. We know it from Spencer’s recollection, not a telegraph slip or a separately verified travel record for Arnold. [3]
 
-His brief statement, **“I learned a lot about dealing with people”**, brings the story back to hospitality as work rather than railway spectacle. [3, PDF physical p. 7]
+Spencer had moved with his family to La Junta in February 1941, at fifteen. He liked railroading and found a summer job in the Fred Harvey Hotel. But he did not start by driving a train or waiting on customers. He started in a two-man storeroom handling incoming supplies. He remembered quarters of meat, cases of canned goods and the flour that went to the bakery in hundred-pound sacks. Work that looked like a comfortable lunch from the passenger’s side began with somebody moving a lot of weight through a building. [3]
 
-**Original interpretive voice:** A comfortable journey is never made by a train alone. Someone has to welcome the stranger, make the meal feel ordinary, and remain courteous when the room is busy. The familiar company name can hide that work as effectively as it advertises it. Here, the useful historical question is not whether the traveler had a good dinner. It is whose working day made that dinner possible, and which of those people has been allowed to speak in the surviving record.
+Some of the work was for the hotel kitchen. Some went back out on trains. Spencer explains that the stewards wired requests ahead and that the storeroom had a short stop in which to get the supplies aboard. There were days when one demand followed another and no additional stock appeared just because the last order mattered to the steward who had made it. The missing trout makes sense only when you see him as part of that chain. No single person in his story could decide, all at once, what the supplier had brought, what the other trains had taken and what the steward could serve. Somebody still had to be the one to say there was none left. [3]
 
-Spencer supplies a local eyewitness, but he cannot supply the women's interior lives. Do not convert his affection or the company's public image into evidence of universal satisfaction, fair treatment or equal opportunity.
+He liked working near the trains. He also remembers long hours and wages that looked poor against the short-lived construction jobs available nearby. He says the Harvey job seemed likelier to last, and names other things that mattered to him: being close to the railroad he loved, having food available and being able to stay in the employee quarters during summer vacation. It was his calculation at the time, not proof that the job paid fairly. He remembers that the job did end, after he refused to do a supervisor’s work and a relief manager fired him. No contract, payroll file or personnel decision was recovered to corroborate his account. [3]
 
-## 3. Then / now
+The other people in Spencer’s story weren't waiting for a boy from the storeroom to tell them how the place worked. He describes a formal dining room used to feed troop trains, with local girls hired to serve. In the neighboring lunchroom he remembers women working the counters. Ernest Stangl was the baker; Spencer remembered the sound of him working dough at the table. He identifies Stangl’s daughter June as a lunchroom waitress. That is a name and a job, which is more than many accounts preserve, but we do not get to hear June say how she felt about the work. It would be easy to use the uniform, the company name or a later movie to fill that silence. None of them is her account. [3–4]
 
-The New Mexico History Museum traces the company's La Junta eating-house involvement to **1879**. Its broader interpretation explains how women's service labor became central to the brand and distinguishes the fictional 1946 film from documentary evidence. Those company-wide accounts cannot prove an individual La Junta employee's contract, experience or biography. [4]
+The setting mattered. Travelers could see the counter and the waiter or waitress in front of them, but not the storeroom where the flour had landed or the employee room where somebody could go once the shift was over. Spencer describes the building from all of those sides. His place in it changed depending on whether he was receiving supplies, working around trains or eating at the overflow counter as an employee. The building joined those jobs to customers moving through town. There is no reason for the people they served to have known what made a shift run well. Their comfort was one of the things the work was meant to produce. [3]
 
-Now, the surviving reading resource and the possible public museum visit are separate things. The historical society publishes Spencer's recollections online; Otero Museum is a local cultural institution. The latter is not asserted to hold his manuscript or a dedicated June Stangl exhibit.
+Spencer summed up the job with a line that is easy to miss: “I learned a lot about dealing with people.” He placed that lesson before his long railroad career. Given the comfortable image of a Harvey House meal, it is worth beginning instead with the boy telling a steward there wasn't any trout. Someone had to carry the food. Someone also had to have that conversation. Both were work. [3]
 
-**Interpretive distinction:** “Harvey Girls” is an historical occupational/brand label, not a substitute for individual women. This draft retains it in its period context without inventing a collective voice. No romance plot, costume roleplay or reenacted working shift is proposed.
+## 3. Then and now
 
-## 4. What's still there
+Kansas Historical Society records date the sandstone and frame complex to 1895, with additions in 1907 and 1921. The state archive describes a July 1953 photograph and says the Harvey House had closed in June 1948 and the building was demolished in August 1953. Spencer’s later recollection gives 1956 for demolition. They agree on the building's original date and additions, not its end. There is no need to send a reader looking for an intact hotel just to resolve a disagreement between a catalog and a remembered date. [3, 5]
 
-The museum describes railroad and local-business collections, including historical photographs and uniforms. A specific Harvey House object, Spencer manuscript or female employee record on display has not been verified. [1] The dependable current resource is the published account, not an assumed surviving building or artifact. [3]
+Today the museum is a separate local institution, and Spencer’s account is a separate reading resource. The historical society operating the museum describes railroad and business exhibits; it does not promise that a visitor can see a June Stangl object or Spencer’s original manuscript. The railroad's history remains relevant even when the place from which he told it can’t be visited as a surviving hotel. [1, 3]
 
-This is deliberately a paper-first entry. It does not need a depot-side comparison to make its point. Reading can establish that historical hospitality involved people; it cannot establish the present ownership, safety or permission status of any place they once occupied.
+## 4. What survives
 
-No intact hotel interior, former staff room or surviving work area is promised. Neither a historic photograph nor a period description is a public-access warrant. Collections research, image licensing and any special museum visit remain separate future requests, none made here.
+The account, published by the Santa Fe Railway Historical and Modeling Society, is available to read; the state archive catalog preserves a dated railroad photograph record. These are not the same kind of evidence. One retains the details a worker remembered, while the other records how a building looked and identifies its complex. Neither shows June’s own account of the job. [3, 5]
 
-## 5. Trip-shaped stop progression
+## 5. Read from the archive
 
-**Current November mode: a 15–25-minute digital reading session**, an editorial estimate, not an operator tour. No travel leg is activated.
+Read the six-page La Junta hotel chapter before any travel planning. Begin with the two-man storeroom, then read Spencer's pages about the lunchroom and bakery. The supply-room account helps explain what a busy counter depended on. The counter account makes clear why a teenage stock worker’s memoir is only one side of the story. There is no winter visit required to read them together.
 
-1. **Begin with the passenger's view.** Ask what the word “hospitality” makes the reader notice: comfort, service, a welcome. This is an interpretive question, not a find.
-2. **Read the witness.** Use only the short La Junta hotel account in [3], with the author's identity and retrospective nature visible. Do not turn the larger compilation into a guide to railway spaces or work practices.
-3. **Separate evidence from imagination.** Put the named witness beside the women he describes. Ask which experiences are directly voiced and which are described by someone else. Leave missing testimony missing.
-4. **Land the story at the missing voice.** The strongest ending is not the company logo or a celebrity passenger. It is the realization that a woman's name can survive while her own account does not. Ask what a future worker interview would need to ask, without writing fictional answers.
+## 6. What remains open
 
-**Future open-season option:** if the museum independently confirms admission, use its guided public galleries as the single cultural anchor. Read the companion before or after the tour; do not promise that the guide presents this narrative. No order between multiple buildings or exterior areas is specified. No additional stop, driving time or walking route is inferred.
+Demolition is 1953 in the Kansas archive and 1956 in Spencer’s recollection. No employee-file corroboration or June Stangl firsthand account was established. The archive reading does not establish a 2027 Otero Museum schedule, a winter opening or public access to the former lodging site. [1, 3, 5]
 
-## 6. Honest gaps and conflicting dates
+## 7. Photograph
 
-- **Female first-person gap:** the account is a male coworker's testimony; June is identified through him. Her own words, full identifying record and employment dates are not established. [3]
-- **Source dating:** 1941–43 is the account's historical subject, not a verified composition date. The compilation's website upload path is not treated as its writing date. [3]
-- **Institutional opening versus particular building:** the company chronology's 1879 reference is not a construction date for every later La Junta hotel building. [4]
-- **Winter gate:** regular 2026 museum season ended; an off-season option is conditional, not a booking or permission. [1]
-- **Hours conflict:** tourism Tuesday closure differs from the operator's summer schedule; no 2027 opening calendar verified. [1–2]
-- **Content and rights:** no exact museum display of this story, archive accession, publication license, current artifact availability or accessible entrance geometry verified.
-- **Scope:** this dossier is not a complete history of racialized or gendered railroad service. It makes no claim that a single witness represents every worker or household.
-
-## 7. Photo record
-
-**Photo status: GAPPED / reproduction HOLD.** The compilation includes a dining-room image on PDF physical page 6. Its page text was read, but the screenshot request failed; the image was **not visually inspected**. Search extraction reported an approximate 1946 caption, which is not adopted as a verified image date here. [3]
-
-- Candidate source: [3], physical PDF page 6, zero-based page 5.
-- Exact archive image accession: blank.
-- Photographer: blank.
-- Verified creation date: blank.
-- Item-specific rights holder/license: blank.
-- Reproduction permission: not obtained.
-- Depicted individuals identified: blank.
-- Photo Point (APPROXIMATE): blank.
-- Coordinates: blank.
-
-Do not assign a face to June, infer camera location or create a modern comparison point. A publicly readable PDF is not permission to reproduce its images. No historical image has been extracted into a publishable asset.
+Held. Denver Public Library has an exact 1932 hotel-and-depot image, X-10476, but its item rights status is Copyright Not Evaluated. The Kansas state archive’s exact July 1953 image, item 60248, has no clear item-level reuse grant established in this pass. A 1912-postmarked commercial postcard is a separate lead, not an approved photographic master. No image is reproduced. [5–6]
 
 ## 8. Candidate finds
 
-- Find key: blank.
-- Hunt key: blank.
-- Object key: blank.
-- Photo Point key: blank.
-- Route Group key: blank.
+None activated. No field point, route or hunt.
 
-No physical challenge, stamp, scavenger hunt or chained clue is activated. An optional source-reading prompt asks whose words are actually present; it does not pretend that an unverified exhibit supplies an answer. Missing testimony is a research gap, not a game mechanic.
+## 9. Sources
 
-## 9. Source list
-
-[1] Otero Museum, operator home and dated 2026 season, read November 19, 2026. Summer gate, conditional off-season tours, collection scope and main-building corner. Page says updated August 26, 2026.
-https://www.oteromuseum.org/
-
-[2] La Junta Tourism, Otero Museum listing, read November 19, 2026. Printed street address and conflicting Tuesday schedule; no winter permission inferred.
-https://visitlajunta.net/experience/otero-museum/
-
-[3] Santa Fe Railway Historical and Modeling Society, *Remembrances of Delbert “D. K.” Spencer*. Contents and hotel account on physical PDF pages 2–7 read as extracted text; not the whole 91-page compilation. Image inspection failed. Firsthand retrospective prose, not payroll or interview audio.
-https://sfrhms.org/wp-content/uploads/2019/04/dk_spencer.pdf
-
-[4] New Mexico History Museum, *Fred Harvey History*, official museum interpretation read November 19, 2026. Company chronology, women's labor and film distinction; contextual interpretation, not a La Junta woman's first-person account.
-https://www.nmhistorymuseum.dca.nm.gov/fred-harvey-online/fred-harvey-history/
+1. [Otero Museum](https://www.oteromuseum.org/), dated season and off-season access conditions.
+2. [Visit La Junta](https://visitlajunta.net/), visitor information; the museum operator controls its own opening.
+3. [Delbert “D. K.” Spencer, remembrances](https://sfrhms.org/wp-content/uploads/2019/04/dk_spencer.pdf), first La Junta hotel chapter, physical pages 2–7.
+4. [New Mexico History Museum, Fred Harvey history](https://www.nmhistorymuseum.dca.nm.gov/fred-harvey-online/fred-harvey-history/), broader company and women’s service context.
+5. [Kansas Historical Society, ATSF depot, Harvey House and El Otero Hotel, record 60248](https://www.kansashistory.gov/archives/60248), photograph record and building chronology.
+6. [Denver Public Library, Harvey House hotel and depot, X-10476](https://digital.denverlibrary.org/nodes/view/1028311), 1932 image, rights not evaluated.
 
 ## 10. Locator record
 

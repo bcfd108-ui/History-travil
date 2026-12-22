@@ -1,73 +1,79 @@
-# Garnet Historic District, the ghost town the Bureau of Land Management keeps
+# Garnet: the store that kept an account
 
-Labeled research draft · On Old Ground · Montana · Granite County · December 1, 2026 Pacific
+On Old Ground · Garnet Historic District, Montana
 
 ## 1. Trip gate
 
-Garnet is a Bureau of Land Management ghost town in the Garnet Range, 11 miles north of the junction of US 90 and Bear Gulch Road — reached by mountain road, walked on foot, with no commercial businesses and few residents. It is the kept ghost town: the BLM oversees the townsite and, with the Garnet Preservation Association, has stabilized its buildings since 1987. The ground is a whole town — main street, hotel, saloon, stores and cabins — held in arrested decay.
-
-**Trip gate:** Go for the kept town — 183 contributing features of a gold town that fire cut in 1912 and time emptied, maintained by the BLM as the most intact ghost town ground in this corridor.
+Start at the signed Bureau of Land Management visitor area when the approach road is open. Then look for the old store and the Wells Hotel. Read them together: a shop could keep goods on the shelf, but somebody had to bring those goods up to Garnet, and the people coming into town needed somewhere to stay. These are preserved buildings, not businesses to count on for supplies. The road and visitor center have different seasons, and a map pin does not tell you whether either is open.
 
 ## 2. Story
 
-Garnet began as Mitchell, a mining camp that formed in 1895 around the Mitchell-Mussigbrod stamp mill at the apex of First Chance Gulch (Nomination §§7–8). In 1896 Samuel Ritchey discovered the rich Nancy Hanks vein, and the camp — renamed Garnet that year — boomed: photographs of 1898–1910 show a business district lining both sides of the main street, with boardwalks, hotels, saloons and stores. The district's period of significance runs 1895–1948. On October 1, 1912, a fire of unknown origin started in the J. F. Fitzgerald Hotel and Saloon at the east end of main street, jumped the street and destroyed a row of commercial buildings and residences; Garnet had no water pressure and no fire department, and the blaze stopped short of Kelly's Saloon, Davey's Store and the Wells Hotel. The town declined with its mines; defense work drained its population in the 1940s. The district covers 134 acres and inventories 183 contributing features — 83 buildings, 48 structures and 55 cultural features — along a gulch about half a mile wide and three-quarters of a mile long. The Bureau of Land Management oversees the town; stabilization work with the Garnet Preservation Association began in 1987. The district was listed in the National Register on August 12, 2010.
+In September 1901, Frank Aylward Davey bought a general store in Garnet from Judson and Blaisdell. The BLM's history cites the warranty deed, which included the land under the building. Before that purchase, Davey had worked as a grocery clerk in Missoula and Butte. He was not entering a line of work he had never tried. The difference was that in Garnet he was the person placing the orders and living with the result if the goods didn't sell.
+
+The orders help bring the place down to earth. The BLM history, drawing on records of Davey's business, describes eggs shipped from St. Paul in 1902 and spices ordered from a San Francisco dealer. It also describes a stock of workaday supplies, such as stoves and equipment for horses. It is tempting to imagine a mining camp eating and dressing entirely from what could be found nearby. The store's records point to the opposite: it took connections far beyond the gulch to keep even ordinary things on hand. Eggs and stove equipment were not the exciting things people came to strike here. They were part of what let people stay.
+
+A deed in the same history dates Davey's purchase of the Wells Hotel to June 1902. He also owned a stage line. In less than a year he acquired a shop and a place to put travelers up; the transport business connected the town to the outside. There were separate tasks and different workers in that little network. Billy Liberty, for example, worked as a blacksmith and drove a stage. In later recollection, Helene Ritchey remembered Liberty for the way he treated passengers. That recollection is one person's evidence of what it was like to ride with him, not a claim about every trip over the road.
+
+Ritchey also remembered Davey as stern with children in the store. Her account, reproduced by the BLM, credits him with carrying customers' accounts through hard times. Those two details sit comfortably together. A shopkeeper could insist on order at the counter and still let a household buy what it needed without settling up that day. The history retells stories about children and the candy case, but no particular prank has to be established to understand her point about credit. She knew the store as a customer, not as an abstract sign of prosperity on a list of buildings.
+
+Garnet was a gold-mining settlement by the mid-1890s. Its businesses made sense when people were coming in to work, and their struggles made sense when people left. The 1912 fire destroyed a substantial part of town. The building group that contains the store and hotel survived, which is one reason their side of the town's story is easier to see. A surviving street is not a representative sample; it shows what the fire missed and what later owners and stewards kept.
+
+Nor did one fire end the story. BLM records a Depression-era return by miners, with another departure when wartime work drew people away. The town's buildings could shelter new arrivals even when the businesses that justified building them had shrunk or gone. The register recognizes the district for its industrial history and its potential to tell us more, not just for the surviving facades. Today it is possible to walk past the store that once extended credit without mistaking the preserved shelf space for proof of what happened in every household.
 
 ## 3. Then and now
 
-The photograph adopted with this entry is Photo 0003 of the nomination's own Photographs section — the present-day business district facing southwest, photographed by Helen Keremedjiev in 2008 for the nomination, its original held at the BLM Missoula Field Office. Garnet's dedicated photo asset on NPGallery is the Park Service's "not yet digitized" placeholder; the verified photographs of this record are the numbered plates bound into the nomination itself, and this entry's photograph comes from those plates, as §6 states in the open. The town the plate shows is the town on the ground: the main-street buildings the BLM keeps, in the gulch the nomination maps.
+The store and hotel were working properties in the same trade network. The hotel was not just another building in a picturesque view; it could lodge people coming in along the route that also supplied the shop. The BLM history includes an image of a horse-drawn stage credited in its caption to a view with Davey driving. That archival view explains a business connection; it is not current route guidance.
+
+The proposed lead photograph shows the town in 2018, after preservation, not at the height of mining. The original catalog's 2008 nomination plate is a separate view of the business district. Those two later photographs can help track how the town has been recorded, but neither shows what a visitor would have seen from the stage in 1902. The past is in the combination of building records, recollections and the spaces left by missing buildings, not the weathered wood alone.
 
 ## 4. Surviving features and access
 
-| | |
+| Field | Entry |
 | --- | --- |
 | Stable site name | Garnet Historic District |
-| Street address | First Chance Gulch, 11 miles north of the junction of US 90 and Bear Gulch Road (Granite County) |
-| Town | Garnet |
-| County | Granite |
-| Present use | Bureau of Land Management ghost town site; no commercial businesses |
-| What survives | 183 contributing features: 83 buildings, 48 structures and 55 cultural features — the main street (Wells Hotel, Kelly's Saloon, Davey's Store), cabins, the livery stable and the mining ground |
-| Coordinate source and scope | The nomination's UTM references (Zone 12) are district boundary points, not a single center point. No decimal pair is printed in this entry's locator; the district boundary in the nomination is the record's own locator. |
+| Historic county in the register | Granite County |
+| Key building anchors | Davey's Store and Wells Hotel; follow posted site interpretation |
+| Regular approach | BLM directs vehicles from Montana Highway 200 via Garnet Range Road when open; it does not recommend alternate approaches |
+| Winter access | BLM lists January through April wheeled-motorized closure on Garnet Range Road; check current restrictions and winter trail guidance before travel |
+| Visitor center | BLM's site page lists a typical May–September season, weather dependent; check before relying on interior access |
+| Coordinate scope | Operator-published site reference, not a parcel survey or a route through the mountain |
 
 ## 5. Public progression
 
-- Reads with Granite and Elkhorn-Coolidge as the corridor's mining-town set: three Montana camps, three endings — the day the mine closed, the fire and the keeping, the flood.
-- Garnet is the corridor's BLM entry: the federal landlord as preservationist, with the Preservation Association's stabilization work in the record since 1987.
-- For the visitor, the main street comes first — hotel, saloon and store in one walk — then the gulch's mining features.
+Read the shop first from the public visitor surface. Look at how little distance separates the retail story from the lodging story. Then take in what the buildings do not show: freight came in, passengers arrived and people worked at places other than the mine. The best short visit does not need to go out to a mine opening. Stay on the signed visitor route, and treat any closed building as closed. If winter travel doesn't fit the day, the operator's map and the history can be read without trying an alternate road.
 
 ## 6. Gaps and conflicts
 
-- **Photo source, stated in the open:** this record's standalone photo PDF on NPGallery is the 22,151-byte NPS placeholder ("The PDF file for this National Register record has not yet been digitized"). The adopted photograph is instead a plate from the nomination's own Photographs section (Photo 0003), inside the same verified nomination file — the owner's ruling for this wave is that verified photographs bound in the official nomination satisfy the photo rule. The provenance is printed here and in §7 rather than passed silently.
-- The nomination's component counts (83 buildings, 48 structures, 55 cultural features) sum past its stated total of 183 contributing features; both the total and the components print as the record gives them.
+- The site is administered by the Missoula Field Office; the National Register identifies Granite County for the district. Administrative office and district county are different facts.
+- The nomination's legacy inventory numbers are not used as a count of present open buildings. In the prior entry the listed component counts do not sum to its stated contributing total.
+- The BLM's visit and byway pages give different normal visitor-center closing times. Season and weather dependence are printed; no particular day's hours or road opening are promised.
+- The old nomination photo credits Helen Keremedjiev and identifies a BLM holding location. Custody is not the same as an independently demonstrated original rights grant; keep that record separate from the replacement lead.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** Photo 0003 of the Garnet nomination's Photographs section: the present-day business district facing southwest — the weathered frame and log buildings of Garnet's main street under the gulch's timbered slopes. Photographed by Helen Keremedjiev in 2008 for the nomination (original negative/digital original at the BLM Missoula Field Office) and bound into the verified nomination file for the Garnet Historic District (NRIS 10000547) as an official plate; this record's standalone NPGallery photo asset is an undigitized placeholder, and the nomination's plates are its verified photographs.
-
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 10000547 — https://npgallery.nps.gov/AssetDetail/NRIS/10000547 (nomination file carrying the Photographs section: https://npgallery.nps.gov/GetAsset/7d2ad2ed-f834-40fc-8074-83d8e21f7ad7)
-- Photographer: Helen Keremedjiev
-- Date, as the record supports it: 2008, per the Photographs section's own caption data ("Photographer: Helen Keremedjiev; Date of Photograph: 2008; Location of original negative: BLM Missoula Field Office").
-- Rights: Public domain — the nomination and its plates are U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `mt-garnet-historic-district-54698bb764.webp` — 915 × 689 px, 153,262 bytes, SHA-256 54698bb764e5692e65aa15bb4cbf925a8ead816da336162a54b74e4516eefa0a.
-- Print credit: Helen Keremedjiev, 2008 (BLM Missoula Field Office). National Park Service, NPGallery — Garnet Historic District nomination, Photographs section, Photo 0003 (NRIS 10000547).
+Samantha Storms made this [view of Garnet](https://commons.wikimedia.org/wiki/File:Garnet_Ghost_Town_(44887618022).jpg) on September 25, 2018, for BLM Montana/Dakotas. The item preserves the agency caption naming Backus and labels it an official-duty federal image. The original is public domain; the proposed display is resized and converted to WebP. Credit Samantha Storms, Bureau of Land Management Montana/Dakotas. The scene does not establish which buildings are open to enter.
 
 ## 8. Optional observations
 
-Garnet's fire story is a water story: the 1912 blaze burned until it stopped, because a town built for gold had no pressure and no department. What saved the Wells Hotel and Kelly's was luck and distance. The BLM's keeping since 1987 is the opposite philosophy — a town held at the moment of its emptying, neither restored nor let fall.
+Ask where something like an egg or a new stove came from before it reached the shop. The buildings are easy to read as evidence of isolation. Davey's orders make them evidence of the work it took to be connected.
 
 ## 9. Source packet
 
-- National Register Nomination, Garnet Historic District, NRIS 10000547 — National Park Service, NPGallery, including the Photographs section (Photo 0001–0068; Helen Keremedjiev, 2008).
+- [BLM, The Road to Garnet's Gold](https://www.blm.gov/sites/default/files/docs/2021-07/THE%20ROAD%20TO%20GARNET%27S%20GOLD%20%28002%29.pdf), chapter 12 and source notes: deed chronology, grocery work, inventory, Liberty and Ritchey's attributed recollections.
+- [National Register 10000547](https://npgallery.nps.gov/AssetDetail/NRIS/10000547): district, county and significance.
+- [BLM Garnet Ghost Town](https://www.blm.gov/visit/garnet-ghost-town), [winter trails](https://www.blm.gov/visit/garnet-winter-trails) and [byway](https://www.blm.gov/visit/garnet-back-country-byway): access, named route, published geographic point and differing typical hours.
+- [BLM photo and caption record](https://commons.wikimedia.org/wiki/File:Garnet_Ghost_Town_(44887618022).jpg): later work on the site and photo authorship; not a trip status report.
 
 ## 10. Structured locator
 
 | Field | Entry |
 | --- | --- |
 | Town | Garnet |
-| County | Granite |
+| County | Granite, as registered |
 | State | Montana |
-| Latitude | |
-| Longitude | |
+| Latitude | 46.82559 |
+| Longitude | -113.33945 |
+| Coordinate source | BLM Garnet Ghost Town site point; not a stand-alone routing instruction |
+| Public visit surface | Signed BLM visitor area and designated townsite paths |
 | Stable site name | Garnet Historic District |
-| Current site or collection | Bureau of Land Management, Garnet ghost town |
-| Route or collection grouping | Northern Rockies corridor — mining spurs |
-| Search lead | Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 10000547 |
+| Collection | Northern Rockies · mining settlements |

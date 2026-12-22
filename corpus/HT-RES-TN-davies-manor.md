@@ -1,67 +1,57 @@
-# Davies Manor, the oldest surviving house in Shelby County
+# Davies Manor: The house, the farm and Celia’s letter
 
-Labeled research draft · On Old Ground · Tennessee · Shelby County · December 1, 2026 Pacific
+On Old Ground · Bartlett, Shelby County, Tennessee
 
 ## 1. Trip gate
 
-Davies Manor is a museum house: the Davies Manor Association keeps the plantation site at 9336 Davies Plantation Road in Memphis (daviesmanor.org), with the manor house, the relocated Elmwood schoolhouse, a settler's cabin, gardens and grounds open on the association's schedule. The visit is a house-and-grounds visit — the oldest house in Shelby County, still on its own land, with its log walls exposed to read.
-
-**Trip gate:** Go for the log walls — a c. 1830s dogtrot grown into a plantation house, the county's oldest surviving dwelling, kept as a museum on its own plantation ground.
+Start at the log house. Look at the open face of the timber walls, then take in the porch and the brick chimney. They don't all tell the same date. Before you leave, look for the exhibit on slavery and sharecropping and the cabin associated with Mose Frazier. The large house is the easiest part of this farm to notice, but it is not the whole place.
 
 ## 2. Story
 
+At Christmas in 1863, an overseer named Thomas W. Coulter wrote to Logan Davies about a woman named Celia. Coulter had hired her from Davies. Celia wanted the next year's arrangement to include her parents, if they had not already been hired out to someone else. Her request comes to us through Coulter's letter, not in her own handwriting. We don't know from that letter whether the parents went with her. But we know what she wanted and the obstacle she faced: the power to decide where all three would live and work rested with other people. The Middle Tennessee State University preservation report traces the letter to the site's own archives, in its chapter on the Civil War years.
 
-The house began as a dogtrot: a one-story log cabin of two rooms divided by an open breezeway, built about 1831–1836 of hand-hewn yellow poplar and cypress logs on a fieldstone foundation, with stick-and-clay chimneys (Nomination §7, p. 1; §8, p. 1). The nomination's own dating is careful — the dogtrot nucleus is bracketed to about 1831–1836, and the packet carries that bracket rather than a single build year. The builder was Logan Early Davies (1805–1870), who bought 1,120 acres in 1831; his sons James Baxter Davies and William Little Davies inherited the plantation, and William enlarged the house in the 1850s, adding the second story, the two-story porch on square columns, weatherboarding and brick chimneys that give the manor its present face (Nomination §7, p. 1; §8, p. 1). The nomination calls the result the oldest existing house in Shelby County (Nomination §8, p. 1).
+That request helps make sense of the place beyond the porch. The house was a home, but the farm was also a business that controlled people's labor. The ownership papers are better at telling us how white landowners obtained fields than at naming the people who worked them. The preservation report's deed research puts Logan Early Davies and his brother James Baxter Davies in the log house in 1851, after acquiring the property associated with Joel W. Royster. They did not arrive on an empty piece of ground and build the entire house from scratch. They moved into an earlier house and developed a cotton plantation. It drew on capital the family had accumulated through slavery, and on the labor of people who had no right to leave at will.
 
-The plantation's later history is a family's: the brothers divided the land, James's line held the manor, and the house passed down until the Davies Manor Association took the site up as a museum; a 2005 boundary-increase update to the nomination carries the record forward and adds the associated Elmwood schoolhouse and settler's cabin to the documented complex (2005 Update §7; §8). The house was listed in the National Register on March 7, 1975 (NRIS 75001787).
+The 1851 date is a date for that purchase, not a construction date. Standing outside the house, it is tempting to pick a single year and assign everything in front of you to it. An early National Register record carries an approximately 1807 explanation rooted in family tradition. The Historic American Buildings Survey was unwilling to accept that date without evidence, and the later field study discusses the house as a changing building, not proof of the tradition about a named period or an Indigenous builder. The investigation compares the log pens, framing, and changes seen in old photographs. It suggests ways the concealed framing and timbers might be studied further. A possible test is not a result. The earlier house stood before the brothers bought it; the evidence used here doesn't settle the exact year or builder.
+
+You can still see the logic of two log rooms with a passage between them, the arrangement often called a dogtrot. The passage was a space people could move through, not a decorative flourish. Later work changed what was enclosed, how the rooms connected and how the house faced its yard. A nineteenth-century photograph reproduced in the preservation report is a better guide to what was already there by 1875 than a modern guess from the shingles. The report identifies the rear dining-room addition in that photo. It also documents twentieth-century changes, including preservation work influenced by ideas about what a historic house ought to look like. Today's exposed logs and porch let you read parts of the layered house, not look through time at a single untouched cabin.
+
+The war altered the choices people could make, but did not end all contracts of enslavement at once. Celia was asking to keep her parents close at a time when the Davies brothers still arranged to hire people out. Civil War correspondence and later recollections used by the researchers also name a woman called Nice in connection with a wartime loss of plantation property. Naming her doesn't tell us everything she witnessed. Nor does the available record identify which people, if any, left this particular plantation for Union lines. The strongest evidence doesn't require inventing an escape, a final conversation or a tidy ending to Celia's request.
+
+After emancipation, family ownership continued and the farm used sharecropping and tenant labor. Those arrangements were not slavery: work was no longer legally owned. They did not, by themselves, place landowners and workers on equal terms or give former workers the land. The report identifies a surviving cabin used by Mose Frazier, a former sharecropper who did many kinds of work. His association with that small dwelling is a useful stop in its own right. Don't treat it as a generic stand-in for every farm worker's house, or assume Celia lived in it. The people and periods are different. Taken together, the house, cabin and archival record make clear why it matters to look beyond the building that got the family name.
+
+Ellen Davies Rodgers helped preserve the site and shaped what visitors first heard about it. The preservation study shows how her accounts made space for individual Black workers yet often softened the language of enslavement. That older version can be read as a record of twentieth-century choices about memory, not as the last word on the nineteenth century. Today's museum says it interprets slavery and sharecropping as part of the visit. That makes Celia's request a better starting point than an argument over the oldest log in the wall.
 
 ## 3. Then and now
 
-The nomination photograph adopted with this entry shows the house's double nature in one frame: the exposed hand-hewn log walls of the original dogtrot front, weatherboarded gable ends and the tall brick chimney of the enlarged house, the two-story porch at the left. The museum keeps that reading available — the log construction is not hidden behind the later siding on the principal face, so the visitor sees the 1830s cabin and the 1850s manor at once. The grounds carry the rest of the story: the schoolhouse and settler's cabin the 2005 update documents, gardens, and the plantation landscape east of Memphis that the Davies family farmed.
+Compare the [Library of Congress survey’s southwest view](https://www.loc.gov/resource/hhh.tn0130.photos/?sp=2) with Thomas R Machnitzki's 2006 photograph. Look for the relation of the high porch, gable and exposed logs, rather than treating the yard as a dated reconstruction. The survey groups photographs under documentation compiled after 1933; that generic description is not a capture date for this particular frame. The supplied lead is the separately licensed 2006 photograph, not a redistributing copy of an older archive image.
 
 ## 4. Surviving features and access
 
-| | |
-| --- | --- |
-| Stable site name | Davies Manor |
-| Street address | 9336 Davies Plantation Road, Memphis |
-| Town | Memphis |
-| County | Shelby |
-| Present use | Museum house and grounds, Davies Manor Association |
-| What survives | The manor house: c. 1831–1836 hand-hewn log dogtrot nucleus with exposed log walls, 1850s second story, two-story porch, weatherboarding and brick chimneys; the Elmwood schoolhouse and settler's cabin documented by the 2005 update; plantation grounds and gardens |
-| Coordinate source and scope | The 1974 nomination's description of significance records a single center point in degrees-minutes-seconds — 35° 13′ 14″ N, 89° 45′ 05″ W — converted to decimal degrees in this entry's locator as a format transcription of the printed point (35.220556, -89.751389). A 2005 update carries UTM figures as well (Zone 16, Easting 782300, Northing 3901200, as printed in the packet); the 1974 point is the locator's basis. |
+Davies Manor Historic Site is in Bartlett, in Shelby County. The association lists the historic front gate at **9336 Davies Plantation Road** and a second approach at **3570 Davieshire Drive**, through the Hillwood parking area. Its museum is seasonal, usually early April to mid-December; use the [association’s current visitor page](https://daviesmanor.org/plan-your-visit) for the exact dates. The original locator below remains the legacy catalog and historic point, not entrance coordinates. The former sharecropper's cabin and the commissary are distinct from the two nineteenth-century cabins the association says were moved here in 2006. It also describes a schoolhouse subsequently added to the grounds. Don't read every building as an original feature in its original spot.
 
 ## 5. Public progression
 
-- Anchors the wave's west end: Memphis's plantation-house record against Nashville's downtown cluster and the east-Tennessee houses, the state's settlement story told in one log house.
-- Pairs with Cragfont in this wave — two planter houses of the same generation, one log and one stone, at opposite ends of Tennessee.
-- The dogtrot form itself is the progression: cabin, breezeway, second story, porch — the standard frontier-to-planter sequence preserved in a single building's walls.
+During a published opening, begin with the house tour. Look from the log wall back toward the route in and out of the rooms. Then read the museum's slavery and sharecropping exhibit and take the museum’s self-guided grounds walk if open. If a building is closed, use the outside interpretation rather than assuming the site offers access inside each outbuilding. The public museum stops at the association's marked grounds; the historic farm was larger.
 
 ## 6. Gaps and conflicts
 
-- **Build date is a bracket, not a year:** the nomination dates the dogtrot nucleus to about 1831–1836. This entry prints the bracket; any source giving a single year is going past the nomination.
-- **Two coordinate records exist:** the 1974 nomination's DMS center point and the 2005 update's UTM figures. The locator converts the 1974 point; both records are named in §4 so the basis is auditable.
-- **The 1850s enlargement's exact campaign dates** are given by the nomination as William Little Davies's work in that decade; no tighter dating is in the packet.
+The circulated 1807 tradition, a date assigned to a later house enlargement, and the brothers’ documented 1851 purchase are different claims. No exact original construction year or builder is established here. The National Register asset detail gives **March 19, 1975**, not March 7, for listing. The old archive lead is linked for reference; NPGallery custody did not establish federal authorship or reuse rights for that frame. The original structured decimal coordinates are retained as a historical locator, not a surveyed gate or route. Celia's letter does not establish whether the arrangement she asked for went through.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** Davies Manor from its yard: the two-story hand-hewn log walls exposed on the front, weatherboarded gable ends, a tall brick chimney at the right, and the two-story porch on square columns at the left, with lawn chairs on the grass before it. The frame is from the National Register nomination photo set for Davies Manor (NRIS 75001787), held by the National Park Service at NPGallery.
-
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 75001787 — https://npgallery.nps.gov/AssetDetail/NRIS/75001787 (photo set PDF: https://npgallery.nps.gov/GetAsset/114410ee-b0af-427f-8256-45f9b4771941)
-- Photographer: not credited in the nomination photo set
-- Date, as the record supports it: no year prints. The photo set accompanies the nomination record for Davies Manor (listed March 7, 1975; boundary increase 2005); no capture date is stated for this frame in the set as retrieved.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `tn-davies-manor-c5dd47a91a.webp` — 1024 × 830 px, 105,476 bytes, SHA-256 c5dd47a91a2e62edb88105f9aeaece439c21a5c73a39dae601948d7a21c63cff.
-- Print credit: National Park Service, NPGallery — National Register photo set for Davies Manor (NRIS 75001787).
+Davies Manor in 2006. Photograph by **Thomas R Machnitzki**, [original item and CC BY-SA 3.0 license](https://commons.wikimedia.org/wiki/File:Davies_Manor_Shelby_Cty_TN_Outside_2.jpg). Full frame, converted to WebP without cropping; same license. Not proof of current entry conditions. The older National Register image remains available to consult in the [archive packet](https://npgallery.nps.gov/GetAsset/114410ee-b0af-427f-8256-45f9b4771941).
 
 ## 8. Optional observations
 
-Most plantation houses hide their cabin beginnings; Davies Manor wears its own on the front wall. That exposed log face is the reason the stop works — the whole economic arc of the early county, from dogtrot to manor, is legible without going inside.
+Notice which rooms carry the oldest-looking fabric and which parts visitors can read only with interpretation. Then give a little more time to a name from the labor record. In Celia's case, the letter supports her request to stay near her parents, not a guess at her voice or what happened next.
 
-## 9. Source packet
+## 9. Sources
 
-- National Register Nomination, Davies Manor, NRIS 75001787 — National Park Service, NPGallery (listed March 7, 1975), with the 2005 boundary-increase update and the nomination photo set.
-- Davies Manor Association (daviesmanor.org) — current museum hours and grounds.
+- [MTSU Center for Historic Preservation, Davies Manor structure and preservation report](https://irp.cdn-website.com/2c253136/files/uploaded/Final-Davies-Manor-Report-with-All-Elements.pdf): deeds and family chapters, Christmas 1863 letter and source note, preservation history, field assessment and historic photographs.
+- [National Register listing 75001787](https://npgallery.nps.gov/AssetDetail/NRIS/75001787), official listing date and nomination.
+- [Historic American Buildings Survey TN-183](https://www.loc.gov/item/tn0130/), documentation and comparative views.
+- [Davies Manor Association, plan your visit](https://daviesmanor.org/plan-your-visit), current public program and entrances.
 
 ## 10. Structured locator
 

@@ -2,17 +2,23 @@
 OK OP01 · Draft for Dash · November 20, 2026 · Quiet witness only
 
 ## 1. Trip gate
-**Washita Battlefield National Historic Site visitor center only, 18555 Hwy 47A, Ste. A, Cheyenne, OK 73628.** National Park Service lists daily 8 a.m.–4:30 p.m. Central, closed Thanksgiving (Nov. 26, 2026), Dec. 25 and Jan. 1. Use signed visitor parking and paved approach; center is listed as accessible, with an elevator. No reservation for ordinary museum access. Recheck operating notices before travel. This entry includes no overlook or outdoor trail. [1–3]
+**Washita Battlefield National Historic Site visitor center only, 18555 Hwy 47A, Ste. A, Cheyenne, OK 73628.** National Park Service lists daily 8 a.m.–4:30 p.m. Central, closed Thanksgiving, December 25, 2026, and January 1, 2027 as listed. Use signed visitor parking and paved approach; center is listed as accessible, with an elevator. No reservation for ordinary museum access. Recheck operating notices before travel. This entry includes no overlook or outdoor trail. [1–3]
 
 **Visitable anchor:** Washita Battlefield NHS visitor center, signed public parking and short paved approach; indoor public galleries only, no historic village route.
 
 ## 2. The story
-**The Tribes describe what remembrance asks of a visitor.** At the 2018 commemoration, Max Bear, Historic Preservation Officer for the Cheyenne and Arapaho Tribes, distinguished hallowed ground from a place of prayer: “It is not sacred ground, it is hallowed ground.” The Tribes' newspaper reports him describing Washita as a reminder of pain and distrust for descendants, some of whom could not bring themselves to visit. His words frame why reading at home is a complete option, not a lesser version. [4]
+### What Max Bear asked people to hear
 
-**A village, not only an Army report.** The Tribal Tribune centers Cheyenne families, including their loss of relatives, homes and provisions in the November 27, 1868 attack on Black Kettle's village. The historic site's federal name includes “Battlefield”; the Tribal Tribune records “Washita Massacre” as another name and reports Donald Fixico's account that many Cheyennes reject the word “battle.” A federal document transmitting official correspondence identifies the attack as November 1868, which it distinguishes from an erroneous year in the congressional request. Its Army terminology is evidence of the government's record, not the last word on what happened to families. [4,5]
+At the 2018 commemoration of the Washita Massacre, Max Bear stood up near the end of a symposium to make a distinction. Bear, the Cheyenne and Arapaho Tribes’ historic preservation officer, had heard speakers call the site sacred. He called it hallowed instead and explained that sacred ground was where people went to pray. For some descendants, he told the gathering, the pain and distrust tied to Washita made it a place they could not bring themselves to visit. [4]
+
+That makes a difference to how you read the sign outside the visitor center. The federal name says “Battlefield.” The Tribal Tribune reports historian Donald Fixico explaining why many Cheyenne people call it a massacre. It also keeps in view whose home this was: a Cheyenne village led by Black Kettle. The U.S. Army attacked the village. Families lost relatives, homes and the provisions they lived on. A federal file preserves what the Army wrote; it does not speak for those families. [2, 4–5]
+
+There was more than one way to take part in the commemoration. Thurman Starr, a Cheyenne chief from Hammon, told the Tribal Tribune that he brought relatives to pay respects and teach his family what happened. Bear’s account leaves room for people who chose not to come at all. Read those two accounts together. No visitor needs to retrace a route to take either of them seriously. [4]
+
+The public visitor center is a place to read and reflect, not the village ground itself. An ordinary visit can stop at the exhibits. The Tribal Tribune’s reporting is also a place to start from home. [1–4]
 
 ## 3. Then / now
-The 1868 village and today's NPS exhibit building are distinct. The visitor center interprets the attack and its context with displays, art and other materials. Do not infer that the 2018 commemorative exhibits are still installed or that a past commemorative walk grants access today. [2,4]
+The historic village and today's NPS exhibit building are distinct. The visitor center interprets the attack and its context with displays, art and other materials. Do not infer that the 2018 commemorative exhibits are still installed or that a past commemorative walk grants access today. [2,4]
 
 ## 4. What's still there
 - **Public interpretation:** the signed NPS visitor center, designated public parking and paved paths to the entrance; use public galleries only. [1–3]
@@ -22,16 +28,10 @@ The 1868 village and today's NPS exhibit building are distinct. The visitor cent
 One short indoor witness stop, or read remotely. Start with Bear's distinction, then read the Tribal Tribune account beside the federal document's differing terms. End with the reported difficulty of returning to the place, not a reconstruction of the attack. [4,5]
 
 ## 6. Honest gaps and conflicting dates
-No total is adopted here: accounts count different groups and the Tribal Tribune coverage includes varied estimates. Federal request year and reply year differ; 1868 is corroborated by the Tribe's publication and NPS. The Tribal Tribune is a Tribe-published account of the 2018 commemoration, not itself an 1868 eyewitness transcript. No first-person village testimony, precise event footprint or date-specific exhibit inventory established. [2,4,5]
+The Tribal Tribune reports a commemoration, not eyewitness testimony from the village. The federal file has its own terminology and an inconsistent date heading. No precise event footprint, headcount, or current exhibit inventory is asserted. [2, 4–5]
 
 ## 7. Photo record
-**Candidate W1 — HOLD, not for release**
-- Item/repository: Tribal Tribune article first photograph, `tipi.jpg` (no formal archive accession found).
-- Exact published credit: “Photo by Tim Burk.”
-- Subject/date: preparation for the 2018 visitor-center commemoration, not an 1868 photograph or original village scene.
-- Rights: no open license established; permission not obtained.
-- Pixel inspection: direct image retrieval returned cache miss; caption read, pixels not verified.
-- No verified matched current frame or Photo Point. No image reproduced or generated. [4]
+Proposed first photo: National Park Service’s credited exterior of the exact modern visitor center, public domain. Not a historic image or a view of the village ground. The separately credited Tribal Tribune commemoration photograph is not included (reuse not verified). No Photo Point. [4, 6–7]
 
 ## 8. Candidate finds
 None. Reflection only: no photo prompt, task, hunt, score, reenactment or disclosure of sensitive locations.
@@ -42,6 +42,9 @@ None. Reflection only: no photo prompt, task, hunt, score, reenactment or disclo
 3. https://home.nps.gov/waba/planyourvisit/basicinfo.htm
 4. https://cheyennearapahotribaltribune.wordpress.com/2018/12/04/oklahoma-historical-society-in-partnership-with-nps-host-a-150th-commemoration-of-battle-of-the-washita/
 5. https://www.govinfo.gov/content/pkg/SERIALSET-01425_00_00-025-0240-0000/pdf/SERIALSET-01425_00_00-025-0240-0000.pdf
+
+6. https://www.nps.gov/waba/index.htm/index.htm (credited visitor-center exterior)
+7. https://www.nps.gov/aboutus/disclaimer.htm (NPS image-use policy)
 
 ## 10. Locator record
 - Stable site name: Washita Battlefield National Historic Site Visitor Center

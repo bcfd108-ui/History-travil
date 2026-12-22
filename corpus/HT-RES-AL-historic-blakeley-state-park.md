@@ -1,13 +1,11 @@
 **Trip gate — Checked November 21, 2026. Research reading / NO-ANCHOR. Historic Blakeley Authority posts annual 8 a.m.–dusk park access with weather and site boundaries in effect. The historic town, fortifications and nearby shoreline overlap this protected landscape. A separately verified, normally open non-battlefield interpretation room was not established. This dossier gives no physical itinerary, public-interior claim or directions. [1–3]**
 
 ## 2. Story
-**Historic Blakeley State Park / Fort Blakely · Research draft · Quiet reflection · Fred**
+The old courthouse at Blakeley is down to its foundations. A shelter covers the remains; the building-shaped frames at Washington Square are modern. The distinction matters. One is what a river town left behind, and the others help you imagine the streets that are gone. [2–3]
 
-The park preserves two histories that overlap in the ground. Blakeley was chartered by the Mississippi Territory in 1814. The park describes a commercial town with a newspaper, builders and steamboat work and a contraction after the 1820s that it attributes to economic factors and repeated yellow fever. The old Baldwin County courthouse and jail foundations date from around 1820 in the operator's guide. By 1865 the town was still the county seat but had lost much of its earlier population. The park identifies colonial and Indigenous evidence in the wider landscape. No burial or cultural-site position is published here. [2–3]
+Blakeley began as a trading town in 1814. A newspaper and steamboat work kept it busy for a time. Business declined and yellow fever returned more than once. The town kept the county seat into the Civil War, long after much of its population had gone. [2–3]
 
-In March 1865 Confederate Captain George Shortridge Jr. described Blakely to his family as a “wild romantic looking spot,” in the edited transcription printed by his former university chapter. He wrote before he and other men of the 62nd Alabama Infantry were captured. T. Semmes Favrot identifies the source manuscript in the Shortridge family papers at the Briscoe Center and discloses minor spelling and punctuation changes. This is a transcript quotation. [4]
-
-At the same place, men of the United States Colored Troops did the work of a siege and the final attack. A. Watson Webber's April 11 report places the 51st U.S. Colored Infantry at the front from April 2, except for a relief before the final fighting. His report praises “the officers and men of my command” and records unnamed suffering alongside that praise. The printed footnote acknowledges that the detailed list of two enlisted men killed and other casualties was omitted from the transcription of the official record. On April 9 Alexander S. Millard wrote of the assault and surrender. Auburn's diary transcription is separate from the federal command report. Both can be read without translating the ground into an itinerary. [5–7]
+A different record survives from April 1865: Colonel A. Watson Webber's report on the 51st United States Colored Infantry. He wrote it at Blakeley two days after the fort fell. He praised the officers and men he commanded. The printed edition gives their regiment's name but leaves out the detailed casualty list. The men were there; this account does not give a reader all their names. [5, 7]
 
 ## 3. Then and now
 The surviving resources include earthworks and foundations. The operator distinguishes the early courthouse site from the later Civil War works, and calls the visible building outlines at Washington Square interpretive “ghost structures.” They represent earlier construction. The Alabama Legislature established Historic Blakeley Authority in 1981. [2–3]
@@ -29,6 +27,8 @@ No physical progression. Read Shortridge's March account, Webber's April officia
 ## 7. Historical photo records
 Historical photograph slot empty. The Army Corps of Engineers 1865 works plan in Library of Congress item lva0000157 is a cataloged map, not a photograph. It was identified as a research candidate only. No georeferencing or image adoption. [8]
 
+**Proposed first photo (modern):** Carol M. Highsmith’s March 2010 infrared photograph shows woods in Historic Blakeley State Park. It does not identify a feature of the town or fort. [9–10]
+
 ## 8. Optional observations
 Research reading and quiet reflection. No visitor contribution or photography prompt.
 
@@ -41,6 +41,9 @@ Research reading and quiet reflection. No visitor contribution or photography pr
 6. https://content.lib.auburn.edu/digital/collection/civil/id/26043/
 7. https://www.nps.gov/civilwar/search-battles-detail.htm?battleCode=al006
 8. https://www.loc.gov/item/lva0000157/
+
+9. Library of Congress, Carol M. Highsmith, Historic Blakeley State Park, March 20, 2010 (LC-DIG-highsm-05864) — https://www.loc.gov/item/2010637700/
+10. Library of Congress, Highsmith archive rights — https://wwws.loc.gov/rr/print/res/482_high.html
 
 ## 10. Structured locator
 - Stable site name: Historic Blakeley State Park / Fort Blakely

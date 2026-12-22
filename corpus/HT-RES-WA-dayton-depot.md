@@ -1,74 +1,36 @@
-**1. Trip gate — Dayton Historic Depot, 222 E. Commercial Avenue. November museum Wed–Sat 11 a.m.–4 p.m., holiday exceptions. Operator pages disagree on Dec 24. Use the museum or public sidewalk on Second Street; weather and rail access are unverified. [1,2,4]**
-
 # Dayton Historic Depot · The stationmaster’s temporary office
 
-Washington · OP01 · Research draft for Dash · November 18, 2026, Pacific
+Washington · OP01 · Research draft for Dash · Story and first photograph revised December 14, 2026
+
+## 1. Trip gate
+The Dayton Historic Depot Museum is at **222 E. Commercial Avenue, Dayton, Washington**. The museum posts Wednesday–Saturday hours: 10 a.m.–5 p.m. May through September, and 11 a.m.–4 p.m. October into late December and February through April. January is closed. Check the holiday notice before counting on a late-December visit. Use the signed museum approach or the public sidewalk on Second Street, not the tracks. [1–2,4]
 
 ## 2. The story
-A depot is a place where movement depends on paperwork, weighing, communication and labor. Dayton's preserved building makes that system legible at human scale. The operator traces its origin to an 1881 rail connection serving an agricultural town, initially at a different site beside the Touchet River. [1]
+In 1899, Dayton stationmaster Hindle kept doing business in a furniture car while a pair of horses helped move his office downtown. A capstan supplied the pull and logs served as rollers under the two-story depot. The nomination traces the temporary office to the May 20 *Columbia Chronicle* and says the building reached its new location by July 1. [4, p. 11]
 
-The strongest named work evidence recovered is in the state-hosted federal nomination's transcriptions and citations to the **Columbia Chronicle**. It identifies **C. A. Hayden** as the first stationmaster and describes his upstairs living quarters. In 1899, **Agent Hindle** reportedly continued business from a furniture car while the depot was relocated. The latter account cites the newspaper's **May 20, 1899** issue. The issue itself has not been collated; the claim is primary newspaper evidence mediated through nomination research, not a directly read newspaper facsimile. [4]
+The depot had stood beside the Touchet River since the railroad reached Dayton in 1881. That location made sense when the company needed timber brought down from the Blue Mountains to build trestles. It was less convenient for farmers and merchants by the time a competing line reached Commercial Street in 1889 and offered cheaper grain shipping. The old railroad eventually laid track downtown too. Moving the station put it closer to the customers it was trying to keep. [1,4]
 
-The short source phrase **“occupied by agent Hayden”** ties the working building to a household. Do not invent Hayden's family composition or quote an unlocated employee diary. The same nomination records Chinese and white workers preparing the yard, but does not supply individual Chinese workers' names in the checked passage. Their labor belongs in the story; identities must not be fabricated. [4]
-
-The museum's digital archive lists **Gladys's Christmas travel plans, 1938**, and **Blanche's travel and plane-ride correspondence, 1938**. These are promising named traveler records, but their contents were not accessible in the retrieved page. No journey, fare or depot connection is inferred from the titles alone. [5]
-
-Only part of the station came downtown. According to the nomination, a two-horse capstan hauled the two-story portion on rollers in May 1899. The narrative cites the July 3 *Columbia Chronicle* for arrival by July 1. A smaller baggage room received a Fairbanks platform scale; the old freight room went separately a block west. The nomination traces the consequence upstairs, where what it describes as a three-bedroom home became two bedrooms. Moving the depot changed a household as well as the price and convenience of sending freight. [4, pp. 3, 11]
+The whole building didn't make that trip together. The old freight room went a block west. A smaller room went onto the rear of the relocated depot and received a Fairbanks platform scale. The move changed the floor upstairs too: what period accounts described as a three-bedroom stationmaster's home became a two-bedroom home. C. A. Hayden, the first stationmaster, had lived above the same station at its earlier site. At Dayton, a change in what the railroad needed downstairs could change the space a family had upstairs. [4, pp. 3, 11]
 
 ## 3. Then / now
-**Then:** Passenger waiting, freight handling and staff accommodation met in one building. Competition between railway companies reshaped where travelers and businesses met the trains. [1]
-
-**Now:** A museum with interpreted rooms and changing exhibits. A 2023 regional museum booklet describes a freight scale on the main floor and a gallery upstairs in former stationmaster quarters. That dated description does not establish current scale operation, exhibit placement or accessible circulation. [6]
-
-The interpretive focus should be work continuing during disruption: the business could move temporarily into a railcar while the station itself changed location. The building's survival does not make today's tracks or yard a visitor attraction.
+The office, waiting room and place where baggage was weighed belonged to the same workday. The museum preserves an agent's desk and a ticket window, and identifies the built-in scale in the rear room. The former living rooms upstairs now serve in part as gallery space. The old riverside site is not the museum address, and the present building's freight wing is not the original one moved separately in 1899. [1,4]
 
 ## 4. What's still there
-- **Authorized museum:** Visitor spaces during actual opening, with current staff direction. [1–2]
-- **Public-facing exterior:** Use legal sidewalks and designated museum approach only; exact doorway and parking access remain unverified.
-- **Museum caboose:** Operator describes a Union Pacific donation in 1992. A donated display is not blanket permission to board or climb it. [1]
-- **Rail ground:** No right-of-way, platform-edge, track, yard or bridge access established. No active/inactive rail status is inferred from this historical research.
-- **Other museums:** Boldman House has different hours and a different address. It is not a substitute entrance or additional stop authorized here. [2]
+- Museum rooms: visit when open and follow posted access. Do not operate the scale or other artifacts without permission. [1]
+- Balcony, gables and depot sign: visible from the lawful public approach; the photograph doesn't establish a route.
+- Park caboose: the operator describes interior tours during special events, not routine access. Stay off the railway and rolling stock. [1,4]
 
-**Permanent entrance rule: a historic road or district pin is not a public entrance.** No track photographs, rail walking or shortcuts across railway land.
-
-## 5. Trip-shaped stop progression
-Conditional interpretive order, not a route:
-1. Check the operator's opening/holiday notice and actual public approach.
-2. At the museum's authorized entrance, distinguish this building from its earlier location and from the neighboring railway.
-3. Within permitted visitor rooms, connect waiting, weighing and administrative work. Do not operate artifacts without permission.
-4. Read the named stationmaster evidence and mark its newspaper-transcription limitation.
-5. **Strongest ending:** Consider the temporary furniture-car office: a building could be moved while the human obligation to keep business going remained. This is editorial interpretation, not a verified current tour script.
-
-If closed, use the published account remotely rather than circling the tracks to obtain a view. No completed visit or physical find claimed.
+## 5. A short visit
+Start with the depot's balcony from the public approach. Inside, if open, look for the ticket window and floor scale. Someone at the window could deal with a traveler while a load was being weighed farther back. Then look at how close the upstairs rooms were to both. If the museum is closed, read the furniture-car account without looking for a way onto railway property. [1,4]
 
 ## 6. Honest gaps and conflicting dates
-- **Move date:** Detailed nomination narrative supports **1899**, while the NPS 2017 evaluation summary says **1889**. Retain the inconsistency; do not silently copy the summary. [4,7]
-- **Register history:** The 2017 approval is additional documentation augmenting a 1974 listing, not the building's first recognition. [7]
-- **Hours:** Chamber material puts October in summer hours; current operator puts it in winter. Use operator evidence. Christmas Eve wording still conflicts internally. [1–2,8]
-- **Primary source gap:** Chronicle citations are located, but original issue scans and employee payroll/rosters remain unread. Transport correspondence titles do not establish contents. [4–5]
-- No employee oral recording, contemporary visitor photograph, exact historical camera station or current rail access authorization obtained.
-- The surrounding Indigenous history requires appropriate Tribal-published evidence before a local cultural narrative is added. The railway account does not establish empty land or erase earlier use.
-
-The Columbia County Rural Library District links the digitization project and identifies its in-person newspaper holdings. Its online archive index opened, but no May 20 or July 3, 1899 issue image was retrieved. The newspaper references above therefore still come through the nomination. [4,10]
+The detailed nomination and museum support 1899 for the relocation; a 2017 evaluation summary says 1889, the year the competing line reached downtown in the detailed narrative. Keep that discrepancy visible. The cited newspaper facsimiles and employee records were not read directly. Christmas Eve wording has differed across operator pages; do not infer an opening that day. The locator is a property reference, not a doorway or camera position. [1–2,4,7,10]
 
 ## 7. Photo record
-**Verified documentary series:** Federal nomination photo log names **Tamara Fritze**, **August 25, 2016**, with **19 photographs**. Useful reference: **photo 4 of 19, south façade**. File downloaded and its text/photo log read; original full-resolution camera files and a field match were not obtained. [4]
+First photograph: Steven Pavlov’s May 30, 2009 exterior of the depot at its present location, showing the balcony and Dayton sign. CC BY-SA 3.0; full frame converted to WebP under the same license. The archival nomination pictures are reference only, not cleared for this use. Neither the archived railway-side composition nor this modern frame is an invitation to enter rail property. [4,11]
 
-**NPS asset identifier:** **2638b73c-25e1-4bb6-bb1f-3c3ed010b882** is the documentation bundle, not an invented photograph accession. [7]
-
-Rights: **not cleared**. A photograph in a federal nomination is not automatically public domain. Photographer credit, original file and item-level reproduction terms remain separate checks.
-
-**Historic photographs, nomination pp. 25–27.** Page 25 shows the station at its earlier site; the caption qualifies whether one image depicts the first train. Page 26’s upper frame shows the newly moved depot in 1899, looking west. The upper window sits between the balcony posts beneath the arched gable. The lower freight wing recedes behind the two-story section at right. Page 27 contrasts the broad south front around 1900 with a 1941 north-side view across tracks. The reproduced 1899 and 1941 frames were visually inspected. [4]
-
-**Photo Point — APPROXIMATE, 1899 frame only.** Use the public sidewalk parallel to Second Street east of the depot and face generally west toward its balcony and arched gable. The nomination locates that sidewalk on the east and the railway along the north. The balcony end, upper gable and receding wing support the side and facing. This is a present comparison point; the original foreground included rail, and the exact lens position is unknown. Confidence high in general facing, moderate in the public comparison area, low in exact position. No waypoint or track crossing. No repeat point for the north-side photograph. [4, pp. 3, 26–27]
-
-## 8. Candidate finds
-Dormant, non-scored observations for an authorized visit:
-- Find an interpreted distinction between passenger work and freight work. Answer key:
-- Compare a displayed transport object with its actual label rather than assuming its age or use. Answer key:
-- Look for interpretation distinguishing former living space from public working rooms. Answer key:
-
-No climbing rolling stock, handling signals, entering tracks or photographing staff as proof. Field checks and operator rules precede any activation.
+## 8. Optional observation
+Compare the small ticket-window exchange with the large floor space needed to weigh freight. No task, contribution, or marked repeat-photo position.
 
 ## 9. Source list
 [1] Museum operator, specific depot page: https://daytonhistoricdepot.org/museums/the-historic-depot-museum/
@@ -82,6 +44,8 @@ No climbing rolling stock, handling signals, entering tracks or photographing st
 [9] NPS current catalog: https://npgallery.nps.gov/AssetDetail/NRIS/100000944
 
 [10] Columbia County Rural Library District, digitized newspaper project and access to remaining issues. https://ccrld.org/newspaper-archive/
+
+[11] Steven Pavlov, photographer and rights grant: https://commons.wikimedia.org/wiki/File:Historic_railway_depot_in_Dayton,_WA.jpg
 
 ## 10. Locator record
 

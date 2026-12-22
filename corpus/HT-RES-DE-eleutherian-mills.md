@@ -1,69 +1,65 @@
-# Eleutherian Mills, the du Pont black powder works on Brandywine Creek
+# Eleutherian Mills: A school day on the Brandywine
 
-Labeled research draft · On Old Ground · Delaware · New Castle County · December 2, 2026 Pacific
+On Old Ground · Wilmington vicinity, New Castle County, Delaware
 
 ## 1. Trip gate
 
-The visit is the original du Pont industrial community on the west bank of Brandywine Creek, on Delaware Route 141 at the Brandywine Creek Bridge north of Wilmington: the family house above the bank, the first office and barn, and downstream the Upper and Lower Hagley Yards where twenty-one powder mills still stand between the creek and the millrace. This entry compiles to Eleutherian Mills as its own National Register record (NRIS 66000259), maintained at nomination by the Eleutherian Mills–Hagley Foundation as a museum complex. It is Brandywine gunpowder ground — a different record and theme from the held Wilmington Harlan & Hollingsworth shipyard entry, which this wave does not touch (see §6).
-
-**Trip gate:** Go for the founding ground of the du Pont company — the one place where the house, the office, the dam, the race and the powder yards of a 120-year black powder works can all be walked in a single visit.
+At Hagley, the house and garden on the hill tell one side of the story. Walk or ride down toward the river and you get another: stone mill buildings, a lane where people went to work, and the hill where some of their children went to school on Sundays. Start at the museum's visitor entrance, 200 Hagley Creek Road, not at the old highway-bridge location in the historic register. These are parts of a museum visit, not directions into the grounds from the nearest road.
 
 ## 2. Story
 
-Eleuthère Irénée du Pont learned powder-making in France — apprenticed to Antoine Lavoisier, director of the French gunpowder industry, and trained at the arsenal at Essonne. The family emigrated in 1799, landing in America on January 1, 1800; Irenée, having seen the poor quality of American powder, went back to France for backing, machinery and technique, with the French government's sanction. He surveyed many sites and chose the Brandywine: a 95-acre tract where Jacob Broom's mill had burned in 1797, leaving a dam standing, on a creek already famous for flour milling and waterpower.
+Sunday mattered on this stretch of the Brandywine. During the week, children in local mill families might have work of their own, in the household or at an industrial job. On Sunday they could go to the Brandywine Manufacturers’ Sunday School. Its organizers offered lessons in reading, writing and arithmetic as well as religion. It was free and not tied to one denomination. The week that made a Sunday school useful also made it necessary: an ordinary school schedule was not a given in a household that depended on everyone’s work.
 
-Within the first year, 1802–03, Irenée built the greater part of his powder refinery and the family house, "Eleutherian Mills," on the hill above it, completed by August 1803 — a two-and-a-half-story stuccoed stone house whose symmetrical wings were added by his son Henry. For 120 years, 1803 to 1921, the mills served as the original blackpowder works and industrial center of E. I. du Pont de Nemours & Company. The industrial heart moved downstream: the Upper Hagley Yard, acquired in 1812, holds the majority of the remains — twenty-one mills that performed every operation of powder manufacture, from purifying charcoal, sulphur and saltpetre to crushing and mixing the ingredients. The mills were engineered against their own product: heavy stone walls on three sides, light roofs and streamside facades, so the force of an accidental explosion would vent harmlessly across the water. Many were built in pairs around a central water wheel — the Birkenhead Mills (1822–24), whose reconstructed wheel again drives ten-ton cast-iron roll wheels, and the Eagle Roll Mills (c. 1886), worked by turbine. The first company office, used from 1837 to 1892, the 1856 machine shop, the narrow-gauge powder railroad along the race, and the Hagley dam complete the yard as nominated.
+Éleuthère Irénée du Pont put the school on his property in 1817 and appointed his daughter Victorine du Pont Bauduy as superintendent. Before it had its own building, lessons took place upstairs at the Hagley cotton mill. The state marker puts that arrangement between 1817 and 1823. Picture the difference the records actually let us see: a room in a working mill being used for teaching, then a dedicated building on Workers’ Hill. We do not have to imagine the words of a child climbing the stairs to understand what it meant to fit schooling around the workweek.
 
-In 1952, on the 150th anniversary of the concern, the du Pont Company created the Eleutherian Mills–Hagley Foundation and donated 185 acres; the nomination records the several mills, residences and associated structures maintained by the Foundation as a museum devoted to American technological and industrial history. Areas of significance as nominated: Commerce and Industry; specific dates 1803–1921.
+The school is a good place to begin a story that is otherwise easy to tell entirely from the founder’s house. Du Pont and his family came from France. He settled on the Brandywine in 1802, on ground where earlier industry had already used the stream for power. The family home acquired the name Eleutherian Mills, as did the enterprise around it. Industrial buildings went up below; the works later extended downstream into Hagley. From the family residence, the proximity of home and work is easy to grasp. They were close in distance, not alike in comfort or power.
+
+A row of stone mill buildings does not tell you how many different jobs the place required. Hagley’s archive notes carpenters, stonemasons, machinists, blacksmiths, teamsters and bookkeepers alongside the people working directly in the powder yards. Boardinghouse keepers were part of the neighborhood too. An employee’s family needed more than a wage to live here: it needed a place to sleep, food to buy or prepare, and people to look after children. Some of that work left little paper. The company did not preserve a comprehensive set of employee records, so the museum's researchers follow names through other documents rather than offering a complete roster.
+
+It helps to look beyond the company name on the museum map. Breck’s Mill, the stone building in the lead photograph, was a woolen mill. The landmark documentation includes it in the lower part of the landscape, and it also has a separate National Register entry under Breck’s Mill Area. It is neither the schoolhouse nor a powder mill. Think of the creek as a shared source of work for different enterprises, not a river that existed to serve one company. Water ran past the buildings before there was a DuPont Company and was useful to other manufacturers while DuPont grew.
+
+One of the best records of who lived by this river comes from much later. Beginning in the 1950s, Hagley staff recorded people who had worked in the valley or grown up there. In the archive is a 1901 photograph of a woman identified as Mrs. Maxwell at the kitchen stove in her home on Wagoner’s Row, a neighborhood where many yard workers lived. The photograph does not tell us what she was saying or what she cooked. What it does show is a person at home, doing work outside the place the company photographed and listed as its works. That is valuable evidence about a mill community, even if it does not come with a payroll record.
+
+The original DuPont powder works closed in 1921. The museum grew out of preservation efforts decades later, when the industrial buildings and company landscape had already passed out of ordinary use. What survives is substantial but incomplete. The buildings are not one frozen moment when the school, works and every dwelling all looked the same. The earlier classrooms and later worker memories belong to different generations. The interest is in putting those generations back on the same ground without making them contemporaries.
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry is the photo set's Breck's Mill view: the stone woolen mill in the Lower Hagley Yard, its northern and western elevations and tall tower, photographed in 1971 with the negative filed at the Historic Sites Survey in Washington. Breck's Mill — acquired early in the nineteenth century by Alfred Victor du Pont and operated as a woolen mill — is the downstream end of the nominated complex, across the road from Walker's Mill and below the Charles I. du Pont residence of 1823. The nomination's own then-and-now is structural: nothing remains of the original mills that stood beneath the family house on the river bank, and an ornamental garden is planted over the refinery ruins — the survival is at Hagley, not at the founding site itself. Later change is outside this record.
+Visitors can still compare the scale of a house on Workers’ Hill with the founder’s estate and the industrial buildings at the water. Hagley interprets the Gibbons House as the home of a yard foreman, not as a cross-section of what every worker could afford. The building once stood in a row of workers’ homes; looking at it alone today can leave the wrong impression of how isolated the original household was. The school building is another stop on the hill. The cotton mill’s former classroom and the schoolhouse are not the same room or the same building.
+
+The 2011 photograph below shows the stone wall and red doors of Breck’s Mill. It does not show the founder’s house, the school, or today's museum entrance. The older 1971 nomination photograph remains a historical comparison. There is no reason to call the later view an improvement unless it helps a visitor identify the actual building and understand what it was.
 
 ## 4. Surviving features and access
 
-| | |
+| Field | What the record supports |
 | --- | --- |
-| Stable site name | Eleutherian Mills |
-| Street address | On Delaware Route 141 at Brandywine Creek Bridge, north of Wilmington (Greenville) |
-| Town | Greenville |
-| County | New Castle |
-| Present use | Museum complex (as nominated) |
-| What survives | The Eleutherian Mills residence (1803, wings added by Henry du Pont) with its barn and the first company office (used 1837–1892); the Upper Hagley Yard's twenty-one powder mills between the Brandywine and the millrace, including the Birkenhead Mills (1822–24) and Eagle Roll Mills (c. 1886); the 1856 machine shop; the Hagley dam; the Henry Clay Mill (1814–15), housing the museum; Breck's Mill and Walker's Mill in the Lower Hagley Yard |
-| Coordinate source and scope | The nomination's §10 UTM references are garbled in the scan and cannot be reduced to a single decimal pair; no coordinates are printed in this entry's locator. The landmark boundaries are coterminous with the Foundation boundaries as the nomination's verbal description gives them, including the separately owned Charles I. du Pont residence in the southeast corner. |
+| Historic property | Eleutherian Mills, National Register record 66000259 |
+| Current visitor entrance | Hagley Museum, 200 Hagley Creek Road, Wilmington, DE 19807, specified by museum |
+| What to look for | Du Pont family estate, mill buildings along the river, Workers’ Hill, the Sunday school and the Gibbons House; Breck’s Mill is a separately documented former woolen mill |
+| Access boundary | Ticketed museum access on its visitor routes; private vehicles stay by the visitor center. Check the operator for the buildings and areas open that day. No independent public access into Breck’s Mill is claimed. |
 
 ## 5. Public progression
 
-- Start at the family house on the hill — Eleutherian Mills itself, above the garden that covers the first refinery's ruins.
-- Descend to the Upper Hagley Yard: the paired roll mills along the race, the machine shop, and the powder railroad's narrow-gauge track between race and mills.
-- Finish downstream at the gates lettered "1802 — DuPont de Nemours — 1902" and the Lower Hagley Yard: the Henry Clay Mill museum, Breck's Mill — the adopted photograph's ground — and Walker's Mill across the creek.
+At the visitor center, check which parts of Workers’ Hill and the estate are open and ask about the museum’s transportation on the day. If the school and Gibbons House can be visited, see them before going to the estate: it makes the contrast in scale and purpose easier to see. Use the museum map for the riverfront exhibits. The Route 141 description is a way the historical record identifies the property, not a turn-by-turn approach. The photograph of Breck’s Mill is not evidence of a tour, entrance or public parking at the building.
 
 ## 6. Gaps and conflicts
 
-- **Hold check, stated plainly.** This is Brandywine gunpowder ground north of Wilmington. The desk's held Wilmington entry is the Harlan & Hollingsworth shipyard — a different record, a different theme, different ground. Nothing in this dossier routes around that hold.
-- **Overlapping later records.** The Brandywine Powder Mills District (84000819, 1984) overlaps this Hagley ground under a later record, and a 2019 boundary increase (100004080) rides this record. Neither is compiled here; this entry stands on the 1966 landmark record alone.
-- **The founding mills are gone.** The nomination is explicit that nothing remains of the original 1802–03 mills beneath the house; the entry's survival claims run to the Hagley yards and the residence group, not to the first refinery.
-- The nomination's plat map is dated 1968 and does not show the Foundation's acquisition of Breck's Mill, as the form itself notes; the mill is nonetheless described in the nomination text and is the adopted photograph's subject.
-- Post-nomination change is outside this record.
+No single precise coordinate for the historic place is established by its broad nomination boundary; none has been added. The state marker and landmark registration report different acreage figures for early preservation, which may refer to different tracts or reporting stages; neither is substituted for the current visitor grounds. No complete attendance list for the early school or daily itinerary for any named child is claimed. The 1971 museum-credited photo is now linked as archival evidence only; government hosting alone is not an item-level grant of rights.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** Breck's Mill in the Lower Hagley Yard, northern and western elevations: the stone woolen mill and its tall tower above the Brandywine bank, bare trees, 1971. The frame is a photograph of the National Register nomination photo set for Eleutherian Mills (NRIS 66000259), held by the National Park Service at NPGallery.
+Smallbones, June 21, 2011, [Brecks Mill DE](https://commons.wikimedia.org/wiki/File:Brecks_Mill_DE.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Breck’s Mill, the former woolen mill in the lower Hagley landscape. Full frame resized and converted to WebP.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 66000259 — https://npgallery.nps.gov/AssetDetail/NRIS/66000259 (photo set PDF: https://npgallery.nps.gov/GetAsset/137306ee-6fdf-41a0-861a-ed7e74389fb4)
-- Photographer: Hagley Museum
-- Date, as the record supports it: Dated by the photo set's photograph form: 1971, confirmed 1975, photo credit Hagley Museum; the form describes the view as Breck's Mill, northern and western elevations, negative filed at the Historic Sites Survey, National Park Service, Washington, D.C.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `de-eleutherian-mills-8191600b17.webp` — 1024 × 1265 px, 278,238 bytes, SHA-256 8191600b17189d0bf580882024dec5c03a23b947c8e32f245468509521edf490.
-- Print credit: Hagley Museum, 1971. National Park Service, NPGallery — National Register photo set for Eleutherian Mills (NRIS 66000259).
+## 8. Optional observation
 
-## 8. Optional observations
-
-Powder mills are architecture written by explosions: three walls of stone to hold, one wall and a roof of almost nothing to let go. Walking the Hagley race you read the same sentence twenty-one times — the buildings themselves are the safety manual. That the company's first office, first house and first dam all stand within the same walk makes this the most legible founding site of any American industrial dynasty.
+Stand where the museum route gives you a view of Workers’ Hill. The moved classroom is a useful detail to hold on to: before there was a building set apart for lessons, there was space upstairs at a mill. It makes the ties between work, household and school easier to see than a list of opening dates does.
 
 ## 9. Sources
 
-- National Register Nomination (National Historic Landmark), Eleutherian Mills, NRIS 66000259 — National Park Service, NPGallery, with the nomination photo set (24 pages of photographs and photograph forms). Form prepared by Richard Greenwood, Historian, Landmark Review Task Force, Historic Sites Survey.
+- [Eleutherian Mills National Historic Landmark registration](https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000259_text) and [Breck’s Mill Area registration](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/71000230_text).
+- [Delaware Public Archives historical markers, Eleutherian Mills and Hagley Cotton Mill](https://archivesfiles.delaware.gov/markers/pdfs/NCC-060-18.pdf#page=156).
+- [Hagley’s Sunday school account](https://www.hagley.org/sites/default/files/pictures/hagley-magazine-2020-3.pdf#page=12), [workers’ research guide](https://www.hagley.org/researching-hagley-powder-mill-workers), and [Brandywine oral history archive and Maxwell image](https://www.hagley.org/research/digital-exhibits/brandywine-valley-oral-history-project).
+- [Hagley Museum visitor information](https://www.hagley.org/plan-your-visit) and [the museum’s Gibbons House education material](https://www.hagley.org/sites/default/files/hagley-curriculum-guide-nineteenth-century-day.pdf#page=33).
+- [1971 nomination photo set](https://npgallery.nps.gov/GetAsset/137306ee-6fdf-41a0-861a-ed7e74389fb4), archival reference only.
 
 ## 10. Structured locator
 

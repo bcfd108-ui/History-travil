@@ -16,13 +16,11 @@ Named worker testimony with an independent Las Cruces museum anchor. Reflection-
 
 ## 2. The story
 
-**Directly examined first-person evidence.** **Alejandro Hernández**, interviewed in Spanish by **Hugo Camacho**, **January 12, 2008, Phoenix, Arizona**, is UTEP interview **1347**. The downloadable PDF was retrieved and relevant Spanish transcript passages read, not merely its catalog summary. Audio was not heard. [4][5]
+Before dawn, Alejandro Hernández and the other workers got up to make beans. That is where he begins describing meals in the Spanish-language interview he gave Hugo Camacho in 2008. The men would work in the fields, but first they had to feed themselves. Later, he remembered paying a family for meals and still preparing their own food in the evening. [4][5]
 
-On printed page **13 of 55**, Hernández directly identifies **Las Cruces, New Mexico**, as where he worked for ten years, describing cotton and alfalfa labor. The New Mexico connection is in his testimony; Phoenix is the interview location, not the agricultural setting. [5]
+Hernández put this part of his working life in Las Cruces. He recalled ten years there, working cotton and alfalfa. The interview took place in Phoenix decades later; Phoenix is where he told the story, not where these New Mexico field shifts took place. The years and the meal arrangement are his recollections, not figures checked against a contract or payroll. [4][5]
 
-**Before daylight.** On page **14**, he recalls rising early to prepare food: **“Antes de que amaneciera, nos levantábamos a hacer nuestros frijolitos.”** My translation: before dawn, we got up to make our beans. Later, a family provided paid meals, while workers still prepared their own evening food. [5]
-
-**Original interpretation.** The field shift was only part of the labor needed to sustain a worker. Cooking, paying for meals and keeping relationships alive belong in agricultural history alongside acreage and machinery. This entry's strongest moment is the household task before the paid workday begins.
+When you visit the state farm and ranch museum, it is easy to start with equipment or crops. Hernández’s account gives you another place to start: the pot of beans before daylight, and the hours of work that never made it into a field tally. The museum provides broader agricultural context; the interview is held at UTEP, and no specific Hernández exhibit or historic work site is verified here. [2][4][5]
 
 ## 3. Then / now
 
@@ -72,6 +70,8 @@ On printed page **13 of 55**, Hernández directly identifies **Las Cruces, New M
 
 **Museum photography.** The operator encourages personal photography, but commercial work and special portrait sessions require prior arrangements. No permission request was made. This does not clear rights in a photographed archival image or authorize photographing staff work areas. [2]
 
+**First photo:** AllenS’s May 20, 2008 photograph shows the museum building in Las Cruces, not Hernández’s workplace, living quarters or a current accessible entrance. Public-domain dedication; resized, uncropped WebP conversion. [9]
+
 **Then/now pair:** not verified. **Photo Point (APPROXIMATE):**
 
 ## 8. Candidate finds
@@ -105,6 +105,9 @@ https://www.braceroarchive.org/
 
 [8] Museum attractions and current interpretive scope:
 https://nmfarmandranchmuseum.org/museum-attractions/
+
+[9] AllenS, original museum photograph and photographer’s item-level rights declaration:
+https://commons.wikimedia.org/wiki/File:New_Mexico_Farm_and_Ranch_Heritage_Museum_building.jpg
 
 ## 10. Locator record
 

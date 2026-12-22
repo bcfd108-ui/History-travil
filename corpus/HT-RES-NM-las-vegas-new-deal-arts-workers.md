@@ -14,19 +14,25 @@ The library is a public research setting, not a verified display venue for the n
 
 ## 2. The story
 
-**Named arts worker: Lloyd Moylan.** The community arts organization gallupARTS documents his Federal Art Project commissions, including **The Dissemination of Education at Highlands University's Rogers Hall in Las Vegas, New Mexico**, dated 1938 in its entry. This establishes a specific local connection, not merely a statewide artist list. [4]
+At Carnegie Library, the building tells you what its backers wanted to make public. The red brick, recessed entrance and dome belong to a library paid for with a Carnegie grant and designed by Rapp and Rapp. Walk in during public hours and you're using it for the purpose it was built for. It is not where Lloyd Moylan painted his Las Vegas mural. That job took him to Rogers Hall at Highlands University, and it came from a different idea of what a community ought to pay for. [1,4,7]
 
-The same source reproduces a statement from his Federal Art Project essay: public art **“will bring to the surface much that is growth-provoking in the spirit of humanity.”** Its link identifies the Holger Cahill Papers, reel 5292, frames 0224–0226, at the Smithsonian Archives of American Art. The linked archival images failed retrieval. Thus this is **a named artist's statement reproduced by a community research publisher**, not a manuscript independently read here. [4,5]
+Moylan had already learned how to make a living with a brush. He taught at the Broadmoor Art Academy in Colorado Springs, took on private mural commissions and traveled to Taos for research. He moved to New Mexico in 1934 and set up a studio in Alcalde with another artist, D. Paul Jones. A hotel or theater commission had a particular client. In the Depression, the New Mexico Federal Art Project also hired Moylan for large murals, including two at college campuses and one in a county courthouse. That changed the people he painted for: a student headed to class or a person waiting at the courthouse might see the work without making a trip to see art. [4]
 
-**Original interpretive voice:** Public art is often introduced as something beautiful left on a wall. A labor history starts earlier: an artist needed paid work, a public program commissioned it, and a community became its audience. That changes the meaning of the finished image. It is evidence of a decision that making art counted as work, and that people outside private collecting circles deserved to encounter it.
+At Highlands, the project was called *The Dissemination of Education*. It was a picture about education made for a place where people went to learn. Gallup's arts collection dates it to 1938. The commission matters here for a second reason: its record says who did the work, who provided the job and what institution the picture was made for. It does not say what Moylan took home, how many days he spent on the wall, who helped him or how the people passing through the hall first received it. [4]
 
-No assertion is made that Moylan's pictures provide an authoritative account of the cultures or historical peoples represented in them.
+Try reading the title as part of a work order: someone had to choose the subject, give an artist time and a place to work, and decide that a permanent wall could carry that picture. A watercolor can leave a studio when it sells. A mural stays with the building. A painter can choose how to tell a story, but it is the people who use the hall who keep seeing it. Those everyday encounters were part of what Moylan thought public art could do. In an essay for the Federal Art Project, he argued that it could bring out something in people that would help them grow. Gallup's arts collection quotes the essay and points to it in the Holger Cahill Papers. The original manuscript images were not examined for this entry. [4,5]
+
+That doesn't mean Moylan's way of painting the region spoke for everyone in it. The artist's work and the people portrayed in his work are different sources. His essay tells us what he hoped public art might accomplish; it doesn't tell us whether the people he depicted agreed with him. Nor does the mural record tell the story of the other workers who delivered, cleaned or maintained the places where the public met the art. Their names aren't filled in here. [4,5]
+
+At the library, you can follow a different trail into the past. The City and the University of New Mexico worked together to put digitized interviews with longtime Spanish-speaking residents within reach of readers. Those recordings are not a source for Moylan's contract. They show what a public collection can offer besides a picture of the past: people talking about the places and lives they knew. The City links the interviews from the library page, so you can listen even if the building is closed. [1]
+
+The two buildings are worth keeping separate. Carnegie's grant helped provide a room for readers. A federal arts job put a painter to work at Highlands. One is an ordinary library visit today; the other is a commission you can read about without counting on a door being open. Together they give you something specific to look for in the town's history: not just what was built or painted, but who got paid to make it and who was meant to use it.
 
 ## 3. Then / now
 
 The historical commission is separate from today's permission to enter a building. A surviving mural is not automatically a currently accessible public museum object. This draft does **not** promise entry to Rogers Hall or identify a route to the mural.
 
-The City library predates the New Deal; it is chosen as a public research anchor, not described as a WPA construction or Moylan workplace. Its own historical description gives 1904, while local visitor interpretation gives completion in 1903. That building-date discrepancy is retained rather than resolved by guesswork. [1,6]
+The City library predates the New Deal; it is chosen as a public research anchor, not described as a WPA construction or Moylan workplace. The City gives 1904; the Library of Congress survey records construction in 1903, consistent with local visitor interpretation. That building-date discrepancy is retained rather than resolved by guesswork. [1,6]
 
 New Deal program names and funding mechanisms are not interchangeable. This entry follows the researched artist page's Federal Art Project attribution; no payroll, contract, exact wage or program appointment record was inspected. [4]
 
@@ -60,6 +66,8 @@ If the library is closed, keep the encounter remote. Do not fill the gap with an
 
 ## 7. Photo record
 
+**First photograph:** AllenS’s exterior of Carnegie Library, May 1, 2009. It shows the public reading stop, not the mural, Rogers Hall or Moylan. The photographer’s original is Public domain; full frame converted to WebP. [8]
+
 **Candidate portrait source:** gallupARTS Lloyd Moylan page credits its photograph to the family of **Nello T. Guadagnoli**. [4]
 
 - Exact source page: https://www.gallupnewdealart.org/artist/lloyd-moylan/
@@ -70,7 +78,7 @@ If the library is closed, keep the encounter remote. Do not fill the gap with an
 - Photo Point (APPROXIMATE): blank; portrait and historical mural references do not establish a present public viewpoint.
 - Coordinates: blank.
 
-No photo activated; no existing mural is made a find target.
+The portrait remains held. The library photograph does not make a mural or a campus interior a find target.
 
 ## 8. Candidate finds
 
@@ -99,6 +107,10 @@ All blank. A future public photo tag requires an exact present object, lawful ac
 [5] https://www.aaa.si.edu/collections/holger-cahill-papers-6730/subseries-4-5/reel-5292-frames-0224-0226 — archival destination linked by [4]; retrieval failed with server error; images not inspected.
 
 [6] https://visitlasvegasnm.com/explore/arts-and-culture/ — local visitor interpretation, indexed text read; library completion-date discrepancy and changing exhibition caution. No route adopted.
+
+[7] https://www.loc.gov/item/nm0276/ — Historic American Buildings Survey NM-210, exact library, Rapp and Rapp, initial construction recorded as 1903.
+
+[8] https://commons.wikimedia.org/wiki/File:Las_Vegas_New_Mexico_Public_Library.jpg — AllenS’s exact own-work original, photo date and rights declaration.
 
 ## 10. Locator record
 

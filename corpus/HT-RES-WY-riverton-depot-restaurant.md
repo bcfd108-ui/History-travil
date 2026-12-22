@@ -1,70 +1,59 @@
-# HT-RES-WY-riverton-depot-restaurant — The long red depot south of Main Street
-Division Historic Restaurants Wave 08 • Research draft • Checked December 3, 2026
+# HT-RES-WY-riverton-depot-restaurant — The railroad worked both sides of this building
+On Old Ground · Existing Riverton, Wyoming entry · Cleanup review, December 21, 2026 UTC
 
-The Depot Restaurant is a working public restaurant at 110 South 1st Street in Riverton, Wyoming, in the historic Chicago & North Western depot immediately south of Main Street. The National Register nomination dates completion of the existing depot to 1907 and distinguishes it from the temporary facility north of the Main Street crossing; the Fremont County Museums account dates a relocation to the south side to 1917. Both accounts are printed here, not blended — the difference is carried as an unresolved site-history question. The nomination is also a period document: it places railroad construction close in time to the federal opening of reservation lands to non-Indigenous settlement, and its period framing is named as such, its assumptions not repeated. This is the Wyoming depot — not the Wave 06 Riverton, Kansas store and not other states' Rivertons.
+At Main and South First, find the long red building and follow the roof with your eye. The eaves extend past the wall on wooden brackets. One elevation was a town address; the other faced the railroad. Even with the tracks gone, the shape of the station tells you something about the work.
 
 ## 1. Trip gate
-The visit is as a restaurant customer: The Depot Restaurant, 110 South 1st Street, Riverton, WY 82501. The operator publishes the numbered address and offers public restaurant service. The National Register identifies this depot at 1st and Main, and the Fremont County Museums put the depot at the same street number. View it from lawful street or trail frontage, or visit as an ordinary customer. Do not confuse this Wyoming depot with businesses and stations named Riverton in other states.
+
+The depot now houses [The Depot Restaurant](https://thedepotriverton.com/) at 110 South 1st Street, Riverton, Wyoming. You can see the building from public frontage. The interior is a working restaurant, not a public rail museum; visit as a customer when it's serving. Use the signed guest approach rather than cutting around the old track side. The pin is an approximate street anchor, not a verified accessible doorway.
 
 ## 2. The story
-Before looking at this depot, look at its relation to the street. A railroad station ties a town to a line, not simply to a room or a sign. The railroad had to carry people and freight into the same town but did not handle them in the same part of the building. The National Register paperwork distinguishes a temporary facility north of the Main Street crossing from the longer building documented immediately south. It dates completion of the existing depot to 1907. The resulting long, narrow building and the fact that separate openings serve different parts of it are easier to understand after putting the crossing back into the picture.
 
-The line into Riverton was part of a larger effort to reach central Wyoming from Casper and then continue to Lander. This was not a single branch dropped into an empty landscape. The nomination places railroad construction close in time to the federal opening of reservation lands to non-Indigenous settlement and describes the townsite platted for development. The Wyoming railroad story includes how newcomers could now reach supplies and markets, but those opportunities are inseparable from the federal land decisions that changed the Wind River country. The railroad inventory is a period document about architecture and economic change, not a substitute for tribal history or a warrant to repeat its assumptions.
+Some of the first supplies the railroad brought into Riverton were for the railroad itself. The [National Register nomination](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002827_text#page=3) names lumber for the depot among those early shipments. It puts a temporary station north of the Main Street crossing and the building that stands today south of it, completed in 1907. That's why the intersection is a better starting point than the restaurant door: Main Street crossed a line that had just reached town.
 
-The nomination describes the new depot in terms of practical rooms and functions. A building had to handle waiting travelers, the business of agents and freight, and service on the railroad side. The long eave and repeated supports have a different character than the front of a small Main Street shop. Today the repeated windows and doors can be compared from public space; not every door in the modern arrangement is a surviving rail doorway, and a restaurant partition should not be used to backdate the original room plan. Preserving a structure allowed physical evidence of these different jobs to remain visible after the work itself stopped.
+The Chicago & North Western was extending its tracks from Casper toward Lander. Passengers and freight came to the same building, but for different work. Picture where someone would wait out of the weather, then look along the wall for the difference in openings and the room the overhang gives you. The broad roof is a useful clue. The present deck and interior layout, on the other hand, aren't a diagram of the station at work.
 
-There is a specific conflict about the move. The nomination says the temporary station north of the crossing was replaced by the present station to the south in the 1906–07 period. The local museum history dates a relocation to the south side to 1917. Both describe a north and south relationship and put today's station in the same district. The difference is material if someone wants a reconstruction of which structure stood on what spot in a particular year. Neither number needs to be blended into a single unsupported statement. This entry uses 1906–07 for the National Register's construction period and prints the distinct museum account as an unresolved site-history question.
+The railroad didn't arrive on empty ground. In 1906 the federal government opened part of the Wind River Reservation to non-Indigenous settlement after Congress amended and ratified an agreement involving the Shoshone and Arapaho. The [federal proclamation](https://www.govinfo.gov/content/pkg/STATUTE-34/pdf/STATUTE-34-Pg3207-2.pdf) records what the United States did. The depot nomination records how railroad construction and the townsite followed in the same period. Neither document tells the whole story of what the land opening meant to the people already there.
 
-Ending rail use did not end the building's use. The Fremont County Museums account follows curtailment of Chicago & North Western service and says the routes from Casper to Riverton were shut by 1988. The current business gives the depot a public-facing use again. The long wall, strong roofline and visible former railroad setting can still carry the story even if a visitor has no firsthand experience of a staffed ticket window. The Wyoming Heritage Trail in the vicinity reuses some of the former corridor, representing another answer to what to do with transport space that had lost its intended use. The trail's existence is not permission to cross parking or service areas outside its posted path.
+There's still a disagreement about how the depot got to this side of Main. The nomination describes a new building going up south of the crossing in 1906–07. [Fremont County Museums](https://fremontcountymuseums.com/riverton/) gives a different account: a depot moved from the north side in 1917. The corner lets you see the relationship both accounts describe. It doesn't settle which building stood where in a given year.
+
+The old line no longer brings people here. The restaurant does. A town found a reason to keep a building after the work it was built for went away; from the sidewalk, that older job is still visible in the roofline.
 
 ## 3. Then / now
-**Then:** The depot entered the local record during railroad construction and rapid changes in settlement and commerce. The federal nomination describes a temporary early station, the new building completed in 1907, and the grouping of passenger, agent and freight functions. The regional railroad once carried locally produced materials and brought goods and supplies in; different work was concentrated near the crossing.
 
-**Now:** The Depot serves restaurant guests at 110 South 1st, and the public can still read the length of the old station from outside. The townside and former rail side are useful terms for reading the building, not instructions to approach a door from private ground. The National Register listing pertains to the actual depot and its documented setting. The current business operating there has its own history; the restaurant was not part of the building's 1907 function.
+**Then:** A Chicago & North Western station on the Casper–Lander line, handling travelers and freight near the Main Street crossing. **Now:** A restaurant in the depot, with part of the former corridor re-used nearby. The railroad setting helps explain the building, but it isn't an instruction to follow the old track alignment.
 
 ## 4. What's still there
-- The street facade and long roof, legible in the 2012 photo — the long red elevation with vertical trim dividing the walls at intervals and "The DEPOT" sign under the pergola
-- The wooden exterior, projecting eaves and low profile that distinguish the rail building from modern development on the block — public sources do not establish the age of every modern deck, sign or entrance rail
-- The 1st Street or Main Street pedestrian approach — crossing restrictions, business parking or temporary work are present-day conditions, not set by nomination boundary lines, and step-free entry has not been verified
 
-## 5. Trip-shaped stop progression
-1. **At Main and 1st:** Locate Main Street and South 1st first. From lawful pedestrian space, pick out the long red building on the south side and compare its scale with the width of nearby commercial frontages.
-2. **Reading the place:** Follow the elevation with your eyes before walking around the block.
-3. **On the heritage path:** If continuing onto the heritage path, use its signed link rather than assuming that the old right-of-way remains continuous and public at every point.
-4. **In service:** If dining, follow the signed guest approach. The route explains why this particular long building is worth keeping, even in the absence of railway service.
+- The long wooden building and its bracketed eaves, as distinct from later signs, deck and storefront hardware.
+- The relationship between the south side of Main Street, First Street and the former railroad corridor.
+- A building still in public-facing use. You don't need an interior tour to read its shape.
 
-## 6. Honest gaps and conflicting dates
-- **South-side chronology:** The nomination distinguishes temporary north-side facilities from the present 1906–07 depot to the south; the local museum dates a move to 1917. No original relocation order was verified.
-- **Range locator:** Census returns two nearby S 1st street ranges. The north, near-corner result is selected as an approximate street position from the nomination and the current address; the farther south result is not treated as a second entrance.
-- **Recent alterations:** The date of the restaurant conversion, exact division of original fabric and today's accessible entrance were not field verified.
+## 5. A short visit
+
+Start on public frontage at Main and South First. Take in the full elevation first; it's easier to see how unusual the building's length is from farther back. If you continue to the heritage trail, follow posted public access. If you're going in to eat, use the business entrance. No visit depends on entering service areas or private parking.
+
+## 6. What the records don't settle
+
+The nomination's 1906–07 south-side account and the museum's 1917 relocation account aren't merged. An original relocation record and a matched set of dated views would help test them. No doorway survey or independent interior accessibility check was made, and the age of individual fittings is not asserted.
 
 ## 7. Photo record
-**First photograph:** *Old Riverton WY Railroad Depot 2.jpg* — Chevsapher, Wikimedia Commons. What the frame shows, from the desk's inspection, December 3, 2026: the long red depot elevation with "The DEPOT" sign under the pergola — the building the entry describes, its location corroborated by the nomination and the locally documented depot. The parking and deck are as photographed, not promises of current conditions. The subject test this frame passes on that basis.
 
-- Source record: https://commons.wikimedia.org/wiki/File:Old_Riverton_WY_Railroad_Depot_2.jpg
-- Direct rendition: https://upload.wikimedia.org/wikipedia/commons/1/15/Old_Riverton_WY_Railroad_Depot_2.jpg
-- Credit: Chevsapher
-- Rights: CC0 1.0, the photographer's dedication at the file record.
-- Year ruling: **2012 prints.** The frame is dated January 10, 2012 in the holding record.
-- Package filename: wy-riverton-depot-restaurant.jpg
-- SHA-256: **66f66d611c946d73fa4fe947d2b4580c5e7422f4b064e77d749ed879d8443d75** — the supplied source JPEG (3949 × 1507), hash verified against the wave manifest at Dash QC, December 3, 2026.
+*Old Riverton WY Railroad Depot 2.jpg*, January 10, 2012. [Chevsapher, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Old_Riverton_WY_Railroad_Depot_2.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The long red depot is already in restaurant use in the photo. Cars and the deck belong to the 2012 view, not to the depot's railroad years or a promise about present access. The existing WebP retains the original framing; no first-photo substitution.
 
-Modern project photo: **blank**. Photo point: **blank**. No photograph was field-matched for this entry.
+Original JPEG SHA-256: 66f66d611c946d73fa4fe947d2b4580c5e7422f4b064e77d749ed879d8443d75.
 
 ## 8. Standing on the ground
-What a visitor can check against the record, on site:
 
-- Find the intersection first; the railroad alignment is easier to read with the station in context.
-- Compare the depot's roof and elevation with an ordinary commercial block.
-- Keep the museum and nomination accounts distinct until a period photograph or railroad file can resolve the move.
+Read the roof, then the corner. One shows the scale of the railroad building; the other shows how it was tied to a town street. The move remains a question for dated records, not something to settle by looking at the current foundation.
 
-## 9. Source list
-[1] The Depot Restaurant — operating location: https://thedepotriverton.com/
-[2] NPS — Riverton Railroad Depot nomination and designation record: https://npgallery.nps.gov/AssetDetail/NRIS/78002827
-[3] Fremont County Museums — local depot and rail chronology: https://fremontcountymuseums.com/riverton/
-[4] Downtown Riverton Neighborhood — heritage trail and depot context: https://downtownrivertonneighborhood.org/
-[5] Chevsapher — exact original depot photograph and dedication: https://commons.wikimedia.org/wiki/File:Old_Riverton_WY_Railroad_Depot_2.jpg ; CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
-[6] U.S. Census Bureau — address-range results: https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=110+S+1st+St+Riverton+WY&benchmark=Public_AR_Current&format=json
+## 9. Sources
+
+- [National Register nomination and continuation sheets, 78002827](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/78002827_text), building description and contemporaneous reporting quoted in the nomination.
+- [Fremont County Museums, Riverton history](https://fremontcountymuseums.com/riverton/), separate relocation account and former corridor.
+- [1906 federal proclamation, Statutes at Large](https://www.govinfo.gov/content/pkg/STATUTE-34/pdf/STATUTE-34-Pg3207-2.pdf), federal land-opening record, not tribal testimony.
+- [The Depot Restaurant](https://thedepotriverton.com/), current operator and address; check directly for any holiday changes.
+- [Photograph record and original file](https://commons.wikimedia.org/wiki/File:Old_Riverton_WY_Railroad_Depot_2.jpg), photographer, date and reuse terms.
 
 ## 10. Locator record
 - Stable name: The Depot Restaurant at the Riverton Railroad Depot

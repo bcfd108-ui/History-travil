@@ -1,16 +1,20 @@
-**1. Trip gate — Drive up to Bartlesville Area History Museum, 401 S Johnstone Avenue, fifth floor of City Hall, during posted Monday–Friday 8–4 Central. Closed weekends and holidays. Confirm fifth-floor accessible entry and adverse-weather hours. The former Phillips museum is outside the trip. Operator checked November 19, 2026. [1]**
+**1. Trip gate — Drive up to Bartlesville Area History Museum, 401 S Johnstone Avenue, fifth floor of City Hall, during posted Monday–Friday 8–4 Central. Closed weekends and holidays. Confirm fifth-floor accessible entry and adverse-weather hours. The former Phillips museum is outside the trip. Operator checked December 17, 2026. [1]**
 
 # Bartlesville — Merchant, leaseholder and the name above the well
 
 ## 2. The story
 
-**What the newspaper can place.** The December 3, 1904 Weekly Examiner reported that a buyer had purchased George B. Keeler’s “general merchandise business.” The short phrase comes from the searchable OCR of a digitized period issue. The story places Keeler in retail work and measures the news by how familiar his name had become to customers. That document does not make him the person who operated a drilling rig. [2]
+On the front page of the December 3, 1904, *Weekly Examiner*, the oil field is a list of companies, wells and figures. On that same page, another kind of business changes hands. The paper reports that someone has bought George B. Keeler’s general merchandise business. You can read the two stories in the same issue, but they tell you different things about building a town. One counts what comes out of the ground. The other mentions a man people knew from buying what they needed. [2]
 
-**Who did what at the well.** Oklahoma Historical Society credits Keeler, William Johnstone and Frank Overlees with securing a Cherokee Nation lease and hiring Cudahy Oil Company to drill. The city describes the same men as the ones who drilled the well. The sources support a role distinction between arranging capital and contracting, and employees carrying out the drilling. A payroll, daily drilling log or contractor’s crew sheet is still needed to identify the hired workers. [3,4]
+Keeler also appears in the story of the Nellie Johnstone No. 1. This was still Indian Territory when the well was completed in April 1897. The Oklahoma Historical Society names Keeler, William Johnstone and Frank Overlees as the men who obtained a lease from the Cherokee Nation and hired the Cudahy Oil Company. The lease mattered before a single well could go in: the ground was not simply there for a prospective oilman to claim. And hiring a company to do the drilling was different from working on the rig. The city's short account rolls the men's roles together; the historical society distinguishes the leaseholders from the contractor. Neither account gives us a complete list of the people who actually worked the well. [3–5]
 
-**Whose name carried forward.** The well was named for Nellie Johnstone, later Nellie Johnstone Cannon. OHS places land allotment with her and says she sold land to the city in 1917. The city dates allotment and production to 1903 and its park land purchase to that year. The distinction could involve parcels, dates or legal steps, none of which can be reconciled from the summaries alone. OHS says completion in 1897 preceded railway service in 1899; the city's later production date is a separate claim. [3,4]
+Getting oil out of the ground did not settle what to do with it. According to the historical society, the well was capped until rail service arrived in 1899 and there was a practical way to send the oil to outside markets. The city gives a different chronology for production. The date the well was finished, the date oil could reach customers, and the date a particular account says production began aren't interchangeable. The paper's rows of wells in 1904 show how much there was to count by then; they don't settle when that first well began selling oil. [2–5]
 
-The well site is represented by a reconstructed derrick rather than the operating 1897 fabric. Keeler’s store notice offers one early, independently dated glimpse of the commercial work that supported the town alongside oil. [2–5]
+Look at the name on the well before moving on: Nellie was William Johnstone's daughter, later known as Nellie Johnstone Cannon. Her name is on the well, but the story doesn't end with the naming. She later held land associated with the site, and the historical society traces a sale to the city to 1917. The park’s own history puts it around 1915. Without the deed, we shouldn't pick one year or assume both accounts are describing exactly the same legal step. What they do agree on is that Nellie was a person with a land interest, not just the daughter after whom someone named a well. [3,4]
+
+In John Margolies’s 1979 photograph, the woodwork rises against the sky and the trees close in around its base. It is a photograph of the well's commemoration in Bartlesville, not of the 1897 drilling crew and not a view of City Hall. The city describes a full-size replica in Johnstone Park today. The photograph doesn't tell us that the timbers standing today are the ones Margolies saw. You don't need to make that second stop to read the evidence: the public anchor here is the city history museum downtown. [1,3,4,7]
+
+Start with the newspaper. Find the store notice, then look at the oil figures on the same page. Put the people back into those two stories: the merchant, the men who arranged the drilling, the people hired to do it, and Nellie holding land that would later become park ground. The well keeps one of their names in front of us. The other names are partly there, and partly still missing. [2–4]
 
 ## 3. Then / now
 
@@ -36,7 +40,7 @@ City and OHS differ on purchase and production chronology and how directly they 
 
 ## 7. Photo-adoption record
 
-NPS original-well nomination scan, asset c7d11e43-1500-49a1-8dff-44ae06e135f7, offers a photographic documentation lead. Exact single frame, rights, creator, date and pixels remain unverified. No then/now pairing or Photo Point. Public credit held. [5]
+Nellie Johnstone No. 1 commemorative derrick, Bartlesville, photographed in 1979. This is not the original 1897 rig or the museum entrance. John Margolies, Library of Congress, Prints & Photographs Division, LC-MA05-5559 (re-encoded WebP). The Library identifies no known restrictions on publication and acquired rights to the photographs. No then/now pairing or Photo Point. [7,8]
 
 ## 8. Optional photo-tag observations
 
@@ -50,6 +54,9 @@ No photo tag offered. Any future voluntary contribution requires lawful field-ch
 4. https://www.cityofbartlesville.org/departments/parks-recreation/johnstone-park/
 5. https://npgallery.nps.gov/GetAsset/c7d11e43-1500-49a1-8dff-44ae06e135f7
 6. https://tulsa.okstate.edu/site-files/documents/library/wallis/mw-oilman.pdf
+
+7. https://www.loc.gov/item/2017707652/
+8. https://wwws.loc.gov/rr/print/res/723_marg.html
 
 ## 10. Locator record
 

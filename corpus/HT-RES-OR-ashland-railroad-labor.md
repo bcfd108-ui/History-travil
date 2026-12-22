@@ -1,6 +1,6 @@
-# Ashland railroad labor: the work between trains
+# Who woke the railroad men?
 
-Checked 19 November 2026. Local research only. Public neighborhood-park interpretation, not a railway tour or permission to enter historic properties.
+Ashland, Oregon. Start at Railroad Park, not at the tracks. This is the story of the rooms, shops and households behind a railroad town.
 
 ## 1. Trip gate
 
@@ -14,21 +14,25 @@ No snow/ice clearance, present path accessibility, closure-free condition or res
 
 ## 2. The story
 
-Railroad history often begins with the arrival of a locomotive. This stop begins with the person who had to get a worker out of a rooming house and back to work. In **Marie Prescott's 15 February 1988 oral history**, she remembered **“there was always a young man who was the caller, it was his job to call the railroad men.”** The 22-word excerpt is from transcript page 6, SOHS **Oral History 378C**, interviewed by Sue Waldron and transcribed/edited by Marjorie Edens. The transcript was read; audio was not listened to. [3]
+Marie Prescott remembered that you could make a racket coasting down the street on a wagon, but there were houses you knew to pass quietly. The men inside were sleeping. In the same interview, she remembered a young man called the caller, whose job was to summon railroad workers. She thought he might have called men for freight or other trains that did not keep passenger schedules, but wasn't sure. The wagons, sleeping men and caller are the parts she remembered; which crews he called is not. [3, pp. 6, 27]
 
-Prescott is a named **community witness**, not a locomotive worker. She explicitly said her father and brother did not work for the railroad. Her memories connect lodging with irregular demands on labor, and describe her mother's care of a railroad lodger's room. This puts domestic work beside paid railway employment without claiming she knew every department's procedures. Her recollections were recorded long after childhood and contain uncertainties; they are not a current operating manual. [3]
+It's easy to picture a railroad town around an engine. Prescott's account makes you picture it around a bed. Men stayed in rooming houses between runs. A house could look quiet from the street because someone was getting the sleep he needed before going back to work. Local children knew that even if nobody explained the railroad's schedule to them. Prescott's father and brother did not work for the railroad; her account is what the work looked like from the households next to it. [3]
 
-The National Park Service's district history independently explains how housing and traveler services grew around the depot. It dates the railroad's northern arrival to early **1884**, with the through connection to California three years later. It identifies homes for brakemen, firemen and conductors alongside other trades, and explains the later reduction in Ashland's importance after Southern Pacific shifted its principal route east in **1927**. [4]
+After her father died and the family moved, they took in roomers. One was a railroad man Prescott remembered as McCullum. He stayed upstairs. Her mother looked after his room and his young daughter, Grace. Prescott remembered that the family seldom saw him and couldn't say what job he did for the railroad. She could say who looked after the child: her mother. A crew roster, even if one turned up, would not tell you that part. [3, pp. 32–33]
 
-Together these sources change the scale of the story. A railway was not only machinery moving through a town. It needed a town's beds, meals, repairs and households. A route decision could therefore reach beyond railway payrolls into the businesses and family work that supported them. That broader reading is an inference from the testimony and district history, not a measured economic-impact estimate.
+Fourth Street supplied rooms on a larger scale. The nomination for the Peerless Rooms cites a 1911 city directory with eight furnished-room listings on or near the street; it does not establish eight separate buildings. Some rented beds rather than providing meals. One of the buildings the nomination describes, the Potter Rooming House, had rooms upstairs and the Home Steam Laundry downstairs. The laundry employed local women. The same block could contain a place to sleep and another person's place of work, sometimes at the same address. [6, §8 pp. 8–11]
+
+Prescott remembered going to Powell's for milk. Passengers bought fruit, ice cream and other refreshments; she recalled children selling popcorn and fruit around the trains. The shops served two different kinds of customer. A family could buy the milk it needed that day; someone on a train could buy what they could carry away before it left. Not all of that trade was work for the railroad in the formal sense. Much of it depended on the railroad just the same. [3, pp. 1–3]
+
+The trains from the north reached Ashland in 1884. The connection through to California followed in 1887. Housing and businesses grew near the depot, then saw another period of growth as railroad business picked up near the turn of the century. The National Park Service notes that the neighborhood's modest houses were home not only to conductors, brakemen and firemen, but also to people in trades such as carpentry and plumbing. When Southern Pacific moved its main route east in 1927, it didn't carry the houses with it. The Peerless nomination describes how quickly the demand for lodging fell and how few Fourth Street upper floors were still being let as rooms by 1928. [4, 6]
+
+Prescott laughed when she recalled the prediction that grass would grow in the streets when the railroad closed: she had seen hollyhocks too. She also remembered being proud to live among the railroad people. That is the difference between a map of a route and a memory of a place. A company could change the route in a year. The neighbors still remembered who had slept on their street, and whom they had to be quiet for. [3, p. 27]
 
 ## 3. Then / now
 
-Then, railroad employment helped organize the surrounding neighborhood and its daily rhythm. Now, a municipal park offers a lawful place to consider that relationship. Its railway-themed design is modern interpretation, not proof that a particular bench or play structure occupies a historic work station. [1]
+Then: men between runs needed beds, children needed looking after, and a passenger with time to spare might buy an ice cream or some fruit. A young man went out to call the railroad workers. Fourth Street rented rooms above shops, and at Potter the laundry worked below the rooms people slept in. [3, 6]
 
-A nearby historic district is a documentary category, not a single public attraction. The NPS account's recognition of surviving character does not open homes, businesses or industrial land. Neither this dossier nor an archival image establishes an authorized path through the old working landscape. [4]
-
-The useful comparison is **community support work versus the visible train**. The park provides a place to read, pause and ask what an image of a locomotive leaves out. It does not reproduce Prescott's viewpoint or the exact location where a caller performed his work.
+Now: the city has made a public park along A Street. It has a playground and picnic shelter, and a modern sculpture recalling the railway. Those are good places to start talking about the neighborhood, but no sleeper, call route or family house was identified at the park. The accompanying photograph is from a different part of the district: the Peerless Rooms on Fourth Street. It shows the building that once rented rooms, not the park, a home in Prescott's account, or an invitation to go inside. [1, 6, 7]
 
 ## 4. What's still there
 
@@ -59,17 +63,9 @@ This is a proposed reading sequence, not a guided program or confirmed sequence 
 
 ## 7. Photo record
 
-**Historical candidate:** National Register photographic inventory describes **“Every Day Scene at Depot, Ashland, Oregon”**, looking southwest, circa **1890**, unknown photographer, **Southern Oregon Historical Society negative #4733**. It identifies a cider cart and other depot details. The inventory was read; no full-resolution image or contemporary alignment was independently inspected. [5]
+**First photograph for review:** The Peerless Rooms building on Fourth Street, photographed by Visitor7 on 8 November 2011. The two-story brick exterior and upper-story windows show the kind of building where rooms sat over street-level business. The nomination establishes this building's own rooming-house use. It does not put Prescott's mother, Grace or the caller in this building. The photograph is of the district's documented subject, not of the public stop. [6, 7]
 
-Archive/repository: Southern Oregon Historical Society, as credited in the register inventory.
-Archive image ID: 4733.
-Date: circa 1890, inventory attribution, not an exact exposure date.
-Rights/license: unverified; a federal register file does not automatically confer rights in a contributed photograph.
-Photo Point (APPROXIMATE):
-Verified photo coordinates:
-Current comparison photograph:
-
-The caption's direction is not enough to authorize a camera station. Historic railway foreground cannot be assumed public today. No attempt to recreate this view from tracks, a yard or private property is proposed.
+The photographer lists this as their own work and licenses it CC BY-SA 3.0. The proposed display copy is resized to WebP without cropping. No photo point or directions are added. The circa-1890 depot photograph, SOHS negative 4733 in the Depot Hotel inventory, remains a separate rights hold; the nomination's caption is not permission to reuse it. [5]
 
 ## 8. Candidate finds
 
@@ -100,13 +96,19 @@ https://www.nps.gov/places/ashland-railroad-addition-historic-district.htm
 [5] National Register file, Ashland Depot Hotel, South Wing, NRIS91000047; supplementary listing record and photographic inventory. Historical record, not a public visitor listing.
 https://npgallery.nps.gov/GetAsset/db6c7c41-26c8-43f7-8507-210790435e3d
 
+[6] The Peerless Rooms, National Register nomination, NRIS 92001328, §8 pp. 8–11. Directory evidence, lodging decline and mixed uses.
+https://heritagedata.prd.state.or.us/historic/index.cfm?do=main.loadFile&load=NR_Noms%2F92001328.pdf#page=28
+
+[7] Visitor7, Peerless Rooms Building (Ashland, Oregon), item record and license.
+https://commons.wikimedia.org/wiki/File:Peerless_Rooms_Building_(Ashland,_Oregon).jpg
+
 ## 10. Locator record
 
 Stable name: Railroad Park, Ashland, Oregon
 Public address: A Street and 7th Street, Ashland, OR 97520
-Latitude:
-Longitude:
-Coordinate source/scope:
+Latitude: 42.19737
+Longitude: -122.70322
+Coordinate source/scope: Approximate public park reference point, City of Ashland facility 18 map marker [1]; not a gate, photo point or track locator.
 NRHP:
 HMdb:
 ARK:
@@ -115,4 +117,4 @@ Official register URL:
 Governing CFR/spec:
 Operator: City of Ashland Parks and Recreation Department
 
-No numeric coordinate printed by an inspected authoritative public-anchor source was established. The separately discussed private historic-building designation 91000047 is not assigned to Railroad Park. No right-of-way, track, cave, private-property or operational locator is provided.
+Neither the Peerless Rooms designation 92001328 nor the Depot Hotel designation 91000047 is assigned to Railroad Park. No right-of-way, track, cave, private-property or operational locator is provided.

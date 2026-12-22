@@ -1,86 +1,82 @@
-**1. Trip gate · checked November 20, 2026:** City Mississippi Riverwalk exterior year-round where passable and open. River Museum interior weekdays 10–4, weekends 10–5 for the dated winter schedule. William M. Black boarding closed until its posted Memorial Day 2027 season. No docks, tender boarding or icy river edge. [1–4]
+**1. Before you go.** The museum lists the *William M. Black* as closed for the season, with boarding scheduled to resume on Memorial Day 2027. The museum itself and the city's Mississippi Riverwalk are separate visits. Check each operator before traveling. Stay on open public paths; the photograph is not a route to the ship. [1–4]
 
-# Dubuque Ice Harbor — A river channel had to be made and remade
-
-*Iowa OP01 research draft · Dash review pending.*
+# Dubuque Ice Harbor — The people who kept a river open
 
 ## 2. Story
 
-### A city rearranges its landing
+### A rowboat and a government dredge
 
-The federal building survey treats Ice Harbor as a major public undertaking. The harbor and earlier river improvements made it possible to bring commercial traffic into the city, and Second Street connected the riverfront to the city grid. The survey records nearby industrial and commercial structures as part of the harbor story. Its 1882 date concerns the surveyed harbor resource. It cannot date a vessel moved there for museum display a century later. [5]
+Lowell L. Standley had a rowboat tied to the bank of the Missouri River. In 1937 he complained to the government that the wake of the *William M. Black* had sunk it. Six months later he was still asking what the department would do. The government's answer was no. The federal landmark nomination preserves the correspondence and the denial; it doesn't establish an independent account of how the boat went down. [6]
 
-### The engineer who gave a ship its voice
+Standley's complaint is one way into a history usually told in dimensions and tonnage. On one side was a federal crew trying to keep a navigation channel usable. On the other was a man asking what would happen about a boat he said he had lost. Neither the complaint nor the denial tells us what happened next for him. What survives is the point where one person's river and a government project met. [6]
 
-The Corps launched the William M. Black in 1934 to work on the Missouri River. A large suction head gathered water and sediment at the bottom. A separate engine set turned the paddlewheels that propelled the vessel. The federal nomination counts 60 people aboard, with 12 in navigation and 48 in the dredge, steward and other functions. It documents cabins and bunks that made working and sleeping part of one shift system. In 1949 Assistant Engineer Paul Thompson built the dredge a new whistle. The nomination describes its intended sound as “chord, with the tones coming and blending just right.” That wording is quoted as transmitted by the federal nomination. [3,6]
+### A ship that was also a place to live
 
-### The cost of keeping one channel open
+Marietta Manufacturing built the *Black* at Point Pleasant, West Virginia, in 1934 for the Army Corps of Engineers. Her job was not to haul the grain or other freight that moved on the river. Her job was to help make a channel those boats could use. That distinction explains the shape of the vessel. The great sidewheels moved the ship; a separate steam engine drove the dredge pump. At the bow, a broad suction head loosened material with jets of water and took it in. A floating line carried the mix away. The machine tackled a problem that came back as the river shifted and deposited more sand. [3,6]
 
-On the Missouri in 1937, Lowell L. Standley wrote to the government after the dredge’s wake sank his tied rowboat. Six months later he asked, “Can you tell me what the Dept. is going to do about it.” The nomination reproduces the agency’s denial and cites the paper record. The disagreement puts a riverbank owner beside a powerful public navigation project. The surviving ship also carries the line from its November 21, 1973 logbook, reproduced in the nomination: “last boiler cooled down.” The Corps’ vessel became a museum object in a city on another river. [6]
+The machinery took up much of the ship, but the nomination also walks through the rooms where people lived. Six cabins accommodated four men apiece, with individual bunks and lockers. Farther aft was a bunkroom with seventeen berths. The crew figures in the same nomination describe a complement of sixty, dividing twelve navigation positions from forty-eight engaged in dredging, steward work and other duties. That is a description of the crew, not a roster for a particular run or a count of people in those two sleeping areas. The lockers are a small detail worth noticing: the space around a bunk was somebody's place to keep his belongings between shifts. [6]
 
-## 3. Then / now
+In 1949 assistant engineer Paul Thompson built a new whistle for the dredge. The report the nomination cites was interested not just in the whistle's function but in how its notes sounded together. An engineer who worked among boilers and pumps took the trouble to make the vessel sound the way he wanted it to sound. The account is about a named crew member of the *Black*, not a worker employed on the docks in Dubuque. [6]
 
-| Historic location | Lawful public anchor today |
+### A Missouri River boat comes to a Mississippi River town
+
+On November 21, 1973, the log recorded the last boiler cooling down. The nomination places decommissioning in that year. The General Services Administration deeded the vessel to the Dubuque County Historical Society in September 1979. The society paid to move it from the federal boatyard at Gasconade, Missouri, and opened the museum to the public on June 1, 1980. Those are three different events: the end of the ship's working life, the transfer of title and the opening of an exhibit. [6]
+
+The harbor where the vessel sits has its own history. The Library of Congress survey treats Ice Harbor as a public improvement tied to freight, industry and the city's street grid, with Second Street providing a connection inland. The ship doesn't date that work, and the harbor doesn't tell us where the dredge crew spent a particular shift. They fit together as a place to learn two sides of river trade. The harbor brought commerce into a city; a vessel like the *Black* kept parts of the larger river system usable long enough for that commerce to move. [5,6,9]
+
+## 3. Then and now
+
+| Then | What remains accessible now |
 |---|---|
-| Ice Harbor, Dubuque’s historic Mississippi waterfront and associated commercial and industrial land. [5] | City Mississippi Riverwalk, designated public overlooks along the signed path. Walk from the public Port of Dubuque approach. Use open city pavement only. [1,4] |
-| William M. Black, Missouri River work history. The ship was later brought to Dubuque for interpretation. [3,6] | National Mississippi River Museum & Aquarium, 350 East 3rd Street. Drive-up public museum entrance and ordinary signed visitor circulation. Read the vessel story from the Mississippi River Center side, with the boat and docks excluded this season. [2–4] |
+| Ice Harbor connected the Mississippi waterfront to Dubuque's streets and industries. [5] | The city Riverwalk is a public path, subject to posted restrictions and conditions. It provides a way to read the waterfront from shore. A public walk is not permission to enter slips, ramps or working areas. [1] |
+| The *Black* and her crew dredged on the Missouri River. [3,6] | The exact vessel is now part of the river museum in Dubuque at 350 East 3rd Street. One of its paddlewheels is displayed by the Mississippi River Center. Boarding the ship is offered separately and is seasonal. [2–4,9] |
 
-## 4. Surviving features
+## 4. What survives
 
-- **Public exterior.** City Riverwalk and marked overlooks, conditional on weather and notices. The marina and its docks have separate seasonal use. [1]
-- **Public interior during posted hours.** River Museum ordinary ticketed visitor areas. [2,4]
-- **Exterior interpretation only where open.** Operator identifies a paddlewheel from the Black in front of the Mississippi River Center. No claim that the ship is visible from every public walkway. [3–4]
-- **Not accessible this winter.** Black boarding is closed. The tender Tavern is not offered for boarding. Stay clear of dock approaches. [3]
+The *Black* is moored in Ice Harbor. The museum identifies an ashore paddlewheel as belonging to the vessel; the federal nomination likewise records a paddlewheel removed for interpretation. The tender *Tavern*, which worked with the dredge, is at the museum but is not offered for boarding. The two craft belong to the same work story. They were not the same kind of boat. [3,6,9]
 
-## 5. Trip-shaped stop progression
+## 5. Read the place from shore
 
-1. From the city Riverwalk, read where Dubuque’s town streets came down to the harbor and what that meant for freight. Use the marked public overlooks only if conditions allow. [1,5]
-2. At the museum’s Mississippi River Center, compare the harbor’s purpose with the dredge’s work to maintain another river. Read about the meals, cabins and shifts that made the machine run. [2–4,6]
-3. **Story landing — The last boiler cooled down.** Where the public entrance approach is open, read the 1973 log line at the operator-identified paddlewheel by the Center. Indoor fallback within the open public museum or remote reading. [2–4,6]
+The thing to look for on the museum side is the wheel outside the Mississippi River Center. It's an easy part to recognize without stepping aboard. The wheel explains what propelled the boat; it doesn't explain how the boat moved sand. Set the wheel alongside the photograph, where most of the vessel is in view. Then follow the distinction through the museum material or the nomination: one set of machinery got the boat into position, another did the work on the river bottom. [3,4,6,10]
 
-## 6. Gaps and conflicting records
+On the city path, look inland as well as out toward the Mississippi. The survey's account of the harbor is also an account of a connection back into Dubuque. The route a visitor uses today isn't evidence of a historic freight route in the same spot. The place to start is the relation between the waterfront and the streets behind it. [1,5]
 
-- The River Museum dates the launch to September 1934. The KCRG report also gives September 1934 in narration, while its quoted interpretation uses 1935 and says retirement in 1972 and arrival in 1975. The nomination places decommissioning and the last boiler cooling in 1973, records a September 1979 deed and gives June 1, 1980 for public opening. It does not independently establish a 1975 arrival. NPGallery gives April 12, 1982 for the register asset, distinct from the later landmark designation described by the operator. Preserve the milestone differences. [3,6–8]
-- The general activity page describes June–October boarding. The vessel’s own dated page says Memorial Day 2027 through October, with weather restrictions after Labor Day. Use the vessel-specific posting. [3,9]
-- Standley’s letter, the steam log and crew figures were read in the nomination, not in the separately cited originals. Original payroll and log pages and a contemporary Dubuque dock-worker record were not retrieved. Thompson is a documented dredge engineer. The draft does not identify him as an Ice Harbor employee. [5–6]
-- Library of Congress Ice Harbor metadata and the survey identification were recovered in search. The item open returned HTTP 403 in the earlier check and the image collection endpoint remained inaccessible. No federal survey frame assigned. [5]
+## 6. What the record does not settle
 
-## 7. Historical photo records
+- The letters, crew figures and boiler log come through the federal nomination. The separate originals and daily crew payroll were not checked. No contemporary affidavit or other record settles Standley's account independently here. [6]
+- The museum's site-specific posting governs boarding. The nomination's 1979 transfer and 1980 opening are not an exact arrival date. Its work history should not be read as a schedule of present-day tours. [3,6]
+- The 1952 Missouri River photograph held by the Dubuque County Historical Society is a useful remote comparison. No item-level reuse grant was found. It is not reproduced here. [3]
+- The photo record labels its November 21, 2009 date as the original upload date, while camera metadata indicates November 20. The caption uses the month only. The coordinate in that photograph's record is the camera location, not a public entrance. [10]
 
-Held: Dubuque County Historical Society Permanent Collection, public asset **2019_5.jpg**, credited by museum as gifted in memory of Kenneth W. Greene. Catalog date 1952, near St. Joseph, Missouri. Museum page does not print a photographer, accession identifier or open rights basis. Actual image inspected. The profile shows twin stacks, a pale wheel housing with the vessel name, deck rigging, a floating line extending right and a developed far bank. The frame records the actual dredge at work on a different river. It does not depict historic Ice Harbor. No adopted then/now pair or Photo Point. [3,10]
+## 7. First photograph
 
-## 8. Optional photo-tag observations
+The William M. Black moored in Dubuque’s Ice Harbor, November 2009. [Billwhittaker (Bill Whittaker), via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:William_m_black_dredge.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Resized to 1,440 pixels wide and converted to WebP without cropping.
 
-Candidate held pending a human field check, Dash and Gene. The wheel outside the Mississippi River Center is the possible subject from open authorized public circulation. A contribution is voluntary and pending review. Reading and trip planning require no account, location or contribution. No game at loss ground.
+## 8. Photo-point status
+
+No photo point or boarding instruction is added. The photograph shows the dredge in its museum setting, not the Missouri River work described above. Visitors can read the story without submitting a photograph.
 
 ## 9. Sources
 
-1. https://www.cityofdubuque.org/1583/Mississippi-Riverwalk
-2. https://www.rivermuseum.org/
-3. https://www.rivermuseum.org/william-black
-4. https://www.rivermuseum.org/index.php/map
-5. https://www.loc.gov/item/ia0320/
-6. https://npgallery.nps.gov/NRHP/GetAsset/NHLS/82002618_text
-7. https://www.kcrg.com/2024/10/03/meteorological-mysteries-william-m-black-history-river-dredging/
-8. https://npgallery.nps.gov/AssetDetail/NRIS/82002618
-9. https://www.rivermuseum.org/daily-activities
-10. https://www.rivermuseum.org/sites/default/files/inline-images/2019_5.jpg
+1. [City of Dubuque: Mississippi Riverwalk](https://www.cityofdubuque.org/1583/Mississippi-Riverwalk)
+2. [National Mississippi River Museum & Aquarium](https://www.rivermuseum.org/)
+3. [Museum vessel record and boarding notices](https://www.rivermuseum.org/william-black)
+4. [Museum map and visitor address](https://www.rivermuseum.org/index.php/map)
+5. [Library of Congress: Historic American Buildings Survey, Ice Harbor](https://www.loc.gov/item/ia0320/)
+6. [National Park Service: William M. Black landmark nomination, particularly pp. 3–7 and 15–18](https://npgallery.nps.gov/NRHP/GetAsset/NHLS/82002618_text)
+7. [National Register listing, 82002618](https://npgallery.nps.gov/AssetDetail/NRIS/82002618)
+8. [Iowa DOT: Great River Road resource inventory, DU 153 and DU 157](https://iowadot.gov/media/3717/download?inline=#page=38)
+9. [Dubuque County Historical Society: museum timeline](https://www.rivermuseum.org/dchs-timeline)
+10. [Billwhittaker: exact image record and license](https://commons.wikimedia.org/wiki/File:William_m_black_dredge.jpg)
 
 ## 10. Locator record
 
-| Field | Verified value |
+| Field | Value |
 |---|---|
-| Stable site name | Dubuque Ice Harbor — harbor and dredge workers |
-| Town | Dubuque |
-| Public anchor | City Mississippi Riverwalk |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | 82002618, William M. Black only [8] |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | Library of Congress HABS IA-160-AQ, control number ia0320 [5] |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/82002618 |
-| Governing CFR/agency specification | |
-| Official manager/operator | City of Dubuque (Riverwalk), National Mississippi River Museum & Aquarium (museum and vessel) |
+| Stable subject | Ice Harbor, Dubuque; the *William M. Black* as a museum object |
+| Public anchor | City Mississippi Riverwalk; museum at 350 East 3rd Street as the separate interpretive stop |
+| Latitude | 42.49727 |
+| Longitude | -90.65522 |
+| Source and scope | Iowa DOT Great River Road inventory DU 153, approximate Riverwalk reference only. Not a dock, entrance or photograph position. DU 157 separately records the museum. [8] |
+| Historic record | HABS IA-160-AQ, Library of Congress ia0320; NRIS 82002618 applies to the vessel only. [5,7] |
+| Operators | City of Dubuque (Riverwalk); National Mississippi River Museum & Aquarium (museum and vessel). [1–4] |

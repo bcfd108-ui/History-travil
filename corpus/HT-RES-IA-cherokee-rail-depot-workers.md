@@ -1,51 +1,53 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** View the Cherokee Depot from the public South Fourth Street approach in safe daylight and subject to posted restrictions. Ordinary indoor hours were not verified. Keep tracks, deeper yard, and closed doors outside the visit. [1–4]
+**1. Trip gate · Dec. 10, 2026 Pacific.** The public South Fourth Street sidewalk gives the street-side view of Cherokee’s former Illinois Central depot. Look for 119 S 4th Street and follow posted limits. Indoor hours and winter sidewalk conditions are not confirmed; the railroad tracks and yard are not part of this stop. [1–4, 8]
 
 # Cherokee — The calls came through here
 
-Iowa OP06 · Draft for independent Dash review
-
 ## 2. Story
 
-**The dispatcher was a named person.** The Illinois Central’s May 1, 1927 official list identifies “C. G. ANDERSON, Chief Train Dispatcher — Cherokee”. Other entries identify W. E. Ausman as train master for Cherokee, Sioux Falls and Onawa districts, and list separate road supervisors. The station tables carry a distinct dispatch notation and register the Onawa and Sioux Falls branches at Cherokee. The source is a digitized original company directory, read through its searchable transcription. It gives names and functions, but no train-order transcript or evidence a particular person worked a specific shift or desk in the surviving depot. [5]
+Stand on Fourth Street and notice that the two red-brick buildings don't ask for the same kind of attention. One is low and compact, with an arched opening that makes sense for moving boxes. The other is a two-story station, big enough to have an ordinary day’s worth of work going on overhead while someone downstairs was waiting for a train. The photograph here shows them from the street side, the smaller express building in front and the depot behind. The window that helps explain the depot’s job is on the *other* side. You do not have to go around the building or near the tracks to understand what it did. The railroad drawings in the National Register file show why it projected. [3, 4, 11]
 
-**Read the building as a set of workspaces.** The station’s nomination puts the depot in a network of rail property. Passenger service demanded tickets, baggage and waiting rooms. Freight movements called for a different kind of accountability. A state-hosted Iowa history article separates station agents, clerks and telegraph employees from train crews. Interpret the building as the interface between the town and a staffed railroad. The archive's photo label also identifies individual workers posing on and around the building in 1903. The listed names include William Shardlow and Dan Christensen. These are caption identifications, without independently read employment cards. [3, 4, 6, 7]
+The story begins a few blocks of railroad history before this brick depot. The National Register researchers found that Cherokee first made do with a boxcar station. They date the first passenger train to July 1870 and the construction of a frame depot to that November. The older station stood on South Fifth Street. In the decades that followed, elevators, lumber yards and warehouses took shape along the line. The city’s architectural survey describes the competition to attract the Illinois Central’s division facilities and the connections Cherokee gained toward Onawa and Sioux Falls. This was changing how the town made a living, not just adding a way to leave it. [4, 12]
 
-**Another kind of shift saved the depot.** The Depot Renovation account recalls Bill Sauer's local reporting, meetings called by newspaper editor Tom Miller and R. J. Baker, and Mick Samsel's open house. Organizers invited residents to see the condition of the property and raised funds to buy it from the city. The operator puts final payment in January 1992. This voice belongs to a preservation organization recalling the work, distinct from the railroad's 1927 staff roster. [1]
+By 1896 the railroad had built the brick passenger depot you see today. The older building was not simply discarded: it was moved and made into a freight house, according to the nomination. The American Express building beside the new depot handled a different part of the railroad business. Its position mattered because packages, passengers, baggage and railroad staff all had to get where they were going without doing the same job in the same room. The nomination identifies the original baggage section and the two waiting rooms on the ground floor; the ticket office lay between those public rooms. The separate entries to the waiting rooms are a reminder that the station did not treat every traveler’s trip through the building as identical. Changes over the decades make it risky to identify an old door solely by looking at it now. [4, 12]
+
+Upstairs there were division offices. The 1943 drawing reproduced with the nomination places the dispatcher and the conductors’ lobby together, with the chief dispatcher’s office nearby and offices for the trainmaster and yardmaster. The projecting track-side bay gave the dispatcher a view out along the yard. The drawing and the nomination tell you what the building made possible. They cannot tell you which employee sat in the bay on a given day. The earlier research file identified C. G. Anderson as chief dispatcher at Cherokee in the Illinois Central’s May 1927 official directory. That is evidence of a title and a city, not a witnessed shift or a particular train order. [4, 5]
+
+The rails outside also needed people who did not sell tickets or dispatch trains. The depot archive preserves a photograph of Bridge and Building Gang No. 12, dated by the contributor to 1954 or 1955. The caption reflects information from Dick Curtis, himself a member of the Iowa Division’s Gang No. 13, and names Dewey Herber as foreman and Jim Reed as the pile-driver fireman. Curtis recalled that the truck in the picture was called the Doghouse, where the men rode to jobs. He thought the plaques in the photo were safety awards; that part remains his interpretation. The picture gives an unusual view of a crew and its equipment, but it is not our first photo and its reuse rights have not been cleared. [13]
+
+Passenger service ended here in 1971, according to the depot preservation group. The railroad used the building for freight afterward and vacated it in 1982. The same group remembers vandalism, fires and a building boarded up for years. The canopy was removed in 1989. Then instead of simply deciding what the depot had once meant, the people trying to save it opened it up for neighbors to see the condition themselves. They recall Bill Sauer writing about the risk of losing the building, and Mick Samsel arranging the 1990 open house. The group says the final payment to the city followed in January 1992. That memory has a different source than the railroad story: these were volunteers telling how they put a neglected work building back into public use. [1, 4]
 
 ## 3. Then and now
 
-**Historic place.** The Illinois Central Depot and associated rail property at Cherokee. The operator dates construction to 1896 and the end of passenger use to the 1971 Amtrak transition. The separate railroad yard and freight or express facilities are historically relevant, but their access boundaries cannot be taken from the historic district map. [1, 3, 4]
-
-**Lawful public anchor.** The public South Fourth Street sidewalk at the approach to the depot’s civic address, 119 S 4th Street, Cherokee. Drive up to lawful parking and walk the signed public approach only if clear and passable. The operator confirms a railroad museum exists, but usable ordinary walk-in hours were not substantiated. The fall bake sale was a dated event at this address. No reliance on private appointments or event-only doors. [1, 2, 8, 9]
+Then, a person coming from town might be buying a ticket, picking up a package or heading to an office shift. A conductor coming from the tracks and an employee handling baggage would have different reasons to enter. The plans help make those different ways of using a station visible. Today the public stop is much simpler. The street-side view lets you compare the passenger depot to the Express building without assuming the historical yard map gives any visitor access. The 2017 photograph shows the brick and roofs of both buildings, not an untouched 1896 scene. Work by the railroad, neglect after it left, and local preservation all sit between those two dates. [1, 3, 4, 11]
 
 ## 4. Surviving features and access
 
-| Feature | Access class |
+| Feature | What can be verified |
 |---|---|
-| Town-side depot exterior | View from clearly public sidewalk during daylight and in passable conditions. [2–4, 8] |
-| Depot museum and model railway | Ordinary winter indoor access unresolved. Operator guidance and local posted hours control. [1, 2] |
-| Rail line, yard, platforms and express facilities | Historic context only. Leave working and ownership-uncertain ground out of the route. [1, 3, 4] |
-| Directory, nomination and preservation history | Remote interpretation regardless of daylight or weather. [1, 4, 5] |
+| Two-story passenger depot and separate American Express building | Both are visible in a dated street-side photograph. Exterior only from clearly public ground, subject to markings and conditions. [4, 8, 11] |
+| Projecting track-side dispatcher’s bay | Documented in the nomination and drawings. Read about it remotely rather than trying to reach the railroad side. [4] |
+| Railroad museum | The preservation organization lists a museum. Ordinary winter walk-in availability was not established. [1, 2] |
+| Tracks, yard and associated work areas | Historical context, not public touring ground or a path between buildings. [3, 4] |
 
 ## 5. A short visit
 
-Start at the public sidewalk and look at the exterior work building rather than following its tracks. Read the Cherokee district roster and notice which jobs belonged to town and which covered a wider territory. Land on **A dispatcher with three directions to watch**. Use the source remotely if the view cannot be reached lawfully. [1–6]
+From lawful public pavement on South Fourth Street, compare the walls and roofs of the two buildings. If both are in view, picture the different work their doors once served: a person traveling through town, a parcel arriving, and a railroad that needed employees upstairs and crews beyond the station. Read the nomination’s floor-plan sheets if you want the other side of the story. Use the published photograph and plans from elsewhere if snow, traffic, closure signs or any uncertainty makes the sidewalk unsuitable. The visit does not depend on admission or an account. [2–4, 8, 11]
 
 ## 6. Gaps and conflicts
 
-The staff roster documents Anderson's role and city. Live room assignments, shift, payroll and actual train orders were not located. Photo-caption identifications are distinct from a railroad personnel list. The city/chamber listings, state travel entry and event coverage do not establish the museum's ordinary opening timetable. Regular winter parking and footpath clearance remain unverified. No discrepancy affecting the 1896 building date was established in the sources used here. [1–9]
+The directory and plans do not identify a specific Anderson shift, desk or conversation. There is no basis here to assign the Gang No. 12 photograph to a single exact date or to certify Curtis’s reading of the plaques. The railroad-property listing covers more than the visitor stop. The approximate Census match is an address range interpolation, not measured steps, a photograph camera position or parking instructions. Indoor opening, current operational status of the rails and accessible winter passage were not verified. The earlier 1903 depot image is an archival reference only. [3–5, 7, 13, 14]
 
-## 7. Historical photo records
+## 7. First photograph
 
-**Actual depot historical candidate held.** Cherokee Area Archives Stiles Collection via Flickr item 7403702136, photographer unverified, assigned 1903 in the caption. The web image request returned HTTP 403. A separate direct image download succeeded. Inspected pixels show men on the depot’s broad lower roof and at track level, with the upper windows and chimney visible. The posted file is marked All Rights Reserved. No image license or original downchain rights was verified. Identification credit only: Cherokee Area Archives, Stiles Collection, Flickr item 7403702136, assigned 1903, photographer unverified. No adopted credit, historical pairing or Photo Point. [7]
+**Cherokee depot and American Express building from Fourth Street, September 6, 2017.** Magicpiano, photographer; CC BY-SA 4.0. The complete source frame is converted to WebP without crop or retouch. The separate foreground building is the Express building; the larger two-story building behind it is the depot. The item’s reported camera coordinates are not used to locate or route the visit. [4, 11]
 
 ## 8. Optional photo-tag observation
 
-Hold for field review and Gene's authorization. A voluntary exterior view may be proposed only after a clear public sidewalk stance and operator restrictions are field checked. Reading and planning require no account or location. [1–4]
+From public pavement, notice which of the two buildings comes forward first. A voluntary comparison can focus on the roof edges, brick and doorway scale. Do not try to reproduce the photograph’s exact stance or include people, vehicles or any view that depends on entering railroad property. [4, 11]
 
 ## 9. Sources
 
-1. https://cherokeedepot.org/history.html
+1. https://www.cherokeedepot.org/history.html
 2. https://cherokeeiowa.com/community-events/name/depot-renovation-inc/
 3. https://npgallery.nps.gov/AssetDetail/NRIS/90001308
 4. https://npgallery.nps.gov/GetAsset/7883c4cf-d2b4-4a7e-a7d9-269b7379174d
@@ -55,22 +57,23 @@ Hold for field review and Gene's authorization. A voluntary exterior view may be
 8. https://www.traveliowa.com/places/historic-illinois-central-railroad-depot/7/
 9. https://www.ktiv.com/2026/09/15/around-siouxland-fall-family-bake-sale/?outputType=amp
 10. https://archives.newberry.org/repositories/2/archival_objects/130256
+11. https://commons.wikimedia.org/wiki/File:CherokeeIA_IllinoisCentralRRYard.jpg
+12. https://www.cherokeeiowa.net/media/26
+13. https://www.cherokeedepot.org/CherokeeDepotEmployeesandWorkers/bridgeandbuildinggang12iowadivisionicrrcherokeeiowa1954or55.html
+14. https://geocoding.geo.census.gov/geocoder/locations/onelineaddress?address=119%20S%204th%20Street%2C%20Cherokee%2C%20IA%2051012&benchmark=Public_AR_Current&format=json
 
 ## 10. Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Illinois Central Railroad Depot, Cherokee |
-| Town | Cherokee |
-| Public anchor | The public South Fourth Street sidewalk at the approach to the depot’s civic address, 119 S 4th Street, Cherokee |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | 90001308 [3] |
-| HMdb marker ID | |
-| Archives West ARK | |
+| Town, county, state | Cherokee, Cherokee County, Iowa |
+| Public anchor | Clearly public South Fourth Street sidewalk at the approach to 119 S 4th Street |
+| Latitude | 42.748818 |
+| Longitude | -95.553603 |
+| Coordinate source | U.S. Census Geocoder Public_AR_Current address match, Dec. 10, 2026, TIGER/Line 82760718 [14] |
+| Coordinate scope | Approximate street-range interpolation for the address; not a doorway, rail-side stance or navigation instruction |
+| National Register reference | 90001308, Illinois Central Railroad Yard–Cherokee [3, 4] |
 | Archive collection identifier | Newberry Library, Cherokee and Dakota Railroad Company Records, archival object 130256 [10] |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/90001308 |
-| Governing CFR or agency specification | |
-| Official manager/operator | Depot Renovation, Inc. [1, 2] |
+| Official operator | Depot Renovation, Inc. [1, 2] |
+| Visit confidence | Public street-side view subject to posted restrictions and conditions; indoor schedules not established |

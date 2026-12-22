@@ -1,78 +1,66 @@
-# Union Pacific Depot, Topeka, the 1927 station on the town's first depot ground
+# Topeka’s Union Pacific Depot: a ticket to Manhattan
 
-Labeled research draft · On Old Ground · Kansas · Shawnee County · December 2, 2026 Pacific
+On Old Ground · Kansas · Shawnee County
 
 ## 1. Trip gate
 
-The visit is a single great room and the long building around it: the Union Pacific Railroad Passenger Depot at 701 North Kansas Avenue in Topeka, opened January 27, 1927, and working today as the Great Overland Station museum. The station runs 317 feet east to west and 58 feet north to south — five pavilions descending symmetrically from a central lobby block, built of brick and glazed terra cotta under a red clay tile roof, to designs by Gilbert Stanley Underwood. This entry compiles to the depot as its National Register record (NRIS 02000492) documents it, under the Historic Railroad Resources of Kansas MPS.
-
-**Trip gate:** Go for the lobby — 92 by 50 feet under a 34-foot coffered ceiling — in a station that a flood, a fire and an abandonment all failed to kill.
+Go to Great Overland Station at 701 N. Kansas Avenue for a room that tells you what it once meant to send somebody off by train. The high waiting room sits between lower wings for baggage and food. From the public approach, the building is much longer than it first looks. Inside, when the museum is open, look up before looking at the exhibits. The ceiling that makes the room so memorable was hidden for years.
 
 ## 2. Story
 
-The ground was railroad ground before it was anything else in Topeka: the site of the town's first depot in 1866, and before that Oregon Trail and Papan's Landing ground. Charles Curtis, later Vice President, was born on this site. The Union Pacific awarded the contract on August 1, 1925, to the Alex Simpson Jr. Company of Denver — over $200,000 each for a passenger station and a freight station. The freight station opened April 15, 1926; it does not survive. The passenger station, in the Free Classical Revival manner, opened January 27, 1927. Its terra cotta does the talking: base, water table, belt course, quoins and cornice, floral panels and garlands around the Union Pacific emblems, circular vents with torches. Inside, the center pavilion is one room — lobby, ticket office and waiting room together, 92 by 50 feet, under an ornate coffered plaster ceiling 34 feet up. The east wing held the lunchroom and a 45-by-58-foot dining room; the west wing, baggage.
+The first ticket sold at this new station was not for a trip to the coast. It was for Manhattan, Kansas. The station’s National Register nomination names both people at the counter: W. S. Glover, a Topeka dry-goods salesman, and N. J. Chamblin, the ticket seller. One had a trip to make, the other a ticket to write. Everybody making a speech could go home after the ceremony. Chamblin’s side of the counter still had work the next day.
 
-The opening was a civic ceremony: on January 28, 1927, Union Pacific President Carl R. Gray presented the station to Mayor J. E. Thomas before a crowd of about 20,000. Agent N. J. Chamblin sold the first ticket to W. S. Glover, Topeka to Manhattan, and the first train, No. 103, left at 12:40 PM on January 29. In the 1930s the M-10000 streamliner City of Salina stopped daily. Underwood designed more than twenty Union Pacific depots between 1924 and 1931; his Omaha Union Station of 1930 was the country's first Art Deco station.
+The railroad had announced something much bigger than that sale. Union Pacific president Carl R. Gray formally presented the station to Topeka’s mayor on January 28, 1927. The nomination describes a large crowd. On January 29, regular trains began using the new station; No. 103 was the first to stop, arriving at 12:40 in the afternoon. A later Kansas legislative resolution gives January 27 as the station’s opening. Those accounts don’t have to describe the same event. What we can put on the calendar with confidence is the presentation on the 28th and regular trains on the 29th.
 
-The building's middle life was hard. In the 1951 flood, water stood more than eight feet deep inside it, and the interior was redone in 1950s styling. The last scheduled passenger use came in 1971. A 1985 remodeling as a computerized customer service center hung an eight-foot suspended ceiling over the waiting room. The Union Pacific abandoned the station in 1989, and in March 1992 fire gutted the west central wing. Topeka Railroad Days Inc. and Railroad Heritage Inc. saved it: Phase I restoration, completed November 2000, stabilized the building, rebuilt the west wing, replaced the roof and fitted new metal windows made from Underwood's drawings. It reopened as the Great Overland Station museum. The period of significance is 1927–1952, significant dates 1927 and 1951, under Criteria A and C.
+Railroad work had occupied this patch of North Topeka for decades. Trains reached town in 1866. The first depot handled both passengers and freight, but by the time Union Pacific awarded its new building contract in 1925 it wanted separate buildings. The new freight station opened in 1926. That building is gone. The one you can still enter is the passenger depot, designed by Gilbert Stanley Underwood. It was put on ground occupied by the first depot, not built around a surviving room from it.
+
+Stand where you can see the middle and both wings. That arrangement explains more about the railroad than the ornament does at first. The west wing took baggage; the east held a lunchroom and dining room. The middle gathered the things people needed in common: a ticket counter, a lobby and a place to wait. The long front makes those separate operations look like one institution. A person could arrive hungry, carrying a case too big to keep at their feet, and with no ticket yet. The building was organized for all three problems.
+
+By the 1930s the City of Salina streamliner was making daily stops here, according to the nomination. Its sleek train belonged to a period when railroads were still trying hard to win passenger business. The station also served something less spectacular and more durable: the work behind each arrival. Somebody took the bag, somebody kept the counter moving, somebody served the meal. The record used here gives us a name for Chamblin, not a full roster for the people whose work kept the other rooms open.
+
+In 1951 the Kansas River flood put more than eight feet of water inside the depot, according to the nomination. The railroad reopened a room with different seating, counters and finishes. That was a working repair, not an attempt to recreate 1927. When scheduled passenger use ended in 1971, the depot was still useful to the company. The waiting room became office space. The east wing took storage, and freight and maintenance work occupied the west. A 1985 remodel for a computerized customer service center put a low suspended ceiling across the tall room. The railroad wasn’t trying to hide a landmark. It was trying to use a building.
+
+Union Pacific vacated it in 1989, according to the nomination. Local preservation work was already starting when fire tore through part of the west wing in March 1992. That sequence matters: there was a group working to save the station before the fire, not a rescue effort that sprang up only after it. Topeka Railroad Days, later Railroad Heritage, worked with the railroad, neighborhood groups, businesses and the city. Early restoration stabilized the building, replaced the roof and rebuilt damaged fabric. The Kansas Preservation Alliance dates the museum reopening to June 2004.
+
+The station never got its old job back. What came back was the room’s scale, which had been almost impossible to read under the office ceiling. Look up and you can understand how a building meant to sort out bags, tickets, meals and ordinary journeys became a place a city thought worth turning up for.
 
 ## 3. Then and now
 
-The nomination photograph adopted with this entry shows the station in July 2002, after the Phase I restoration: the full 317-foot south facade from across the tracks, five pavilions stepping down from the center. The nomination's case is endurance documented — the building the 1927 crowd saw is the building in the frame. Later change is outside this record.
+The 2002 nomination photographed the repaired elevation after the first restoration phase. Ron Reiring’s street-level exterior from May 2007, after the museum reopening, frames the depot on an angle. The red tile and pale trim tie several stepped roof masses together; the large central block still shows which room mattered most. His image records a restored building, not the railroad at work or the exact condition of the grounds today. The state nomination’s descriptions, not the modern image, establish what each wing once did.
 
 ## 4. Surviving features and access
 
-| | |
-| --- | --- |
-| Stable site name | Union Pacific Railroad Passenger Depot (Great Overland Station), Topeka |
-| Street address | 701 N. Kansas Avenue |
-| Town | Topeka |
-| County | Shawnee |
-| Present use | Great Overland Station museum (as nominated) |
-| What survives | The 1927 passenger station entire: five-pavilion composition, brick and glazed terra cotta (quoins, cornice, floral panels, garlands around the UP emblems), red clay tile roof, the 92 × 50 ft lobby under its 34-ft coffered ceiling, east lunchroom/dining wing, west baggage wing (rebuilt after the 1992 fire). The 1926 freight station does not survive. |
-| Coordinate source and scope | The nomination's §10 gives a verbal boundary only — a parcel extracted from the railroad reserve (Reserve #4, NE¼ Sec. 30, T. 11, R. 16), bounded by railroad right-of-way on all sides — and no point coordinates; none are printed in this entry's locator. |
+The brick and terra-cotta passenger depot, clay-tile roofs, center waiting room and side wings survive, with restored and rebuilt portions. The nomination measures the waiting room at about 92 by 50 feet, with a 34-foot ceiling. The separate freight depot does not survive. Shawnee County lists the building as the Great Overland Station Train Museum, operated in partnership with The Beacon. Check the county’s listing for current arrangements. No regular interior hours, current exhibition or rail service is promised here.
 
 ## 5. Public progression
 
-- Take the whole building in from across the tracks, the adopted photograph's vantage: 317 feet, five pavilions, one composition.
-- Enter the lobby and stand in the center pavilion — the room is the argument.
-- Close with the wings: dining room east, baggage west, and the fire-and-restoration story the west wing carries.
+Start at the signed public entrance and look at where the roof steps down from the middle. If the museum is open, look up when you reach the waiting room, then turn to see how the wings branch off it. If the building is closed, the exterior alone tells the story of three functions joined under one long roofline. Do not cross tracks or enter railroad property to duplicate a photograph.
 
 ## 6. Gaps and conflicts
 
-- **The freight station is gone.** The companion 1926 freight station, half the 1925 contract, is non-extant; the nomination covers the passenger station only.
-- **Interiors carry their history.** The 1951 flood redo in 1950s styling and the 1985 suspended ceiling altered the waiting room before the restoration; the nomination records all of it, and this entry does not smooth it over.
-- The nomination's §10 boundary is a metes-and-bounds extraction from the railroad reserve, not a coordinate point; the locator is blank rather than reconstructed.
+The 2002 nomination and 2002 legislative resolution use different dates or terms for the January 1927 opening. Neither makes the first regular service earlier than the separate January 29 event recorded in the nomination. The 1989 vacancy date follows the nomination; no month is assigned. Original furniture, a surviving first-ticket artifact and all of the 1951 repair details have not been independently established. The historic boundary covers the nominated station, not every place once used by the railroad.
 
-## 7. Historic photograph
+## 7. Lead photograph
 
-**Verified first photograph, adopted.** The Union Pacific Depot's south facade in full, July 2002: five pavilions descending symmetrically from the central lobby block across 317 feet, brick and glazed terra cotta under red clay tile, seen from across the tracks after the Phase I restoration. The frame is photograph 4 of 10 of the National Register nomination photo set for the Union Pacific Railroad Passenger Depot (NRIS 02000492), held by the National Park Service at NPGallery.
+Ron Reiring, *Topeka, KS Overland Station*, May 23, 2007. [Exact source photograph](https://commons.wikimedia.org/wiki/File:Topeka,_KS_Overland_Station_(511631948).jpg), originally on Flickr, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized and converted to WebP. The separate July 2002 Martha Hagedorn-Krass nomination image remains an archival reference; federal hosting does not establish that the state photographer’s work is in the public domain.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 02000492 — https://npgallery.nps.gov/AssetDetail/NRIS/02000492 (photo set PDF: https://npgallery.nps.gov/GetAsset/787fcfdc-57b6-4f5d-abe1-b4c771305a09)
-- Photographer: Martha Hagedorn-Krass
-- Date, as the record supports it: Dated by the photo set's caption card: July 2002, Martha Hagedorn-Krass, Kansas State Historical Society; the card describes the view as the north view of the south facade (photograph 4 of 10).
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `ks-topeka-union-pacific-depot-33b0d5dc16.webp` — 1024 × 658 px, 38,636 bytes, SHA-256 33b0d5dc16469ff8838b99451a35f3a9b5e806547deb6128899a453fbe993d4a.
-- Print credit: Martha Hagedorn-Krass, 2002. Kansas State Historical Society photograph, National Park Service, NPGallery — National Register photo set for the Union Pacific Railroad Passenger Depot, Topeka (NRIS 02000492).
+## 8. One detail to notice
 
-## 8. Optional observations
-
-Twenty thousand people came to watch a railroad hand a building to a city in 1927 — the railroad president doing the presenting, the mayor doing the receiving. Seventy years later the city handed it back to itself, through a flood, a fire and a restoration. The lobby outlasted every party to the ceremony.
+The neighboring roofs don’t compete with the middle. Look for how each roof gets a little lower as you move away from the waiting room. It’s the exterior counterpart to the simple fact of who had to go where: most people needed the room in the middle, and only some needed its wings.
 
 ## 9. Sources
 
-- National Register Nomination, Union Pacific Railroad Passenger Depot, Topeka, NRIS 02000492 (Historic Railroad Resources of Kansas MPS) — National Park Service, NPGallery, with the nomination photo set (10 photographs, Martha Hagedorn-Krass, Kansas State Historical Society, July 2002).
+- [Kansas State Historical Society, National Register nomination 02000492](https://www.kansashistory.gov/resource/national_register/nominationsNRDB/Shawnee_UnionPacificPassengerRailroadDepotNR.pdf), §§7–8 for the building and operating history and §10 for the historic reference. First-ticket evidence is the nomination’s newspaper-based account, not an independently inspected ticket.
+- [Kansas legislative resolution, 2002 session laws, ch. 212](https://www.kslegislature.gov/historical_data/sessionlaws/2002/2002_O_SessionLaws_Chapter212.html), separate January 27 opening wording.
+- [Kansas Preservation Alliance, Great Overland Station](https://archives.kansaspreservationalliance.org/awards/great-overland-station/), rehabilitation and museum reopening.
+- [Shawnee County Parks + Recreation, Great Overland Station](https://parks.snco.gov/473/Great-Overland-Station), current use and public address.
 
 ## 10. Structured locator
 
 | Field | Entry |
 | --- | --- |
-| Town | Topeka |
-| County | Shawnee |
-| State | Kansas |
-| Latitude | |
-| Longitude | |
-| Stable site name | Union Pacific Railroad Passenger Depot (Great Overland Station), Topeka |
-| Current site or collection | Great Overland Station, 701 N. Kansas Avenue, Topeka |
-| Route or collection grouping | Central Plains wave — Kansas railroad depots |
-| Search lead | Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 02000492 |
+| Town, county, state | Topeka, Shawnee County, Kansas |
+| Latitude, longitude | 39.066111, −95.669444 (approximate building point, Commons object location, not photographer position) |
+| Historic reference | Nomination §10, UTM zone 15, easting 269040, northing 4327290; datum not stated in that field |
+| Stable site | Union Pacific Railroad Passenger Depot (Great Overland Station), 701 N. Kansas Avenue |
+| Route/access | North Topeka, signed public museum approach only; no catalog pin or entrance change |

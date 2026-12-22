@@ -14,13 +14,11 @@ The second-floor Wilma J. Webb Archives, Research & Reading Room has a **separat
 
 ## 2. The story
 
-**Named firsthand household voices: Cathy Lane and Eddie Estes**, in a StoryCorps *Brightness in Black* conversation, broadcast by NPR August 15, 2025. The published transcript was read through public-radio distributor VPM. They remember growing up in Nathaniel Estes’s plumbing family: Eddie recalls assisting his father, while Cathy remembers answering the business telephone and her mother’s supervisory role. Cathy’s compact statement of pride is **“I never was ashamed that my father was a plumber.”** This is firsthand memory of their own household experience, not their father’s own interview. [4]
+In Cathy Lane’s memory of growing up in Denver, the family business had a sound: the telephone ringing. She answered it. Her brother Eddie Estes went out on jobs with their father, Nathaniel, a plumber. Their mother kept an eye on the work. The children did different jobs, but both could see what went into keeping their father’s business running. Cathy remembered being proud that he was a plumber. [4]
 
-Denver Public Library independently describes a separate Nathaniel Estes oral-history excerpt as concerning his licensing and work in Five Points. That catalog/video-description evidence ties the subject to the neighborhood, but its recording was not watched or heard. Do not blend the DPL interview with the later children’s conversation. [5]
+The two siblings told the story together for StoryCorps, decades later. Eddie could describe what he had seen on jobs; Cathy could describe the end of the business people reached before anyone showed up at their door. It matters that both memories are here. A record of a licensed tradesman tells you who could take the job. The phone and the children tell you something about how the job got done. [4]
 
-**Original interpretive voice:** Five Points should not become only a list of famous stages and famous visitors. A community also depended on people who answered phones, learned trades, kept businesses going and raised children inside that work. This family’s memory invites the visitor to notice recognition: who gets called an important historical figure, and who quietly made everyday life possible?
-
-The family’s humorous recollections are their own, not a universal model for childhood work or a claim about all Black Denver households. They should remain a named, limited account. No technical plumbing detail, customer identity, private address or active business recommendation is included.
+The library has a separate oral-history listing for Nathaniel Estes himself. Its description connects his licensing and work to Five Points. That is not the same recording, and it does not turn the children’s account into his. At Blair-Caldwell, their story gives you one family’s view of a neighborhood often remembered for its music. The phone is a way into another part of the place: the ordinary work that kept it running. [3–6]
 
 ## 3. Then / now
 
@@ -44,13 +42,13 @@ One public indoor anchor with a reading companion. **Suggested 45–60 minutes i
 2. **At the library:** enter the public building and visit the museum only during its stated availability. Do not assume the archive floor is a walk-in exhibit or that staff can produce a requested record without preparation. [3]
 3. **Listen to the family through the published text:** identify which sibling is speaking and distinguish the children’s experiences from claims about the whole neighborhood. [4]
 4. **Let current interpretation stand on its own:** no specific show or object is promised. This companion text does not represent a library-authorized guided program.
-5. **Strongest ending:** return to the daughter’s refusal to be ashamed of her father’s work. Ask which everyday occupations are missing from the histories a visitor normally hears. This is a reflection, not a prompt to seek out workers or their relatives.
+5. **Strongest ending:** return to the daughter’s pride in her father’s trade. Ask which everyday occupations are missing from the histories a visitor normally hears. This is a reflection, not a prompt to seek out workers or their relatives.
 
 A later neighborhood walk would require separate access and historical checks. No church visit, shop entry, doorstep photograph, hunt or family interview is authorized by this draft.
 
 ## 6. Honest gaps and conflicting dates
 
-- The NPR text is labeled a rush transcript; the broadcaster says audio is authoritative. Audio was not heard here. Use the short quotation cautiously and verify against audio before publication. [4]
+- The NPR text is labeled a rush transcript; the broadcaster says audio is authoritative. Audio was not heard here. The story paraphrases the siblings and does not present a verbatim quotation. [4]
 - The StoryCorps recording date and LOC accession remain unknown. Broadcast August 15, 2025 and DPL teaser upload May 21, 2025 are separate events and recordings. [4–5]
 - The father’s own statements and detailed licensing chronology were not recovered; DPL’s description is not a transcript.
 - No ethnicity or biography is inferred for unrelated people in photographs or the neighborhood. The Black Denver framing is supported by the broadcast and institution, not guessed from names. [3–4]
@@ -71,7 +69,7 @@ A later neighborhood walk would require separate access and historical checks. N
 - Latitude:
 - Longitude:
 
-Public availability does not establish permission to republish. No repeat-photo point is inferred from an old home, shop or worship address. Image release remains HOLD.
+Public availability does not establish permission to republish. Jeffrey Beall’s October 4, 2008 photograph of the exact library exterior is marked CC BY-ND 2.0 on his Flickr item [9]; it is not cleared for this open-photo preparation workflow. The library’s renovation photograph does not show an item-level open license [10]. The Rossonian is a different building and is not a substitute for this family’s story or the library. No repeat-photo point is inferred from an old home, shop or worship address. Image release remains HOLD.
 
 ## 8. Candidate finds
 
@@ -100,6 +98,10 @@ No field find activated. A private source-literacy prompt could ask whose words 
 [7] https://history.denverlibrary.org/news/museum-updates/blair-caldwell%E2%80%99s-third-floor-museum-has-reopened — February 23, 2026 operator reopening account read; not proof of current exhibit installation or a booked tour.
 
 [8] https://history.denverlibrary.org/about/using-historical-collections — operator research-use rules read; application/photo identification and material-specific access remain separate from public museum visiting.
+
+[9] https://www.flickr.com/photos/denverjeffrey/2913248848/ — photographer’s own item identifies the library at 2401 Welton Street; date and item license (https://creativecommons.org/licenses/by-nd/2.0/) checked. Not included.
+
+[10] https://www.denverlibrary.org/Blair-Caldwell-Renovation-Updates — library’s own exterior photo; no item-level reuse license found. Not included.
 
 ## 10. Locator record
 

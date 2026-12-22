@@ -1,85 +1,80 @@
-**1. Trip gate · November 20, 2026:** Council Bluffs Lewis and Clark Monument Park, public exterior overlook only when the road, lot and plaza are open and passable. City general park hours are 6 a.m.–10 p.m.; use daylight. Winter facilities may be shut. No indoor stop, first-council-site approach or trail reliance. [1–3]
+**1. Before you go.** Lewis and Clark Monument Park is at 19962 Monument Road in Council Bluffs, Iowa. Use the signed park drive, lot and plaza only if they are open and clear. The city posts general park hours of 6 a.m. to 10 p.m.; go in daylight for the view. Winter access and facilities can differ. You do not need a trail, and this is not the site of the 1804 council. [1–3, 6–8]
 
-# Council Bluffs — Read the memorial against the river record
-
-*Iowa OP02 research draft for Dash.*
+# Council Bluffs: The view and the council
 
 ## 2. Story
 
-### The river was measured as it was traveled
+On July 22, 1804, Meriwether Lewis measured the height of the sun from a camp above the mouth of the Platte. He recorded three readings in the morning and another set in the afternoon. At noon he used an octant, and after dark he took readings of the moon and the star Antares. He also wrote down a bearing toward the Platte and his estimate of the distance to its mouth. It was exacting work on a river where a camp also meant getting wet supplies out of a boat. In the same day's record, William Clark explains that some provisions were wet and needed time to dry. [4]
 
-Lewis’s July 22, 1804 observations locate a camp “on the Starboard shore above the River Platte.” In the University of Nebraska’s transcription he records equal solar altitudes, clock observations and bearings. The corresponding landscape was understood from a boat, before later changes in the river and settlement. The numbers here explain what the party did. They are not modern coordinates or a direction to an identifiable surviving campsite. [4]
+The journal has several kinds of numbers. There are the minutes and seconds Lewis read from a clock, the angles he read from instruments, and the miles Clark put down for the stretches of river they passed. Lewis described checking his instruments for error; he did not simply trust that a reading matched the sky. The precision is worth noticing, but it is not permission to push the numbers into a modern map and send someone to a surviving campsite. The July camp is a different place from both the August council and the Iowa overlook where you are standing. [4, 6–8]
 
-### Whose council was it?
+The encounter on August 3 put a different kind of judgment to the test. Clark's notes record a speech, gifts and the distribution of medals and commissions. He wrote down a list of people to whom the captains assigned leadership ranks. That list tells us whom the expedition decided to honor. It does not by itself tell us whose authority those men carried into the meeting. For that, read the Otoe-Missouria Tribe's account alongside the journal, not as a decorative afterthought. [5, 6]
 
-Clark’s August 3, 1804 field-note transcription says the party would “hold a Councul.” Later wording describes leaders as people to whom the expedition gave commissions, medals and gifts. The Otoe-Missouria Tribe’s published history explains the political distinction the captains missed: a Missouria headman was present, while Big Horse was the younger brother of Little Thief, the Otoe headman. The Tribe states that Big Horse “had no authority to represent the Otoe Nation.” Preserve the two records together. Clark’s choice of an honoree supplies evidence for the expedition’s conduct, and the Tribe explains whom that individual could speak for. [5–6]
+The Tribe identifies a Missouria headman at the meeting. It also explains that Big Horse was the younger brother of Little Thief, the Otoe headman, and could not speak for the Otoe Nation in his place. The captains gave Big Horse a medal of a rank he did not hold. Clark's entry tells what the expedition conferred and what its officers thought had happened. The Tribe's account explains why the award caused trouble. Both records concern the same meeting. They answer different questions about who was in a position to make an agreement. [5, 6]
 
-### A memorial downstream from the council
+The Tribe dates a second meeting to August 18, when Little Thief met the party. Its history follows him to Washington as part of a delegation in 1805. That continuation matters: the monument can make the episode look settled in one afternoon, but the people involved had to deal with what came next. Nor did the captains arrive at a place without political relationships. The Tribe describes American promises of trade and a demand that the people make peace with neighboring nations. In its telling, the ceremony was also an assertion of American power. [6]
 
-Council Bluffs dedicated this Iowa monument in 1936 and reports a 2002 renovation. The city monument narrative says the meeting happened “here,” but the Otoe-Missouria Tribe and NPS place the August council near present-day Fort Calhoun, Nebraska, on the other side of the river. The partner trail listing independently warns against conflating this overlook and the first-council ground. There is a real historical event and a real surviving 1936 memorial. The modern view gives geographic context without proving where the party stood. [1,3,6–7]
+The Iowa monument came much later. Council Bluffs says it was dedicated in 1936 and renovated in 2002. The stonework rises above a valley that now includes highways, an airfield and the Omaha skyline. The city's interpretation refers to the meeting as happening at this bluff. The Tribe and the National Park Service both place the council near present-day Fort Calhoun, on the Nebraska side. That disagreement changes how to read the place: this is a surviving public memorial to an important encounter, but you do not need to mistake the memorial for the meeting ground to take either seriously. [1, 6–8]
 
-## 3. Then / now
+## 3. Then and now
 
-| Historic location | Ordinary lawful visitor anchor |
+**Then.** The July 22 journal observations belong to a camp above the Platte. On August 3 the captains and Otoe-Missouria participants met near what is now Fort Calhoun, Nebraska, according to the Tribe and the National Park Service. The two events are separate. A present city name does not settle the location of either one. The Tribe notes that the wider area inherited the council-bluffs name and that the Iowa town later took it as its own. [4–7]
+
+**Now.** The city manages the monument, plaza and overlook on Iowa's Loess Hills. The foreground and valley in the 2013 photograph belong to this park. Behind the foreground trees are modern fields and development. The photograph does not show the 1804 bank as it was then. The present public stop is the Iowa plaza, not a crossing, a search for a historic shoreline or an approach to a Nebraska meeting site. [1, 7–10]
+
+## 4. What survives and how to see it
+
+| Place or feature | Access and limits |
 |---|---|
-| July observation camp and August first-council ground are distinct places in the records. The latter is described near today’s Fort Calhoun, Nebraska. [4–7] | Iowa’s Lewis and Clark Monument Park, 19962 Monument Road. Drive up to the signed municipal lot, then make the short designated plaza walk. Location pertains to the 1936 memorial, not to either 1804 event. [1–3] |
-| Modern Missouri River valley viewed from the Iowa bluffs. | Open public plaza/overlook only. No contact with occupied property, Tribal communities, meeting ground, historic shore or trails. [1–3,6–7] |
+| Stone monument and public plaza | Use the designated exterior approach when open and passable. No indoor facilities are needed for this stop. [1, 2, 8] |
+| River-valley overlook | Remain on the public plaza and stay back from closed edges. The city identifies Big Lake Park, Eppley Airfield and Omaha as parts of its view. No precise sightline to the historical council site has been verified. [1, 8] |
+| Trails, restrooms and picnic facilities | Separate amenities. They are not required; do not count on winter facilities. [2, 3, 8] |
+| July camp and August council ground | Historical references, not access directions. No shoreline search, crossing or exact event pin. [4–7] |
 
-## 4. Surviving features
+## 5. A short visit
 
-- **Public exterior.** Signed memorial plaza and overlook, when open and passable. The city gives the monument’s 1936 dedication and 2002 renovation. [1–3]
-- **View from public ground.** River-valley landscape, with modern development. A precise sightline to the council location is unverified and unnecessary. [1,3,6–7]
-- **Outside visit.** Any historic council ground, bank access or unverified portage trail. The current dossier filename preserves the Division assignment and supplies no claim of a portage here. [4–7]
+At the plaza, read the memorial before trying to match anything to the view. Then open the Tribe’s account and find the part about Big Horse and Little Thief. The exercise is not to pick a better-looking marker. It is to notice what one account cannot tell you without the other. If the road or plaza is closed, use the dated photograph and the two accounts remotely. You will miss the height of the bluff, not the evidence needed to understand the story. [1, 5–8, 10]
 
-## 5. Trip-shaped stop progression
+## 6. Gaps and conflicting records
 
-1. Use the signed park drive and plaza only when open and passable. Look across the broad valley from the designated overlook. [1–3]
-2. Read a few lines of Lewis’s July survey notes to understand how a river traveler measured distance. Then separate the park, camp and council in the dated record. [4–7]
-3. **Story landing — A marker can be wrong about where.** At the memorial, read what the Iowa marker commemorates and how the Tribe locates and interprets the council. Remain in quiet reflection. Read both accounts remotely if the park approach is closed. [1,3,5–7]
+The city’s wording places the encounter here; the Tribe and National Park Service locate it in Nebraska near Fort Calhoun. No survey in this dossier locates precisely where every participant stood. The July and August journals were read in scholarly transcription, not from manuscript pages. The older trail-partner coordinate differs materially from the local conservation group's plaza reference. Only the latter is used here, as an approximate modern site reference. No original shoreline, portage or current winter clearance was established. The existing web address is retained to preserve links; its use of “portage” makes no historical claim. [1, 3–9]
 
-## 6. Gaps and conflicting evidence
+## 7. Photograph
 
-- The city monument page places the meeting at this bluff. The Otoe-Missouria Tribe, the NPS and the trail partner place it on the Nebraska side near Fort Calhoun. Rough distances north of Omaha differ between NPS and partner descriptions and may use different origins; the draft makes no estimated historic-ground navigation point. [1,3,6–7]
-- The journal text was read in scholarly transcription. Original manuscript folios were not independently viewed. No verified overlay pins the July camp or August council to a repeatable public stance, and no verified portage is identified at this park. [4–7]
-- City system hours apply generally. The partner listing reports year-round exterior operation but seasonal restroom and picnic facilities. No specific winter road and plaza clearance was published in the checked city park description. [1–3]
+Missouri River valley from the Council Bluffs monument overlook, June 23, 2013. [Brian MacIntosh, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Scenic_Overlook,_Council_Bluffs,_IA.JPG), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized to 1,440 pixels wide and converted to WebP without cropping.
 
-## 7. Historical photo records
+The image shows the curved overlook masonry and the view across the modern valley, not an image of the council. The city’s separate reference photograph was not adopted because item-level permission was not established. [1, 8, 10]
 
-No historical image adopted. The city’s monument image is a reference lead without item ID, photographer/date or an established open reuse basis. No repeatable vintage frame or Photo Point established. [1]
+## 8. Optional observation
 
-## 8. Optional photo-tag observations
-
-Quiet witness only. No participant photo task for treaty-related history. Reading and planning require no account, location or contribution.
+Reading and visiting are enough. From the plaza, compare the height of the bluff and the flat valley floor. Do not turn the visit into an attempt to locate the council or reproduce the camera position. No photo submission or location sharing is requested. [6–10]
 
 ## 9. Sources
 
-1. https://www.councilbluffs-ia.gov/2306/Lewis-and-Clark-Monument
-2. https://www.councilbluffs-ia.gov/2176/Parks
-3. https://www.lewisandclark.travel/listing/lewis-clark-monument-scenic-overlook/
-4. https://lewisandclarkjournals.unl.edu/item/lc.jrn.1804-07-22
-5. https://lewisandclarkjournals.unl.edu/item/lc.jrn.1804-08-03
-6. https://www.omtribe.org/who-we-are/history/lewis-clark/
-7. https://www.nps.gov/articles/council-bluff.htm
-8. https://www.councilbluffs-ia.gov/2327/Lewis-and-Clark-Monument-Park
+1. [City of Council Bluffs: Lewis and Clark Monument](https://www.councilbluffs-ia.gov/2306/Lewis-and-Clark-Monument).
+2. [City of Council Bluffs: Our Park System](https://www.councilbluffs-ia.gov/2176/Parks).
+3. [Lewis and Clark Trail Experience: Lewis and Clark Monument Park](https://www.lewisandclark.travel/listing/lewis-clark-monument-scenic-overlook/).
+4. [Journals of the Lewis and Clark Expedition: July 22, 1804](https://lewisandclarkjournals.unl.edu/item/lc.jrn.1804-07-22).
+5. [Journals of the Lewis and Clark Expedition: August 3, 1804](https://lewisandclarkjournals.unl.edu/item/lc.jrn.1804-08-03).
+6. [The Otoe-Missouria Tribe: Lewis & Clark](https://www.omtribe.org/who-we-are/history/lewis-clark/).
+7. [National Park Service: Council Bluff](https://www.nps.gov/articles/council-bluff.htm).
+8. [City of Council Bluffs: Lewis and Clark Monument Park](https://www.councilbluffs-ia.gov/2327/Lewis-and-Clark-Monument-Park).
+9. [Golden Hills RC&D: Loess Hills places, March 2023](https://www.goldenhillsrcd.org/news/archives/03-2023).
+10. [Brian MacIntosh: Lewis and Clark Scenic Overlook, original photograph](https://commons.wikimedia.org/wiki/File:Lewis_and_Clark_Scenic_Overlook,_Council_Bluffs,_IA.JPG).
 
-## 10. Locator record
+## 10. Locator
 
-| Field | Verified value |
+| Field | Value |
 |---|---|
-| Stable site name | Council Bluffs Lewis and Clark Monument Park — Missouri River interpretation |
-| Town | Council Bluffs |
-| Latitude | 41.2961 |
-| Longitude | -95.8568 |
-| Coordinate source | Lewis and Clark Trail Experience printed coordinates [3] |
-| Coordinate scope | Iowa public monument park listing, never an 1804 event |
-| National Register reference | |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | |
-| Official register listing URL | |
-| Governing CFR/agency specification | |
-| Official manager/operator | City of Council Bluffs Parks & Recreation [8] |
+| Stable site name | Lewis and Clark Monument Park, Council Bluffs |
+| Municipality / county / state | Council Bluffs, Pottawattamie County, Iowa |
+| Public anchor | Municipal exterior monument plaza, 19962 Monument Road [1, 8] |
+| Latitude | 41.30345 |
+| Longitude | -95.85849 |
+| Coordinate source and scope | Golden Hills RC&D park reference cross-checked to city address and photographed overlook. Approximate modern plaza reference only. Not the camera point or either 1804 location. [8–10] |
+| Visitor manager | City of Council Bluffs Parks & Recreation [2, 8] |
+| Historical record | July 22 and August 3, 1804 journals; Otoe-Missouria Tribe’s historical account [4–6] |
 
-## Connected ground — The Lewis and Clark Expedition, 1804–1806
+## Connected ground: The Lewis and Clark Expedition, 1804–1806
 
-This 1936 Iowa memorial overlooks the river valley downstream from the ground, near present-day Fort Calhoun, Nebraska, where on August 3, 1804, the Corps of Discovery held its first council — the opening diplomatic stop on the journey that crossed the divide at Lemhi Pass in August 1805 and wintered at Fort Clatsop.
+The 1936 monument is an Iowa stop about an encounter that the Otoe-Missouria Tribe and National Park Service place upstream in modern Nebraska. In the wider expedition chronology the council comes before the Lemhi Pass crossing and the winter at Fort Clatsop. [5–8]

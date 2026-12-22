@@ -1,18 +1,26 @@
 # Lower Mississippi River Museum and the crew of a working river
 
-Labeled research draft · On Old Ground · Mississippi Regional March OP07 · November 20, 2026 Pacific
+On Old Ground · Mississippi Regional March
 
 ## 1. Trip gate
 
-**Drive-up to the Washington Street museum entrance.** On November 20, 2026 the Corps listed free admission, Monday–Saturday 9 a.m.–4 p.m. and Sunday 1–4 p.m., with Thanksgiving and the following day, Christmas Eve and Day, and New Year’s Eve and Day closed. Start with the indoor museum. Deck access and outdoor model use follow posted operational and weather limits. Remain at the street entrance and managed museum grounds. No shore itinerary. [1–2]
+**Start at the public museum entrance on Washington Street.** The Corps lists the museum at 910 Washington Street in Vicksburg. Check its posted hours and current exhibit notices before travel. Vessel and outdoor model access are subject to what the operator has open. This entry does not give a waterfront or shore route. [1–2]
 
 ## 2. Story
 
-Gevotta Oliver was attending Cherokee Elementary School in Vicksburg when the Mississippi flooded in 1927. In her January 17, 1977 oral history with Daisy Greene, she recalled that “A lot of refugees from Greenville came to Vicksburg.” The Red Cross camp across from where she lived gave children and other people food. Her perspective is that of a child living on the Vicksburg side of a mass displacement. Her account places her near a camp in 1927. The present Washington Street museum is a later institution. Its own audio installation is described by the operator as a family flood account. It has yet to be matched to Oliver’s independently archived voice. [1,3]
+In Gevotta Oliver’s account of the 1927 flood, the river is not the first thing you see. It is a line of people across the street. Oliver was living with her aunt in Vicksburg and going to Cherokee Elementary School. When people displaced from Greenville came to town, a Red Cross camp opened across from where she lived. She remembered going over, getting in line, and receiving food and the candy handed out to children. It is a memory of a child in a receiving city, not an account of how she escaped the water. Asked whether she had been in Greenville during the flood, she corrected the interviewer: she was in school in Vicksburg. [3]
 
-Decades later a diesel towboat, M/V Mississippi IV, became a work platform on the same river. Corps records date its working span to 1961–93. It towed barges for the Memphis District and also carried people conducting Mississippi River Commission business. On a workboat, safe navigation depended on bridge and deck crews in communication. A barge tow, a lock passage and a public hearing are different uses of the same vessel. The Corps gallery contains examples of work aboard. The roster and role of each person in the retrieved gallery records remain unverified. [4–5]
+Oliver told Daisy Greene that story in an interview recorded in January 1977. The camp was still clear to her some fifty years later. The year she went back to Greenville was less certain. She gave two possible years in one answer and settled on 1929 in another. The transcript gives us good reason to preserve that wrinkle rather than to smooth it away. Her recollection can tell us what the camp meant from across the street without telling us which parcel it occupied or how many people passed through it. Nor is there evidence that the voice heard in the museum’s flood exhibit is Oliver’s. Hers is a separate account, available in the state archive. [1,3]
 
-Kavanaugh Breazeale’s contemporary Corps report records the August 24, 2012 opening. The project brought the retired vessel to a permanent downtown display and paired it with a model of the river between Greenville and Vicksburg. The exhibit is a way to see the choices behind flood engineering near the people who lived with their consequences. [3,6–7]
+Start with her account if you visit the Jesse Brent Lower Mississippi River Museum. Flood history often begins with how much ground went under water, how high the water came, or what happened to a levee. Those are questions the museum can help you ask. Oliver’s story adds another: Where did people go once they had to leave? Greenville and Vicksburg are two places visitors can find by name. The line she remembered gives the distance between them a human consequence. A camp had to be organized where people could get something to eat. Children who already lived nearby could find themselves in the same line. [1,3]
+
+There is a different piece of river history on the grounds. The vessel alongside the museum is the Mississippi IV, a Corps towboat that worked between 1961 and 1993. The Corps describes service moving barges for its Memphis District and trips carrying the Mississippi River Commission. Both roles took the boat out on the river, but they required different things of the people aboard. A crew working a tow was getting freight or equipment where it had to go. The commission could use the vessel as a place to do business along the route. The same working boat linked a river being managed to the people making decisions about it. [4–5]
+
+The vessel is now an exhibit on land. That change is easy to miss if you look only at the boat: a long white superstructure and railings still give it the outline of a working towboat. The Corps’ photographs give you the other half of the comparison. Its vessel gallery records tow work, lock maneuvering and life aboard, things the boat cannot do in its present setting. The photographs do not identify everyone in view, and we have not confirmed a crew roster that assigns names to the jobs visible in them. The photograph here shows the museum in 2018, with part of the preserved vessel visible beside it. It is not an operating photograph or evidence of what happened in 1927. [4–5,9]
+
+The museum and riverfront interpretation opened in 2012. In its contemporary coverage the Corps described a physical model of part of the Mississippi between Greenville and Vicksburg. Outside, if the exhibit is open, look at how the model sets bends, banks and levees in relation to one another. It is not a map of Oliver’s walk or a reconstruction of the Red Cross camp. It explains a stretch of river at a scale where you can take it in at once. Her interview explains one view from a street where the consequences had come within walking distance. It is worth using both scales during the same visit. [1,3,6–8]
+
+If the vessel is closed when you come, the account and the boat still give the stop a shape. Start indoors, then use the public grounds as posted to see how the boat sits beside the museum. Think of someone standing on a street as new neighbors arrived from up the river, and then of a crew going to work on that same river a generation later. Neither scene needs to be placed at the museum’s address to belong in its story. What the two accounts have in common is work most people do not see until it is needed: feeding people who have left home, moving a tow, and carrying the people charged with making decisions to the places their decisions will affect. [1,3–5]
 
 ## 3. Then and now
 
@@ -39,7 +47,7 @@ Oliver remembers returning to Greenville in 1929 in one line and gives 1929 or 1
 
 ## 7. Historical photograph
 
-Archival site image slot empty. The Corps catalogs operational photos of the actual vessel. The individual item link was unavailable in the web reader and no file-level creator, date, rights and inspected image were verified together. No Photo Point or current matched frame adopted. [5]
+Michael Barera’s December 13, 2018 photograph shows the museum’s marked Washington Street frontage and part of the preserved Mississippi IV beyond it. It is a modern museum view, not a flood-era or operating-era scene. [9]
 
 ## 8. Optional visitor observations
 
@@ -54,7 +62,9 @@ Visitors already at the public museum entrance may voluntarily share a dated not
 5. U.S. Army Corps of Engineers, “At work on the M/V Mississippi IV,” item 2002063040. https://www.mvk.usace.army.mil/Media/Images/igphoto/2002063040/
 6. Kavanaugh Breazeale, U.S. Army, advance site report, July 13, 2012. https://www.army.mil/article/83516/missisippi_offficials_visit_river_museum_river_front_interpretive_site
 7. Kavanaugh Breazeale, “Museum and Riverfront Interpretive Site Grand Opening Ceremony,” Corps *Open Channels*, contemporary bulletin. https://www.mvd.usace.army.mil/portals/52/docs/open_channels/vol_10_issue_8.pdf
-8. Detailed Exhibits page, web reader returned HTTP 403. https://www.mvk.usace.army.mil/Missions/Recreation/Jesse-Brent-Lower-Mississippi-River-Museum/Exhibits/
+8. U.S. Army Corps of Engineers, Detailed Exhibits page. https://www.mvk.usace.army.mil/Missions/Recreation/Jesse-Brent-Lower-Mississippi-River-Museum/Exhibits/
+
+9. Michael Barera, museum exterior photograph, December 13, 2018, own work, CC BY-SA 4.0. https://commons.wikimedia.org/wiki/File:Vicksburg_December_2018_02_(Lower_Mississippi_River_Museum).jpg
 
 ## 10. Structured locator
 

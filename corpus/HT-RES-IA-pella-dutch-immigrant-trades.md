@@ -1,78 +1,82 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** Scholte House posts Tue–Sat 1–4 during the current season, with gardens listed open to the public. Historical Village and windmill have separate hours. Recheck holidays and the winter pause. Use exterior paths only where open and passable. [1–4]
+**1. Before you go.** The Scholte House Museum is on the north side of Pella’s town square at 728 Washington Street. The operator lists house hours Tuesday through Saturday, 1–4 p.m., and describes the gardens as open to the public. Check winter and holiday dates before making a trip. The sidewalk gives you a way to read the house from outside if the door is locked or the garden paths are icy. The Historical Village and windmill are separate stops. [1–4]
 
-# Pella — Three wagons for the last leg
-
-Iowa OP05 · Draft for independent Dash review
+# Pella: Three wagons from Burlington
 
 ## 2. Story
 
-**The fare paid for a wagon and the work that kept it going.** John (Jan) Hospers was a schoolteacher before emigrating. His 1849 diary records the work of making a household mobile: packing bedding, negotiating overseas passage and hiring transport across the Midwest. In the July 25 entry, after describing his wife's illness in Burlington, he says that they “left for Pella, at $20 per wagon”. Three covered wagons took the party west. The rest of the entry separates the drivers' daily allowance for food and feeding the horses from the wagon price. The quotation is from the 1912 English translation in an online transcription. The handwritten Dutch original was not read. [5, 6]
+On July 25, 1849, John Hospers wrote down the price of getting his family the last stretch to Pella: twenty dollars per wagon. There were three covered wagons for the Hospers and Kuyper party. The drivers got a separate daily allowance for their meals and for feeding the horses. Hospers had spent the previous two days in Burlington with his wife ill and had called a doctor. The next dated entry is about getting the party moving again, and what that cost. [5]
 
-**His son was already earning a living on the new ground.** Henry Hospers arrived with the earlier group. The University of Iowa biography identifies reserve teaching, chain pulling and surveying among his early Pella roles. The Northwestern College finding aid then tracks work as surveyor, teacher, notary and editor. Set those trades alongside the father's account of negotiating coach and wagon fares. One man counted wagons; another helped measure the new settlement. The collections report provides a locator for papers and excerpts, with no archive visit in this itinerary. [5–7]
+They had already changed conveyances several times. At Chicago they boarded a canal packet. Hospers watched the horses draw it across an aqueduct with the river running below. Later, in Peoria, the two families hired stagecoaches and included the bedding in the bargain. He recorded that the other baggage, about five thousand pounds by his reckoning, was sent by way of St. Louis to an address at Keokuk. The passengers instead crossed the Mississippi to Burlington. The freight instructions in his diary aren’t the passengers’ route. The family and its things traveled on different promises. [5]
 
-**The square has its own household record.** The public Scholte House on the north side of the square belonged to a different family, Hendrik and Maria. The nomination distinguishes the original house from additions. Pella Historical dates building work to 1847–48 and describes later family use and donation to the historical society. Its Historical Village, including the workshop called De Timmerman, interprets trades in a managed visitor setting. The present Vermeer Windmill is recent, built as a working Dutch-style mill and opened in 2002. The mill and workshop illustrate skills; neither is evidence that a named Hospers used that equipment. [2–4, 8, 9]
+The diary counts nights and stops as well as fares. The wagons stopped the first night at New London and the next day paused at Mount Pleasant, where a man named Wijkoff brought news of John's son Henry. They reached Brighton that evening. The entry for the following day is blank. On Saturday, July 28, Hospers put down the time they reached Pella, half past six in the evening, and the name of the person who lodged them: P. Welle. There is more precision in that line than in anything we know about the room they slept in. [5]
+
+Henry had come ahead. The biographical dictionary published by the University of Iowa puts him in the 1847 migration at seventeen and in survey work by 1848. He had been a reserve teacher. Now he pulled a survey chain and worked as a surveyor. The chain made a distance on the ground into a measurement someone could put down on paper. John taught school before leaving the Netherlands. In Iowa the surviving accounts give father and son different work to do: one bargaining for wagons and hauling, the other making a living measuring land. [5–7]
+
+Henry went on to open a real estate office. After the Panic of 1857 slowed the land business, he turned to editing a Dutch-language weekly. The paper was no mere souvenir of the old country. The university biography records his use of it to promote another migration, this time within Iowa. The Northwestern College finding aid points to correspondence, penmanship books and family objects. The books don’t establish which classroom he taught in; they are a reminder that education, office work and journalism all took material work as well as words. [6, 7]
+
+The house in the photograph belonged to a different household. Hendrik Pieter Scholte, who led the earlier migration, built it for his family in 1847–48. The nomination’s preparer used surviving bills for labor and materials to date the early work. Look from the public sidewalk and you can see that a single construction date will not explain the building. There is an open upper porch alongside an enclosed stretch of windows. The nomination traces later infill and additions around the original gabled house. The museum identifies one room as a former carriage house converted to living space. The work of arriving and the work of making room to stay were not the same job. [2, 8, 9]
 
 ## 3. Then and now
 
-**Historic places.** John Hospers’s diary records arrival on July 28, 1849 and lodging with P. Welle. Henry’s early work is associated with Pella. The dwellings or specific survey stakes of the Hospers family are unverified. The Scholte House is the other household’s surviving property. Use the operator’s current visitor address, 728 Washington Street. The federal nomination prints 739 Washington Street; scope and numbering history remain open. [1, 2, 5–8]
+In July 1849 Pella was already a place where a traveler could receive news of someone working there and arrive to find a place to stay. The diary gives a date, a person and a town, not a street address. The route written down between overnight stops also leaves stretches unmapped. Compare that thin but specific record with the house on the square: there the place survives, and its changing shape is something you can look at from outdoors. You are not standing at the Hospers lodging. [2, 5, 8]
 
-**Lawful public anchor.** Scholte House Museum and Gardens, 728 Washington Street. Drive up or make the short downtown approach from legal signed parking. Follow operator paths and signed public rooms during normal hours. The garden paths and house threshold differ. The Historical Village entrance at 714 East 1st Street is a separate public optional stop during its own open hours. Read remotely if closures or winter surfaces rule out both. [1–4]
+The museum says Scholte descendants gave the house to the historical society in 1979 and that the last family occupant lived there until 1987. A donation and the end of family residence were different events. Today the house and gardens are managed by Pella Historical Museums. The Historical Village has trade exhibits at a separate site. Its Vermeer Windmill is a working modern construction that opened in 2002. It helps illustrate what a mill does, not what it looked like when the Hospers party reached town. [1–4]
 
-## 4. Surviving features and access
+## 4. What survives and how to see it
 
-| Feature | Access class |
+| Feature | What a visitor can establish |
 |---|---|
-| Scholte Gardens | Public managed grounds as posted, safe clear paths only. [1, 2] |
-| Scholte House | Public museum in regular season and posted hours. Operator notes entrance steps. [1, 2, 8] |
-| Historical Village, workshops and working Vermeer Windmill | Separate public visitor operation; individual thresholds and stair access vary. Guided mill visits follow their posted times. [1, 3, 4] |
-| Hospers lodging, survey lines and manuscripts | Research only. Locations and property permission unverified. [5–7] |
+| Scholte House | Survives on its original site; north side of the square. View the exterior from the public sidewalk. Go inside only through the museum’s visitor entrance during posted hours. [2, 8] |
+| Scholte Gardens | The operator describes the gardens as public. Follow posted signs and use clear, passable paths. The nomination does not establish that the original formal layout survives. [2, 8] |
+| Historical Village and Vermeer Windmill | Separate entrance and schedules; published tour times are distinct from village hours. The exhibits interpret trades, not individual Hospers workplaces. [1, 3, 4] |
+| The diary lodging and Henry’s survey lines | No proven house or surviving stakes are identified here. No private property stop. [5–7] |
 
 ## 5. A short visit
 
-Begin on the museum side of the square, then read the 1849 fare entry from a public path or inside the open museum. If the Village is open, compare the trades represented there with survey and transport work documented in the Hospers sources. Land on **The last three wagons into Pella**, reading the July 28 arrival entry. Treat household deaths mentioned in the diary as quiet remembrance, separate from the trade observation. [1–7]
+Start on Washington Street and take in the whole front of the house. Look at where open porch becomes enclosed windows. Then read Hospers’s Brighton and Pella entries, from the Brighton stop to the lodging with Welle. One is the account of moving a household; the building opposite shows what another family kept adding after the move. If the house is open, look for the former carriage-house space where the museum identifies it. Save the windmill for a separate stop if you have time and it is open. A locked door need not spoil the sidewalk visit. [1–5, 8]
 
-## 6. Gaps and conflicts
+## 6. Gaps and conflicting records
 
-John's biography is in the translated diary introduction. Henry's published biography and the family finding aid place his arrival in 1847; the Iowa Legislature biographical page gives 1840. The 1912 editor independently distinguishes Henry’s 1847 arrival from John's 1849 diary. Retain the discrepancy. No original immigration ledger, survey field book or signed manuscript was retrieved. Operator 728 and register 739 Washington Street differ; use the operator for present arrival. The operator reported a previous winter pause followed by reopening March 23, 2026. The next full winter closure and reopening dates were not verified. [1, 5–8, 10, 11]
+The diary is the 1912 published English translation by Jacob van der Zee, read in transcription; the Dutch manuscript was not consulted. The University of Iowa biography, the Northwestern finding aid and the published diary introduction support Henry’s 1847 arrival separately from John’s 1849 trip. The Iowa Legislature biography prints 1840. The accounts are not silently reconciled. The modern museum entrance is listed on its dedicated house and contact pages as 728 Washington; the federal nomination lists 739 Washington, and a tile on the general Visit page gives Franklin Street. Neither conflicting address is a second route. The past winter reopening announcement is not evidence of the next one. [1, 2, 5–8, 10–12]
 
-## 7. Historical photo records
+## 7. Photograph
 
-**No adopted actual-house historical frame in this draft.** Scholte House nomination is a record locator. A Library of Congress HABS record for the Van Spankeren House belongs to another property and was excluded as a substitute. No paired historical and present-day frame or Photo Point. [8, 12]
+Scholte House on Washington Street in Pella, photographed April 22, 2016. [Boscophotos, via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Scholte_House.jpeg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Resized to 1,440 pixels wide and converted to WebP without cropping.
 
-## 8. Optional photo-tag observation
+The frame shows the Scholte house, not a Hospers dwelling or a picture of the 1849 arrival. The federal Van Spanckeren row-house survey is a different property. Do not substitute it. [8, 13, 15]
 
-Held for human review and Gene’s authorization. A voluntary workshop or mill exterior detail can be considered only from a verified public visitor path and under operator photo rules. No photo condition for reading or trip planning. [1, 3, 4]
+## 8. Optional observation
+
+No photograph is needed. From the sidewalk, compare an enclosed stretch of the frontage with an open part of the porch. Use the dated image to compare what you can see, not to identify what was there when the first wagons arrived. No photo challenge or route is part of this entry. [2, 8, 15]
 
 ## 9. Sources
 
-1. https://www.pellahistorical.org/visit
-2. https://www.pellahistorical.org/scholtehouse
-3. https://www.pellahistorical.org/historicalvillage
-4. https://www.pellahistorical.org/vermeerwindmill
-5. https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/Iowa/_Texts/journals/IaJHP/10/3/Diary_from_The_Netherlands_to_Pella%2A.html
-6. https://uipress.lib.uiowa.edu/bdi/DetailsPage.aspx?id=181
-7. https://nwcommons.nwciowa.edu/manuscripts/3/
-8. https://npgallery.nps.gov/NRHP/GetAsset/NRHP/82000415_text
-9. https://npgallery.nps.gov/AssetDetail/NRIS/82000415
-10. https://www.legis.iowa.gov/legislators/legislator/legislatorAllYears?personID=3722
-11. https://blog.pellahistorical.org/we-reopen-march-23---and-spring-at-pella-historical-is-just-beginning
-12. https://www.loc.gov/item/ia0001/
+1. [Pella Historical Museums: Visit](https://www.pellahistorical.org/visit).
+2. [Pella Historical Museums: Scholte House Museum & Gardens](https://www.pellahistorical.org/scholtehouse).
+3. [Pella Historical Museums: Historical Village](https://www.pellahistorical.org/historicalvillage).
+4. [Pella Historical Museums: Vermeer Windmill](https://www.pellahistorical.org/vermeerwindmill).
+5. [John Hospers, Diary of a Journey, July 1849, translated 1912, pp. 381–382](https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/America/United_States/Iowa/_Texts/journals/IaJHP/10/3/Diary_from_The_Netherlands_to_Pella%2A.html).
+6. [University of Iowa Press: Henry Hospers](https://uipress.lib.uiowa.edu/bdi/DetailsPage.aspx?id=181).
+7. [Northwestern College Archives: Henry Hospers Family Collection, MS 03](https://nwcommons.nwciowa.edu/manuscripts/3/).
+8. [National Register nomination, sections 7–10](https://npgallery.nps.gov/GetAsset/eaa70eda-3e77-416b-8c64-67c9c037151d).
+9. [NPS National Register listing 82000415](https://npgallery.nps.gov/AssetDetail/NRIS/82000415).
+10. [Iowa Legislature: Henry Hospers](https://www.legis.iowa.gov/legislators/legislator/legislatorAllYears?personID=3722).
+11. [Pella Historical: March 2026 reopening](https://blog.pellahistorical.org/we-reopen-march-23---and-spring-at-pella-historical-is-just-beginning).
+12. [Pella Historical Museums: official location details](https://www.pellahistorical.org/contact).
+13. [Library of Congress: Van Spanckeren Row Houses survey](https://www.loc.gov/item/ia0001/).
+14. [Mapped museum footprint, sourced from OpenStreetMap way 466916332](https://mapcarta.com/W466916332).
+15. [Boscophotos, The Scholte House, original frame and license](https://commons.wikimedia.org/wiki/File:The_Scholte_House.jpeg).
 
 ## 10. Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Pella Dutch immigrant trades, Scholte House Museum and Gardens |
-| Town | Pella |
-| Public anchor | Scholte House Museum and Gardens, 728 Washington Street |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | 82000415, Scholte House [8, 9] |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | Northwestern College, Henry Hospers Family Collection MS 03 [7] |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/82000415 |
-| Governing CFR or agency specification | |
-| Official manager/operator | Pella Historical Museums [1–4] |
+| Municipality / county / state | Pella, Marion County, Iowa |
+| Public anchor | Scholte House Museum & Gardens frontage, 728 Washington Street; public sidewalk when doors are closed [2, 12] |
+| Latitude | 41.40833 |
+| Longitude | -92.91773 |
+| Coordinate source and scope | Approximate mapped house reference [14], cross-checked to operator street and square [2, 12]. Not a doorway, parking point, wagons’ route or photographer’s point. |
+| National Register | 82000415, Dominie Henry P. Scholte House [8, 9] |
+| Original-family archive | Northwestern College, Henry Hospers Family Collection MS 03 [7] |
+| Current operator | Pella Historical Museums [1–4, 12] |

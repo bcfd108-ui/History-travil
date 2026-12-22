@@ -4,11 +4,11 @@
 
 ## 2. The story
 
-**Two masons have names.** The National Register district nomination identifies John and Rudolph Feiden as the stone masons who built the 1906 Meyer Block. It places O. A. Meyer laying its cornerstone in the week before May 25, 1906 and credits August and Otto Meyer with constructing or commissioning the store building. A masonry crew and the people financing the work are distinct roles. The period newspaper issue and the builders’ accounts were not directly retrieved. [3]
+At Missouri and Third, look at the round opening in the limestone. The National Register nomination names the masons who built the Meyer Block in 1906: John and Rudolph Feiden. It also records O. A. Meyer laying a cornerstone that May and names August and Otto Meyer in its account of putting up the building. The ceremonial stone and the walls tell different parts of the story. The original newspaper and crew payroll were not recovered. [1,3]
 
-**One wall, several kinds of daily work.** The nomination describes separate storefront uses for the post office and Dr. August Meyer’s Post Office Drug Store. The postal counter later moved to the Third Street side. It identifies C. O. Kinne as an earlier postmaster and I. A. Robertson with the later location. The Farmers National Bank occupied part of the street frontage after 1912. Later changes removed an interior partition and the historical society eventually acquired the building. The side entry lets a visitor track the public functions without guessing what date each block was laid. [1,3]
+At first the post office took the north half of the Missouri Street front. C. O. Kinne was postmaster. On the south side was Dr. August Meyer’s drugstore. Around 1910 the postal counter moved to the Third Street storefront. By 1912 a bank had taken the former postal space. Someone coming downtown for the mail still came to the Feidens’ building, but went to a different door. After the bank closed, the pharmacy moved again; a later pharmacist removed the partition. The walls outlasted several ways of dividing the work. [3]
 
-**Why build at this scale?** Two blocks along Missouri, Joseph and Christena Brandt’s 1887 hotel served a town newly linked by rail. The district nomination quotes the Alma Enterprise calling it a “first class hostelry.” The claim is local period promotional language, reproduced by the nomination, and the original issue was not inspected. The hotel’s tooled stone and pressed-metal details speak to a separate commission and date. The Feidens’ names are attached to the Meyer Block, not automatically to every limestone facade on the street. [3–5]
+The Meyer Block is now the county museum. The earlier courthouse stood on this site, but it is not the building in front of you, nor is the later courthouse elsewhere in Alma. The Brandt Hotel is a separate commission. You do not need to assign every stone building on the street to the Feidens to see what they left: one corner that kept finding new work. [1,3–5]
 
 ## 3. Then / now
 
@@ -42,6 +42,8 @@
 |---|---|---|---|
 | Kansas Geological Survey Photo Library item 15242, Missouri Street, Alma. [6] | Credit requested. An open license for this specific use was not established. | Catalog supplies downtown location. Exact image pixels and subject frontage were not verified in this pass. | Held. Proposed credit must include Kansas Geological Survey, item 15242 and creator/date once checked. |
 | Kansas Historical Society district nomination, historic map and modern photo documentation. [3] | Unverified for specific images. | Survey text supports the facade record but no matched historic Meyer Block photo was verified. | Held. No exact then/now frame or Photo Point. |
+
+**No first photo adopted.** The item titled [Wabaunsee County Courthouse](https://commons.wikimedia.org/wiki/File:Wabaunsee_County_Courthouse.jpg) depicts the later courthouse, not the Meyer Block. Correct-building operator and survey images still lack a verified open item license. No substitute, photo point or access change.
 
 ## 8. Optional photo-tag observations
 

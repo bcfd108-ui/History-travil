@@ -1,93 +1,70 @@
-# Bent's Old Fort: the labor behind a trading place
-Colorado OP01. Local research draft checked 19 November 2026. Public NPS interpretation and archival reading only. No upload, contact, booking or route activation.
+# Bent’s Old Fort: Charlotte Green and the work behind the trade
 
-## 1. Trip gate
-**Verified public anchor: the NPS Information Center at Bent's Old Fort National Historic Site.** The current fort-status page identifies this parking-area facility as the place to begin a visit. The reconstructed fort is a separate, restricted visitor offering, not a freely accessible museum building. [1]
+## 1. Start at the Information Center
 
-NPS's indexed hours listing, updated October 17, 2026, reports winter grounds hours of **9 a.m.–4 p.m.**, and Information Center hours of **9–4 with an 11:30–noon lunch closure**. It lists Thanksgiving, Christmas, New Year's Day, Martin Luther King Jr. Day and Washington's Birthday as park closures. These detailed dynamic hours appeared in the indexed result, but did not render in the direct page's text extraction. Treat them as published schedule evidence requiring trip-day recheck, not a same-day opening verification. [2]
-
-**The important distinction:** the directly read status and calendar pages authorize central-plaza entry only on scheduled access days. Additional furnished rooms require a separately scheduled guided tour. The extracted calendar did not reveal individual upcoming dates, so no tour or plaza entry is promised. Stabilization occurred in spring 2025; monitoring continues and unrestricted reopening has no stated timetable. [1,3]
-
-**Permanent rule: a historic road or district pin is not a public entrance.** Use the current public visitor gate only. Grounds opening does not override building restrictions, authorize a trail itinerary, or permit entry to community, private, archaeological or cultural ground. No river approach, tactical program, weapons interpretation or private directions are included. If the visitor facility or desired interpretation is unavailable, use the reading version.
+At Bent’s Old Fort National Historic Site, the Information Center is beside the visitor parking area. Start there, not at a historic map pin. The open grounds and the reconstructed fort are two different visits. The plaza opens on a schedule, and some furnished rooms are accessible only on scheduled guided tours. Check the park’s hours and alerts before driving out from La Junta. The photograph on this page dates to 2012; it cannot tell you whether the gate is open today. [1–3,9]
 
 ## 2. The story
-**One-minute hook:** A trading post needed people who could feed travelers, build with earth and make different languages understandable. Their labor matters more to this stop than the silhouette of the walls.
 
-**Named community record, honestly mediated:** NPS's Cook's Quarters interpretation identifies **Charlotte Green as enslaved**, rather than presenting her only as a celebrated cook. It quotes William Boggs's memory of another cook, “Old Bill,” from his 1844 stay, and Lewis Garrard's recollection of Charlotte as a source of news. These are outsiders' records about workers, not Charlotte's own surviving testimony. The room attribution itself is interpretive: the page calls the room's proximity to dining and kitchen areas a reason it is a plausible cook's space. Do not convert that reconstruction into a proven bedroom or Charlotte's personal possessions. [4]
+Lewis Garrard remembered listening to Charlotte Green tell the news at Bent’s Fort. He was a traveler passing through the country in the 1840s. She was an enslaved cook at the trading post. The National Park Service’s account remembers her cooking, but the detail worth sitting with is that he listened to her for news. Green knew things that a newcomer wanted to hear. Garrard recorded the fact that she spoke; the published excerpt does not preserve what she told him in her own words. [4]
 
-**Named firsthand observation of skilled work:** NPS's Languages of the Fur Trade article transmits **Lieutenant James Abert's 1845 observation of interpreter William Guerrier**, whose long experience enabled communication with Cheyenne speakers. It also quotes **Lewis Garrard in 1846** describing interpreter **John Smith** as “adept in the knowledge of Cheyenne tongue.” That nine-word fragment can be read aloud with Garrard's name attached. The article cautions that Native listeners sometimes considered such interpretation poor. This is firsthand observer testimony quoted through NPS, not the original journal examined here and not the interpreters' self-assessment. [5]
+Start with Green instead of the men whose names went on the business. A post that put travelers up and drew people to trade also had to feed them. William Boggs remembered another cook called Old Bill from a stay in 1844. Thomas Farnham, writing in 1839, described separate apartments for owners and servants. Neither recollection tells us exactly who slept behind a given door. The Park Service groups the reconstructed kitchen, dining area and adjoining space together because it makes sense to interpret preparation, storage and meals side by side. It calls the space a plausible place for a cook, not Charlotte Green’s proven room. The reproduction chest there is not evidence of her belongings. [4]
 
-**Tribal-published account:** The **Cheyenne and Arapaho Tribes' own Language and Culture page** describes hide preparation and trade near and at Bent's Old Fort in the 1830s. Its separate Cheyenne and Arapaho history sections make the communities' continuing identities visible, while its current language program emphasizes preservation of both languages for future generations. This is a governmental community account, not an outside park writer's paraphrase presented as Tribal speech. [6]
+It would be easy to turn that into a cozy kitchen story. Green’s status as an enslaved woman is not incidental to it. The meals that travelers remembered depended on labor she could not freely leave. The record gives us an example of what she knew and what she did, filtered through visitors, and it leaves a great deal about her life unresolved. It can tell us something about the fort without pretending that Garrard left us her account. [4]
 
-Do not equate the Cheyenne and Arapaho Tribes with every Cheyenne or Arapaho government, including Northern Cheyenne or Northern Arapaho. Nor do their accounts represent Comanche, Kiowa, Ute or all Mexican workers. A multinational commercial setting is not evidence of equal power, free labor or universal agreement.
+Outside the kitchen, a different kind of work made trade possible. In 1845 Lieutenant James Abert noted William Guerrier’s skill at interpreting for Cheyenne speakers, including his understanding of expressive signs. Garrard credited another interpreter, John Smith, with knowing Cheyenne well. These are reports by men observing the interpreters, not a measure everyone at the post would have agreed on. The Park Service notes that Indigenous listeners sometimes judged such interpretation poor. Knowing enough words to conduct a transaction and conveying what another person actually meant were not the same thing. America’s merchants and travelers were among the people who had to rely on someone else’s knowledge to do business here. [5]
 
-**Interpretive synthesis:** Trade depended on knowledge and work that a merchant-centered story can make invisible. The asymmetry in surviving records is itself part of the visit: named travelers get quoted; Charlotte is described by them. A responsible account does not repair that imbalance by inventing her words.
+Read that next to the history published by the Cheyenne and Arapaho Tribes. Their account places Cheyenne trapping, hide tanning and trade along the Arkansas River in the 1830s, near and at the fort. It starts from work done by their people in the region, not from what an owner bought after they arrived within his walls. The Park Service also preserves the account of Garrard observing Cheyenne women prepare bison robes in 1846–47. A robe that could be pressed into a bundle at the fort was a finished product before the press touched it. The person operating the press and the person preparing the hide did different jobs. The labor embodied in the robe did not begin when it entered the company’s records. [6,10–11]
 
-## 3. Then / now
-**Then:** written recollections preserve glimpses of cooking, news-sharing and interpreting, through observers with their own assumptions. [4,5]
+The fort stood on the Arkansas River when it marked the border with Mexico in this part of the plains. In 1846 the U.S. Army used the trading post as a staging place during the war with Mexico. A commercial and social meeting place could also support an army’s movement. Those histories belong together. The fort’s trade was not just a story of people meeting across a cultural line, and its use in wartime does not erase the years of cooking, negotiation and exchange that preceded it. [12–13]
 
-**Now:** visitors encounter a twentieth-century reconstruction. NPS distinguishes the 1975–76 building project from authentic surviving nineteenth-century fabric. Its construction and present restrictions have their own history. An old-looking wall is not automatically original evidence. [1]
+The people whose languages made that exchange possible did not disappear when the business ended. The Cheyenne and Arapaho Tribes describe work today with elders, young children and adult apprentices to keep both languages spoken. That is a present-day program, not a reconstruction of an interpreter’s job at the fort. It is also a useful correction to where a visitor might think the story ends. Garrard remembered listening to Charlotte Green; park visitors can still read that recollection, but they can also read the account that the tribes publish for themselves. Those two kinds of record are not interchangeable. [4–6]
 
-The useful comparison is between records and the choices made to interpret them, not a then/now photograph allegedly taken from the same spot. The Cheyenne and Arapaho Tribes' continuing language work also prevents a false ending in which the communities disappear when the trading post closes. [6]
+## 3. Then and now
 
-## 4. What's still there
-- A separately identified public Information Center and a restricted reconstruction, with different access conditions. [1]
-- The central plaza is a conditional public interpretation area, not blanket room access. NPS's plaza page places public restrooms and drinking water at the visitor parking area, not inside the restricted fort. [7]
-- The online room and language interpretations remain readable even when physical access is unavailable. Neither page establishes a specific worker's original possessions on display today. [4,5]
+The first fort was an adobe trading post begun in 1833; the Park Service dates its probable completion to spring 1835. The building visible today was built on site in 1975–76. The earlier fort did not survive as a standing building. The agency used archaeological work and records such as Abert’s drawings, but the reconstruction also incorporates twentieth-century design decisions. Its appearance helps explain the arrangement of the rooms around a courtyard. It does not settle how a given room was used every year or by whom. [1,8,14]
 
-No claim is made that a furnished space is currently accessible without a guide or that any particular tour includes the Cook's Quarters. No collecting, physical examination of historic fabric or exploration beyond open public areas.
+The 1976 replica itself now requires stabilization and restricted access. The Park Service undertook stabilization work in spring 2025 and continues to monitor it. A photograph can show the structure in another year; only the park can tell you what is open on your visit. [1–3]
 
-## 5. Trip-shaped stop progression
-A suggested interpretive sequence, not a route or reservation:
-1. **Begin at the public information facility, if open.** Establish today's permitted scope before building a plan around the reconstruction.
-2. **Read the labor layer.** Put Charlotte Green and the named interpreters into the story before the merchant names. Identify whose testimony each passage actually preserves.
-3. **Only if plaza access is scheduled and open:** compare the reconstruction's public interpretation with the documentary account. Closed rooms remain closed; do not seek an alternate entry.
-4. **Read the Tribal account alongside it.** Notice that language is not only a nineteenth-century trading tool but a continuing community responsibility.
-5. **Strongest ending, quiet reflection:** ask whose work made exchange possible and whose own words the surviving record withholds. End without reenactment or a scored challenge concerning enslavement or loss.
+## 4. What you can see
 
-Optional question at ordinary public interpretation, if staffed: “Which details about workers come from contemporary records, and which are reconstruction choices?” No contact or special program request has been made.
+- The Information Center is the public starting point. The parking-area visitor facilities are separate from the replica. [1,7]
+- The reconstructed exterior can be read from open park grounds. When posted open, the central plaza offers a view of the rooms arranged around it. Scheduled guided tours may enter some furnished spaces. Do not count on visiting the Cook’s Quarters. [1–4]
+- The park’s illustrated room descriptions and the tribes’ account are readable without entering the building. [4–6]
 
-## 6. Honest gaps and conflicting dates
-- Detailed winter hours came from NPS's indexed dynamic listing; direct text displayed the restriction notice but not the full hours table. No specific future plaza date was extracted. [2,3]
-- The indexed replica schedule lists Tuesday/Wednesday closure, but also carried a relative “closed today” label. A crawler-relative label is not reliable evidence for November 19. Do not silently turn it into today's status.
-- Original construction dates vary even across NPS summaries: one says built in 1833; the status page describes a start in 1833 and probable completion in spring 1835. Present the original as an early-1830s project unless a detailed chronology is separately resolved. [1,8]
-- No Charlotte Green first-person account was located in this bounded pass. Do not call Garrard's recollection her voice.
-- Abert and Garrard are read through modern NPS quotations, not original journal pages. No recording was played and no complete archival manuscript verified.
-- Specific current exhibit contents, weather, entrance charge and individual accessibility needs remain trip-day checks. No unrestricted reopening date is established.
+## 5. A short visit
 
-## 7. Photo record
-**No archival/current photo pair approved.** The Cook's Quarters page labels its image “NPS Photo”; it is an interpretation photograph, not proof of an 1840s room. The language article credits its living-history image to **Dave Newell**. A government webpage does not itself establish rights to every contributed image. [4,5]
+If the plaza is open, stand where visitors are allowed and notice how close the rooms sit to the space where people gathered. Read about Green’s work, then look at the same arrangement as a place that had to serve meals as well as carry on trade. If the plaza is closed, the same comparison works with the exterior and the park’s room descriptions. Keep to open public ground and make the Information Center your fallback. There is no need to follow the river or try another entrance. [1–4]
 
-Archival title:
-Archival item ID:
-ARK:
-Image date:
-Rights/license:
-Current comparison image:
-Photo Point (APPROXIMATE):
-Camera-position reasoning:
+## 6. What the record does not settle
 
-No historic viewpoint, safe alignment or individual image reuse authorization was verified. No restricted-area photo challenge.
+Some park summaries call this an 1833 fort. That is the start year in the more detailed building account, not a firm completion date. The surviving recollections about Green and the interpreters were read through the park’s attributed excerpts; no independent account in Green’s own words was verified here. The reconstructed room names and objects do not resolve that gap. No unrestricted reopening date or specific upcoming tour was confirmed. [1–5,8]
 
-## 8. Candidate finds
-Reflection-only observations, subject to what is actually available in public interpretation:
-- An explicit label identifying reconstruction rather than original fabric. Key:
-- A worker named with an identified source, if displayed. Key:
-- A statement acknowledging uncertainty or an absent firsthand voice. Key:
+## 7. First photograph
 
-These are optional reading prompts, not promised exhibits or unlockable routes. No score for enslavement, displacement or cultural loss; no imitation of language or cultural practices.
+ERoss99’s photograph, taken August 20, 2012, shows the exterior of the 1976 reconstruction, with the low wall, gate and wagons. It does not show surviving 1830s walls, a historical trade scene, or the building’s current access condition. Reproduced full-frame, resized and converted to WebP under [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The original and attribution are linked in the sources. [15]
 
-## 9. Source list
-All checked 19 November 2026.
-1. NPS, Status of the Reconstructed Fort, September 2026 FAQ. Direct read. https://www.nps.gov/beol/planyourvisit/fort_status.htm
-2. NPS, Operating Hours & Seasons, updated October 17, 2026. Direct restriction text read; detailed dynamic hours available in search index only. https://www.nps.gov/beol/planyourvisit/hours.htm
-3. NPS, Calendar, updated September 2, 2026. Direct explanatory text read; dated event rows not retrieved. https://www.nps.gov/beol/planyourvisit/calendar.htm
-4. NPS, Cook's Quarters, updated June 10, 2024. Direct interpretive record with attributed historical quotations, not original manuscripts. https://www.nps.gov/places/beol_cooks-quarters.htm
-5. NPS, Languages of the Fur Trade, updated June 19, 2024. Direct historical quotation/transmission read. https://www.nps.gov/articles/000/languages_fur_trade_beol.htm
-6. Cheyenne and Arapaho Tribes, Language and Culture. Direct Tribal-authored history and contemporary program account. https://www.cheyenneandarapaho-nsn.gov/language-culture
-7. NPS, Plaza Access in the Fort, updated August 12, 2025. Direct public-access distinction and facilities. https://www.nps.gov/thingstodo/beol_plazaaccess.htm
-8. NPS, History & Culture. Indexed summary read; used only to flag construction-date discrepancy, not resolve it. https://www.nps.gov/beol/learn/historyculture/index.htm
-9. NPS, Directions & Transportation, updated April 24, 2025. Direct printed public visitor locator; no route reproduced. https://www.nps.gov/beol/planyourvisit/directions.htm
+## 8. What to notice
+
+Pay attention to what each person was in a position to know. A traveler could notice a meal or a conversation. An interpreter could carry one person’s words to another. A modern park exhibit can show how a room might have worked. The tribes’ own account can tell you how they describe their history and responsibilities today. Look for the point where one kind of evidence stops and another takes over.
+
+## 9. Sources
+
+1. [NPS, status of the reconstructed fort](https://www.nps.gov/beol/planyourvisit/fort_status.htm).
+2. [NPS, operating hours and seasons](https://www.nps.gov/beol/planyourvisit/hours.htm).
+3. [NPS, alerts and conditions](https://www.nps.gov/beol/planyourvisit/conditions.htm).
+4. [NPS, Cook’s Quarters, with attributed traveler accounts](https://www.nps.gov/places/beol_cooks-quarters.htm).
+5. [NPS, Languages of the Fur Trade, with attributed Abert and Garrard excerpts](https://www.nps.gov/articles/000/languages_fur_trade_beol.htm).
+6. [Cheyenne and Arapaho Tribes, Language and Culture](https://www.cheyenneandarapaho-nsn.gov/language-culture).
+7. [NPS, plaza access](https://www.nps.gov/thingstodo/beol_plazaaccess.htm).
+8. [NPS, Bent’s Old Fort history and culture](https://www.nps.gov/beol/learn/historyculture/index.htm).
+9. [NPS, visitor directions and printed address](https://www.nps.gov/beol/planyourvisit/directions.htm).
+10. [NPS, Hunting and Processing Bison Robes, with attributed Garrard account](https://www.nps.gov/articles/000/beol_business-of-bison.htm).
+11. [NPS, The Fur Press](https://home.nps.gov/places/beol_fur-press.htm).
+12. [Library of Congress, HABS survey CO-1, Old Fort Bent](https://www.loc.gov/item/co0001/).
+13. [NPS, historic self-guided tour](https://irma.nps.gov/DataStore/FileSource/Get/2188845?filename=2002_SelfGuidingTour.pdf).
+14. [NPS, Reconstructing the Castle on the Plains](https://www.nps.gov/articles/000/beol-reconstructingfort.htm).
+15. [ERoss99, original 2012 exterior photograph and license](https://commons.wikimedia.org/wiki/File:Bent%27s_Old_Fort_Exterior.JPG).
 
 ## 10. Locator record
 Stable name: Bent's Old Fort National Historic Site, Information Center
