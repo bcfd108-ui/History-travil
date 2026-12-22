@@ -1,6 +1,6 @@
-# San Diego tuna cannery labor: a wage, a household, a remembered community
+# After the cannery shift
 
-Local research draft • CA OP03 • checked 2026-11-19 • not published, approved, or route-activated.
+San Diego, California. Start with the people who worked at the tuna tables and the families who waited for them at home.
 
 ## 1. Trip gate
 
@@ -12,21 +12,25 @@ Winter gate is partially verified: a regular weekly schedule exists, but no curr
 
 ## 2. The story
 
-**Named firsthand anchor: Eloisa Osuna**, a former San Diego cannery worker interviewed for Leonel Sanchez’s September 26, 2009 Union-Tribune report. The original newspaper URL failed, but a reproduction in a city-hosted historical submission was downloaded and its article text read. Osuna said she had worked for 35 years; the reporter places her start in the 1940s, reports her mother also worked cleaning tuna, and describes her earnings helping support nine children while her husband worked elsewhere. Her recollection connects paid work to friendship: **“We used to have picnics after work with our families.”** This is a journalist-selected firsthand quotation, not a complete recorded oral history. [4]
+Eloisa Osuna remembered the picnics after work. It was 2009 when she told a San Diego reporter about them, long after the cannery years. She recalled the floor as wet and messy and the work as hard. Then she talked about getting together with the other workers and their families after the shift. The people she stood beside at work were people she wanted to see when she was off the clock. [3–4]
 
-The Chicano Park Museum’s community-history page explicitly incorporates this account. It also preserves a son’s recollection of his father’s cannery employment, but the spelling of those names and original interview provenance require checking before using that second family as a principal character. Do not treat the museum’s link labeled “Full Interview” as proof that the linked newspaper feature is a full transcript. [3]
+The reporter places her start in the 1940s. Her mother cleaned tuna too. Osuna said she spent 35 years in the work; the article reported that her early pay was 80 cents an hour. Her husband worked at a shipyard, and the money she brought home helped support their nine children. They are two wages from two different places, not a story in which one person's paycheck explains an entire household. The report does not say what she earned throughout those 35 years, when her pay changed, or how the family divided care. [4]
 
-**Community testimony with a different perspective:** the city’s four-page *Barrio Logan Historical Resources Survey—Interview Summaries* records Norene and Natalia Riveroll remembering the harm caused by cannery closures. Evelyn Mitchell recalls women’s laundry/cannery employment and a neighborhood nursery. These are edited interview summaries, not independently checked verbatim transcripts. They establish community memory of care and job loss, not proof that Osuna used that nursery. Interview dates and recordings were not identified in the document. [5]
+There are two ways of counting a shift in the record. The reporter described Osuna's early hourly pay. In the same article, maritime exhibit designer Maggie Walton described workers being paid by the tray and keeping track with punched tags. Those accounts can stand side by side without making them one system or assuming that Osuna was paid both ways. Someone on the floor might remember how the tally was kept; someone at home might remember what the wages let them buy. Neither detail makes the other one less important. [3–4]
 
-**Original interpretive voice:** A can of tuna fits on a shelf. The work behind it does not: a wage carried home, relationships that survived a shift, children whose lives depended on an industrial paycheck. Read pride without making it a claim that every worker was content. Read loss without reducing the neighborhood to a vanished industry. The strongest question is not how a factory worked, but what its work made possible for a family, and what disappeared when the pay stopped.
+John Alvarado, who grew up in Logan Heights, recalled the whistle telling people the boats were in and it was time to work. His father fished for tuna, and he had relatives in the canneries. That's Alvarado's recollection of the neighborhood, not a claim that every cannery used the same signal. It also tells you something a photograph can't: the work could begin as a sound heard off the factory floor. [4]
+
+The photograph here takes you farther back than Osuna's account. The 1914 *Pacific Fisherman Year Book* printed a picture of people at filling tables inside the Pacific Tuna Canning Company in San Diego. Look first at the tables and then at the women beside them. That is the part of the tuna business this story asks you to see. No one in the frame is identified, and the photograph predates Osuna's reported start by decades. [6]
+
+The work didn't stop at the factory door. The city's interview summaries record Evelyn Mitchell remembering women who worked in the laundry or the cannery, and a neighborhood nursery with cots and milk for children. She was talking about the neighborhood, not Osuna's family. In another account, Norene and Natalia Riveroll remembered how hard the cannery closures hit Barrio Logan and how difficult it was for some neighbors to find new work. A job loss can be printed as a date. Their recollection places it where it was felt: among people who had to get another paycheck and couldn't necessarily find one. [5]
+
+Osuna's account does not have to choose between the wet floor and the picnic. She remembered both. The can went somewhere else after it left the line. The money, the friendships and the consequences when the work disappeared stayed with the people who lived here.
 
 ## 3. Then / now
 
-Then: Osuna’s testimony concerns a working life recalled in 2009, not present employment. The Riveroll and Mitchell accounts speak from community memory, with uncertain interview dates. [4–5]
+Then, the fish came off the boats and women worked the filling and packing lines. Alvarado remembered the sound of the whistle; Osuna remembered what it was like to work there and what they did together afterward. Their accounts come from different sides of the same industry. [3–4]
 
-Now: a community-run museum publishes this local history online and offers a separately documented public cultural visit. [1–3] The museum is an interpretive anchor, not a surviving cannery floor. A newspaper’s 2009 ceremony directions and historic images do not authorize today’s site access. No industrial remnant is a stop in this draft.
-
-Keep ethnicity precise. The museum places cannery work in a multiethnic community and specifically discusses Mexican families, alongside Japanese, Portuguese and Italian participants. That contextual framing does not permit assigning every pictured or unnamed worker an ethnicity. [3] No generic San Pedro oral history has been substituted for San Diego evidence.
+Now, the Chicano Park Museum and Cultural Center tells part of that story through its online Logan Heights collection. The visit is to a community museum, not to a surviving cannery. Read the old photograph alongside Osuna's memory rather than trying to match its floor to the ground outside the museum. If the museum is closed, the digital reading still works. [1–3, 6]
 
 ## 4. What's still there
 
@@ -34,13 +38,11 @@ Verified surviving evidence is documentary: the newspaper reproduction, the muse
 
 No current display of Osuna’s belongings, a specific historical photograph, a timecard, or a cannery artifact is promised. Archive access, original audio availability, catalog accession numbers and reproduction services remain unresolved. Do not enter a staff workspace or seek out a former worker’s home. Contemporary neighborhood life is not an exhibit.
 
-## 5. Trip-shaped stop progression
+## 5. Make the stop
 
-The public anchor is the Chicano Park Museum and Cultural Center, 1960 National Avenue, San Diego. The verified evidence for this entry is documentary — a newspaper reproduction, the museum's online cannery interpretation, and the city's interview-summary PDF — and no display of Osuna's belongings, a specific photograph, a timecard or a cannery artifact is promised. [1–5]
+Use the National Avenue museum entrance during public hours. Read Osuna's account and look at the 1914 photograph together. The picture can tell you what the worktables looked like; Osuna is the source for what happened after the shift. The photo does not tell you the names of the workers. The interview does not tell you that this was Osuna's plant.
 
-Eloisa Osuna, a former San Diego cannery worker, was interviewed for Leonel Sanchez's September 26, 2009 Union-Tribune report. The original newspaper URL failed; a reproduction inside a city-hosted historical submission was downloaded and read. Osuna said she had worked for 35 years; the reporter places her start in the 1940s, reports that her mother also worked cleaning tuna, and describes her earnings helping support nine children while her husband worked elsewhere. Her recollection joins the paid work to friendship: “We used to have picnics after work with our families.” It is a journalist-selected firsthand quotation, not a complete recorded oral history. [4]
-
-The museum's community-history page explicitly incorporates her account into its own telling of the neighborhood's cannery years. The city's four-page Barrio Logan history document adds further community testimony. Archive access, original audio and catalog numbers remain unresolved in this record. [3][5]
+Then read the museum's cannery page or the city's interview summaries. Notice how the story changes when you hear about a nursery or a family picnic, rather than just the ships and the catch. There is no second location to find: no former factory, port gate, family address or memorial visit is needed. [1–6]
 
 ## 6. Honest gaps and conflicting dates
 
@@ -54,15 +56,9 @@ The museum's community-history page explicitly incorporates her account into its
 
 ## 7. Photo record
 
-**Candidate: Eduardo Contreras / Union-Tribune portrait of Eloisa Osuna**, reproduced on PDF page 59 (one-based) of [4]. Page rendered and visually inspected: Osuna in a purple shirt, with sculptural figures and an arch of fish behind her. Caption identifies her as 87 and credits the photographer. Article publication September 26, 2009; exact exposure date not printed. This is a later commemorative portrait, not a photograph of her working life.
+**Proposed first photograph:** *Filling Tables—Pacific Tuna Canning Company*. Unknown photographer; captioned in the *Pacific Fisherman Year Book*, Seattle, 1914, p. 79. University of Washington Libraries, Freshwater and Marine Image Bank, item 44734. It shows workers on either side of the long tables, with the original printed caption retained. The U.S. publication date independently supports public-domain use; the repository asks for acknowledgment. The exact repository scan was opened and checked. [6]
 
-- Exact source locator: [4], PDF page 59; no separate accession number recovered.
-- Creator/credit: Eduardo Contreras / Union-Tribune.
-- Rights: **HOLD**. No reuse license located; city-hosted reproduction is not permission. Do not publish the image or crop it into an app.
-- Photo Point (APPROXIMATE):
-- Latitude:
-- Longitude:
-- Current repeat-photo feasibility: not assessed; no location or viewing alignment inferred from image.
+The photograph is an early San Diego cannery interior. It does not depict Osuna, her mother, the 1931 Cohn-Hopkins group, or the public museum. The later Eduardo Contreras / Union-Tribune portrait of Osuna, reproduced in [4], remains held for rights and is not part of this package. No field photo point is assigned.
 
 ## 8. Candidate finds
 
@@ -86,6 +82,8 @@ No activatable field find. Possible later editorial prompt: separate a worker’
 
 [5] https://www.sandiego.gov/sites/default/files/legacy/planning/community/cpu/barriologan/pdf/blhistoricalinterviewsummary.pdf — four-page city-published interview summaries read; dates/recordings not established. No directions from historic recollections adopted.
 
+[6] University of Washington Libraries, Freshwater and Marine Image Bank, item 44734, *Filling Tables—Pacific Tuna Canning Company*. Edition, page, identity and repository rights text verified at https://digitalcollections.lib.washington.edu/digital/api/singleitem/collection/fishimages/id/44734 ; item https://digitalcollections.lib.washington.edu/digital/collection/fishimages/id/44734 .
+
 ## 10. Locator record
 
 - Stable entry name: San Diego tuna cannery labor
@@ -106,5 +104,5 @@ No activatable field find. Possible later editorial prompt: separate a worker’
 - Governing CFR/spec: no site-specific CFR cited; operator visitor terms govern museum entry, not industrial access
 - Operator: Chicano Park Museum and Cultural Center
 - Visitor boundary: public museum only; no cannery, port, shipyard, vessel, staff archive, private home or waterfront extension
-- Rights gate: photograph and extended quotation reuse unresolved; HOLD
-- Release state: LOCAL DRAFT; winter holiday/exhibit gates open; no upload, outreach, approval or activation
+- Rights gate: 1914 yearbook scan proposed as U.S. public domain; later Osuna portrait and extended quotation reuse remain held.
+- Release state: private cleanup draft; no holiday/exhibit, access or release change.

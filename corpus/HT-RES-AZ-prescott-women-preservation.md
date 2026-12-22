@@ -16,15 +16,11 @@ Adults **$17**, seniors 65+ **$15**, military/veterans/first responders **$15**,
 
 ## 2. The story
 
-**The work behind a saved place.** Preservation includes persuasion, records, money and the people willing to keep answering questions long after a campaign ends.
+In a 2007 interview in Prescott, Elisabeth Ruffner said she no longer did historic preservation professionally. She was still fielding questions most weeks. If she couldn't give someone an answer, she could point to the sources. Later in the interview she remembered explaining to an owner why the Hassayampa Hotel qualified for the National Register. That's Ruffner's account of the work, not a record of everything the owner did. What comes through is the part of preservation you can't see from the street: somebody has to explain why a building matters while there is still time to do something about it. [3]
 
-**Elisabeth Ruffner's own account.** Historical League publishes a transcript of her interview with **Pam Stevenson**, filmed by **Bill Leverton**, **July 21, 2007, Prescott**. On printed page 47, Ruffner describes continuing as a volunteer adviser and helping people locate references. Her short voice is **“And I'm happy to share whatever I know.”** [3]
+Sharlot Hall had already put a similar obligation in writing. In the passages the museum publishes from her will, she asks her trustees to keep the collection together, organize it for public use and find the money to keep the work going from year to year. The stone Sharlot M. Hall Building on the museum grounds gives that work a place you can see. The will tells you what she wanted people to keep doing there, long after her own work was over. [4,10]
 
-On page 85 she recalls prolonged efforts concerning the Hassayampa Hotel and explaining its National Register eligibility to an owner. That is her retrospective account of preservation work, not independent verification of every transaction or a current visitor invitation to the hotel. The transcript was read; video was not watched. [3]
-
-**An earlier instruction to continue.** A museum article quotes **Sharlot Hall's will**, written ten years before her 1943 death. She directed successors to maintain the collection, organize it and provide public educational use, recognizing continuing financial needs. [4] Her legacy was an ongoing obligation, not merely an admired building.
-
-**Original interpretation.** The useful connection is between an institution's founding purpose and the patient everyday work that keeps historical evidence usable. A preservation story becomes stronger when it includes the adviser, interviewer and cataloger as well as the celebrated founder.
+Sylvia Neely carried that work in a different direction. The museum says she and Mona McCroskey began collecting recollections about local education. Neely realized their interviews had missed Hispanic and Black Prescott residents and started including people whose stories had been overlooked. A building can survive while the record of the town around it gets thinner. Ruffner helped people find the evidence that existed; Neely helped leave evidence that the next person could find. [3,5]
 
 ## 3. Then / now
 
@@ -70,7 +66,7 @@ No current Ruffner-specific exhibit or particular artifact display is verified. 
 
 Photo Point (APPROXIMATE):
 
-No printed, source-supported camera point established. No then/now photographic pair verified.
+No printed, source-supported camera point established. No then/now photographic pair verified. First-photo candidate: exact Sharlot M. Hall Building exterior, photographed March 31, 2019 by Marine 69-71, CC BY-SA 4.0. Display resized to 1,440 × 1,080 and converted to WebP without cropping. Neither the Governor’s Mansion nor a current museum entrance. [10]
 
 **Museum photography:** the FAQ permits photographs for personal use and directs commercial photography inquiries to admissions. That permission does not settle publication rights in collection images. [2]
 
@@ -103,6 +99,8 @@ The Hall finding aid lists a bookplate designed by **Kate Cory**, Box **10.10**,
 [8] Hall papers finding aid and reproduction conditions: https://la.sharlothallmuseum.org/media/wysiwyg/pdf_files/Hall_Sharlot_Papers_-_SHM_MS-12_-_BST.pdf
 
 [9] Research Center rules, separate from museum visitor photography: https://la.sharlothallmuseum.org/index.php/guidelines/
+
+[10] Marine 69-71, item-level photograph and reuse license: https://commons.wikimedia.org/wiki/File:Prescott-Sharlot_Hall_Museum-Sharlot_M._Hall_Building-1936.jpg
 
 ## 10. Locator record
 

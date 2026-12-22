@@ -14,13 +14,11 @@ For an outdoor introduction, restrict any visit to open public downtown sidewalk
 
 ## 2. The story
 
-Coal connected Roslyn to the Northern Pacific Railroad, but the community was more than its output. The city's own account describes coalfields supplying railroad construction and operation, workers arriving from several countries, and the company's recruitment of Black miners and families during the **1888 strike**. [3] A useful visit asks who controlled employment, who carried the risks, and how families made a life amid those pressures. It should not reduce Black residents to the circumstances of recruitment or describe ethnic coexistence as proof that racism disappeared.
+The railroad needed coal, and Roslyn had it. The town grew as the Northern Pacific's operations drew workers and families from several countries. During the 1888 strike, the company recruited Black miners. That is part of how families arrived here, not the whole story of the people who built lives here afterward. [3]
 
-**Named primary community voice:** In *Portland Observer*, **October 11, 1979, page 6**, **Norma Jean Darden's** *Pioneering Washington State*, part of a Kraft-sponsored cooking/history series, quotes **Ethel Craven** remembering community gatherings: **“People would get together and tell stories of their youth.”** The article also records household labor around miners' meals and bathing, and names **Beulah Craven Hart** discussing lunch pails. These are retrospective recollections mediated by a reporter, not contemporaneous company rules or a complete labor history. [4]
+Ethel Craven remembered neighbors getting together and telling stories about their youth. The Portland Observer printed that recollection in 1979, alongside memories of cooking, washing and getting miners ready to go back to work. Beulah Craven Hart recalled lunch pails. Those details bring the work home from the mine. They also show whose labor was missing from a count of coal shipped out. [4]
 
-The strongest story is not a technical mining demonstration. It is the work that continued after a miner came home: feeding, cleaning, caring and sustaining relationships. The newspaper's nostalgic tone should not erase the burdens of that work or the tensions it also describes.
-
-**Independent oral-history lead:** CWU holds **Ethel Craven Interview**, dated **October 28, 1981**, interviewer **Dorothy Hamilton**, item **23**. Its catalog describes mining, strikes, domestic labor, religion and family life, and identifies her as a coal miner's wife and a community caregiver. The index download returned 403; the audio player loaded but was not played. No words from that recording are quoted or represented as listened to. [5]
+Stand near the old company store and think about both sides of the workday. The company had a hand in why the town was here. The families who fed, cared for and visited one another made it a community. Central Washington University also holds a later interview with Craven about mining, strikes, religion and family life. Its catalog identifies those topics; this account doesn't quote the recording. [3–5]
 
 ## 3. Then / now
 

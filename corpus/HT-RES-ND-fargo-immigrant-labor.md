@@ -1,90 +1,54 @@
 # Fargo immigrant labor: the second workday
-North Dakota OP02. Local research draft, checked 19 November 2026. Contemporary historical testimony, not a claim to cover every immigrant era. No upload, outreach, activation or contact.
 
-## 1. Trip gate
-**ARCHIVE-FIRST; public research venue identified, exact source retrieval not arranged.** NDSU's own West Building entry identifies its Archives at **3551 7th Avenue North, Fargo, ND 58102**, expressly serving researchers and the public. This is separate from the Main Library and its Germans from Russia Heritage Collection. [1]
+## 1. Start here
+In a January 2025 account from Fargo, Fowzia Adde was watching the owners of a grocery store replace a broken freezer at the International Market Plaza. The repair takes up little space in the article. It is a good place to begin: something a shop needs has stopped working, and the owners have to get it working again. Opening day gets the photograph. Keeping the place running takes a different kind of attention. [4]
 
-The operator's date-specific calendar lists Archives hours **November 19 and 20, 2026: 8 a.m.–4 p.m.; November 21–22 closed; November 23–24: 8–4; November 25–28 closed**. Ordinary Wednesday evening opening must not override the November 25 closure. This is an opening calendar, not confirmation that a particular box, interview or display is available. [2]
+This is a recent labor history, best read through the two accounts linked below. The public research anchor is North Dakota State University's Archives in the West Building, **3551 7th Avenue North, Fargo**. That is a reading room, not the market or a museum exhibition about these people. Check the Archives calendar and arrange research before making a special trip. NDSU publishes hours, while the City of West Fargo describes public use as appointment-only; the calendar alone does not settle intake or retrieval. [1,2,3]
 
-Current registration/retrieval arrangements, precise accessible door, weather disruption and any visit-specific requirements were not fully established. The archives landing page blocked retrieval. Do not promise walk-in access to the records below. The linked published text remains the immediate usable experience, wherever the reader is. [3]
+## 2. The work after work
+Think about the time between getting off work and opening a shop. In the interview, Adde described people who worked full time on production lines and then opened their own businesses in the evening. Those are two kinds of work, not a first job that neatly gives way to a second career. The first shift still has to be worked tomorrow, whether or not the freezer is fixed. Adde was talking about a pattern she saw, not reporting any one owner's hours or saying every shop in the plaza operated that way. [4]
 
-**A historic road or district pin is not a public entrance.** No market, shop, production line, home, worker facility, cultural gathering or private historic ground is a visitor stop here. The story's businesses are not an invitation to inspect people's working lives. No route through Fargo or across the river is activated.
+She had seen what selling food could do for a household long before she came to Fargo. As a teenager she spent years in a refugee camp in Kenya. In her account, her mother baked bread and pastries and sold them there. What she brought back at the end of the day helped feed the family. Adde remembered both the work and what it provided. The memory is hers; the scene is in Kenya, not in a Dakota shop or a reconstruction of events supplied by a visitor. [4]
 
-## 2. The story
-**One-minute hook:** A business owner can finish a shift elsewhere and begin another workday behind their own counter. The label “entrepreneur” does not reveal all the labor.
+Adde came to the United States in 1997 and made her way to Fargo, where friends from the camp had settled. MPR reports that she pursued nursing training before a leg injury changed what she could do. She went on to found the Immigrant Development Center. IDC dates its founding to 2003. The nonprofit works across Fargo and Moorhead, two cities on opposite sides of the Red River; when it helped a Fargo shopkeeper, the staff doing some of the work could be in Minnesota. A local economy does not stop at the state line. [4,6]
 
-**Named, actually read firsthand evidence:** journalist Dan Gunderson's January 2025 MPR report directly quotes **Fowzia Adde**, the Somali-born community organizer associated with Fargo's immigrant business economy. Her description connects paid production work to evening business labor. Her short personal statement is: **“I love working. It just gives me joy.”** This is published interview testimony embedded in journalism, not an independently heard recording or an unedited oral-history transcript. The article also records her mother's food-selling work in a refugee camp as Adde's own remembered family example. That episode is not relocated to Fargo. [4]
+Haytham Al Saegh's case shows what happens before a counter opens. In the Northwest Area Foundation's March 2020 account, he came from Syria in 2009 and saw a need for a shop that stocked ingredients his neighbors wanted. The money he thought he needed was not just for food to put on shelves. The plan included a building, land and supplies. Knowing what people would buy was one piece of the work. Setting it out in a form someone might finance was another. The foundation describes a lack of local borrowing history as a barrier; it does not show a bank's loan file or tell us how every lender treated him. [5]
 
-**Contemporaneous institutional record:** Northwest Area Foundation's March 10, 2020 account names **Haytham Al Saegh**, a Syrian immigrant who arrived in Fargo in 2009, and his FM International Foods enterprise. It describes Adde and IDC's business-planning and financing assistance. Adde is directly quoted describing her work; Al Saegh is the subject, not a speaker whose words were recovered. The foundation identifies itself as an IDC supporter, so this is an interested funder's account rather than independent evaluation. [5]
+IDC helped him put together a business plan. The 2020 account presents FM International Foods as the result and describes the support its own grantee provided. That source is useful because it names a person, a business and work done before the sale. It is also a funder's story about a program it supported. It cannot tell us on its own what made the shop succeed, how much work went unpaid, or whether another applicant would have had the same outcome. Al Saegh is the subject of that account, not a narrator whose words we can quote from it. [5]
 
-**Original interpretive voice:** The story is not simply that new arrivals opened shops. It is that an ordinary transaction rests on work the customer rarely sees: a job elsewhere, a plan prepared after hours, help making an institution understand an unfamiliar applicant. Read the named accounts as evidence of those relationships, not a universal success formula. A person's value does not depend on owning a business, and a business opening does not prove that every barrier disappeared.
+Adde tells a different part of the story. She wanted operators who still held production jobs to have enough access to loans to run their businesses full time, if that was what they wanted. That makes the evening hours more than a detail about dedication: they show who can afford to give up a steady wage and who cannot. A shop can sell something the neighborhood needs and still depend on the owner's other paycheck. The record here doesn't give a shift schedule, a wage or a count of how many operators made that transition. [4]
 
-## 3. Then / now
-The dated 2020 account is a snapshot of immigrant enterprise and support work. The 2025 interview adds the organizer's own view of continuing labor and financing constraints. Neither source establishes the condition of a named business today. [4,5]
+It also doesn't make business ownership the measure of a person's contribution. Someone who works only the first shift is part of this history, as is someone who sits at a kitchen table helping another person prepare a plan. We know much less about their days than about the public-facing organization. That is a limit of the sources, not evidence that they mattered less. When Adde says, “I love working. It just gives me joy,” that is her account of her own work. It does not tell us how everybody else felt about working two shifts. [4]
 
-The archive is a separate institution through which Fargo's historical record can be studied, not the former workplace of these narrators and not a confirmed custodian of their papers. University promotion of public research does not establish a current exhibition on Adde or Al Saegh. [1]
+## 3. Then and now
+The 2020 account catches a shop and its supporting organization at one point in time. The 2025 account catches Adde at the plaza with tenants and goes back to the beginning of her own working life. Read them together and the focus shifts from getting one business started to keeping businesses going. Neither fixes the present status of FM International Foods or the current number of tenants. IDC's own site describes ongoing work at the plaza, but it speaks for its program, not for the opening hours or holdings of any particular shop. [4,5,6]
 
-This entry concerns recent history. Nineteenth-century immigrant labor, farm labor, domestic work and other Fargo communities remain separate research needs rather than being absorbed into one contemporary story.
+The plaza is a historical subject, not this entry's visitor stop. The archive is a separate place to research regional history. Its address makes the entry usable for research without turning a grocery, somebody's workplace or the site of an act of intimidation into an attraction. [1,4]
 
-## 4. What's still there
-- **Readily accessible evidence:** two dated publications with identifiable people, quotations and editorial contexts. Their text was read; no audio was played. [4,5]
-- **Public research institution:** NDSU identifies its Fargo Archives and public mission. Exact relevant holdings remain unverified. [1]
-- **Photographic leads:** the 2025 interview page carries credited portraits and workplace-context photographs. Publication is not visitor access or reuse permission. [4]
-- No current shop status, unchanged historic interior, interpretive plaque or public display is asserted. No employment record or loan file was inspected.
+## 4. What you can see
+The two published accounts are available to read. MPR includes pictures of Adde at the market and reporting from the site. The published photographs can be viewed with the article; they are not cleared for republication here. The university identifies regional historical collections in the West Building. We have not identified a box, interview, object or permanent display there that tells this particular story. [1,4,5]
 
-## 5. Trip-shaped stop progression
-**Immediate remote mode:** a compact reading experience, approximately 15–25 minutes as editorial pacing, not an operator program.
-1. Start with the dated foundation account. Separate its descriptions of a business from its directly attributed testimony.
-2. Read Adde's later interview, particularly the connection between a production shift and evening enterprise. Keep source dates visible rather than making either article present tense.
-3. End with her personal expression of joy in working. **The strongest story landing is the change in scale: from an institutional category, “immigrant business,” to a named person's account of a working life.** This is reflection, not a quiz.
+## 5. Read it in this order
+Begin with Al Saegh's plan for a food shop in the 2020 account. Look for the things he needed before he could sell anything and who helped him get past that point. Then read the 2025 interview from the freezer repair through Adde's description of people opening their businesses at night. The first account explains how an idea became a shop. The second explains why that moment was not the end of the work. Both can be read without traveling or asking anyone to show you their workplace. [4,5]
 
-**Conditional Fargo research stop:** after actual reading-room procedures and relevant holdings are established, use only the Archives public entrance during its confirmed date-specific opening. A 45–60-minute research block is a planning estimate; retrieval may require advance arrangements. No appointment has been requested. If materials are unavailable, retain the remote version rather than diverting to an active business or private site.
+For a Fargo research visit, use the published Archives address and calendar and confirm any appointment or record request before going. There is no mapped approach to the market and no promise of walk-in access or an exhibition. [1,2,3]
 
-## 6. Honest gaps and conflicting dates
-- **International Market Plaza start date conflicts:** NWAF's 2020 account says 2016; MPR's 2025 article says 2012. Neither is silently corrected. These may refer to different stages, but that explanation is unverified. [4,5]
-- The foundation account says Adde led IDC since 2006 but also quotes an eleven-year organizational span in a 2020 article. Founding, leadership and program dates are not merged. [5]
-- Directly quoted speech is present; original interview recordings, complete transcripts and interview consent terms were not inspected.
-- No named wage-worker interview or nineteenth-century primary record was secured. The strongest verified voice is a community-development worker discussing her own labor and clients' work patterns.
-- The 2025 report addresses racist intimidation. This draft does not assert the current status of any legal proceeding, create a visit to its location, or turn harm into a find.
-- Current archive admission procedure and relevant collection custody remain unresolved. A historical 2003 NDSU policy surfaced in search but was not treated as current visitor procedure. [6]
-- Winter opening dates are supported; weather and physical entrance conditions are not. No photograph rights cleared.
+## 6. What the record doesn't settle
+The sources give **2012** and **2016** for the plaza's beginning. The dates may refer to different milestones, but the accounts do not establish that. The nonprofit's own founding date, 2003, is not a date for the plaza. Loan terms, individual production-line employers, worker hours, current shop status and the Archives' custody of the named accounts remain unverified. This is not a survey of earlier immigrant farm, railroad or domestic labor in Fargo. [4,5,6]
 
-## 7. Photo record
-**Candidate A:** MPR article [4], lead image caption identifies Fowzia Adde at a desk, pictured December 18; credit **Dan Gunderson / MPR News**. The caption does not print the year. Exact independent accession/image ID: blank. Article URL plus lead-caption position is the record locator. Text/caption inspected; image pixels not visually inspected. Rights **HOLD**.
+## 7. Photographs
+First photo held. Dan Gunderson's credited MPR photograph of Adde near the International Market Plaza entrance is an exact-subject candidate on the 2025 article. The published caption identifies her and the place. No open reuse license for that frame was found; it remains a link to the publisher, not an image copied into this entry. A historic Fargo railway photograph would show a different subject. [4]
 
-**Candidate B:** same article, caption identifies Adde near the International Market Plaza entrance in Fargo, same photographer credit. Date and image accession blank. No photograph downloaded, reproduced or treated as a current arrival waypoint.
+## 8. Finds
+None. No workplace, patron, employee, private interior or historical incident is a task stop.
 
-**Candidate C:** NWAF article [5], lead image labelled a shop owner in Fargo. Caption/alt text alone does not establish image date, photographer or a reuse license. Do not promote it to a cleared portrait.
-
-Photo Point (APPROXIMATE): blank. No appropriate public camera position verified. Private/workplace photographs are not game targets.
-
-## 8. Candidate finds
-Find key: 
-Object key: 
-Photo-tag key: 
-Hunt key: 
-Route Group key: 
-
-No find activated. A future permission-cleared public exhibition object could qualify only after its current location and photography terms are confirmed. No patrons, workers, businesses or refugee experiences become scavenger targets. No trivia or answer keys; reflection only for harm/exclusion.
-
-## 9. Source list
-[1] NDSU West Building directory. Operator text read: printed address, Archives and public research mission. No current relevant exhibit promised.
-https://www.ndsu.edu/alphaindex/buildings/Building::425
-
-[2] NDSU LibCal, Opening Hours. Operator table read including November 19–28, 2026. Date-specific Archives row used, not Main Library or another campus branch.
-https://ndsu.libcal.com/hours
-
-[3] NDSU Archives landing page. Fetch denied by robots; current reading-room procedures not independently read here.
-https://library.ndsu.edu/ndsuarchives/
-
-[4] Dan Gunderson, MPR News, January 13, 2025; updated January 20, 2025. Article text, direct attributed quotations and image captions read. Recording not heard. Interview evidence is primary speech within a journalist's edited report.
-https://www.mprnews.org/story/2025/01/13/red-river-valley-woman-helps-immigrants-chase-the-american-dream
-
-[5] Northwest Area Foundation, March 10, 2020, Breaking from Business as Usual: Immigrant Development Center. Full page text read, named participants and direct Adde remarks. Interested supporting institution explicitly acknowledged.
-https://www.nwaf.org/2020/03/10/breaking-from-business-as-usual-immigrant-development-center/
-
-[6] NDSU collection-development policy, filename revision September 2003. Indexed historical policy lead only; not used to establish current registration or reproduction procedure.
-https://library.ndsu.edu/ndsuarchives/sites/default/files/site_files/collectiondevelopmentpolicyrevsept2003.pdf
+## 9. Sources
+1. [NDSU West Building directory](https://www.ndsu.edu/alphaindex/buildings/Building%3A%3A425), public research anchor and street address.
+2. [NDSU Archives calendar](https://ndsu.libcal.com/hours), check the Archives row for the specific date.
+3. [City of West Fargo Historical Center](https://www.westfargo.org/656/Historical-Center), appointment warning for the NDSU Archives.
+4. [Dan Gunderson, MPR News, January 13, 2025](https://www.mprnews.org/story/2025/01/13/red-river-valley-woman-helps-immigrants-chase-the-american-dream), edited interview and on-site reporting; not a full oral history.
+5. [Northwest Area Foundation, March 10, 2020](https://www.nwaf.org/2020/03/10/breaking-from-business-as-usual-immigrant-development-center/), an interested funder's contemporary account.
+6. [Immigrant Development Center, About](https://immigrantdevelopmentcenter.org/about/), organization's own founding and program account.
 
 ## 10. Locator record
 - Stable entry name: Fargo immigrant labor

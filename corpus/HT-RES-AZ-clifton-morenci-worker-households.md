@@ -1,109 +1,62 @@
-# Clifton–Morenci: the household was part of the story
+# Clifton and Morenci: the work that went home
 
-Division AZ • OP06 • Local research draft • Checked 19 November 2026
+## 1. Start in Clifton
 
-Museum-led history reference with a digital testimony fallback. Reflection-only for household disruption and loss. No mine, industrial ground, private residence, clinic, union office or historic-worksite route. No upload or contact.
+Anna Ochoa O’Leary remembers coming back from a labor convention in Chicago during the copper strike and finding her house dark. It was empty. Her family had gone to Tucson, and she says she didn't know that when she came through the door. Her husband remembers the sequence differently. What survives in the published interview is her telling: a woman had been away speaking about a dispute in the mining towns, and the dispute was waiting for her at home in a different form. [3]
 
-## 1. Trip gate
-
-**A small public museum, not a mine visit.** Greenlee County Historical Society publishes a free museum at **299 Chase Creek, Clifton, AZ 85533**, open **Saturdays noon–4 p.m.** Other visits are by appointment. Its general telephone is **928-865-3115**. No appointment was requested. [1]
-
-**Winter is not independently cleared.** The operator gives a regular weekly schedule, not a separate winter or holiday calendar. Thanksgiving-weekend availability, weather interruptions, step-free access, restrooms and precise entrance conditions remain unverified. Do not translate an undated Saturday schedule into a guaranteed opening on a particular travel date. Use the published oral-history excerpts if the museum cannot be confirmed open.
-
-**Research has a separate practical gate.** The museum advertises a dedicated computer with the Morenci Mine Historical Preservation Project. Terminal availability, assistance, appointment requirements and accessible equipment were not independently checked. Public availability of historical records grants no access to the places those records depict. [2]
+The public stop is the Greenlee County Historical Society Museum, **299 Chase Creek, Clifton, Arizona**. The Society lists Saturdays, noon to 4 p.m., and other visits by appointment. Check before making a special trip, particularly on a holiday or in poor weather. You can read the interview even if the museum is closed. Neither the museum visit nor the historical photograph below is an invitation to enter the mine, a clinic, or anybody's home. [1,3]
 
 ## 2. The story
 
-**Anna Ochoa O’Leary speaks for herself.** The university-hosted Mapping Chicana/Mexicana Voices project publishes excerpts and transcripts from her interview with **Jennifer Nájera, October 27, 2023, Tucson**. Its biography places her upbringing in Clifton and her father's employment at Phelps Dodge. [3]
+O’Leary grew up in Clifton. Her father worked for Phelps Dodge, and when the strike came in 1983 she joined the Morenci Miners Women’s Auxiliary. The word *auxiliary* can make the job sound like helping out with somebody else's undertaking. In her account it meant putting out statements, writing letters, speaking publicly, and asking men at union meetings what they were doing and what they intended to do next. She recalls the women pressing for answers after months on strike and eventually being unwelcome at those meetings. She also says she understood things later, as a scholar, that she had no way of knowing while they were happening. [3,4]
 
-Her household recollections challenge the idea that women merely supported someone else's labor history. She describes becoming an auxiliary spokesperson, traveling, writing and encountering disagreement at home. Her brief recorded voice, read in transcript here, is **“We're writing statements. We're writing letters. We're doing the outreach.”** Audio was not listened to. [3]
+At the Chicago convention, several members of the auxiliary went to speak about the strike. O’Leary remembers arriving with a plan about what they wanted to say. A man wanted them to use that platform to advance a political party's position. She refused: they had come to talk about what was happening at home. In her account, he called her husband, and her husband called her. She doesn't claim to know exactly what the first man said on the phone. She does remember making clear that the women could decide what to say for themselves. [3]
 
-**A retrospective account, not a verdict on every relative.** O’Leary acknowledges uncertain chronology in one excerpt and explicitly notes that her husband's recollection differs from hers. Preserve that distinction rather than adjudicating a family disagreement. [3]
+That was its own kind of work. To speak for the auxiliary, somebody had to agree on what to tell people, get to the meeting, and stay long enough to deliver the remarks. There were also the ordinary tasks people expected the women to leave the meeting and do. O’Leary recalls being expected to make sure the men on the line had something to eat. The women she was traveling with already had their hands full. As she puts it, “We're writing statements. We're writing letters. We're doing the outreach.” Her point isn't that feeding people didn't matter. It's that decisions about who does which job could free one person to speak and keep another person from being heard. [3]
 
-**Original interpretation.** The most useful shift in attention is from the industrial skyline to the work that made a community's claims audible. A household can be a place of solidarity and disagreement at the same time. This is a story about whose labor becomes visible, not a reenactment of a confrontation.
+The auxiliary's work wasn't all speeches. The interview project describes how people lost health coverage during the strike and how O’Leary helped her husband operate the People's Clinic. The published account puts them working together as well as disagreeing. The photo of auxiliary members by the clinic is evidence of that setting in the interview project, not a photograph cleared for reuse here or a building that visitors should go looking for. No patient stories or addresses are needed to understand why finding care mattered to households that had lost it. [3]
 
-## 3. Then / now
+The day O’Leary came home from Chicago has no neat resolution in the part of the story told here. Her husband disputes her version; hers is the account the public excerpt gives us. The interview is not a court record or a way to decide whose recollection wins. Listen instead for a change in scale. The women had been trying to explain the strike beyond the mining towns. At home they had to work out what it meant that someone who had been expected to be there now had work to do somewhere else. Both questions used the same hours of the same day. [3]
 
-**The 1983–1986 frame.** University of Arizona Libraries' announcement for O’Leary's **March 6, 2012** lecture identifies her as the auxiliary's president in **1985–1986**. It describes a three-year strike ending with the decertification of thirteen unions in 1986 and emphasizes altered family relationships and community connections. This is an institutional account of a historical presentation, not the lecture transcript. [4]
+University of Arizona Libraries identifies O’Leary as auxiliary president in 1985–86 and dates the end of the three-year dispute to the decertification of thirteen unions in 1986. A dated outcome matters, but it doesn't record the work at the clinic, on the road, or around the kitchen table. Her interview makes some of that work visible. It does not tell us how every family divided its work, how every woman understood the strike, or whether everyone remembered it in the same order. [3,4]
 
-**Do not revive an expired exhibition.** The same announcement says its related *Company Town* display ended **March 9, 2012**. It is useful evidence of historical interpretation, not a current Tucson exhibition or an exhibit promised at Clifton. [4]
+## 3. Then and now
 
-**A living collection, not a frozen town.** The Greenlee museum says its project computer includes **1,614 digitized photographs**, descriptive spreadsheet data, historian **Don Lunt's** recorded commentary and transcripts. Those materials offer another perspective to compare with worker and household testimony. His recordings were not heard, and individual images were not retrieved. [2]
+In December 1942, Fritz Henle stood across from rows of mine-worker housing at Morenci and photographed the houses rising in tiers. The Library of Congress identifies them as Phelps Dodge housing. The picture is four decades earlier than the strike and shows a broader company-town setting, not O’Leary's household or a strike scene. It makes one relationship visible: the company's name belonged in a description of where some workers lived, not just where they went to work. The frame cannot tell us who occupied any individual house or what remained by 1983. [9]
 
-## 4. What's still there
+The 2023 interview gives a later history a named voice. A 2012 library announcement also records a related historical exhibition, but that exhibition ended in 2012. The Clifton museum today is a different institution. It advertises local collections and a research terminal, not an exhibit about this particular family. [2,3,4]
 
-**Public interpretive institution.** The museum occupies the former **Eagle Hall**, which its operator attributes to **Antonio and Ambrose Spezia in 1913**. It reports surviving original form and detailing and describes former community uses of the upper level. This institutional history is not permission to enter upper floors or staff spaces. [5]
+## 4. What you can see
 
-**Access classes.**
-- Museum visitor areas: public during an actual opening, subject to operator rules. [1]
-- Dedicated research computer: operator-advertised resource; operational availability not verified. [2]
-- Upstairs, stores and archives: no access established.
-- Historic household, clinic, employment and gathering places: documentary subjects only.
-- Mines, industrial facilities, rail corridors and private property: excluded entirely.
+The museum occupies the former Eagle Hall, which the Society attributes to Antonio and Ambrose Spezia in 1913. The hall had a community life before it held museum displays. A visitor opening allows use of the public museum areas, not an independent visit to the upper floors, records storage, or nearby private property. The Society describes a computer with the Morenci Mine Historical Preservation Project, including digitized photographs and Don Lunt’s historical commentary. Terminal availability and the location of individual records are not confirmed. [1,2,5]
 
-The building's presence does not prove that a particular worker, household or auxiliary story is currently exhibited inside. No such exhibit claim is made.
+## 5. Read before you go
 
-**Permanent rule:** a historic road or district pin is not a public entrance.
+Start with O’Leary's interview excerpt about the auxiliary at union meetings. Then read the Chicago passage and notice what she says the women were doing when others expected them to be somewhere else. At the museum, if open, compare the history of the buildings and the work on display with the account of work that took place outside the mine. If the terminal is available, the historical collection gives you another way to look; there is no need to find a private house or recreate an episode from the interview. [1,2,3]
 
-## 5. Trip-shaped stop progression
+## 6. What the record doesn't settle
 
-The public anchor is the Greenlee County Historical Society Museum at 299 Chase Creek, Clifton, in the former Eagle Hall — a building its operator attributes to Antonio and Ambrose Spezia in 1913, with surviving original form and detailing and former community uses on its upper level. Museum visitor areas are public during an actual opening; the upstairs, stores and archives are not established as accessible, and no exhibit of the household in this entry is claimed. [1][5]
+The posted excerpts are not the full interview. The audio was not independently reviewed, and no request was made for the complete recording. Family recollections differ, exact dates within the Chicago sequence aren't established here, and a collection listing is not evidence that a particular letter has been retrieved. Separate archival collections remain research leads. Museum holiday hours, step-free routes, research-terminal availability, and current photography rules were not independently confirmed. [1–3,6–8]
 
-That household speaks in Anna Ochoa O'Leary's interview with Jennifer Nájera (October 27, 2023), published by the university-hosted Mapping Chicana/Mexicana Voices project. O'Leary was raised in Clifton; her father worked at Phelps Dodge. Her recollections describe becoming an auxiliary spokesperson — traveling, writing, and meeting disagreement at home: “We're writing statements. We're writing letters. We're doing the outreach.” The transcript was read; the audio was not listened to. Where her husband's recollection differs from hers, the dossier keeps both rather than adjudicating between them. [3]
+## 7. First photograph
 
-The museum also advertises a dedicated research computer; its operational availability was not verified. The mines, industrial facilities, rail corridors and private property of the district are documentary subjects only, excluded entirely from any visit. [2]
+Fritz Henle, Morenci mine-worker housing, December 1942. Library of Congress, FSA/OWI collection, digital negative **8d29288**. This shows company housing decades before the strike. It is not a portrait, a picture of the clinic, or a public approach. [9]
 
-## 6. Honest gaps and conflicting dates
+## 8. Finds
 
-**Excerpt versus complete interview.** The project says full audio or transcription requires a separate access request. No request was submitted. This dossier uses only the publicly posted excerpts and does not imply that the complete interview was reviewed. [6]
+None. Read the accounts and visit the public museum if open. Do not turn private households, medical care, or disputes into targets.
 
-**Related archival leads are not inspected records.** ASU's search-indexed listings identify *Anna Marie and Jorge O'Leary Papers* and *United Steel Workers of America, Local 616 Records*. Direct retrieval hit a JavaScript verification wall. They remain research leads, not evidence of a specific letter, folder or public walk-in arrangement. [7][8]
+## 9. Sources
 
-**Not interchangeable histories.** The focus is the later twentieth-century auxiliary and household experience, not Bisbee's 1917 expulsion or a generalized mining-town chronology. Earlier and later disputes should not be merged because their names or geography overlap.
-
-**Remaining trip gaps.** Particular-date opening, holiday exceptions, accessibility, terminal availability and current photo rules need operator confirmation before relying on a physical visit. No contact was made, and no public interior was independently inspected.
-
-## 7. Photo record
-
-**Archival candidate.** The oral-history project captions a photograph of O’Leary at far right with other women in front of the People's Clinic in Clifton. No item number or date is printed in that caption. Caption read; image not independently inspected. No historical address or present camera position is inferred. [3]
-
-**Local collection alternative.** The museum's digitized collection may provide individually identified household images, but none was selected or copied. Do not invent a catalog number from the advertised collection total. [2]
-
-**Rights.** Neither public display nor a downloadable web image establishes reproduction permission. Photographer, copyright owner, reuse terms and any participant restrictions remain unresolved. No image is attached or cleared for app publication.
-
-**Then/now pair:** not verified. **Photo Point (APPROXIMATE):**
-
-## 8. Candidate finds
-
-**Witness-only.** No scored objects, trivia, questions, answer keys or reenactment. The public museum and the published voice support learning without turning hardship into a collection game.
-
-**Optional private reflection.** A visitor may keep a short note distinguishing what the speaker remembered, what an institution cataloged and what was actually observed. A photograph is not required. Museum photography remains unverified, and no residents, workers, private papers or sensitive locations should be treated as targets.
-
-## 9. Source list
-
-[1] Greenlee County Historical Society, museum and current published visiting gate:
-https://www.greenleehistory.org/museum
-
-[2] Operator, collections and research terminal description:
-https://www.greenleehistory.org/collections-research
-
-[3] Mapping Chicana/Mexicana Voices in the Borderlands, Anna Ochoa O’Leary published interview excerpts and image captions:
-https://chicanavoicesproject.uta.edu/en/Arizona/AnnaOchoa
-
-[4] University of Arizona Libraries, historical lecture and exhibition announcement, 2012:
-https://lib.arizona.edu/about/events/life-family-and-arizona-mining-community
-
-[5] Operator, institutional and building history:
-https://www.greenleehistory.org/about
-
-[6] Interview project, full-material access conditions; no form submitted:
-https://chicanavoicesproject.uta.edu/en/Access
-
-[7] ASU collection lead; direct access verification wall:
-https://aspace.lib.asu.edu/repositories/5/resources/350
-
-[8] ASU Local 616 collection lead; no primary folder inspected:
-https://aspace.lib.asu.edu/repositories/5/resources/1214
+1. [Greenlee County Historical Society, museum](https://www.greenleehistory.org/museum), published address and hours.
+2. [Greenlee County Historical Society, research collections](https://www.greenleehistory.org/collections-research), the Morenci project terminal and collection scope.
+3. [Mapping Chicana/Mexicana Voices, Anna Ochoa O’Leary](https://chicanavoicesproject.uta.edu/en/Arizona/AnnaOchoa), Jennifer Nájera interview, October 27, 2023, published excerpts and captions.
+4. [University of Arizona Libraries, 2012 lecture and exhibition notice](https://lib.arizona.edu/about/events/life-family-and-arizona-mining-community), strike dates and auxiliary role.
+5. [Greenlee County Historical Society, Eagle Hall history](https://www.greenleehistory.org/about).
+6. [Interview project access terms](https://chicanavoicesproject.uta.edu/en/Access), full-material requests separate.
+7. [ASU, Anna Marie and Jorge O'Leary Papers](https://aspace.lib.asu.edu/repositories/5/resources/350), collection lead only.
+8. [ASU, Local 616 records](https://aspace.lib.asu.edu/repositories/5/resources/1214), collection lead only.
+9. [Library of Congress, Fritz Henle’s Morenci housing photograph](https://www.loc.gov/item/2017853666/), credit, date, item rights and digital source.
 
 ## 10. Locator record
 

@@ -13,16 +13,11 @@ Carbon County lists **296 South Main St., Helper, Utah; (435) 472-3009**. [3] Th
 Major holidays are not enumerated; Thanksgiving/Christmas dates and adjacent-day opening need confirmation. Admission price, accessible access between floors, toilets, parking, winter footing and particular exhibit availability remain unverified. Favor an indoor daylight visit after these checks. If shut, use the public transcripts below; do not replace the visit with a canyon or mine-road excursion.
 
 ## 2. The story
+What made Faye Lee Martin's first mine crew a good job was something you won't see on a locomotive or a lump of coal: the hours. “Straight days, with my children, was fantastic,” she told interviewer Lee Bennett in 2014. Her grandfather, uncles and nephews had mined, but she recalled being the only woman in her family to take that work. She went to Wilberg because she needed steady support for her household. On the crew she learned masonry and how to operate equipment. Four workers took turns driving to the mine. The families lived by the shift, but getting there every day was something the workers arranged among themselves. [5]
 
-**One-minute hook:** a coal job did not end at the mine gate. It shaped who could care for children, which shifts worked for a household and whether a family could stay near relatives.
+Joy Huitt came to coal mining by a different road. She and her family came back from Idaho to East Carbon, where relatives encouraged them to return. She was a licensed practical nurse at a nursing home when friends suggested trying the mine. Being on call and having vacations cut short mattered as much as the prospect of better benefits. She talked the decision over with her family, took the training, and later studied for a fire boss qualification, with help from her husband. The layoff she remembered is part of her story too. [6]
 
-**Faye Lee Martin**, interviewed April 3, 2014 by Lee Bennett for Utah's state mining-history project, remembers a multigenerational mining family and choosing paid mine work to support her household. She says: **“Straight days, with my children, was fantastic.”** Her transcript discusses learning new skills and sharing the commute. This is a worker's own account, not a generalized description of every mining family. [5, pp. 2–4]
-
-The geography matters: she identifies Spring Glen as her interview location after initially saying Helper; she was born in Standardville and discusses work at Wilberg. [5, pp. 1–2] These are connections within the regional coal community, not evidence that those places are interchangeable or that the museum building was her workplace. No home, camp or mine approach is supplied.
-
-**Joy Huitt** supplies a second firsthand perspective. Interviewed by Bennett at Price City Library on May 16, 2013, she describes returning from Idaho to East Carbon so her children would know their relatives. She later moved from nursing-home employment into mining, weighing benefits and work schedules with her family. Her account also records learning, advancement and a later layoff. [6, pp. 1–3] The interview is regional evidence, not proof she lived in Helper proper.
-
-**Original interpretation:** the distinctive story here is not another sequence of mine disasters. It is the household negotiating work: women as wage earners and skilled workers, kinship shaping migration, and time at home as part of what made a job valuable. Keep the narrators' differences intact rather than combining them into an imaginary representative family.
+The Helper Museum gives those interviews a setting, not a claim to either woman's belongings. Helper City describes a company-store room, a schoolroom and a simulated mine in the old hotel. The work and the household occupy the same building in the museum, just as they occupied the same day for Martin and Huitt. Their accounts come from the wider coal region and are available to read even when the museum is closed. [1,5,6]
 
 ## 3. Then / now
 
@@ -63,14 +58,9 @@ A state women's-oral-history index lists Mary Campbell and Mary Romano's March 1
 Transcript text was read; PDF screenshot retrieval failed for Martin. No original audio was listened to, no site visited and no current museum oral-history display inspected. Operational mining details and private family medical information are deliberately omitted from the visitor narrative.
 
 ## 7. Photo record
+First-photo candidate: An Errant Knight’s exact museum exterior, dated May 13, 2017, posted by the photographer as own work under CC BY-SA 4.0. The proposed display is resized to 1,440 × 1,080 and converted to WebP without cropping. It is not a photograph of Martin or Huitt, not a survey of today’s entrance and not a recommendation to photograph a site. [9]
 
-The county museum page includes an image labeled “mining_railroadRS1210_Miners at lunch 1999.” [3] This is a candidate image label, not a verified accession number, photographer, historical date or license. Pixels and the underlying catalogue record were not inspected. Do not infer that “1999” is the photograph's date rather than a naming convention.
-
-The city page advertises a 1940s historical video, but the video itself was not reviewed. [1] Its presence is not permission to republish frames or record a new narration over it.
-
-Photo Point (APPROXIMATE):
-
-No matching historical/current public camera position is established. No rail-yard or industrial viewpoint is proposed. Museum photography and later publication each require their own permission/rights check; no request has been made.
+Carbon County’s separate miners-at-lunch picture and footage on the city page are not reused. The absent item rights for those subjects have no effect on the independently licensed museum exterior. No Photo Point. [1,3]
 
 ## 8. Candidate finds
 
@@ -107,6 +97,8 @@ https://stories.utahhumanities.org/item/1873
 
 [8] Utah women's oral-history database, discovery index only; indexed entry and repeated-link problem inspected, underlying interview not retrieved.
 https://history.utah.gov/wp-content/uploads/2024/05/Womens-Oral-History-Database-Sheet1.pdf
+
+[9] An Errant Knight, item-level photograph and rights: https://commons.wikimedia.org/wiki/File:Western_Mining_and_Railroad_Museum,_May_17.jpg
 
 ## 10. Locator record
 

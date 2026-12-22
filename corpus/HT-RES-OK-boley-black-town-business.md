@@ -4,11 +4,17 @@
 
 ## 2. The story
 
-**A name printed as authority.** The September 14, 1905 Boley Progress carried a Fort Smith and Western Townsite Company advertisement identifying “T M HAYNES Local Manager.” It told readers to contact Haynes for purchases and warned that other purported representatives were unauthorized. The printed advertisement is direct evidence of how a new town made a stranger’s first transaction legible. Its surviving repository OCR is imperfect; only the clear name/title fragment is quoted. [4]
+Start with a small advertisement, not a building. On the front page of the September 14, 1905 Boley Progress, the Fort Smith and Western Townsite Company names T. M. Haynes as local manager. The ad tells prospective buyers where to direct questions about property and warns them against dealing with someone else who pretends to represent the company. A newspaper reader could tear out the notice and carry a name into town. The ad proves the company publicly claimed that Haynes could speak for it; it does not prove what any buyer finally paid, signed or received. [4]
 
-**Land, enterprise and a second generation of work.** The town describes its founding in 1903 on land allotted to Abigail Barnett. The nomination gives her name as Abigail Barnett McCormick and traces the land through her father. Those descriptions refer to the same founding story, but allotment, inheritance and the subsequent townsite’s title transfers require deed verification. Haynes’s later 1909 building housed a mercantile business below a telephone office and lodging. The state survey separately indexes a 1910 newspaper feature calling Haynes the town’s founder. That title is the newspaper’s framing, while the earlier ad gives his contemporaneous office. [1–5]
+That practical detail matters because the land and the authority to sell lots are two different parts of the story. The town dates its founding to 1903 and identifies Abigail Barnett’s allotment as its basis. The historic district nomination calls her Abigail Barnett McCormick and traces the land through her father. Neither account is the original deed for an individual parcel. The woman whose land anchors the founding was not the man whose name ran in a company advertisement two years later. Keeping those names separate makes a better account of the town than folding every act into the work of a single founder. [1–4]
 
-**Two banks and several addresses.** The register describes the Boley Bank and Trust Company building and Farmers and Merchants Bank building separately. Public interpretation should not transfer the later bank’s history to the earlier storefront or assume present use from the nomination’s inventory. The visible district records how sales, credit and services grew into adjacent businesses. [2,3]
+Boley grew as a Black town in Indian Territory. The ad invited people who did not yet live there to come buy, lease or ask about property. What greeted someone who chose to stay was not just a lot on a map. A town needed stores, credit, somewhere to spend the night and a way to reach people beyond the next block. The national register inventory shows some of that work taking shape in buildings. It dates the T. M. Haynes Building to 1909. Downstairs was mercantile space; the inventory also records a telephone office and lodging upstairs. That building came four years after the ad. You can read it as evidence of a later business, not point to its door as the place where Haynes signed a deed in 1905. [2–4]
+
+The street gives another lesson in keeping things straight. Boley Bank and Trust Company and Farmers and Merchants Bank have different entries in the inventory. The earlier bank building dates to 1906–07; the inventory puts the single-story Farmers and Merchants building at about 1920. Both names belong in the town’s story, but the evidence about one does not attach to the other. A storefront’s location and the year it was photographed are also separate from the businesses that occupied it. The downtown photo here shows the street in July 2025. It does not identify the office where Haynes worked in 1905, name every storefront, or show what has changed since the camera passed. [2–3,7]
+
+A state survey indexes a 1910 newspaper feature that described Haynes as Boley’s founder. The 1905 ad, closer to the early sales, gives a narrower description: local manager. The later feature itself was not independently read for this entry. Keep its title as a reported clue, not an answer. The published ad, the town’s account about the allotment, and the building inventory answer three different questions: who represented the company in print, whose land the town traces its beginning to, and what people later built to do business. [1–5]
+
+On a clear public stretch of Pecan Street, bring up the 1905 page and find the name in the advertisement. Then look along the public frontage. The piece of history you can carry away is not a guess about a doorway. It is the company putting one person’s name in print so a buyer knew whom to speak with, and the town putting more places to live and work around the transaction. Stay on the public sidewalk when it is open and continuous. If it isn’t, read the paper remotely rather than crossing a private lot or entering a building. [1–4,6]
 
 ## 3. Then / now
 
@@ -34,7 +40,9 @@ Town, nomination, state survey and period paper use different language for allot
 
 ## 7. Photo-adoption record
 
-Gateway to Oklahoma History, metadc2042128, sequence 1, Boley Progress, September 14, 1905, is a newspaper document rather than a visual record of the street. District inventory photos are candidate leads only. No identified historical foreground pairing, inspected frame and licensed then/now pair were established. Public credit withheld pending exact photo record, rights and photographer. [2–4]
+**First photograph · downtown Boley, July 11, 2025.** TulGuy, photographer’s own work, CC0 1.0. Full frame, re-encoded without crop. No single storefront or exact camera position asserted. [7]
+
+**Separate documentary record.** Gateway to Oklahoma History, metadc2042128, sequence 1, Boley Progress, September 14, 1905, is a newspaper document rather than a visual record of the street. District inventory photos are candidate leads only. No matched historical foreground or licensed then/now pair established. [2–4]
 
 ## 8. Optional photo-tag observations
 
@@ -48,6 +56,8 @@ No photo tag offered. Any future voluntary contribution requires lawful field-ch
 4. https://gateway.okhistory.org/ark:/67531/metadc2042128/m1/1/
 5. https://www.okhistory.org/publications/enc/entry?entry=BO008
 6. https://www.thetownofboley.org/
+
+7. https://commons.wikimedia.org/wiki/File:Boley_OK_Downtown_7-2025.jpg
 
 ## 10. Locator record
 

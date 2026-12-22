@@ -1,73 +1,84 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** City Gateway Parks observation area is conditional public exterior in daylight. Use only a signed, open deck in safe weather and footing. Working lock, dam and powerhouse interiors are outside the visit. If the deck is closed or icy, read remotely. [1, 2]
+**1. Before you go.** The public stop is the old bridge observation deck near Lucas Avenue and North First Street in Keokuk. Use only a signed, open municipal approach. If the deck is closed, reserved or icy, read remotely. The story does not take visitors into the working lock or powerhouse, down a service road or onto the rail deck. [1–3]
 
-# Keokuk — Three ways through the rapids
-
-Iowa OP03 · Research draft for Dash
+# Keokuk — Three generations of work at the rapids
 
 ## 2. Story
 
-**Get a tow past shallow water.** The Des Moines Rapids were a practical barrier to navigation. The Historic American Engineering Record sets out the history of successive methods for passing them. Work on the federal canal ran from 1867 to 1877. Montgomery Meigs later oversaw its improvement work, dated 1883–1889 in the report. Look at the river as a place that held a tow back long before it sent electric power down a transmission line. [3]
+### Plaster for a navigation project
 
-**A power project obliged to keep navigation going.** In its Feb. 8, 1913 account, Commercial West reprinted a World's Work story about promoters seeking an engineer and finding that “there was no lack of applicants for the job.” They chose Hugh L. Cooper. The passage is a contemporary printed version available through FRASER’s indexed PDF text. It captures how promoters described their choice of engineer. It gives no count or pay scale for laborers. An Iowa-side replacement lock and dry dock accompanied the dam and powerhouse. HAER dates the main power and navigation work to 1910–1913 and treats the dry dock as its own 1912–1914 construction sequence. [3, 4]
+Clifton Dunlon's name is in the federal record under plastering. George H. Holiday's is listed under painting. Both were from Keokuk, and both appear in the contract history of the 1950s work at Lock and Dam No. 19. There is plenty in that record about water, concrete and machinery, but these two entries are a reminder that the lock was also a place where people had to build rooms and finish walls. The record identifies the contracted trades, not which people held the brushes and trowels, when they showed up or what they were paid. [3]
 
-**The next lock brought another workforce.** The reported 1952–1957 conversion to a 1,200-foot chamber was another construction campaign. HAER's contract history names George H. Holiday for painting, Clifton Dunlon for plastering and Economy Builders for earthwork and concrete. The names are in an engineering study based on institutional records. Individual day wages, workplace accounts and the contribution of crews below the contract names remain open. [3]
+Economy Builders of Keokuk handled earth and concrete work under the same later stage. A Burlington firm did roofing and insulation; a Galesburg firm did glazing. The main contract for that stage went to an Omaha electrical construction company. These are not names from the crew that put up the powerhouse before the First World War. They tell a later story: when the navigation works were rebuilt, there was enough work to divide across companies from several towns, and some of it stayed in town. [3]
+
+### Before there was a powerhouse
+
+The river was already a workplace before the dam. Shallow water and rock at the Des Moines Rapids made passage difficult. Work on a federal canal ran from 1867 to 1877. It was a way around the obstruction, not a scheme to generate power by backing up the river. The canal contract lists tell how far the work spread. Stone came from the Illinois side; the engineering survey names Nashville and Price’s Creek on the Iowa side for stone dressing and the Buckeye Foundry in Keokuk for lock machinery. The water is the feature a traveler sees first, but the builders needed quarrying, stonework and metalwork before the machinery could do anything with it. [3]
+
+The first canal did not end the work. Montgomery Meigs supervised improvements in the 1880s; the engineering record places these between 1883 and 1889 and describes hired labor on Corps work involving the dry dock and shops. Once a passage existed, a different job began: keeping it and its support works in shape. The names of the supervising engineers and the businesses are easier to recover than the names of the people doing those jobs. [3]
+
+### When the river became a source of power
+
+Early in the next century the power project changed the shape of the problem. A dam could provide the difference in water elevation needed to generate electricity and raise the river over the old rapids, but boats still needed a way past the dam. The powerhouse and dam were built alongside a replacement lock on the Iowa side. HAER places the principal work in 1910–1913; the dry dock followed its own 1912–1914 sequence. The Corps dates turnover of the original lock to June 12, 1913. The city records July 1 for first power delivered to St. Louis. One date is about navigation and the other is about electricity. They are not competing opening dates for the same piece of equipment. [3–5]
+
+Hugh L. Cooper appears as the project's engineer. A February 1913 trade-paper reprint describes the promoters' search for a man to lead it. That makes Cooper visible in the record, but it does not give us a worker census. Stone & Webster appears as the general contractor for the early twentieth-century phase. Standing on the public deck today, it is easy to give the history over to the biggest building in view. The contracts and the different dates are a better guide. They show the powerhouse and passage as related jobs carried out under different obligations. [3,5,6]
+
+### A longer chamber
+
+In the 1950s, the Corps undertook another construction campaign. The engineering survey separates the lower-approach work from the later stages for the chamber and its mechanical, electrical and finishing work. The present 1,200-foot chamber went into operation in 1957. It is not the original 1913 chamber. It belongs to a later round of work, done for later traffic. The long powerhouse still gives the riverscape much of its character even though the lock that handles boats today is younger. [2,3,5]
 
 ## 3. Then and now
 
-**Historic location.** The canal, early power dam and lock, the dry dock and the later working chamber belong to overlapping but different locations and phases by the Mississippi at Keokuk and Hamilton. The modern lock is operational. Federal river-mile and gage records belong to infrastructure, not to the visitor deck. [3, 5, 6]
+| Then | What you can see now |
+|---|---|
+| A federal canal and locks bypassed the rapids, with a second campaign of improvements in the 1880s. [3] | The changed river explains why the old route isn't obvious from the deck. Do not identify a wall or bank as an original canal remnant without separate evidence. |
+| The early twentieth-century power project placed the powerhouse beside navigation works. [3–5] | The long powerhouse and the dam can be read as part of the landscape from authorized public ground. The working plant is not part of this visit. [1,2] |
+| The 1950s project replaced the early navigation chamber. [2,3,5] | The longer working chamber is visible in the riverfront landscape. Boats need not be present for the difference between the two construction periods to make sense. [2,3] |
 
-**Lawful public anchor.** City Gateway Parks public observation area in the First and Second Street area, Keokuk, a drive-up and short walk only along posted municipal access. The local tourism bureau identifies an old bridge observation deck near Lucas and North First. Use the signed public entrance only if open. The city lists its observation deck as a reservable public facility. Keep out of reserved, fenced, road, rail and operational space. If public access is ambiguous or walking surfaces unsafe, omit the stop. [1, 2]
+## 4. What survives
 
-## 4. Surviving features and access
+The public deck uses the Iowa end of an earlier bridge. The tourism bureau describes the view from it, and the city's park list identifies a reservable observation deck at Gateway Parks. The lock, powerhouse and dam are separate things in the view. The federal lock and the utility's powerhouse do not share a public entrance. The photograph is a dated exterior comparison, not evidence of where a visitor can stand today. [1–3,9]
 
-- **Public exterior** — the signed city observation area, subject to closures and reservations. Lower approaches and seasonal maintenance were not verified. [1, 2]
-- **View only** — powerhouse, dam line and lock landscape. Operating apparatus, federal work areas and the bank below are viewed only from municipal public space. Corps documentation supplies engineering context. [2, 3, 5]
-- **Source or access held** — the lock office and working facility, dry-dock ground, riverboat boarding, and the occasionally advertised inland museum option are outside this routing. A current firsthand museum schedule was unavailable. [2, 3, 5]
+## 5. Read the river from the deck
 
-## 5. A short visit
+If the public approach is open, first look along the water rather than at the building. The river had to carry boats before it made electricity for a city downstream. Then find the powerhouse and the broad chamber and separate them in your mind. The first belongs to the 1910s power project; the chamber in use belongs to the 1950s campaign. Go back to Dunlon and Holiday. Their small entries in the contract list help put people inside what looks from across the water like one enormous finished object. [2,3,5]
 
-At the signed public deck, start with the river itself. Read the three phases in the HAER account from the public rail if conditions permit. Follow the length of the powerhouse with your eyes, then read the 1950s names. Land on **Three ways through the rapids**, the shift from federal canal to early twentieth-century low lock to today's long chamber. The lock need not be operating within view for the three-phase story to work. [1–5]
+The city separately lists a campground closure at Hubinger Landing. That notice is neither a closure nor an all-clear for the observation deck. If access is unclear, stop on lawful public ground or skip the stop. This entry does not route to the industry's parking lots, the lock office, the dry dock or the riverboat. [1,2]
 
-## 6. Gaps and conflicts
+## 6. What the record does not settle
 
-- The city’s construction notice attaches to Hubinger Landing Bank Street Campground. It does not establish a closure at Gateway Parks. The signed visitor approach, reservation and ice status still govern the actual visit. The tourism bureau deck address and the city’s First/Second Street area describe the approach with different granularity. Their parcel-level correspondence was not established. [1, 2]
-- HAER gives river mile 364.5 for its complex. The Corps live gage identifies 364.2 for its instrument. The reported locations have different scopes and neither gives a visitor coordinate. [3, 6]
-- FRASER full PDF open failed with HTTP 400, “Content length is too large: 23705028”. Page 31 was read through the accessible indexed text. The original World's Work issue and Corps contractor payroll or shift logs were not retrieved. [3, 4]
-- The bureau lists a dam museum. A current schedule from its operator was not established, so it is held as an indoor fallback. [2]
+- The named trades are contracting entries. No payroll, shift register or firsthand account here tells who did the work on a particular day. The 1913 reprint is a contemporary account of the organizers, not a census. [3,6]
+- The city and tourism bureau use different descriptions for the observation area and its approach. The DOT point represents the deck, not its entrance. No field check of winter footing or a current opening hour was made. [1,2,8]
+- The Library of Congress photograph dated 1913–1929 remains a reference only. Its item rights note does not establish the early photograph's publication or reuse. The verified first image below is a different photograph made in 2010. [7,9]
 
-## 7. Historical photo records
+## 7. First photograph
 
-**Historical actual-site candidate held.** Repository — Library of Congress Prints and Photographs Division. Exact IDs — item 2008675459, LC-DIG-ppmsca-17352. Inspected thumbnail shows the long powerhouse facade, the dam spanning the water at right and smaller roofs in the nearer foreground. Catalog date range 1913–1929, photographer not established in this review. Rights basis — catalog says no known restrictions. Publication and public-domain status still need affirmative confirmation. Proposed credit held — Library of Congress Prints and Photographs Division, LC-DIG-ppmsca-17352, photographer unverified, 1913–1929. The item landing page returned HTTP 403 on direct retrieval, while its indexed metadata and image thumbnail were available. No verified repeat stance, paired contemporary frame or Photo Point. [7]
+Keokuk powerhouse and Lock and Dam No. 19, June 9, 2010. [Michael R. Allen, Flickr 5244790722 via Wikimedia Commons](https://commons.wikimedia.org/wiki/File:KeokukPlant_and_LockAndDamNo19.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Resized to 1,440 pixels wide and converted to WebP without cropping.
 
-## 8. Optional photo-tag observation
+## 8. Photo-point status
 
-Pending field review and Gene’s authorization. An optional photograph of the powerhouse silhouette from the signed public deck could be considered after field verification of the deck and sightline. No account, location share or contribution is needed to read or plan.
+No photo-tag assignment or repeat stance is added. The credited frame is for recognizing the powerhouse and later lock landscape. It does not open a route to the place where it was taken.
 
 ## 9. Sources
 
-1. https://cityofkeokuk.org/community/public-parks/
-2. https://keokukiowatourism.org/keokuk-attractions/
-3. https://tile.loc.gov/storage-services/master/pnp/habshaer/ia/ia0100/ia0185/data/ia0185data.pdf
-4. https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19130208.pdf
-5. https://www.mvr.usace.army.mil/Portals/48/docs/Recreation/ODM/Master%20Plan/2022%20Miss%20River%20MP/1.%20Miss%20River%20MP%20-%20Main%20Report.pdf
-6. https://rivergages.mvr.usace.army.mil/WaterControl/stationinfo2.cfm?sid=MI19
-7. https://www.loc.gov/pictures/item/2008675459/
+1. [City of Keokuk: Gateway Parks and public park notices](https://cityofkeokuk.org/community/public-parks/)
+2. [Keokuk Area Convention & Tourism Bureau: observation deck and Lock and Dam No. 19](https://keokukiowatourism.org/keokuk-attractions/)
+3. [Historic American Engineering Record IA-27: physical history, contracts and construction](https://tile.loc.gov/storage-services/master/pnp/habshaer/ia/ia0100/ia0185/data/ia0185data.pdf)
+4. [City of Keokuk: history and first power](https://cityofkeokuk.org/community/history-of-keokuk/)
+5. [U.S. Army Corps of Engineers: Lock 19](https://usace.contentdm.oclc.org/digital/api/collection/p16021coll11/id/3033/download#page=45)
+6. [Commercial West, February 8, 1913, p. 31, contemporary reprint](https://fraser.stlouisfed.org/files/docs/publications/nfr/commercialwest/commercialwest_19130208.pdf)
+7. [Library of Congress: earlier photo record, 2008675459](https://www.loc.gov/pictures/item/2008675459/)
+8. [Iowa DOT Great River Road inventory, LE 525](https://iowadot.gov/media/3717/download?inline=#page=62)
+9. [Michael R. Allen: exact photo and license](https://commons.wikimedia.org/wiki/File:KeokukPlant_and_LockAndDamNo19.jpg)
+10. [National Register: Lock and Dam No. 19 Historic District](https://npgallery.nps.gov/AssetDetail/NRIS/04000179)
 
 ## 10. Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Keokuk Lock and Dam No. 19 |
-| Town | Keokuk |
-| Public anchor | City Gateway Parks public observation area in the First and Second Street area, Keokuk, a drive-up and short walk only along posted municipal access |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | HAER IA-27 [3] |
-| Official register listing URL | |
-| Governing CFR or agency specification | USACE Mississippi River Master Plan, 2022, access-planning context [5] |
-| Official manager/operator | City of Keokuk, public parks; USACE, federal navigation works [1, 5] |
+| Public anchor | Keokuk municipal bridge observation deck, signed approach only if open |
+| Latitude | 40.39206 |
+| Longitude | -91.37698 |
+| Coordinate scope | Approximate Iowa DOT public-deck reference LE 525, not the entrance, lock, gage or camera position. [8] |
+| Archive and register | HAER IA-27; NRIS 04000179 applies to the historic district, not public access. [3,10] |
+| Operators | City of Keokuk (public deck); U.S. Army Corps of Engineers (navigation lock); Ameren (powerhouse). [1,2,5] |

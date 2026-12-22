@@ -11,15 +11,13 @@ The museum describes a regional, multicultural mission and changing exhibits. Th
 **Permanent rule: a historic road or district pin is not a public entrance.** No private homes, farms, agricultural sites, canals, water facilities or operating infrastructure are included. A regional family account does not authorize a visit to its original setting. Public museum admission also does not grant access to collections storage or offices.
 
 ## 2. The story
-**One-minute hook:** A finished textile can hide the hours that made it possible. One woman's account places artistic work after the rest of the household has gone to sleep.
+At night, once the household was asleep, Eppie Archuleta could get back to her wool. “Everybody’s asleep so I can weave,” she recalled. During the day she worked and cooked. In the late 1940s she and Frank brought their family to the San Luis Valley, where they worked in potato and lettuce fields and raised sheep. When the children were out of school, they worked in the fields alongside their parents. [3]
 
-**Named firsthand testimony:** The National Endowment for the Arts identifies **Eppie Archuleta** as a Hispanic weaver and 1985 National Heritage Fellow associated with the San Luis Valley. Its biography quotes her own recollections of learning within a weaving family in northern New Mexico and later continuing her work in Colorado. The short household passage is: **“Everybody's asleep so I can weave. All by myself. Nobody bothers me.”** This is a directly read published quotation, not an audio recording heard here. The source places her move with her husband Frank and children to the Valley in the late 1940s and describes her teaching younger makers. Do not describe her New Mexico childhood as having occurred in Colorado. [3]
+Eppie had already learned what it meant to be needed at a loom. Growing up in New Mexico, the younger children got wool ready while the older ones wove. The family sold rugs and blankets. She remembered being made to weave before she took pleasure in it. Those later hours in Colorado were time she could use for work she had come to love, after a day already full of work. [3]
 
-**Separate, attributed cultural context:** The **San Luis Valley Colcha Embroidery Project** describes colcha as a textile practice carried from northern New Mexico into the Valley in the nineteenth century and subsequently shaped by revivals and individual artists. Its account identifies **Tiva Trujillo**, born in San Acacio in 1917, as a founding member of La Costura de Saguache and names her *Map of the San Luis Valley* (1979), held by History Colorado. This is a separate regional art-history account, not Archuleta's testimony. Weaving and colcha embroidery are related through community histories but are not the same process or interchangeable art forms. [4]
+One surviving blanket puts that work in view. The Museum of International Folk Art catalogs a piece made in Alamosa around 1988, purchased directly from Archuleta. Bands of blue and black stars run across the wool. The museum records artificial dyes on this specific piece; Archuleta also recalled gathering plants for dyes. Both details belong in the story without making every blanket an example of the same method. The object is cataloged in Santa Fe, not promised at the museum stop in Alamosa. [3,6]
 
-The project also identifies photographer **Kathryn Nelson's** 1978–81 documentation and the 1980 slide-show documentary *Los Testamentos*, featuring Archuleta and Trujillo. That establishes a documented family-and-art research thread; the complete documentary was not watched in this pass. [4]
-
-**Interpretive synthesis:** Household care, earning, making and teaching occupy the same life. The night-time sentence makes the cost of finding creative time visible without reducing Archuleta to hardship. Her experience is one person's testimony, not proof that every Hispano household followed the same pattern. Nor does a regional Hispano account erase distinct Indigenous communities or turn shared artistic influences into interchangeable identities.
+The Valley’s colcha project preserves a different thread of work. It documents Tiva Trujillo, born in San Acacio, and her 1979 embroidered map of the Valley. Weaving builds the cloth; embroidery works into it. Read the two women’s records together for how different skills were carried forward, not as interchangeable examples or a description of every Hispano family. [4,6]
 
 ## 3. Then / now
 **Then:** the published recollection connects art to family obligations and the limited quiet time available to one maker. [3]
@@ -84,6 +82,8 @@ All checked 19 November 2026; direct text read unless stated otherwise.
 3. National Endowment for the Arts, Eppie Archuleta, 1985 National Heritage Fellow. Biographical publication containing attributed firsthand quotations; no audio played. https://www.arts.gov/honors/heritage/eppie-archuleta
 4. San Luis Valley Colcha Embroidery Project, About. Separate community context, artists and documentary history. https://slvcolchaembroidery.org/about/
 5. Smithsonian Ralph Rinzler Folklife Archives and Collections, *Smithsonian Folklife Festival records: 1986 Festival of American Folklife*, CFCH.SFF.1986, finding aid. Relevant fieldwork catalog entry and collection restrictions read; original cassette not accessed. https://sirismm.si.edu/EADpdfs/CFCH.SFF.1986.pdf
+
+6. Museum of International Folk Art, “Colonial Style” weaving, FA.1988.25.2. Object catalog checked December 18, 2026: maker, ca. 1988 Alamosa origin, wool and artificial dyes, direct-purchase provenance. https://collection.moifa.org/objects/4617/colonial-style-weaving
 
 ## 10. Locator record
 Stable name: San Luis Valley Museum

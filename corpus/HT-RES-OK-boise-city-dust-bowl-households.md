@@ -1,14 +1,18 @@
-**1. Trip gate — Drive up to Cimarron Heritage Center via the signed North Cimarron Avenue entrance in Boise City. Visitor complex Monday–Saturday 10–noon and 1–4 Central, closed Sundays and major holidays. Confirm Dust Bowl House interior and holiday openings separately. Skip the outdoor approach during ice, high winds or poor visibility. Operator checked November 19, 2026. [1,2]**
+**1. Trip gate — Drive up to Cimarron Heritage Center via the signed North Cimarron Avenue entrance in Boise City. Check the operator’s current hours and Dust Bowl House access before you drive, especially around holidays. Stay on the designated museum grounds. [1,2]**
 
-# Boise City — Two kinds of Dust Bowl house
+# Boise City — A schoolhouse and a rented sod house
 
 ## 2. The story
 
-**The home Donna remembered.** In a recorded 2000 interview with Shelly Lemons, Donna Craighead recalled, “In Boise City I lived in a sod house.” Her father had worked in a bank before the Depression pushed him into day work and then state highway equipment work. Road jobs moved the household through several towns. In her account, making a home meant renting where work had taken them and dealing with dust under whatever roof they found. These are Craighead’s words from the university transcript, not a reading of the audio. [3]
+The window was wide enough to sit in. That's what Donna Craighead remembered about the sod house her family rented in Boise City. In a 2000 interview with Shelly Lemons, she remembered the deep window recess as one of the best things about the house. She remembered this town for its dust storms, too. Those two details belong together: a place that felt unusual and fun to a child was also a place where her mother had to get three children through the weather. [3]
 
-**The house at the museum.** The operator traces the exhibit building to Liberty School House between Felt and Wheeless. Clarence Roberts acquired the former school for his brother-in-law’s household, which divided it into three rooms. Troy Baker offered it to the center in 2014. A moved building that sheltered a family is valuable evidence. Craighead’s sod house is a separate documented home, with no verified footprint. The museum building demonstrates adaptation by a different household. [2,3]
+Craighead's father had worked in a bank before the Depression. When that work gave way to day labor and then a job operating heavy equipment for the Oklahoma State Highway Department, the family moved from one town to another. They rented along the way as Highway 64 work progressed. Boise City was one stop, not a house they had chosen for good. Her interview is a record of what the family did to stay together while work moved. It doesn't tell us the address of the sod house. [3]
 
-**The town in a dust storm.** The Library of Congress file identifies a 1936 federal photograph of dust at Boise City. It provides a separate contemporaneous record of visibility in the town. Neither the pictured town scene nor Craighead’s later oral testimony supplies an exact parcel for the sod house. [3,4]
+On the grounds of the Cimarron Heritage Center, another household's building tells a different story. It began as Liberty School House, west of Boise City between Felt and Wheeless. The museum says Clarence Roberts acquired the closed school for his brother-in-law's family, who divided the interior into three rooms and lived there during the Dust Bowl years. Troy Baker offered the building to the center in 2014. The structure you can see at the museum was adapted as a home and later moved. It is not Craighead's sod house, and the school’s original site is not part of this stop. [1–3]
+
+Arthur Rothstein's April 1936 photograph is a third piece of evidence. In the Library of Congress frame, the nearest wooden buildings stand out against open ground, while the buildings farther away fade into the dust. The catalog identifies the town as Boise City. It does not identify Craighead’s family, their house or the storm she remembered. The photograph tells you what the dust did to the view down a street. The interview tells you what it felt like to be a child inside a house. The school shows what one family made into shelter. [2–4]
+
+At the Heritage Center, read the interview and the museum’s account beside each other. If the exhibit is accessible, the former school gives you a building to look at while you read. Start and finish on the designated museum grounds; neither the photograph nor the oral history is a reason to go looking for a private house. [1–3,5–6]
 
 ## 3. Then / now
 
@@ -34,7 +38,7 @@ Visit addresses differ by one number. The operator explains the moved school’s
 
 ## 7. Photo-adoption record
 
-Library of Congress FSA/OWI, 2017760350, digital file fsa.8b27561, Boise City dust storm, 1936. Repository rights advisory applies to the collection. Specific creator and pixels were not verified in this pass, and no lawful repeat view is established. Held. Proposed public credit requires creator, collection, item and verified date. No then/now pair or Photo Point. [4,7]
+Proposed first photograph: Arthur Rothstein, Boise City dust storm, April 1936. Library of Congress item 2017760350, LC-DIG-fsa-8b27561. Catalog rights advisory: no known restrictions. Original digital image inspected and supplied uncropped; the WebP preserves the archival negative border. The photograph is not of either specific home and is not a repeat-view Photo Point. [4,7–8]
 
 ## 8. Optional photo-tag observations
 
@@ -49,6 +53,8 @@ No photo tag offered. Any future voluntary contribution requires lawful field-ch
 5. https://chcmuseumok.com/contact-us
 6. https://www.nps.gov/places/cimarron-heritage-center.htm
 7. https://www.loc.gov/resource/fsa.8b27561/
+
+8. https://www.loc.gov/rr/print/res/071_fsab.html (FSA/OWI rights advisory)
 
 ## 10. Locator record
 

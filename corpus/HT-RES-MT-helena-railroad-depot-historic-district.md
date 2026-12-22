@@ -10,11 +10,17 @@ The district is a Helena neighborhood — some 14.3 acres around Railroad Avenue
 
 ## 2. Story
 
-The Northern Pacific arrived in Helena in June 1883, and the street that became Railroad Avenue was graded that year in anticipation of it (Nomination §§7–8). The district holds 23 buildings, one site, one structure and three objects built between 1884 and 1956. Its center is Union Station — historically the Northern Pacific's depot — constructed in 1904 to the design of architect Charles A. Reed, replacing the original 1883 depot; a two-story building of blond brick with Renaissance Revival elements, an ornate spired Italian Renaissance Revival clock tower of pressed tin over a wood frame, and 1935 earthquake repairs written into its fabric — mismatched replacement brick on the upper story and steel tie rods holding the central bay, both documented in the nomination as the building's earthquake evidence. Around the depot stands the neighborhood the railroad employed: four false-front commercial buildings — the only 1880s false fronts in Helena to retain their form — hotels, a warehouse, St. Mary's Church and School, and workers' houses. The district also holds Helena's last remaining brick roadway, with a section of trolley tracks embedded in it, and a park holding a 1902 steam locomotive installed in 1956.
+Hannah and Nellie Larson ran a boarding house on Railroad Avenue. The National Register nomination puts it in the 1500 block in 1887, a few doors from the businesses that had grown up around Helena’s Northern Pacific station. Nearby there was a public washhouse with a well behind it. A hotel at the end of the block took in railroad workers. The records name the women who ran the boarding house, but they do not say what they charged, who slept there, or how they divided the work. [1, §8, pp. 4–5]
+
+Helena had prepared for the train before it arrived in June 1883. The city graded the street, and the first depot, a wood-frame building, had a telegraph office and baggage room. The station stood apart from downtown; the state’s historic district marker records cabs taking people back and forth. Close by the depot, a traveler could find a room, get shoes repaired or buy food. The nomination also records two Chinese laundries in the district. The shops served people passing through, but the people who ran them and the railroad workers who lived nearby needed the same streets the following morning. [1, §§7–8; 2]
+
+The Larson boarding house was one business in that neighborhood. The nomination describes another venture some years later: Walter Larson saved money from a succession of jobs and opened the Northern Pacific Meat Market in 1906. It puts that shop on Helena Avenue. The nomination records that Walter started consolidating his property in 1921. The resulting Larson Block incorporates earlier buildings rather than dating to a single construction job. Read the storefronts as places where separate businesses opened and changed hands, not as a building that went up all at once. No relationship between these people is necessary to make sense of the two records. [1, §7, pp. 12–13; §8, pp. 4, 6]
+
+The larger 1904 station replaced the first wooden one. Look from a public sidewalk for the arched windows and the clock tower above the roof. The nomination identifies replacement brick and tie rods as evidence of the 1935 earthquakes and repairs. The clock tower gets your attention first, but the smaller buildings explain what it meant to have a station here. People didn't just come to catch a train. They lived nearby, took in boarders, opened shops and did the washing. The station is the easiest thing in the district to see. The boarding-house record is a reason to look across the street. [1, §§7–8]
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry shows Union Station as the district's hub, as the nomination describes it. The district today is a lived-in Helena neighborhood: the depot stands at its center, the brick street and its trolley tracks survive underfoot, and the false-front blocks still front Railroad Avenue — the nomination's point, that this is a working-class railroad neighborhood rather than a single monument, is what the ground still shows.
+The proposed 2003 photograph shows Union Station as the district's hub, as the nomination describes it. The district today is a lived-in Helena neighborhood: the depot stands at its center, the brick street and its trolley tracks survive underfoot, and the false-front blocks still front Railroad Avenue — the nomination's point, that this is a working-class railroad neighborhood rather than a single monument, is what the ground still shows.
 
 ## 4. Surviving features and access
 
@@ -32,7 +38,7 @@ The nomination-era photograph adopted with this entry shows Union Station as the
 
 - The corridor's neighborhood-scale entry: Helena's district reads against the downtown districts at Laramie, Pocatello and Livingston — four railroad towns, four boundaries.
 - Union Station pairs with the Veterans and Pioneers Memorial Building across town — Helena's railroad ground and its civic memorial in one wave.
-- For the visitor, start at the depot, then walk the brick street; the locomotive park closes the loop.
+- Start on an open public sidewalk near the depot and view the clock tower from there. Continue only on open sidewalks and marked crossings. The depot, rail yard and track areas are not part of the walk.
 
 ## 6. Gaps and conflicts
 
@@ -41,14 +47,9 @@ The nomination-era photograph adopted with this entry shows Union Station as the
 
 ## 7. Historic photograph
 
-**Verified first photograph, adopted.** Union Station, Helena, from the north: the 1904 depot's arched blond-brick front and its ornate pressed-tin clock tower — photograph 7 of the district photo set. From the National Register nomination photo set for the Helena Railroad Depot Historic District (NRIS 03001330), held by the National Park Service at NPGallery.
+**Proposed first photo:** RCraig09, August 23, 2003. The brick building with arched windows and a clock tower is Helena’s 1904 Northern Pacific depot, not the separate Great Northern depot. [Item record](https://commons.wikimedia.org/wiki/File:20030823HelenaMontanaTrainStation.JPG), CC BY-SA 4.0; converted to WebP without cropping. This is a historic street view, not a suggested place to stand.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 03001330 — https://npgallery.nps.gov/AssetDetail/NRIS/03001330 (photo set PDF: https://npgallery.nps.gov/GetAsset/9a4c68d3-977e-4abf-bbca-6830f303a291)
-- Photographer: Jon Axline
-- Date, as the record supports it: Dated by the photo set's caption card: February 1995, Jon Axline (MT SHPO); the set was field-checked October 2003.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `mt-helena-railroad-depot-historic-district-545b31a5cf.webp` — 1024 × 725 px, 25,182 bytes, SHA-256 545b31a5cf7a47329f4c41efd1b67e1782ac775daadbb70d115c1498ced41ead.
-- Print credit: Jon Axline, 1995. National Park Service, NPGallery — National Register photo set for the Helena Railroad Depot Historic District (NRIS 03001330).
+The 1995 Jon Axline photograph remains an archival reference. Its inclusion in the National Register photo set does not by itself establish reuse rights.
 
 ## 8. Optional observations
 
@@ -56,7 +57,9 @@ Most depot districts preserve the station and lose the street. Helena kept both 
 
 ## 9. Source packet
 
-- National Register Nomination, Helena Railroad Depot Historic District, NRIS 03001330 — National Park Service, NPGallery, with the nomination photo set.
+[1] National Register nomination, Helena Railroad Depot Historic District, NRIS 03001330, §§7–8. https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/03001330.pdf
+
+[2] Montana Historical Society historic marker text, Helena Railroad Depot Historic District, PDF p. 318. https://mhs.mt.gov/_docs/All-NR-Sign-Texts-April-2019.pdf#page=318
 
 ## 10. Structured locator
 

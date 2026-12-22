@@ -16,15 +16,11 @@ The visitor center is the intended first check-in for fees, maps and current acc
 
 ## 2. The story
 
-On **25 December 1805**, William Clark recorded moving into huts and drying wet belongings. His Christmas dinner account emphasized spoiled food. **John Ordway**, writing about the same day, described poor elk without salt but also the party's expectation that this would be its final winter away. **Joseph Whitehouse** called the huts **“comfortable, excepting smoaking a little.”** This five-word excerpt preserves his spelling. The accounts are not interchangeable: one event could be written as privation, endurance and improvement at once. [6]
+On Christmas Day in 1805, the expedition began moving into its huts. William Clark wrote about drying wet belongings and eating food that had spoiled. John Ordway mentioned poor elk without salt, then looked ahead to the prospect that this would be their last winter away. Joseph Whitehouse thought the huts were “comfortable, excepting smoaking a little.” A few days of Patrick Gass's journal show work continuing on the smoky huts and preparations for making salt. The shelter was an improvement, not an end to the work. [6]
 
-**Patrick Gass's** entry continues into 26–28 December, describing work to remedy smoky huts and preparations for salt-making. The fort was therefore not simply a finished shelter into which the expedition stepped; everyday work continued after moving in. These are edited journal transcriptions read on the University of Nebraska's scholarly edition, not manuscript images inspected firsthand. No construction or weapon instructions are extracted for visitor use. [6]
+The expedition's journals tell how the visitors got through winter. They don't tell the whole story of the place. In 2009, Chinook Nation chairman Ray Gardner told Congress that “Our people traded with them on fair terms.” He also described the expedition's theft of a canoe and said the fort and furnishings were handed to the Clatsop leader Coboway when the party left. Those details put trade, trust and a local leader back into an account that can otherwise start and end with the captains. [7]
 
-The captains' discomfort is only one frame. In **15 July 2009 congressional testimony**, **Ray Gardner**, then chairman of the Chinook Nation Tribal Council, described the winter in Clatsop country within an existing trading world. He stated: **“Our people traded with them on fair terms”** and discussed both continued exchange and the expedition's theft of a canoe. He also described the transfer of the fort and furnishings to Clatsop leader Coboway on departure. This is a named Tribal leader's published account, not a voice reconstructed from the captains' descriptions. His title is attributed to the testimony date, not asserted as a current office. [7]
-
-Gardner identified the Chinook Nation's five constituent tribes as Lower Chinook, Cathlamet, Clatsop, Wahkiakum and Willapa. That naming matters: “local Indians” is not an adequate replacement for the political and cultural identities in his account. The testimony supplies a Chinook Nation perspective; it is not presented as an exhaustive statement for every present-day community with Clatsop heritage. [7]
-
-The central interpretive contrast is not hardy explorers versus hostile weather. It is temporary visitors struggling through a season in a place that was already home, trade network and country to others.
+The timber you see today is the replacement for the 1955 replica that burned in 2005. It gives you somewhere to imagine the size of the rooms. The journals and Gardner's testimony give you different ways to understand what happened outside those rooms, in country that was already home to the Clatsop. [6–9]
 
 ## 3. Then / now
 

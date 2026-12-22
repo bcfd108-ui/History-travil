@@ -17,19 +17,13 @@ The operator identifies an **accessible entrance on the building's east side nea
 
 ## 2. The story
 
-**A resident becomes a historian.** **Lydia R. Otero** describes being born and raised in Tucson and returning to lived experiences through archival research. Their own biography connects this work to historic preservation, urban renewal and displacement. [3]
+Start with María Cordova’s house. Today you can step into two rooms where the Tucson Museum of Art tells the story of North Meyer Avenue and the people who lived and worked nearby. The museum names María among the people displaced by urban renewal. That is the detail worth sitting with: the city kept the house, but María lost her home. [9]
 
-**Firsthand place memory.** In their published account of urban displacement, Otero remembers growing up close to Interstate 10 and experiencing the separation of a working-class barrio from the rest of the city. Their short voice is **“The freeway became an obstacle as well as a barrier.”** [4] The passage was read on Otero's own website, not transcribed from audio.
+On March 1, 1966, Tucson voters approved the Pueblo Center Redevelopment Project. Historian Lydia R. Otero puts the targeted area at eighty acres of predominantly Mexican American downtown. Otero recalls Spanish as an ordinary part of downtown street life. In the museum’s exhibition, Melani Martinez contributes a different family memory: her family’s restaurant, El Rápido. Those voices tell you what the street was for, not just what stood on it. [4,8,9]
 
-**Two histories, not one demolition.** Otero distinguishes freeway expansion from the **Pueblo Center Redevelopment Project**, approved by Tucson voters **March 1, 1966**, which targeted eighty acres of predominantly Mexican American downtown. Their work examines residents' lives as well as the demolished built environment. [4]
+Otero also grew up near Interstate 10 and describes how freeway construction and expansion made it harder for neighbors to get out of their barrio and across town. That was a separate project, not another name for the Pueblo Center clearance. Reading the two accounts together makes it easier to see what a building inventory cannot record: who could stay, who had to move, and which parts of daily life became harder to reach. [4,5]
 
-**Original interpretation.** A building inventory can record what remains while missing what made a neighborhood usable: familiar connections, shared routines and access to ordinary destinations. Preservation can therefore require records of people and relationships, not just architectural survival. That is a lens for this entry, not a claim that all residents held the same view.
-
-### What the buildings cannot show
-
-In the PBS transcript of a filmed interview, Otero says, “My parents were both born in this Barrio here, sometimes referred to as Barrio Viejo.” They recall downtown streets where speaking Spanish was ordinary and where neighbors from several communities shared a language schools had discouraged. This is a recollection in a published program transcript. The earlier Archive Tucson walk-and-talk recording remains an unheard source in this dossier. The testimony explains why a building survey alone can miss what was lost. [4,5,8]
-
-Tucson Museum of Art identifies María Cordova as one of the residents displaced during urban renewal. Its ongoing exhibit puts her in relation to North Meyer Avenue, businesses and other households. Read Otero’s memory beside the museum’s account of Cordova. A building can survive a project that ends someone’s ability to live there. The museum distinguishes its historic block in Barrio Presidio, which it calls La Calle, from the larger terrain of the barrios discussed by Otero. Carry those source labels through the visit. [8–9]
+If the house is open, read the exhibition’s account of María Cordova where it is told. If it’s closed, the museum’s online exhibition page and Otero’s writing carry the story without sending you to another house or asking you to retrace a vanished neighborhood. [4,9]
 
 ## 3. Then / now
 
@@ -75,15 +69,9 @@ The exhibition lists Thursday–Sunday 10–5, while the museum-wide footer says
 
 Photo Point (APPROXIMATE):
 
-No source-supported public photographic position or printed entrance coordinates established. No then/now pair verified.
+First-photo candidate: Warren LeMay’s photograph of La Casa Cordova’s street frontage, taken December 28, 2023. This is the surviving building that houses the exhibition, not an image of María Cordova or the former neighborhood as a whole. The proposed display is uncropped, resized, and converted to WebP under CC BY-SA 2.0. It establishes neither a public entrance nor a visitor photography position. [14]
 
-**Document-image lead.** Otero's urban-displacement page captions a **Tucson Citizen advertisement, June 7, 1948, page 25**, urging opposition to the proposed freeway, also reproduced in *In the Shadows of the Freeway*, page 54. Caption/provenance read; original newspaper page not inspected or reproduced here. [4]
-
-This is a documentary lead, not an image of a presently accessible location. No photographer, image-specific archive accession or reuse authorization was established. Otero's website states some rights reserved; that is not a blanket reproduction license. [7]
-
-A current museum photograph would require its rules to permit it. No visitor or resident should be used as an illustrative subject without consent, and no private-property image recreation is part of this research.
-
-The Library of Congress catalogs HABS AZ-73-23 photographs for one South Meyer Avenue house. This is contextual survey material for a separate property. Current lawful vantage and matching landmarks are unverified. No Photo Point. [13]
+The 1948 newspaper advertisement and the HABS photographs of a separate South Meyer Avenue property remain contextual sources, not substitutes for the museum photograph. [4,13]
 
 ## 8. Candidate finds
 
@@ -116,6 +104,8 @@ Witness-only reflection. No photo find or scavenger task.
 [12] NPS listing, Sosa–Carrillo–Fremont House, NRIS 71000116, related historical building only. https://npgallery.nps.gov/AssetDetail/NRIS/71000116
 
 [13] Library of Congress, HABS AZ-73-23 photographs of a separate South Meyer Avenue house. https://www.loc.gov/resource/hhh.az0089.photos
+
+[14] Warren LeMay, original Flickr item and license: https://www.flickr.com/photos/59081381@N03/54446907897/
 
 ## 10. Locator record
 

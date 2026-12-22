@@ -11,17 +11,13 @@ This library is a lawful public reading anchor, not a verified repository for th
 **Permanent rule: a historic road or district pin is not a public entrance.** No road itinerary, ranch boundary, private house pin, grave visit or operational work advice is supplied.
 
 ## 2. The story
-**One-minute hook:** A ranch household's labor does not end where the pasture ends. Clothes, meals, schooling and cash income belong in the same history as livestock.
+Before Janice Gnatkowski's father went into ranching, he sold cars in Roswell. When the Depression hit, people who owed the business money didn't always have cash. According to the museum's summary of her interview, he accepted livestock in payment, then leased land and started ranching. [2]
 
-**Named ranch account, with mediation explicit:** The New Mexico Farm & Ranch Heritage Museum publishes an abstract of **Janice Gnatkowski's** interviews on November 16, 2001, and January 4, 2002, recorded in Carrizozo for *Farm and Ranch Folks*. The record directly connects her family's ranch experience to Ancho in Lincoln County. It recalls her mother remaking hand-me-down clothes, a substantial household garden and Gnatkowski's own preference for outdoor ranch work as a girl. Later memories contrast domestic labor before and after automatic laundry appliances. These are the museum's summaries of her testimony, not verbatim words independently checked against a recording. [2]
+Gnatkowski preferred outdoor work as a girl, but there was plenty to do indoors. Her mother remade hand-me-down clothes, and the family kept a substantial garden. Years later, after Gnatkowski had married and moved away, her father said he would sell the ranch if she didn't want it. She and her family came back. The museum's abstract tells these episodes in Gnatkowski's recollection, not in a business ledger or a recording checked for exact wording. [2]
 
-**Named Capitan household voice:** Doris Cherry's profile **“Margaret Rench: a positive attitude,” The Ruidoso News, June 30, 1988, p. 11A**, gives a second, explicitly Capitan connection. It connects Rench to ranch life near Corona and household livelihood in Capitan, including cooking, laundry, construction and newspaper work. [3]
+Margaret Rench's story comes from a different source: Doris Cherry's 1988 newspaper profile. Rench had known ranch life near Corona and earned a living in Capitan through work that included cooking, laundry, construction and newspaper work. She told Cherry she learned to type in 1943. That detail puts her behind a keyboard as well as in the jobs that tend to stand in for a whole lifetime's work. [3]
 
-Rench's own directly attributed words about learning newspaper work were: **“Well, I learned to type in 1943 and I liked it.”** This short quotation was checked against the scanned page, not trusted to its damaged OCR. [3]
-
-**What the pairing adds:** These are two different women's accounts, not a composite character. One offers a rancher's remembered household economy through an archival abstract; the other offers a contemporary newspaper profile and quoted recollection of earning a living in Capitan. Neither is a complete labor census or proof that every family shared the same experience.
-
-Interpretive synthesis: the important movement is between categories often kept apart. Cooking, mending, making a building, teaching oneself a skill and keeping an enterprise alive all belong in the local economic story. This is not a nostalgia exercise that treats exhausting labor as effortless independence.
+Capitan Public Library is a place to read the two accounts side by side. The museum and county archive hold the source links; the library is not the ranch, a family home, or a verified holder of the originals. [1][2][3]
 
 ## 3. Then / now
 Compare remembered work with the act of preserving its account, rather than reenacting a task. Gnatkowski's interview was conducted decades after many childhood events; the abstract's chronological range is 1930–2002. [2] The profile is not a present-day property report. [3]
@@ -54,6 +50,8 @@ This is a one-stop reading experience, not a chain of private destinations. No t
 - No local library holding of these specific sources is claimed, and no appointment or assistance has been arranged.
 
 ## 7. Photo record
+**First photo:** AllenS’s May 7, 2009 photograph of Capitan Public Library at 101 E. Second Street, public-domain dedication; resized, uncropped WebP conversion. It depicts the reading stop, not the historical homes or an entrance verified today. [1][4]
+
 Archival image candidate: Portrait captioned Margaret Rench in the June 30, 1988 newspaper profile, printed p. 11A, PDF page 11. [3]
 Photographer:
 Exposure date:
@@ -64,7 +62,7 @@ Current comparison image:
 Photo Point (APPROXIMATE):
 Camera-position reasoning:
 
-The article author is not automatically the portrait photographer. The issue date is not an established exposure date. No license was found and no image is reproduced in this dossier. Public archive access does not establish image reuse permission. The portrait supplies no justified repeat-photo position and must not be used to locate a private home.
+The article author is not automatically the portrait photographer. The issue date is not an established exposure date. No license was found and that portrait is not reproduced in this dossier. Public archive access does not establish image reuse permission. The portrait supplies no justified repeat-photo position and must not be used to locate a private home.
 
 ## 8. Candidate finds
 Status: Disabled; documentary reading, no verified physical find.
@@ -84,6 +82,8 @@ A scan, a private structure or a person's image is not automatically a lawful ph
 [3] Lincoln County digital newspaper archive, *The Ruidoso News*, June 30, 1988, p. 11A, Doris Cherry's Margaret Rench profile. PDF downloaded; relevant page visually checked. https://archives.lincolncountynm.gov/wp-content/uploads/publications/RUIDOSO%20NEWS/1988-06-30.pdf
 
 The archive is a custodian; the newspaper is the original publisher. The museum is the oral-history record publisher. Neither source is represented as a library-created collection or authorization for private access.
+
+[4] AllenS, original library photograph and photographer’s rights declaration: https://commons.wikimedia.org/wiki/File:Capitan_New_Mexico_Public_Library.jpg
 
 ## 10. Locator record
 - Town: Capitan

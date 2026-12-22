@@ -13,15 +13,14 @@ Conditions and Alerts currently warns of possible winter roadwork delays. No sam
 **Permanent rule: a historic road or district pin is not a public entrance.** No cliff, cultural-site, archaeological, burial or community routes or coordinates are included. This stop ends at authorized public interpretation; research facilities, storage and staff-only areas are not visitor space.
 
 ## 2. The story
-**One-minute hook:** The question is not “Where did they vanish?” A living descendant introduces herself and changes the question to how people carry home and history forward.
 
-**Named published voice:** NPS publishes **TJ Atsye's** first-person introduction to *A Pueblo Perspective on Mesa Verde*. She identifies herself as **Laguna Pueblo**, a park ranger and a descendant of the people whose history she interprets. A short read-aloud from the published introduction is: **“My name is TJ Atsye. I am a park ranger at Mesa Verde and am Laguna Pueblo”** (19 words). That text was directly read; the 43-minute recording was not played or transcribed in this research. NPS explicitly offers the audio for listening from home or school. Here it is an optional at-home resource, not adoption of its driving itinerary or permission to follow cultural-site directions. [7]
+TJ Atsye begins the Park Service recording by telling you who is speaking. She is Laguna Pueblo, a ranger at Mesa Verde and a descendant of the people who lived there. Read that introduction before you look at a display. It changes what you are looking for: not a clue to where a people vanished, but a way to understand how families moved and what they carried forward. You can read the introduction or listen from home. Nothing in this stop requires following the recording's driving itinerary. [7,9]
 
-**Separate Tribal-authored context:** The **Hopi Tribe's Cultural Preservation Office** states on its own website that its responsibility involves Hopi villages, clans, religious societies and government. It explains that traditional knowledge does more than recite dates and names: its meanings develop through listening and understanding. The same page describes harm caused by publishing stories, images, music and designs without permission. This is Hopi institutional authorship, not NPS speaking for Hopi people. It supplies a necessary interpretive boundary: public visibility is not ownership of a story or authorization to reproduce it. [8]
+In January 2020, representatives met in Albuquerque as Mesa Verde and the University of Colorado Museum of Natural History worked on a redesign for the separate park museum. Tribal communities selected eight people to work directly with the project. When they met virtually that March as the Native Interpretation Working Group, their role was to help make decisions, not just comment after the decisions were made. A design guide they reviewed calls for using the Tribes' languages and including contemporary artwork. Those are choices about who gets to speak in the room and which century the story ends in. The guide is evidence of the work, not proof that a given exhibit is open. [10]
 
-**Do not collapse identities:** Atsye's Laguna Pueblo affiliation and the Hopi office's account are distinct. Neither is a universal statement by every Pueblo or by the Ute, Navajo and Apache communities associated with Mesa Verde. NPS's People page describes 27 associated Pueblos, Tribes and Nations and emphasizes continuing communities after migration. It also treats migration as a complex human history, not disappearance. [9]
+The Hopi Cultural Preservation Office puts a different responsibility into words. It describes the knowledge handed down by speaking and listening as something people use to live now. It also explains what can be lost when someone publishes a story, design or image without permission. That account comes from a Hopi institution, not from Atsye and not from the Park Service speaking on Hopi's behalf. Read them beside one another without asking either to speak for all the communities connected to Mesa Verde. [7–9]
 
-**Interpretive synthesis:** Read a named descendant's introduction before treating a display as an anonymous account of a vanished civilization. The lesson is continuity with distinct voices and authorities, not a single interchangeable Indigenous narrative. Loss, removal and cultural appropriation call for reflection rather than scored exploration.
+At the Visitor and Research Center, try reading one label all the way to the end. Notice whether it names a writer or a community and whether the people on the label appear only in the past tense. The center is the public stop this entry describes. The museum redesign is a separate story, not a reason to drive to a closed building, and a photo of the center is not a picture of an ancestral home. [1,2,4,10]
 
 ## 3. Then / now
 **Then:** NPS's historical overview describes Ancestral Pueblo families living, farming, creating and moving among communities over time. It does not justify one universal explanation for every household's migration. [9]
@@ -54,18 +53,10 @@ Optional question for an ordinary staffed public encounter: “Which community-a
 - No current museum exhibit roster, photography permissions, visitor-center admission arrangement, weather clearance or individual accessibility assessment was established. No cultural-rights authorization is inferred from a public webpage.
 
 ## 7. Photo record
-**No then/now image pair approved.** NPS's multimedia page credits its portrait of Ranger TJ Atsye to **NPS/Spencer Burke**. The portrait is not a historical location-matching image; no license or permission for republication was independently verified. [7]
 
-Archival title:
-Archival item ID:
-ARK:
-Historical image date:
-Rights/license:
-Current comparison image:
-Photo Point (APPROXIMATE):
-Camera-position reasoning:
+**Mesa Verde Visitor and Research Center exterior.** Will Thomas, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). First uploaded September 4, 2013; capture date unverified. Resized uncropped to WebP under the same license. The photograph shows the public visitor-center building, not the separate museum, any ancestral dwelling, or a current access check. [11]
 
-All alignment fields remain blank. No cliff or archaeological viewpoint is substituted. The Hopi office's published concerns about unauthorized cultural imagery reinforce the distinction between reading a public source and reproducing cultural material. [8]
+No image of cultural material or the ranger portrait is reused. Historic comparison, image viewpoint and archaeological locators remain blank.
 
 ## 8. Candidate finds
 Reflection-only public-reading prompts, not location keys:
@@ -76,7 +67,7 @@ Reflection-only public-reading prompts, not location keys:
 No promised object, collection search, sacred-symbol copying, ceremonial recreation, excavation, scoring at loss ground or cultural-site unlock.
 
 ## 9. Source list
-All checked 19 November 2026.
+Original register checked November 19, 2026; updated sources and photograph reviewed December 19, 2026 UTC.
 1. NPS, Superintendent's Compendium 2026, public visitor-center hours under 36 CFR §1.5. Direct read; no site routes used. https://www.nps.gov/meve/learn/management/superintendents-compendium.htm
 2. NPS, Operating Hours & Seasons, updated October 29, 2026. Direct museum closure and conflicting generic text. https://www.nps.gov/meve/planyourvisit/hours.htm
 3. NPS, Footprints of Our Ancestors, updated May 15, 2025. Direct description only; film not played. Old screening statement is not current museum access. https://www.nps.gov/meve/learn/footprints-of-our-ancestors.htm
@@ -86,6 +77,9 @@ All checked 19 November 2026.
 7. NPS, Multimedia, updated May 28, 2025. Direct TJ Atsye introduction, affiliation, audio duration and at-home option. Recording unplayed. https://www.nps.gov/meve/learn/photosmultimedia/multimedia.htm
 8. Hopi Tribe, Hopi Cultural Preservation Office. Direct Tribal-authored purpose, traditional-knowledge and intellectual-property account. https://www.hopi-nsn.gov/tribal-services/department-natural-resources-2/hopi-cultural-preservation-office/
 9. NPS, People. Direct overview of continuity, migration and distinct associated communities. https://www.nps.gov/meve/learn/historyculture/people.htm
+
+10. NPS, Museum Renovations. 2020 origin of the Native Interpretation Working Group and the group-reviewed design guide. Separate museum, not the visitor center. https://www.nps.gov/meve/museum-renovations.htm
+11. Will Thomas, Mesa Verde National Park Visitor and Research Center, original Panoramio upload September 4, 2013; item-level CC BY-SA 3.0 verified by the repository’s Panoramio review. Capture date unverified. https://commons.wikimedia.org/wiki/File:Mesa_Verde_National_Park_Visitor_and_Research_Center_-_panoramio.jpg
 
 ## 10. Locator record
 Stable name: Mesa Verde Visitor and Research Center

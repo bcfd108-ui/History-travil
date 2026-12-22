@@ -1,23 +1,20 @@
-**1 · Trip gate** — Public mansion tour Mon–Sat 10–5 Central, last self-guided start 3:30. Sunday and Thanksgiving Day, November 26, closed. Tour admission applies. In poor weather use the staffed interior if open. Grounds access follows posted tour limits. Operator and city checked November 19, 2026 Pacific [1–2].
+**1 · Trip gate** — Public mansion tour Mon–Sat 10–5 Central, last self-guided start 3:30. Check the operator’s holiday calendar. Tour admission applies. In poor weather use the staffed interior if open. Grounds access follows posted tour limits. [1–2]
 
 # Ponca City — the hands that finished the Marland mansion
-Research draft · OK OP03 · Dash review pending
 
 ## 2 · The story
 
-### From oil payroll to building trades
+A car could pull under the stone arch at the Marland mansion and leave its passengers at the door without putting them out in the weather. The people arriving would have had little reason to look up. Do that from the public approach if it is open. The stonework doesn't stop at the arch: carved stone blocks project far enough to carry the wooden beams overhead. The roof over a car was a small piece of a large house, and it took several trades to make it work. [1–2,4–5]
 
-E.W. Marland began building the hilltop mansion in 1925. The operator places his successful 101 Ranch well in June 1911 and puts the opening of the mansion in 1928. Those two dates mark a change of work: drilling turned oil into a fortune, and a succession of stoneworkers, woodworkers, metalworkers and decorators turned part of that fortune into a house. National Register documentation identifies John Duncan Forsyth as the architect who recruited artists and artisans for the job. Its description places the light-colored stone quarry near the adjoining Arkansas River. [3–4]
+The records let us attach a few names to the entrance. John Duncan Forsyth drew the house and hired artists and artisans. In notes quoted by Denise Browning in 1978, he identified the wrought iron with William H. Jackson of New York; the National Register account names the company. That tells us who received the credit, not which person put a hammer to the iron or fitted it at the door. Records keep a firm’s name more reliably than the names of people on its payroll. The newer photograph shows the entrance front and the treatment of its stone and iron. It is not used to identify the covered vehicle approach or any particular ironworker; the documentary credits stand on their own. [4–5,10]
 
-### The door under the car shelter
+The pale material on the front was not chosen from a distant catalog. The register places its source near the Arkansas River. Move from the shelter to the rooms on the tour and the same broad category of work, finishing a house, breaks down into stone dressed and polished, tile laid into a floor, glass held in lead, and painted decoration overhead. Some of it was meant to be hardwearing. Some was meant to fool the eye. Browning describes part of the ceiling finish as paint made to look like gold mosaic. The interest is in the gap between what it looks like at first and what a person actually had to do to produce it. Staff and signs, not this description, determine what can be seen on a particular visit. [1,4–5]
 
-Forsyth wrote a set of notes on the residence. In Denise Browning’s 1978 article, he credits the entrance’s “Florentine wrought ironwork” to William H. Jackson of New York. His wording survives in the article’s quotation. The nomination calls the supplier the William H. Jackson Company. Together the records identify the firm and the architect’s language. They leave the individual ironworkers’ names unrecorded. [4–5]
+Browning attributes the likenesses of Marland’s dogs to sculptor Pellegrini and the entrance hall ceiling to Vincent Mangliotti. Two names survive there, where many others do not. A carved animal is not simply a signature, and a finish can outlast any record of the people who mixed the paint or put up the scaffold. The sources do not supply a crew list. The most the surviving house allows is to notice where one trade's work had to meet the next: a stone support under a beam, iron at a threshold, glass in a frame. Even the opening big enough to take a car had to meet the rest of the house at the scale of a person stepping out. [4–5]
 
-Browning reads the plan alongside the building. Passengers could step out beneath the porte cochere. Carved stone corbels supported the wooden beams. She assigns the likenesses of Marland’s dogs to sculptor Pellegrini and describes the entrance hall ceiling as the work of Vincent Mangliotti. The same account distinguishes polished limestone, hand-laid tile and leaded glass in adjoining spaces. Each demanded different tools and a different sequence of work. Even the ceiling that looks like another material was paint, made to resemble a gold mosaic. [5]
+Money put the trades together. Marland’s successful 101 Ranch well dates to 1911 in the operator’s history; the mansion project started in 1925 and the city dates its completion to 1928. The oil story explains why the commission existed. It is not a full account of how much it cost. Later figures differ, and none of the sources used here supplies a matching set of books that settles what was counted. The buildings and grounds were a larger undertaking than the surviving house alone, which makes the difference between an estate budget and a building bill worth preserving rather than guessing away. [2–4,6]
 
-### The expense of keeping it
-
-The park-like estate once included stables, water features and recreation grounds. The register narrative follows the property after Marland lost control of his oil company, through the sale to the Carmelite Fathers in 1941, changes under the Felician order, and the city’s acquisition. Its description already records a filled pool and part of the original estate replaced by a subdivision. The property a guest can see is the surviving work of a much larger commission. [4]
+What visitors see now was not kept unchanged with its original household intact. The Carmelite Fathers bought the property in 1941; the Felician order adapted it, and the city later acquired it. The nomination records a filled swimming pool and development on some former estate land. The modern tour can show stonework and interior finishes while telling only part of the story of the estate. That is a preservation result, not a shortcoming of the visit. At the end, look back at the arch from where visitors are allowed to stand. The open span still tells the story of the person stepping out of the car, and the work over that person's head. [1–2,4–5]
 
 ## 3 · Then / now
 
@@ -47,11 +44,13 @@ The park-like estate once included stables, water features and recreation ground
 - The register narrative estimates about **$2.5 million** spent from 1925–28. Visit Ponca City prints **$5.5 million** and omits an accounting breakdown. The scope of the two figures is unresolved. [4,6]
 - City and mansion operator list Monday–Saturday only. Visit Ponca City also prints Sunday 1–5 and conflicting address and admission details. Use the operator’s 901 Monument Road, $12 regular adult admission and posted closure calendar. [1–2,6]
 - The nomination calls the mansion three stories. Visit Ponca City describes four floors. A floor-by-floor comparison of the published counting conventions remains open. [4,6]
-- Forsyth’s original notes and original 1926 plan were cited by Browning and were not retrieved. The quoted words are from her published transcription. Other craft attribution and spelling remain subject to original-plan comparison. The Library of Congress HABS item page returned HTTP 403 in the direct open. The catalog identifies drawings, which are useful as evidence of design rather than as period photographs. [5,7]
+- Forsyth’s original notes and original 1926 plan were cited by Browning and were not retrieved. The quoted words are from her published transcription. Other craft attribution and spelling remain subject to original-plan comparison. The HABS item is a set of measured drawings, not a collection of period views of the entrance. [5,7]
 
 ## 7 · Photo record
 
-**Candidate · historic survey entrance view.** Repository: National Park Service National Register digital assets. Exact item: asset 6439c0b7-da6d-49ba-9a34-b61e642abb3f, photo 3 with its facing caption. Pixels inspected in the scan: stone porte cochere with its arched vehicle opening and adjoining mansion wall. The attached caption credits AASLH. Open reuse of the credited photograph has not been verified. Credit record, held: National Park Service, NRIS 73001561, asset 6439c0b7-da6d-49ba-9a34-b61e642abb3f, photo 3, Ralph J. Christian (AASLH), May 1977, negative at Historic Sites Survey. The survey caption places the camera southwest facing toward the west entrance. Photo Point absent because current lawful matching footing and modern comparison are unverified. [8]
+**Entrance front, June 27, 2015.** The entrance front of the E.W. Marland Mansion at 901 Monument Road, Ponca City, June 27, 2015. Landry76 released the modern view under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); converted to WebP with the whole frame preserved. It is an exterior orientation view, not proof of the photo’s standing point or of any current entrance. [10–11]
+
+**Held comparison · historic survey entrance view.** Repository: National Park Service National Register digital assets. Exact item: asset 6439c0b7-da6d-49ba-9a34-b61e642abb3f, photo 3 with its facing caption. Pixels inspected in the scan: stone porte cochere with its arched vehicle opening and adjoining mansion wall. The attached caption credits AASLH. Open reuse of the credited photograph has not been verified. Credit record, held: National Park Service, NRIS 73001561, asset 6439c0b7-da6d-49ba-9a34-b61e642abb3f, photo 3, Ralph J. Christian (AASLH), May 1977, negative at Historic Sites Survey. The survey caption places the camera southwest facing toward the west entrance. Photo Point absent because current lawful matching footing and modern comparison are unverified. [8]
 
 ## 8 · Optional photo-tag observations
 
@@ -68,6 +67,9 @@ Ordinary history visit. Candidate to verify in the field: matching detail of per
 7. https://www.loc.gov/item/ok0079/
 8. https://npgallery.nps.gov/GetAsset/6439c0b7-da6d-49ba-9a34-b61e642abb3f/
 9. https://npgallery.nps.gov/AssetDetail/NRIS/73001561
+
+10. https://commons.wikimedia.org/wiki/File:Marland_Mansion_Entrance_Front.jpg (original credited and licensed item, Landry76, June 27, 2015).
+11. https://creativecommons.org/licenses/by-sa/4.0/ (license).
 
 ## 10 · Locator record
 

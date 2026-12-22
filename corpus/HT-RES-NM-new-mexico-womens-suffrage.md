@@ -12,13 +12,11 @@ The museum identifies its main entrance at that address as accessible, with elev
 
 ## 2. The story
 
-**Named campaign voice: Aurora Lucero.** Historian Cathleen D. Cahill's NPS-hosted account reproduces Lucero's words: **“I speak for the Spanish American women”**. The surrounding passage describes her concern for household welfare and bilingual suffrage advocacy. This is a historical participant's statement reproduced in later scholarship, **not an original speech manuscript inspected here**. Its exact date and item-level archival provenance remain unresolved. [4]
+Some of the women who came out in Santa Fe in October 1915 walked. Others rode in decorated cars. Trinidad Cabeza de Baca lent her family’s automobile. At the end of the procession, Aurora Lucero and Arabella Romero were among the four speakers who asked U.S. Senator Thomas Catron to back a federal suffrage amendment. He said no. But people had come out to watch, and the newspapers gave the march a life beyond that afternoon. [4]
 
-Cahill identifies Lucero and Arabella Romero among speakers seeking Senator Thomas Catron's support in 1915. Nina Otero-Warren's later organizing and lobbying are separately documented; she is not silently inserted into that parade. Economically secure, politically connected women were prominent in this coalition. [4]
+Lucero and other organizers pushed for speeches and campaign material in Spanish as well as English. That meant translation work, but the point was who got to be part of the argument. Lucero spoke of laws that touched life at home; she and her allies made the case that decisions about schools, health and children belonged in politics. Historian Cathleen D. Cahill quotes Lucero on that point. The original document behind the quotation has not been identified here. [4]
 
-**Original interpretive voice:** A campaign's language tells us whom it expects to hear. Translating a demand is not merely changing words on a page. It recognizes people as political participants. Yet a coalition can widen its circle without including everyone. The strongest account holds both facts together: women changed the political argument, and their victory did not finish the work of equal participation.
-
-This is historical interpretation, not a current voting guide or advice about eligibility.
+Adelina “Nina” Otero-Warren was not reported at that parade. Her work shows up elsewhere: as a leader in New Mexico’s branch of the National Woman’s Party and, later, pressing legislators to ratify the amendment. New Mexico ratified it in February 1920. Native women were left out of the coalition Cahill describes, and the amendment did not remove all the barriers Native voters faced. The two moments belong together: women won a change in the law, and people still had to fight to use it. [4,5,6]
 
 ## 3. Then / now
 
@@ -30,7 +28,7 @@ A modern museum/library is the public learning anchor, not evidence that an orig
 
 The public library offers catalogs, manuscripts and other research resources, but the existence of a research institution is not proof that it holds the exact speech wanted. [1] Institutional digital interpretation and contemporary photograph catalog records supply remote starting points.
 
-The Library of Congress identifies an Otero-Warren portrait under **2014716277 / ggbain.36127**. Direct retrieval failed; indexed catalog text was available. A portrait documents a person, not the whole campaign, and is not evidence that she attended a particular event. [6]
+The Library of Congress identifies an Otero-Warren portrait under **2014716277 / ggbain.36127**. The catalog item and its digitized negative were checked. A portrait documents a person, not the whole campaign, and is not evidence that she attended a particular event. [6]
 
 ## 5. Trip-shaped stop progression
 
@@ -49,22 +47,12 @@ If unbooked or closed, remain remote. There is no quiz, answer key, protest reen
 - No independently verified contemporary letter by Otero-Warren was retrieved; popular quotations attributed to her are not added without stronger provenance.
 - The museum hours page says first Fridays extend to 7 p.m. but elsewhere qualifies free evenings to May–October. Winter evening access remains unresolved. [3]
 - The older FAQ has different prices and seasonal boundaries; it is not used as current authority.
-- No exact manuscript holding, appointment, suffrage exhibition, photo viewing or reproduction permission was secured.
+- No exact manuscript holding, appointment or suffrage exhibition was verified. The separately sourced portrait’s rights advisory is recorded below.
 - UNM's timeline contains broad compressed statements and dates needing record-level corroboration; only the limited milestones above are used. It is not treated as a substitute for original legislation. [5]
 
 ## 7. Photo record
 
-Candidate: **Adelina Otero-Warren**, Library of Congress, Bain collection; catalog **2014716277**, digital resource **ggbain.36127**. [6]
-
-- Exact catalog URL: https://www.loc.gov/item/2014716277/
-- Exact resource URL: https://www.loc.gov/resource/ggbain.36127/
-- Inspection: indexed identification read; direct pages returned 403; image not visually inspected.
-- Date/photographer: blank pending full item metadata verification.
-- Rights: HOLD; collection familiarity is not an item-specific rights check.
-- Photo Point (APPROXIMATE): blank. A portrait is not a modern public viewpoint.
-- Coordinates: blank.
-
-No image downloaded for publication or activated.
+**Adelina “Nina” Otero-Warren**, Library of Congress, Bain News Service (publisher), catalog 2014716277 / LC-DIG-ggbain-36127. The catalog dates the negative July 11, 1923 and reports no known restrictions on publication. The original digital service image was inspected; the display is uncropped WebP. This is a later portrait of an organizer, not Aurora Lucero, the 1915 parade or the modern library. Photo Point and coordinates remain blank. [6]
 
 ## 8. Candidate finds
 
@@ -92,7 +80,7 @@ All blank. Research must establish an actual public object and photography permi
 
 [5] https://libomeka.unm.edu/content/suffrage/ — University of New Mexico historical timeline, text read; limited milestone context only.
 
-[6] https://www.loc.gov/item/2014716277/ and https://www.loc.gov/resource/ggbain.36127/ — direct retrieval failed; indexed catalog identification read; image and item rights unverified.
+[6] https://www.loc.gov/pictures/item/2014716277/ and https://www.loc.gov/collections/bain/about-this-collection/rights-and-access/ — item identification, dated negative, digital file and rights statement verified.
 
 ## 10. Locator record
 
@@ -109,10 +97,10 @@ All blank. Research must establish an actual public object and photography permi
 - NRHP number:
 - HMdb ID:
 - ARK:
-- Archive ID: LOC 2014716277 / ggbain.36127, portrait candidate only; no speech accession verified.
+- Archive ID: LOC 2014716277 / ggbain.36127, verified portrait; no speech accession verified.
 - Official register URL:
 - Governing CFR/spec: No specific regulatory designation established; library access and reproduction rules apply.
 - Operator: New Mexico History Museum, New Mexico Department of Cultural Affairs.
 - Visitor boundary: Authorized museum/read-room spaces; no closed stacks or private historical premises.
-- Rights gate: Photo HOLD; short reproduced quotation attributed; original document provenance open.
-- Release state: LOCAL DRAFT; appointment unbooked, original-primary provenance and exhibit/rights checks incomplete. No upload, outreach or route activation.
+- Rights gate: LOC portrait reports no known publication restrictions; original Lucero quotation provenance open.
+- Release state: Private editorial review only; no appointment, original Lucero manuscript, verified exhibit or route activation.

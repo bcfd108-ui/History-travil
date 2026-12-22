@@ -12,13 +12,11 @@ Use a daylight arrival during published hours and obey actual entrance signs. If
 
 ## 2. The story
 
-A blacksmith's surname can disappear even while the mountain associated with him remains on the map. Historian **Zachary Stocks** identifies **Ben Johnson** in Jackson County's 1868–69 assessment records at **Uniontown**, near today's Ruch. His work belonged to the Applegate mining economy, not a documented downtown Jacksonville household. Stocks connects his later life to **Amanda Gardner Johnson**, whom he married in Albany in 1870. The couple's home together must not be relocated to Jacksonville for a convenient tour. [2]
+Ben Johnson's name survived on a mountain, but it took the county records to put him back at work. Historian Zachary Stocks found the blacksmith in 1868–69 assessments at Uniontown, near today's Ruch. That's part of the Applegate mining story, not a reason to put Ben's home in downtown Jacksonville. He and Amanda Gardner married in Albany in 1870. [2]
 
-Amanda's published recollection supplies a human voice: **“I was afraid to accept my liberty, so I came to Oregon with my owners.”** Oregon Black Pioneers republishes her interview with Fred Lockley. She explains fear of kidnapping or false accusations in Missouri, recalls cooking on the overland journey, paid work in Oregon and her marriage. This is remembered testimony mediated by an interviewer and a later transcription, not an audio recording heard here. Her apparent choice was constrained by enslavement and insecurity. [3]
+Amanda remembered why she came west: “I was afraid to accept my liberty, so I came to Oregon with my owners.” In the interview republished by Oregon Black Pioneers, she recalled the danger she saw in Missouri, cooking on the journey and later paid work in Oregon. Those are her remembered experiences. Coming west was not a choice she made free of enslavement or fear. [3]
 
-For a household actually associated with Jacksonville, **Harriet Johnston** is the stronger local lead. Jackson County Library Services' published description of SOHS archivist **Jan Wright's** 2025 lecture identifies her arrival in the early 1860s with a family to raise. The description was read; the full lecture was not watched or transcribed. No children’s names, invented dialogue, exact home or relationship to Ben and Amanda is asserted. Johnston and Johnson are not interchangeable surnames. [4]
-
-The interpretive connection is an original synthesis: a visitor can see a preserved town without assuming that its best-preserved buildings represent all the people who made a life there. Labor, marriage and care belong in the story alongside mining fortunes. This draft offers a source-backed reading at a public history anchor, **not a claim that the center currently displays these biographies**.
+Harriet Johnston, whose surname is different, belongs to the Jacksonville part of the story. In its description of a talk by archivist Jan Wright, the local library says Harriet arrived in the early 1860s with a family to raise. That is a lead to one household, not to an identified house or a relationship with Ben and Amanda. The History Center gives you public ground to read these accounts together. The building is not a home any of them has been shown to occupy. [1, 4]
 
 ## 3. Then / now
 

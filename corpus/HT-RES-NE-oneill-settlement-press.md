@@ -1,22 +1,18 @@
-**1. Trip gate — November 19, 2026 check. State library directory gives Mon/Tue/Fri 10–5:30, Wed/Thu 10–7 and Sat 10–3 CT. Local homepage did not load in this retrieval. Confirm holiday, winter and microfilm access before travel, or use the remote reading. No historic building entry in this draft. [1,2,3]**
-
 # O’Neill — the immigrant circular and a town’s newspaper record
 
-DRAFTED · Nebraska OP02 · Pending independent Dash QC
+## 1. Trip gate
+
+Start at O’Neill Public Library, 601 East Douglas Street. The library's catalog and the state library directory agree on regular hours: Mon/Tue/Fri 10–5:30, Wed/Thu 10–7, Sat 10–3 Central. Check the library’s holiday calendar and confirm microfilm reader and reel availability before going. The 1885 issue is also available online. [1–3,9,10]
 
 ## 2. The story
 
-### Before the pamphlet, a request for facts
+In November 1874, John O’Neill was working on a pamphlet about northern Nebraska from Sioux City. He had visited some counties but had not found time for all of them. He wrote asking for newspaper articles, circulars and firsthand information. An Omaha farm journal printed his request in December. O’Neill said the railroads had already made the southern and central parts of Nebraska familiar to people back east. He meant to do some of that work for the north himself. [4]
 
-From Sioux City on November 12, 1874, John O’Neill wrote a circular soliciting information on northern Nebraska counties. The *Central Union Agriculturist and Missouri Valley Farmer* printed it in its December issue, and the Nebraska State Historical Society reproduces the text. “I shall also be pleased to receive reliable information on the subject,” O’Neill wrote while asking for existing pamphlets, newspapers and information. He describes people selecting their claims through the Dakota City land office and returning for their families. The circular shows how an organizer tried to turn local descriptions and personal contacts into a printed recruiting tool. Claims about future migration are the organizer's expectations. [4]
+In the same letter, he described people meeting him to select claims through the Dakota City land office, then going back for their families. It is an organizer’s account, not a list of the people who came or the families who stayed. The pamphlet he published in 1875 had a different kind of detail: a family man should have at least $500 left after reaching the West. O’Neill was the man urging readers to come, and he was also telling them they would need to arrive with enough to get started. The amount was his advice, not a budget recovered from a household. [4–6]
 
-### The price of getting started
+Sit down at the library today with those two pieces of writing, then open the October 15, 1885 issue of *The Frontier*. The circular was meant to get news of the place out. The weekly had a different job: it made a record that another person in town could come back to. The local library’s microfilm guide lists the *Holt County Record* from June 1879, before *The Frontier* began in 1880. The two titles are not the same paper. A caption in the guide identifies Bob and Hap Miles working in the First National Bank building long afterward. That caption gives the print work a place and two names; it does not make the room a public stop. [3,7,9]
 
-O’Neill’s 1875 *Northern Nebraska As a Home for Immigrants* describes northern Nebraska as a destination. The state historical society reproduces his warning that families should not arrive entirely without means. It also reproduces his estimate that a family man needed $500 or more after reaching the West to begin operations. Set this beside the solicitation from 1874. The enticing claims and the cost warning reached readers through the same campaign. The amount is the organizer's advice. The available text gives no family budget survey or verified outcome for those who followed it. The state marker dates the beginnings of the colonizing work to 1874; the pamphlet followed in 1875. [4–6]
-
-### The newspaper became a place to do work
-
-O’Neill’s library genealogy page identifies the *Holt County Record*, beginning with June 16, 1879 in its microfilm list. It also identifies a photograph of Bob and Hap Miles working on the local paper where it operated in the First National Bank building from 1904 to 1955. Library of Congress metadata records *The Frontier* from 1880 to 1965. These references shift the story from promoting a place to making a regular record of its daily affairs. The issue-level leads also let a researcher test when an event first reached print. The scene of printing is part of the documentary story. The modern reading stop is the public library rather than the original press room. [3,7,8]
+The brick building at 601 East Douglas came later, too. The Nebraska Library Commission dates the Carnegie library to 1914. Go there to read the newspaper, not to look for the room where it was printed. [1,9–11]
 
 ## 3. Then / now
 
@@ -38,17 +34,17 @@ Recruiting circulated across state lines and overseas. Local newspapers ultimate
 
 ## 6. Gaps and conflicts
 
-- The direct library homepage and direct genealogy page returned internal retrieval errors. Indexed genealogy excerpts and the state directory were readable. Holiday closures, reader access and individual holdings must be confirmed. [1–3]
+- The library catalog and state directory were readable. The local genealogy guide was available as an indexed library excerpt, not a reopened image. Holiday closures, reader access and individual holdings must be confirmed. [1–3]
 - The 1874 circular and the 1875 pamphlet are separate texts. Used state-published reproductions or excerpts. No underlying circular manuscript or complete original pamphlet scan was retrieved. The sequence is supported and quoted figures remain attributed. [4–6]
 - LOC's July 20, 1882 issue was indexed. The item and text-page opens returned internal retrieval errors and no excerpt is supplied here. The separate 1942 LOC PDF rendered and illustrates the later paper's survival. It supplies no direct evidence of 1870s promotion. [7,8]
 
-## 7. Historical photo records
+## 7. Photographs
 
-The library's indexed genealogy caption identifies Bob and Hap Miles at work in the First National Bank building and credits the Holt County Independent. The image itself was not inspected because the direct page returned an internal error. No verified present interior comparison or Photo Point. [3]
+Proposed lead: SharonPapierdreams’s 18 May 2026 exterior of the O’Neill Carnegie Library, the present reading stop, not the former press room. Photographer upload; CC BY-SA 4.0. Resized and converted to WebP without cropping. The Miles workroom photograph remains held: the local guide has a caption and a Holt County Independent credit, but no verified reuse grant. [3,11,12]
 
-## 8. Field-only proposed observations
+## 8. Observation
 
-No field find proposed. The stop is a documentary reading, and no verified surviving press-room comparison has been established. Answer key:
+Read the request for county information, then the line about how much money a family ought to have left on arrival. Which one was meant for people supplying information, and which was meant for the people deciding whether to move? The dated documents answer that without a trip to the former press room. [4,5]
 
 ## 9. Sources
 
@@ -61,6 +57,13 @@ No field find proposed. The stop is a documentary reading, and no verified survi
 7. https://www.loc.gov/item/2010270509/1882-07-20/ed-1/
 8. https://tile.loc.gov/storage-services/service/ndnp/nbu/batch_nbu_jeffersonii_ver02/data/2010270509/00279527550/1942082701/0731.pdf
 
+9. https://www.loc.gov/resource/2010270509/1885-10-15/ed-1/?st=text — exact 1885 issue
+10. https://oneill.biblionix.com/catalog/ — operator address and regular hours
+11. https://nlc.ne.gov/History/necarnegies.aspx — Carnegie library date and address
+12. https://commons.wikimedia.org/wiki/File:O%27Neill_Carnegie_Library_Holt_Co_NE_east_and_north_facades.jpg — photographer record and license
+13. https://broadband.nebraska.gov/media/vfmfalrm/final-nebraska-five-year-action-plan.pdf#page=160 — named library point, location ID 1096535775
+14. https://npgallery.nps.gov/AssetDetail/NRIS/100002665 — library register record
+
 ## 10. Structured locator
 
 | Field | Value |
@@ -68,11 +71,11 @@ No field find proposed. The stop is a documentary reading, and no verified survi
 | Stable site name | O’Neill settlement and press — O’Neill Public Library reading stop |
 | Town | O'Neill |
 | Public anchor | O'Neill Public Library |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source |  |
-| Coordinate scope |  |
-| National Register reference |  |
+| Latitude | 42.45764 |
+| Longitude | -98.64455376 |
+| Coordinate source | Nebraska state broadband appendix, library ID 1096535775; address matched to library directory and catalog [1,10,13] |
+| Coordinate scope | Approximate address point for the present library, not a door, historic press site, or the photo camera position |
+| National Register reference | 100002665 (present library building) [14] |
 | HMdb marker ID |  |
 | Archives West ARK |  |
 | Archive collection identifier | Library of Congress LCCN 2010270509, The Frontier [7,8] |

@@ -35,7 +35,9 @@ Bryan/Bryant and 1895/1896 remain separate source claims. The actual originating
 
 ## 7. Historical photo records
 
-**Actual early shop frame absent from the adopted record.** The company brochure illustrates its own history, but an original image-level identifier, photographer, dating and open rights for an early shop exterior were not established. Pixel identity for such a frame was not verified. No credit adopted and no Photo Point. [6]
+**The Lennox plant after the July 19, 2018 tornado.** This National Weather Service storm-survey photograph shows the damaged Marshalltown plant behind a road barricade. It documents the damage the workers came back from. It does not show the early shop, current conditions, or a viewpoint for visitors. [13]
+
+The early shop still has no verified, openly reusable photograph in this entry.
 
 ## 8. Optional photo-tag observation
 
@@ -55,6 +57,7 @@ Held. A field reviewer may assess an exterior view of a legible historic interpr
 10. https://www.radioiowa.com/2021/11/02/lennox-industries-workers-in-marshalltown-approve-new-contract/
 11. https://www.marshalltown.org/wp-content/uploads/2025/05/March-2025-Digest.pdf
 12. https://seiowa.advantage-preservation.com/viewer/GetPdfFile?76006516=
+13. https://www.weather.gov/dmx/20180719_Tornadoes#photos (photograph and survey caption; public-domain notice: https://www.weather.gov/disclaimer)
 
 ## 10. Locator
 

@@ -11,13 +11,12 @@ No original letter was paged, no collection appointment confirmed, and no winter
 **Permanent rule: a historic road or district pin is not a public entrance.** The public research room is independent of the disaster locations. No damaged-ground, unstable-building, cemetery, historical-home or evacuation route is supplied.
 
 ## 2. The story
-**James Graves Jones**, writing on **April 21, 1906**, tried to tell family he was alive. UC Davis's California History–Social Science Project publishes the text of his message written on a shirt collar, with California Historical Society provenance. His opening is direct: **“All safe but awfully scared.”** The unusual writing surface makes communication itself part of the household story. The reproduced text was read; the original artifact was not inspected. [3]
 
-**Charles Ross**, writing to **A. M. Von Metzke on June 12, 1906**, describes a different stage. Bancroft's digitized transcription records continuing outdoor cooking, household repair delays and a newly obtained printing-shop job whose permanence was uncertain. He expresses both concern about the emotional aftermath and confidence in rebuilding. These are one writer's observations, not citywide health statistics or a universal recovery experience. The complete short PDF transcription was downloaded and read. [4]
+Three days after the earthquake, James Graves Jones had news for his family and wrote it where he could: on a shirt collar. “All safe but awfully scared,” he began. The text published by UC Davis comes from the California Historical Society; it is the reproduction, not the original collar, that was checked here. [3]
 
-Together, the accounts resist ending the story when the flames stopped. Sending news, obtaining food, repairing a household and finding paid work operate on different clocks. The contrast between immediate reassurance and later uncertainty is this draft's interpretive frame, not proof that either author represents every displaced resident.
+By June 12, Charles Ross was still describing outdoor cooking and repairs that hadn't been made. In a letter to A. M. Von Metzke, he wrote that he had found work at a printing shop but didn't know whether the job would last. He was worried about what people had been through and still thought the city could rebuild. Getting a note out, cooking a meal and earning a living were all parts of recovery, but they didn't come back at the same time. [4]
 
-A third household lead is **Abbie's April 25 letter to Julia**, described by SFPL photo curator Christina Moretta in 2013. The curator reports lost home/store possessions and continued use of the same clothes. The scanned page retrieval failed; these details remain attributed to the curator's description, not independently transcribed handwriting. [5]
+In a third letter, dated April 25, Abbie told Julia what she had lost at home and in the store. San Francisco Public Library curator Christina Moretta describes Abbie still wearing the same clothes after the disaster. That detail comes from Moretta's account; the scan of the letter was not available to check. [5]
 
 ## 3. Then / now
 - **April 18, 1906:** the disaster date identified in the educational source. [3]

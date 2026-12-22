@@ -4,13 +4,19 @@
 
 Iowa OP06 · Draft for independent Dash review
 
-## 2. Story
+## 2. The ferryman and the mill wall
 
-**The directory names workers a picturesque view leaves out.** The 1878 county history’s contemporary directory records “Greef, C. E., ferryman, Bentonsport.” The same directory lists J. Greef as a merchant, W. Greyson as a carpenter, H. Fulton as railroad engineer and W. S. Fulton as a section hand. Those terse labels preserve occupations amid changing ways of moving goods. The names are read from the county history’s digitized transcription. Initials have not been expanded. The later walking guide separately identifies Julius and Herman Greef in the store and bank partnership. This relationship gives the merchant story context with no assumption that every Greef in the directory was the same person. [4–7]
+A county directory printed in 1878 gives C. E. Greef one word for his work: ferryman. Around that entry are other ways to make a living in the same village. J. Greef sold goods. W. Greyson was a carpenter. H. Fulton worked as a railroad engineer and W. S. Fulton was listed as a section hand. The directory is a record of jobs, not a family tree or a shift log. We cannot tell what Greef carried on any particular crossing, whether the two Fultons were related, or exactly where the ferry touched the bank. But the list puts a working crossing, shops and a railroad in the same little town before there was an iron wagon bridge to walk across. [5]
 
-**Water powered businesses on the same bank where people crossed.** The county history dates the Green brothers’ paper mill to 1852 and its closure to 1874, when machinery reportedly went to Blue Rapids, Kansas. It puts a new flour mill built by James A. Brown in 1854 and calls its brick building four stories high, with three runs of buhrs. The present walking guide labels a garden within Brown's five-story mill foundation. The two height descriptions remain visible in this record. The rose garden and masonry allow a public visitor to read the industrial bank even without building interior access. Historic mill work, bank work and ferry work all depended on the river in distinct ways. [4, 5, 8]
+The 1878 history also makes it possible to trace a mill after it closed. It dates the paper works of the Green brothers to 1852, says the mill stopped in 1874, and records its machinery going to Blue Rapids, Kansas. The equipment did not have to stay with the building. A mill wall can remain in one place while the equipment, and sometimes the jobs that went with it, end up somewhere else. The account does not name individual paper workers or say whether they followed the machines. [5]
 
-**The bridge changed the crossing.** The Iowa DOT bridge record describes the structure and later alteration. The local guide refers to its opening in 1883 and presents pedestrian and bicycle use. Today's county closure notice controls actual access. The history is of a crossing; the draft visit stays on one bank. [1, 3, 4]
+At the county park, the rough stone around the rose garden is a better start than a guessed ferry landing. The local walking guide identifies those stones with Brown’s flour mill. In the earlier county account, James A. Brown’s new brick mill is dated to 1854 and described as four stories; the later tour describes five. Standing outside the wall, neither number is something you can settle by looking at the surviving masonry. You can see the size of the footprint and how closely mill work once sat beside the river. The public paths and garden can show that without entering the riverbed or treating the ruins as a trail. [2, 4, 5]
+
+A bridge also takes more than the company name on its trusses. The Iowa DOT inventory traces 1882 petitions and subscriptions for crossings, and names the local masons, Snyder and Kramer, engaged for the stonework at Bentonsport. The county’s date for the start of the bridge belongs next to, not in place of, the local account of an 1883 opening. By then the ferryman’s directory entry was already several years old. The iron bridge made another kind of crossing possible. The records don't tell us exactly when Greef stopped working the ferry or whether he changed jobs. [3–5]
+
+The first photograph shows a third part of the river town: the Mason House. The National Park Service's 2004 photograph is of the brick building facing the street, not the ferryman's home and not the mill wall. The federal trail guide uses the house as part of the district’s surviving building record. Its place in the story is the building stock left behind on the same bank, not a claim about a particular person renting a room. Use the county park as the visit anchor. The photograph does not give anyone access to lodging, an interior, a bank or a bridge deck. [2, 10, 11]
+
+Today the crossing still affects how to read the site. County Conservation’s notice closes the center section for safety. Even if a visitor guide calls it a walking bridge, don't try to cross under this notice. The north bank is enough: it gives you the mill-wall view and the relationship of buildings to the river, without trying to stand where the ferryman worked. [1–4]
 
 ## 3. Then and now
 
@@ -29,15 +35,15 @@ Iowa OP06 · Draft for independent Dash review
 
 ## 5. A short visit
 
-Begin at the county park and read the 1878 names at an open public path. Look at the mill wall from permitted ground and then at the bridge without crossing it. Land on **Where the ferryman earned his living**, with a clear distinction between the documented occupation and the unverified exact working position of C. E. Greef. [1–6]
+Begin at the county park. Look from an open path at the wall around the garden and then toward the bridge. Compare the work named in the 1878 directory with what you can see. The wall locates a mill, but neither the wall nor the bridge locates Greef’s ferry landing. Stay on the north bank. [1–6]
 
 ## 6. Gaps and conflicts
 
 The county bridge restriction supersedes the generic walking guide’s pedestrian access for the center span. Do not infer a reopening date. Direct retrieval of the MyCountyParks full Bentonsport page returned HTTP 503, while indexed county park text carried its published site address and general hours. The county Conservation front page was readable and supplied the current closure. The Internet Archive web stream could not be opened in the web retriever, but a direct download returned its OCR transcription of the 1878 book. Exact historic ferry landing, payroll and merchant ledgers are still missing. The four-story versus five-story mill descriptions are unresolved. The Greef papers are a finding aid lead, with specific letters and household records unexamined. [1–8]
 
-## 7. Historical photo records
+## 7. First photograph
 
-**No adopted actual-site frame.** The National Register image supplement locates dated survey views of the actual district. Specific photographer and open rights for an individual mill-wall or ferry image were not verified, and no candidate was adopted from a catalog label. No matched then/now frame or Photo Point. [9]
+**Mason House in the Bentonsport Historic District, May 16, 2004.** A National Park Service staff photograph shows the red-brick house from street level. The sign over the door and the matching photograph in the official trail guide identify the building. This view is a record of the district’s surviving buildings; it does not show a ferry, the mill, or the current condition of the bridge. Credit: National Park Service staff, NPGallery asset 25b36b88-3a12-4a53-ae85-59f86d1e9488, U.S. public domain. No matched before-and-after viewpoint, bridge access, or new Photo Point. [10, 11]
 
 ## 8. Optional photo-tag observation
 
@@ -52,8 +58,10 @@ Held for a safe open north-bank field check and Gene’s authorization. A volunt
 5. https://archive.org/download/historyofvanbure00west/historyofvanbure00west_djvu.txt
 6. https://npgallery.nps.gov/NRHP/GetAsset/a0fc13bf-7da5-4f0a-85b3-7bc24d62598b/
 7. https://files.shsmo.org/manuscripts/columbia/C4510.pdf
-8. https://npgallery.nps.gov/AssetDetail/NRIS/72000481
+8. https://npgallery.nps.gov/AssetDetail/NRIS/72000482
 9. https://npgallery.nps.gov/NRHP/GetAsset/5e612206-5443-45e5-bbc8-cfa77a25c0e0
+10. https://npgallery.nps.gov/AssetDetail/25b36b88-3a12-4a53-ae85-59f86d1e9488 (official frame, original bytes checked).
+11. https://www.nps.gov/orgs/1453/upload/NHT-Auto-Tour-Route-Interpretive-Guide-Illinois-and-Iowa_12_9_24.pdf (Bentonsport and Mason House).
 
 ## 10. Locator
 
@@ -66,10 +74,10 @@ Held for a safe open north-bank field check and Gene’s authorization. A volunt
 | Longitude | |
 | Coordinate source | |
 | Coordinate scope | |
-| National Register reference | 72000481, district [8] |
+| National Register reference | 72000482, district [8] |
 | HMdb marker ID | |
 | Archives West ARK | |
 | Archive collection identifier | State Historical Society of Missouri, Greef Family Papers C4510 [7] |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/72000481 |
+| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/72000482 |
 | Governing CFR or agency specification | |
 | Official manager/operator | Van Buren County Conservation, county park and bridge access [1, 2] |

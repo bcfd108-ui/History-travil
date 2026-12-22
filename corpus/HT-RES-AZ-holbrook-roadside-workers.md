@@ -1,109 +1,74 @@
 # Holbrook roadside workers: keeping the welcome alive
 
-AZ OP06 • local research draft • checked November 19, 2026 • independent museum anchor; published family interview, not a motel-access itinerary.
-
 ## 1. Trip gate
 
-**Public anchor: Navajo County Historical Society Museum, 100 East Arizona Street, Holbrook, AZ 86025.** The operator publishes free admission, Monday–Saturday 9 a.m.–5 p.m.; donations are optional. The City independently labels the same schedule as its winter hours. Sunday is outside that published opening schedule. [1,2]
-
-Thanksgiving, Christmas and other date-specific exceptions were not established. No same-day opening or accessibility audit was performed. Recheck the operator before a holiday visit; do not substitute an unattended exterior or private business if the museum is closed. The public museum door at the printed address is the visitor destination; an exact threshold coordinate is unverified.
-
-**A historic road or district pin is not a public entrance.** This entry does not authorize a historic-road drive, roadside parking, railway crossing, workshop visit, guest-room entry or access to motel grounds. No Route Group is activated. There is no lodging reservation, tour booking or contact with an operator.
-
-The museum's research library is separately described, but its staffing, retrieval arrangements and holiday availability are not specified on the read page. Museum opening hours do not promise immediate access to an original record. [3]
+The public stop for this story is the Navajo County Historical Society Museum in the historic courthouse, 100 East Arizona Street, Holbrook. The museum lists free admission and hours of 9 a.m. to 5 p.m. Monday through Saturday; the city lists the same winter hours. Sunday is not on that schedule. Holiday exceptions and day-of access are unconfirmed. The motel is a separate, working business and not the public stop for this entry. [1, 2, 5]
 
 ## 2. The story
 
-**Named firsthand family voice: Clifton Lewis**, speaking about the family's Wigwam Motel preservation and reopening in a September 29, 2026 Arizona's Family report, syndicated by Gray stations. The indexed article text identifies his daughter Karina alongside him. His father was Chester Lewis. Clifton says: **“Many people are grateful that we have preserved it, and that was our main reason in opening it.”** [4]
+The green neon in Carol Highsmith’s photograph tells a driver two things at once: here is a room, and here is where to ask for it. Look below the sign. The cars sit under a canopy beside the office. There is no line of pumps there now. The place still sells the overnight stop, but part of the business that once brought drivers under that roof is gone. [6, 8, 9]
 
-This is a short published interview quotation, not an unedited oral-history transcript or a contemporaneous 1950 account. Indexed text was read in the syndication; direct article opens failed and the video was not watched. The statement supports Clifton's own explanation of preservation, not a claim that he personally witnessed every earlier building decision.
+Chester Lewis already knew what it was to pull off a road and remember the building where he had stopped. In Kentucky in 1938, he encountered Frank Redford’s Wigwam Village. Lewis eventually obtained plans and the right to use the name in Holbrook. The National Register nomination records an unusual arrangement: instead of simply keeping the money from the radios in the rooms, Lewis was to pass the coin proceeds to Redford. One family could pull in, buy fuel, take a room and put a dime into a radio. Each transaction belonged to a different piece of the same business. The deal is documented; no surviving radio receipts are needed to imagine the traveler’s choice, but they would be needed to say what it actually earned. [6, 8]
 
-The motel's own history names Clifton, Paul and Elinor as the children involved in its later restoration. That is family/business interpretation, not an independent payroll or restoration ledger. [5]
+At the Holbrook motel, which opened in 1950, fifteen concrete-and-steel sleeping units faced a court and a central office. The office had to be obvious to drivers who had never been to town. There was also a service station there, not just a display of old cars. The design borrowed a tipi shape but the owners marketed it as a wigwam. That commercial name belongs to the history of selling rooms on an American highway. It should not be taken as an accurate name for the shape or as an account of how an Indigenous nation lived. [5, 6, 8]
 
-**Original interpretive voice:** The photograph makes a roadside business look effortless: a sign, a room, a car pulled up for the night. The family account points somewhere less visible. A place survives because people return to it, put work into it, and decide that welcoming another traveler is worth doing again. Preservation here is not simply keeping a building. It is keeping a working relationship between a household, a town and people passing through.
+The light over the office also meant someone had work to do. The nomination describes spare fixtures, parts and tools kept in a shop area behind the court. Those supplies help explain what the polished roadside image leaves out: sleeping units meant plumbing, furnishings and repairs, whether a guest noticed them or not. The maintenance building was not part of the nominated property, and it is not a place to visit. The record used here does not identify who handled which repairs, cleaned each room or worked each shift. [8]
 
-No housekeeper's firsthand account, wage book or complete staff roster was retrieved. This family-owner voice is a starting point, not a substitute for everyone who performed hospitality labor.
+When Interstate 40 diverted highway traffic, a distinctive building could still be visible on Hopi Drive and no longer intercept the same flow of drivers. The Park Service says Lewis sold the business and, for a period, the site continued selling fuel without renting rooms. His wife and grown children later took it back and reopened the motel. The family’s account names Clifton, Paul and Elinor among those involved in the restoration. That is a different kind of work from opening a new motel beside a busy road: making an existing place usable again, with no assurance that a bypassed road would bring enough travelers back. [5, 6]
 
-## 3. Then / now
+In a 2026 interview, Clifton explained the decision in terms of keeping the place for people who were grateful it survived. He was speaking about the family’s return to the business, not offering a firsthand account of the 1950 opening. The distinction matters. Highsmith’s night photograph is from 2006, after the reopening. What it shows is not a photograph of old Route 66 at its busiest. It is a photograph of a family’s bet that the office would still be worth lighting up when the through traffic had gone somewhere else. [4, 6, 9]
 
-The NPS identifies the motel as completed in 1950 and later reopened by the Lewis family in 1988. It describes removed gas pumps and a converted office museum. Those physical changes matter: today's nostalgic presentation is not an untouched 1950 workplace. [6]
+## 3. Then and now
 
-The independent courthouse museum is the public interpretive anchor for this dossier, **not the historical motel workplace**. The City describes Route 66 material among its local collections. It does not promise a Clifton Lewis interview, Wigwam payroll, or particular motel object on display. [2]
+**Then.** The office and its canopy once served a business that sold both gasoline and a night’s stay. The road in front was the working connection between that business and customers who might not otherwise have stopped in Holbrook. The split between fuel sales and lodging, followed by the reopening, explains why the property is more than an intact roadside sign. [6, 8]
 
-The motel operator itself acknowledges that its commercial name uses “wigwam” for tipi-shaped accommodation. This entry treats the design as roadside marketing, not as an authoritative representation of any Indigenous nation's domestic life. No Tribal cultural history is inferred from commercial architecture. [5]
+**Now.** The motel still offers rooms. The old gas pumps are gone, and cars that appear in photographs are part of the setting, not evidence of a surviving service station. The neighborhood courthouse is the public place to spend time with Holbrook’s wider history. The city describes Route 66 material in the local collections, but a visitor should not count on seeing a Lewis family object or a motel payroll record. [1, 2, 5, 6]
 
-## 4. What's still there
+## 4. What survives
 
-A surviving family-operated motel is documented by its operator, while NPS supplies historical interpretation. Neither source turns guest spaces, cars or associated private property into this project's public find locations. An NPS description of an office museum is not a verified current winter visitor timetable. [5,6]
+| Feature | What the record supports | Access boundary |
+|---|---|---|
+| Motel court and office | The sleeping units and office stand on the historic motel property. The lodging business is operating. [5, 6, 8] | Private business; no motel grounds or guest-room visit implied. |
+| Historic Navajo County courthouse | Public museum in the former courthouse, with local history and Route 66 material. [1, 2] | Use the normal museum entrance when open. Follow current posted rules. |
+| Historical Society research collection | The society describes newspapers, scrapbooks, biographies and records. [3] | Museum hours do not guarantee a research appointment, staff retrieval or access to a specific item. |
 
-The courthouse museum provides an independent, publicly advertised place to encounter Holbrook history. The Historical Society also lists newspapers, biographies, scrapbooks and original documents in its research resources. A specific Lewis-family archive holding was not identified. [1,3]
+## 5. At the public stop
 
-No current exhibit inventory was physically checked. The worker story can be read remotely before a museum visit without promising that the exact evidence will be encountered in a gallery.
+Start at the courthouse museum when it is open. Bring the photograph up on your screen before you look for the museum’s Route 66 material. Ask yourself what would have drawn your attention from a moving car and what a worker had to do once you stopped. In the photo the message is simple: a sign, a canopy and an office. The nomination fills in the things a sign cannot show: stocked spare parts, a gas island and the working arrangement behind the radio. If the museum has no motel objects on display that day, the photograph and the public records still make the connection. This stop does not require visiting the motel or finding Highsmith’s camera position. [1–3, 8, 9]
 
-## 5. Trip-shaped stop progression
+## 6. What remains uncertain
 
-The public anchor is the Navajo County Historical Society Museum, in the historic courthouse at 100 East Arizona Street, Holbrook. The society's research resources include newspapers, biographies, scrapbooks and original documents; no specific Lewis-family holding was identified. [1,3]
+The exact closure and reopening chronology is not settled across accounts. The Park Service and family account use 1988 for reopening; a secondary account of earlier reporting gives 1987. Descriptions of the late-1970s business decline and when room service stopped differ. Those differences do not establish competing date ranges for individual workers. The 2026 family interview is published reporting, not a complete oral-history transcript. No worker roster, wage book, specific museum display or date-specific holiday opening was confirmed. [1–7]
 
-The roadside business in this entry is the Wigwam Motel, still family-operated. Clifton Lewis — son of Chester Lewis, and with Paul and Elinor one of the children involved in the motel's later restoration — explained the family's decision in a September 29, 2026 Arizona's Family report: “Many people are grateful that we have preserved it, and that was our main reason in opening it.” The statement is Clifton's own explanation of preservation, given in a short published interview, not a 1950s account. [4][5]
+## 7. First photograph
 
-The motel itself is a working business, not a museum stop: its guest spaces and grounds are not public find locations. The worker story — a family returning to a roadside business and putting the work back into it — can be read in full before any museum visit, and no current exhibit inventory was physically checked for this dossier. [5,6]
+**Retained.** Carol M. Highsmith, *Wigwam Motel, Route 66, Holbrook, Arizona*, July 4, 2006. Library of Congress, Prints and Photographs Division, LC-DIG-highsm-04134, LCCN 2010630130. The Library reports no known restrictions on publication and identifies Highsmith’s photographs as public domain. This is the actual Holbrook motel at night; it is not the courthouse, a midcentury scene or a photograph of the family. The separately credited Rhys Martin image from the NPS place page is not adopted. The archived locator keeps its earlier photo-hold note; that note does not apply to this existing Highsmith first photo. [6, 9, 10]
 
-## 6. Honest gaps and conflicting dates
+## 8. Optional observations
 
-- **Chronology conflict:** the motel's history page says operation lasted into the late 1970s but also says it closed in 1974, an internal inconsistency. It gives reopening as 1988. A secondary summary of 2017 Arizona Republic reporting instead gives closure in 1980 and reopening in 1987. NPS uses 1988. These dates remain attributed and unresolved, not silently averaged. [5,6,7]
-- The September 2026 report attributes a May 1950 opening to Clifton; the broader NPS year agrees, but an original opening advertisement was not inspected. [4,6]
-- Hospitality ownership/family preservation is evidenced; the distribution of paid and unpaid work, staffing, pay and working conditions remains gapped.
-- No complete interview transcript or recording review, exact museum display match, holiday calendar, detailed accessible entrance description or museum photo policy was established.
-- The listed archive resources do not prove that the museum holds a particular person's papers. No research request was sent. [3]
-- No evidence here settles Indigenous perspectives on the commercial imagery. Do not use the motel as a proxy for Tribal interpretation.
+Read the entry without an account, location sharing or a photograph of your own. No object hunt, route group, fixed photo point or nighttime stop is established. The courthouse and motel are different places.
 
-## 7. Photo record
+## 9. Sources
 
-**Candidate source:** NPS place-page photograph credited **Rhys Martin**, caption identifying Wigwam Village Motel #6. [6]
+[1] [Navajo County Historical Society Museum](https://holbrookazmuseum.org/): public address, admission and hours.
 
-- Exact source image URL: https://www.nps.gov/common/uploads/cropped_image/primary/37A43CCF-EC43-77FB-E9A84A0FAC4E871C.jpg?mode=crop&quality=90&width=1600
-- Exact asset identifier printed in URL: 37A43CCF-EC43-77FB-E9A84A0FAC4E871C.
-- Metadata/caption read; image link resolved, but visual contents were not independently inspected for this draft.
-- Date: blank; not inferred from the page's March 17, 2026 update.
-- Rights: **HOLD**. Third-party credit on an NPS page is not evidence of public-domain status or reuse permission.
-- Suitability: a building-context candidate, not a photograph of identified workers and not an instruction to reproduce its viewpoint.
-- Photo Point (APPROXIMATE): blank. No lawful matching viewpoint established.
+[2] [City of Holbrook, historic courthouse and museum](https://holbrookaz.gov/things-to-do/holbrook-museum/): winter hours and collection context.
 
-No photograph downloaded for publication, permission requested or app asset activated.
+[3] [Historical Society research collections](https://holbrookazmuseum.org/home/research/): types of holdings, not a specific accession.
 
-**Adopted first photograph — Nov 23, 2026 (Dash QC, Wave 005).** The Wigwam Motel office in Holbrook at night under the green neon sign, photographed July 4, 2006 by Carol M. Highsmith (Library of Congress, LCCN 2010630130, LC-DIG-highsm-04134; no known restrictions on publication). The frame shows the actual motel business and its public-facing office, with a teepee guest unit at the left — the ground the Lewis family's service and preservation work keeps alive. Identity confirmed by inspection against the LOC record. Displayed on the entry page with the credit carried in the caption record; no information is burned onto the image.
+[4] [Arizona’s Family interview, syndicated by Atlanta News First](https://www.atlantanewsfirst.com/2026/09/29/this-motel-is-keeping-history-route-66-alive-with-its-wigwam-rooms/): Clifton Lewis’s account in published reporting.
 
-## 8. Candidate finds
+[5] [The motel’s family history](https://sleepinawigwam.com/our-story/): current operator and family restoration account.
 
-Find key:
+[6] [National Park Service, Wigwam Village Motel #6](https://www.nps.gov/places/wigwam-village-motel-6.htm): construction, operations and reopening history.
 
-Hunt key:
+[7] [Route 66 News chronology lead](https://www.route66news.com/2017/03/04/deep-background-wigwam-motel-holbrook/): secondary report cited only for the date discrepancy.
 
-Object key:
+[8] [National Register nomination, Wigwam Village #6](https://npgallery.nps.gov/GetAsset/ccaef8b0-a46d-470c-9f28-8f85983dc9e3): property description and significance, especially Sections 7 and 8. This is the readable nomination; the preserved locator still lists the separate NARA destination from the original draft.
 
-Photo Point key:
+[9] [Library of Congress photograph catalog](https://www.loc.gov/item/2010630130/): exact item and reproduction number.
 
-Route Group key:
-
-All remain blank. A future museum-approved public object might support a photo tag only after exact object, access, rights and current-display checks. No name/date-answer exercise, motel-room hunt or private-property task is created.
-
-## 9. Source list
-
-[1] https://holbrookazmuseum.org/ — operator homepage, full extracted text read; museum address, admission and hours.
-
-[2] https://holbrookaz.gov/things-to-do/holbrook-museum/ — City of Holbrook, full extracted text read; independent winter schedule and collection context. City Hall footer address is not the museum entrance.
-
-[3] https://holbrookazmuseum.org/home/research/ — operator research page, full extracted text read; collection categories, not item-level holdings or confirmed appointment.
-
-[4] https://www.atlantanewsfirst.com/2026/09/29/this-motel-is-keeping-history-route-66-alive-with-its-wigwam-rooms/ — syndicated Arizona's Family interview report, extensive indexed article text read; direct fetch failed. Original https://www.azfamily.com/2026/09/29/this-motel-is-keeping-history-route-66-alive-with-its-wigwam-rooms/ also failed direct retrieval. Quotation treated as published firsthand statement, video unviewed.
-
-[5] https://sleepinawigwam.com/our-story/ — family/operator history, full extracted text read; business narrative and internally inconsistent closure chronology.
-
-[6] https://www.nps.gov/places/wigwam-village-motel-6.htm — NPS historical interpretation, full extracted text read; historical business, later changes and credited photo. Not current museum-anchor hours.
-
-[7] https://www.route66news.com/2017/03/04/deep-background-wigwam-motel-holbrook/ — secondary indexed article text read, used solely to flag conflicting chronology; underlying Arizona Republic articles not inspected.
-
-[8] https://catalog.archives.gov/id/75608842 — official catalog destination linked by NPS; returned no readable record text. Not treated as an inspected nomination or evidence of entrance coordinates.
+[10] [Library of Congress, Highsmith rights information](https://wwws.loc.gov/rr/print/res/482_high.html): collection public-domain status and credit.
 
 ## 10. Locator record
 

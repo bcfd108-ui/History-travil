@@ -11,19 +11,12 @@ The FAQ excludes Thanksgiving and Christmas and asks visitors to check for early
 Current-mode and open-season mode use the same indoor public anchor, conditional on operator updates. No seasonal farm-tour opportunity has been established. Winter road conditions, arrival time, parking conditions and outdoor approach accessibility are unverified. Do not promise production activity during the visit. No travel time or connecting route is asserted.
 
 ## 2. The story
-**Original interpretive proposition:** a cooperative brand can look like a single institution while the lives behind it remain particular households, marriages, inheritances and working decisions. The useful historical question is not whether the cheese tastes good. It is how one family continues farming while participating in something larger than its own name.
 
-Tillamook's own history presents the association as farmer-owned since 1909. This is the company's account of itself, not an independent examination of founding minutes, membership rights or present supply contracts. Label it as such wherever used. [3]
+One farm carried three family names. Kurt Mizee told the Headlight Herald in 2022 that theirs had been a Josi farm, then a Fenk farm, then a Mizee farm. The paper traces the family back to 1918. The names changed as the farm passed through the family. That account is not a current ownership record, but it gives a human scale to a cooperative whose name is known much farther away. [3, 4]
 
-A named local voice makes the question concrete. In Karl Anderson's *Headlight Herald* dairy feature, July 19, 2022, p. A9, Kurt Mizee says: **“The farm has been a Josi farm, a Fenk farm, and a Mizee farm,”** followed by a description of its generational continuity. The article identifies Kurt and his parents Bart and Terry as owners at that time. Its family account begins in 1918 with Fred Josi and passes through Rudy Fenk, his son-in-law. These are dated reported statements, not a verified 2026 ownership register. [4]
+The association dates its farmer-owned history to 1909. A shared name doesn't mean every family had the same way of working. In a 2017 profile, Rudy Fenk said, “I wouldn’t be here if it wasn’t for the new ideas.” Continuity meant deciding what to change as much as what to keep. The Library of Congress also catalogs a 2022 interview with the Mizee family. It offers another place to listen, not more words to put in their mouths. [3, 5, 6]
 
-Denise Porter's January 12, 2017 local profile gives Rudy Fenk's perspective on continuity and change: **“I wouldn’t be here if it wasn’t for the new ideas.”** It relates the household through Rudy and Ruth and names the founder Alfred Josi. The publisher is a tourism organization and the profile is sympathetic community storytelling. That does not invalidate the attributed voice, but it does require context rather than promotion disguised as neutral history. [5]
-
-The Library of Congress separately catalogs an August 25, 2022 interview of the Mizee family by Jared L. Schmidt in the Tillamook cheesemakers occupational-folklife project. That provides a substantial primary-record lead, not permission to invent testimony. Its audio and transcript were not retrieved in this pass; neither is quoted. [6]
-
-**Visitor-facing original narration:** Before you see a product, notice the names. A family can stay connected to a place while its surname changes; a shared brand can endure while each household must decide how to carry on. At the visitor gallery, ask which kinds of work the display makes visible and which remain outside its frame. The public visit is an introduction to those questions, not a substitute for the workers' own records.
-
-This entry does not establish a complete social history of dairying, land ownership, Indigenous displacement, wage labor or environmental consequences. It does not turn the family accounts into evidence that every worker is an owner, every ingredient comes from a member farm, or every marketing claim is historically verified.
+At the creamery, the visitor gallery shows the cooperative at work from a public space. The farm is not part of that route. Think of the gallery as one end of the story: you can see part of what happens under the shared name, then read about the families whose own names don't all appear on it. [1, 3–6]
 
 ## 3. Then / now
 - **Company chronology:** the operator's 1909 cooperative origin claim belongs to institutional history; it is not the founding date of every associated farm. [3]

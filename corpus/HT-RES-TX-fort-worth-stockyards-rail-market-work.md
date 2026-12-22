@@ -5,17 +5,11 @@ Research draft · Texas OP02 · Fred → Dash
 
 ## 2 · Story
 
-### From droving to selling
+Once the cattle had been sold, someone still had to get the price out of Fort Worth. A 1903 page of the *Fort Worth Telegram* puts market reporting next to commercial notices listing office numbers. One notice tells customers to address their mail to the company rather than to an individual. The columns sit close together, so the scan doesn't settle which person sat in every office. It does show how much work remained after the animals came through the gate. [5]
 
-The early trail town and the later yard were stages of a long business. The district’s historical account dates Fort Worth’s rail connection to 1876 and the establishment of north-side Union Stockyards to 1887. The Livestock Exchange building dates to 1902. Its offices were designed for the transactions that followed the arrival and sorting of animals [2–4].
+The railroad had reached Fort Worth in 1876, and the Union Stockyards opened on the north side in 1887, according to the district's history. The Livestock Exchange building came in 1902. The yards took in the animals; the Exchange gave buyers, sellers and commission firms somewhere to turn them into transactions and prices somebody could read out of town. [2–4]
 
-### The office that the newspaper sent readers to
-
-A 1903 Fort Worth Telegram page carries a market-related advertisement and reporting with cattle-market office numbers. Its directive reads “ADDRESS ALL MAIL TO THE COMPANY.” That is period commercial copy from the Texas Tech newspaper scan, not an independent judgment on the company. Read it as evidence of routine commercial work: sales and quotations had to get from pens, buyers and commission firms to suppliers elsewhere. Several listings sit close together in the scan; avoid reassigning an officer or office based on column OCR alone [5].
-
-### Three different kinds of work
-
-A person driving animals into town, a clerk recording a sale, and a person working for the later packing plants left different records. The Exchange exterior is where the office assignment becomes visible. The museum places the exchange beside rail shipping and later Swift and Armour packing. The district nomination makes it possible to follow other named components without assuming the whole industrial system survives on the visitor itinerary [1–4].
+The drover, the clerk and the packinghouse worker did different jobs and left different records. The Exchange is where the office side of that trade still has a building you can recognize. The later Swift and Armour plants belong to the wider story, not an itinerary through working yards or tracks. [1–4]
 
 ## 3 · Then / now
 

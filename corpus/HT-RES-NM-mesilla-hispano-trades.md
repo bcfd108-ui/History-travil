@@ -16,13 +16,13 @@ Qualified documentary entry, not approved for publication or route activation. P
 
 ## 2. The story
 
-**A merchant's wife was a merchant.** The state's history describes **Rafaela Barela** managing the store deeded to her during the Civil War, with her son Mariano participating in the business. It later identifies **Perla Alidib**, a refugee from the Mexican Revolution, operating a mercantile and converting residential space into rental apartments after inheriting the property. These are institutional historical accounts, not either woman's own testimony. [4]
+The name Alidib is still on the Reynolds Store’s metal front, according to New Mexico Historic Sites. Behind it was more than a store. Perla Alidib came to Mesilla with her mother as a refugee from the Mexican Revolution. After inheriting the property in 1937, she ran a mercantile and divided the house into five apartments to bring in more income. The storefront was one part of how she made a living; the rooms behind it were another. [4]
 
-**A named family's own working memory.** Sylvia Quintanilla's *La Posta de Mesilla: A Legacy of Hospitality*, in *The Historic Mesilla Valley*, **February 2024, printed pages 18, 20 and 22**, was directly read. **Jerean Camuñez Hutchinson**, great-niece of founder Katy Griggs Camuñez, recalls her own family's involvement after acquiring the business in 1996. Her daughter **Elena Hutchinson** describes learning the business alongside her mother: **“Learning from her and being able to show that in my work is special.”** This is a published interview quotation, not audio heard or an archival transcript. [5]
+An earlier merchant also worked on this side of the plaza. During the Civil War the store and home north of the covered passage were deeded to Rafaela Barela. She managed the business, and her son Mariano worked with her. The state’s account records her as the person running the store, not simply as the wife of a man in trade. The two women worked in different periods; neither left a firsthand account that this entry can cite. [4]
 
-**Historic connection, carefully bounded.** NMSU's collection announcement traces the Griggs family through **Eugenia Ascarate**, from a prominent Mexican family, and identifies **Josefina Chavez's** recipes in the family's restaurant history. That supports a bicultural family-business context, not a universal definition of Hispano identity or an inferred self-description by every descendant. [6]
+In a different building, a later Mesilla family remembers another division of work. The family’s published history says Katy Griggs Camuñez greeted customers and minded the register at La Posta while her mother cooked. A much later published interview includes Elena Hutchinson speaking about what she learned from working alongside her own mother, Jerean. Those accounts add something a storefront can’t show: who stood where, did what, and passed the work on. La Posta is a separate property, not part of this museum stop. [5,7]
 
-**Original interpretation.** The useful story is not a claim to the oldest building or the first dish. It is the transfer of practical knowledge between women and generations. A public museum can make that labor visible without turning a current workplace into a spectacle.
+At the Reynolds Store Visitor Center, start with the town-history exhibit. Read the buildings as places people had to earn a living, not just as a row of surviving façades. If the center is closed, the state’s history and the published interview can be read on their own. There’s no need to visit a private room or an operating business. [1,4,5]
 
 ## 3. Then / now
 
@@ -66,6 +66,8 @@ Qualified documentary entry, not approved for publication or route activation. P
 
 ## 7. Photo record
 
+**First-photo candidate.** AllenS’s November 13, 2009 photograph of the Barela–Reynolds buildings on Mesilla Plaza. It shows the property now interpreted at Taylor-Mesilla Historic Site, not La Posta, and is not a current entrance or storefront-use survey. The author dedicated the original to the public domain worldwide; display copy resized and converted to WebP without cropping. [9]
+
 **Candidate documentary image:** the 2024 article's page 18 portrait of Jerean and Elena credits **Junior Vaquera, Tu Media Group**. It depicts living people in a business setting; publication is not an app-reuse license. No image downloaded or republished. [5]
 
 **Operator image:** the site's main page captions the Reynolds Store Visitor Center entrance. It helps identify the public institution, but supplies neither a photographer's reuse license nor a verified camera coordinate. [2]
@@ -76,7 +78,7 @@ Then-image ID:
 
 Now-image ID:
 
-Rights clearance:
+Rights clearance: exact 2009 exterior only [9]; no permission for the other candidates.
 
 No matched historical/repeat photograph or approved public photo tag is claimed.
 
@@ -103,6 +105,8 @@ No matched historical/repeat photograph or approved public photo tag is claimed.
 [7] https://www.lapostademesilla.com/history/
 
 [8] https://www.nmhistoricsites.dca.nm.gov/taylor-mesilla/directions/
+
+[9] AllenS, original identifier, date and item rights: https://commons.wikimedia.org/wiki/File:Barela-Reynolds_House_Mesilla_New_Mexico.jpg
 
 ## 10. Locator record
 

@@ -9,17 +9,13 @@ Division WY OP04 • Local research draft • Checked November 19, 2026 UTC • 
 The alerts page was inspected, but its dynamic weather display was still loading in the retrieved text. No all-clear is claimed. Check current road/weather information before departure. This is an indoor visitor-center assignment; no trail, quarry, cabin or private-land route is proposed. [4]
 
 ## 2. The story
-The story here is not “find your own fossil.” It is the less visible work that turns an object into evidence others can examine.
+Start with a fossil fish in the visitor center. Look at the bones, then read the label. The fish is the part that stopped you; the label is where the work begins to show. Someone had to keep track of where the fish came from and prepare it so that another person could study it. If the record is lost, there are questions the fossil alone cannot answer.
 
-The monument's **Museum Management Plan**, developed through a staff team visit in August 2001, names **Arvid Aase**, museum specialist, **Kent Bush**, lead curator, and **Lynn Marie Mitchell**, archivist, among its contributors. Its executive summary pairs museum collections with **“associated data.”** That short phrase is the interpretive hinge: a specimen's scientific usefulness depends on records and care, not just its visual appeal. This is a primary institutional planning voice, not a personal diary or proof that every recommendation was implemented. [5]
+David Haddenham began collecting fossils here in 1918, according to the monument’s museum management plan. The account follows the work through his family for more than fifty years. Summer was for collecting; winter was for preparing what they’d brought in. In 2017 the National Park Service announced a visitor-center exhibit that put Haddenham and another local collector, Lee Craig, alongside the science their work helped make possible. That notice tells us what the park set out to show, not what is on display today. [5][6]
 
-The plan's historical account places **David Haddenham** in fossil collecting from 1918, describes the work extending across his family for more than fifty years, and distinguishes summer field work from winter preparation. These are the planning team's retrospective statements about a named local worker, not Haddenham's own testimony. The account also identifies **Carl and Shirley Ulrich** with a late-1940s enterprise and a 1958 request to the Interior Department for resource protection. No commercial access or collecting activity is inferred from that history. [5]
+By 2001 the park was asking another practical question: how do you look after the fossils *and* the records that make them useful? Museum specialist Arvid Aase, curator Kent Bush and archivist Lynn Marie Mitchell helped draw up a plan that treated both as part of the collection. In the research quarry, the plan explains, staff recorded a find’s position as well as identifying the fossil. Put enough of those records together and a researcher can ask not just what lived here, but where different finds turn up relative to each other. You can’t reconstruct all of that from a case full of beautiful fish. [5]
 
-The public connection was explicit in NPS's **July 6, 2017** announcement of a visitor-center exhibit about **Lee Craig and David C. Haddenham**. It linked local fossil work to scientific publication and interpretation. The release establishes an exhibit's announced opening, not its exact present condition or a continuing public field program. [6]
-
-**Interpretive conclusion:** a fossil can travel from workbench to museum and publication, but the important journey is also from privately known object to evidence that can be checked. This distinguishes the stop from Ekalaka's community-built museum story: here the focus is the public responsibilities of scientific collecting, documentation and interpretation inside a national monument.
-
-The historical account is not an instruction to repeat historical extraction. The visitor's task is to understand why preservation and records matter without removing anything.
+Before you leave, see whether a label says you’re looking at a fossil or a cast. The park’s exhibit guide identifies one crocodilian cast by the number of the specimen it reproduces, FMNH PR1674; the original is at Chicago’s Field Museum. A cast can show you the animal. A good label lets you follow it back to something a scientist can check. The visitor center is the stop; the protected fossils stay where they are. [7][8]
 
 ## 3. Then / now
 - **1918 onward:** Haddenham's family work is described retrospectively in the museum plan. Exact working years should not be replaced with the broader 1920s–1950s shorthand used in some interpretation. [5]
@@ -55,6 +51,8 @@ The strongest moment is the difference between seeing a fossil and being able to
 - A 2017 exhibit announcement and current web description are not on-site verification that each exhibit is functioning or that a staff demonstration will occur. [6, 8]
 
 ## 7. Photo record
+**Lead photograph:** Chris Light’s [September 2017 view of the plant-fossil display](https://commons.wikimedia.org/wiki/File:Fossil_Exhibit_(Fossil_Butte_NM).jpg) is from this monument. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Resized and converted to WebP; the derivative retains the same license. The image is not the crocodilian cast or a guarantee that the case is unchanged today.
+
 **Published exhibit reference:** NPS's visitor-center page captions the crocodilian display as a cast of **FMNH PR1674**. Its displayed photograph is credited NPS Photo, but an exact downloadable asset identifier and reuse check were not completed. Specimen ID is not photo ID. [8]
 
 **Historical worker-image candidate:** the 2017 exhibit release names Craig and Haddenham but does not establish an independently cleared historical image for this dossier. No image is copied or generated to impersonate an archival record. [6]

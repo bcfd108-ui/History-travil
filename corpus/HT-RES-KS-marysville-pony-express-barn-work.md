@@ -2,15 +2,20 @@
 KS OP05 • Local research draft • Gate checked 20 November 2026
 
 ## 1. Trip gate
-**Pony Express Barn & Museum**, 106 S 8th St, Marysville, KS 66508. Staffed museum admission, not the historic hotel corner or the stone barn's pictured door. Current operator lists Mon–Sat 10am–4pm and Sun noon–3pm Central; adults $10; closed major holidays. An older still-public museum site lists Fri–Sun only in winter, with different Friday/Saturday windows. Use overlapping hours as planning only (Fri 10–4, Sat 10–2, Sun noon–3) and confirm before travel. Thanksgiving Nov. 26 should not be treated as open; Nov. 27 exception unverified. Operator reports accessible main gallery/exhibit halls, not second-floor period rooms; exact threshold and historic-barn interior geometry unverified. [1–2] **A historic road or district pin is not a public entrance.**
+
+Start at the staffed Pony Express Barn & Museum, 106 S 8th St, Marysville. Use signed museum access rather than the pictured barn door or the historic hotel corner. The current operator publishes Monday–Saturday 10 a.m.–4 p.m. and Sunday noon–3 p.m. Central, excluding major holidays, and recommends checking before arrival. The older museum page still shows narrower winter hours; no date-specific winter opening is established by this record. The operator lists accessible main galleries and exhibit halls, not the upstairs period rooms. [1,2,4]
 
 ## 2. The story
-The 1973 National Register nomination identifies **T. Lee Holloway** as stock tender here in 1860–61 and says he later spoke about the barn to local historians and newspapers. The nomination also identifies **Ernest Cottrell** as later stable operator, 1903–14, who recounted what his father had told him. Holloway is a named worker, but his original testimony has not been examined; Ernest's inherited recollection is not firsthand evidence of the Pony Express period. [3]
 
-NPS names **Joseph H. Cottrell and Hank Williams** as builders and describes a lease to Russell, Majors & Waddell for livery use. The north end was the blacksmith shop, with horse stalls on the other side. The actual lease and payroll were not inspected. Read this as the infrastructure and labor of the relay, not just a story about riders. [3–4]
+The National Register nomination gives the Marysville stable worker a name: T. Lee Holloway, stock tender in 1860 and 1861. In later life, it says, he talked to local historians and newspaper reporters about the barn and the riders he knew. The nomination preserves that he spoke, but not a transcript of what he said. We do not know which horse he brought out on a particular day, what he was paid or the names of everyone who worked beside him. [3]
+
+At the stone barn, think of the two rooms before thinking of the ride. The National Park Service identifies a blacksmith shop at the north end and horse stalls on the other side. It says Joseph H. Cottrell and Hank Williams built the barn and that it was leased for use as a Pony Express stable. The site interpretation puts the station itself at the Barrett Hotel about a block north. In other words, the public business of the station and the work of looking after its horses did not have to share a door. The lease itself was not inspected. [3,4]
+
+Holloway was not the last stable worker connected with the building. Ernest Cottrell operated the stable from 1903 to 1914, according to the nomination. When he talked about the Pony Express years, he was repeating what his father had told him, not recalling his own work in 1860. The building later served an automobile dealer and then housed produce and a locker plant. In 1967 a community foundation bought it for the museum. Look at the stone wall and then think of all the different things the town kept under this same roof. The rider explains why the barn is famous. The people who made it useful explain why it is still here. [3]
 
 ## 3. Then / now
-**Then:** a stone barn built in 1859–60 housed shop and stable functions. The nomination describes later changes after apparent fire damage in 1876 and later commercial uses. **Now:** a museum incorporating the historic barn; don't claim an unchanged 1860 room. Current NPS distinguishes the stable from the historic Barrett Hotel station location, while the operator uses “home station” language for the barn and the nomination notes the home/relay distinction was debated. [1,3–4] No verified matched photo pair.
+
+The 1859–60 barn survives, but this is not an untouched relay interior. The nomination records later change and describes apparent 1876 fire damage; the museum interprets the surviving building in its later condition. The nomination lists 108 South Eighth for the historic resource; visitors use the museum’s current 106 S 8th address. Local signage uses its own station wording; use the NPS hotel/stable distinction and do not resolve the older home-versus-relay terminology on the strength of a sign. [1,3,4]
 
 ## 4. What's still there
 The historic stone barn and museum interpretation within the admitted public footprint. Display and stall/forge access are staff-controlled; no working stable, historic hotel entry, railroad passage, trail following or private-property access inferred. [1,4]
@@ -19,10 +24,11 @@ The historic stone barn and museum interpretation within the admitted public foo
 Allow **30–60 minutes, editorial estimate**. Start at the public admission desk and check accessible exhibit areas. Use any permitted historic-barn view to connect shop and stall work to Holloway's documented role. End with the difference between the rider's brief stop and the people who made the next horse ready. When closed, use the NPS and nomination material from home; no quiz or relay reenactment.
 
 ## 6. Honest gaps and conflicting dates
-Nomination explicitly says contemporary written evidence of Pony Express use of this building was lacking; report its corroborating testimony with that limit. No Holloway interview text, contemporaneous lease, ledger, wage rate, schedule or verified exact door. November hours conflict across operator pages and Nov. 27 remains unverified. Avoid absolute “only original home station” claims.
+Nomination explicitly says contemporary written evidence of Pony Express use of this building was lacking; report its corroborating testimony with that limit. No Holloway interview text, contemporaneous lease, ledger, wage rate, schedule or verified exact door. Winter hours conflict across the current and legacy pages; no holiday opening is promised. Avoid absolute “only original home station” claims.
 
 ## 7. Photo record
-NPS page shows a modern barn exterior credited NPS; no accession, shooting date, exact camera point or reuse determination established. Not a period match. Operator allows non-flash photography in most areas, conditional on signs/staff; that is not a third-party image license. Photo Point (APPROXIMATE): blank. [1,4]
+
+**First-photo candidate: the actual Marysville stone barn.** The National Park Service places an item-level “NPS Photo” credit directly beneath this frame; its [reuse notice](https://home.nps.gov/aboutus/disclaimer.htm) identifies NPS-created material as generally public domain unless otherwise noted. The picture shows the rough stone wall, roof and current museum sign, not the Barrett Hotel or an 1860 view. The sign is part of the scene; its wording is not independent historical evidence. The NPS-delivered crop was converted to WebP without additional cropping; capture date and exact camera position are unverified. No Photo Point or repeat stance. [4,6]
 
 ## 8. Candidate finds
 Unactivated possibility: a public museum sign or visible historic stonework detail, only where staff permits viewing and photography. Find, Object, Photo-tag, Hunt and Route Group keys blank. No answering questions, entering stalls or opening doors.
@@ -33,6 +39,8 @@ Unactivated possibility: a public museum sign or visible historic stonework deta
 [3] https://npgallery.nps.gov/GetAsset/d256cca4-a773-42a0-970a-ab20e726beac/ — National Register nomination, named stock tender, family testimony, changing building and evidence limits.  
 [4] https://home.nps.gov/places/marysville-pony-express-barn.htm — NPS site interpretation, stable versus hotel and modern photo.  
 [5] https://www.hmdb.org/m.asp?m=48631 — indexed marker identification, not a visitor entrance.
+
+[6] https://home.nps.gov/aboutus/disclaimer.htm — NPS authorship and reuse policy; apply with the credit on the image itself.
 
 ## 10. Locator record
 - Stable entry name: Marysville Pony Express barn work
@@ -46,7 +54,7 @@ Unactivated possibility: a public museum sign or visible historic stonework deta
 - Governing CFR/spec: blank
 - Operator: Pony Express Barn & Museum; NPS lists Marysville Museums as manager
 - Visitor boundary: admitted public areas only
-- Rights gate: unresolved; Release state: local draft only, no activation
+- Rights gate: NPS-credited public-domain photo candidate, pending Dash review; Release state: local draft only, no activation
 
 ## Connected ground — The Pony Express Eastern Divisions, 1860–1861
 

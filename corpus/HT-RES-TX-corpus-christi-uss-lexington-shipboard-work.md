@@ -5,17 +5,11 @@ Research draft · Texas OP04 · Fred → Dash
 
 ## 2 · Story
 
-### Two ships shared the name
+In a photograph taken aboard Lexington in November 1943, a few men stand or sit around a small vehicle on the flight deck. The archive identifies them as the gasoline crew during a lull. Photographer Edward Steichen caught them waiting, not in the middle of a launch. It is a rare chance to see the crew as people at work, with a little time between jobs. [6–7]
 
-The National Archives has distinct log entries for Lexington (CV-2) and Lexington (CV-16). CV-2’s series ends May 8, 1942. For CV-16 the published wartime list gives Feb. 17, 1943 through June 30, 1945. These are the coverage dates in this list and do not give the full span of service. The museum identifies the Corpus Christi ship as the later carrier, commissioned Feb. 17, 1943, and describes the original intended name Cabot. Its later training and museum use explain why a wartime site can move to a new home [3–4].
+Warren McLellan, who flew from the ship, remembered how quickly that pause could end. In his 2007 interview he described a landing emergency that brought the plane, the forward elevator and several groups of crew into the same small space. A delay for the pilot was a problem for the landing signal officer, deck handlers and elevator crew too. That is McLellan's memory of the work, not a reconstruction of every person's actions. [5]
 
-### A pilot remembered the rest of the ship working
-
-Torpedo Squadron 16 pilot Warren McLellan remembered training on the new Lexington and flight operations in the Pacific. In his 2007 interview he recalled a landing emergency: “There were crashes on the flight decks that held us up.” Read this as a named veteran’s later account, checked in the museum’s PDF transcript. His account then puts an airplane, the forward elevator and other crew in the same narrow space. Pilot, signal officer, deck handlers and elevator crew shared a workplace, and a single delay or mishap could affect the whole deck. Read the losses in silence [5].
-
-### One photograph gives the pause a human scale
-
-In a November 1943 view, Navy photographer Edward Steichen looked down at enlisted deck crew around a small vehicle. In the inspected frame, men stand or sit appreciably close to each other; people and gear occupy the deck at a human scale. The NARA attribution carried by the historical image index identifies them as the gasoline crew during a lull. Unlike an after-action tally, the photograph preserves what the men did while they waited [6–7].
+The ship in Corpus Christi is the later Lexington, CV-16, commissioned in February 1943 and originally intended to be named Cabot. The National Archives has separate log records for that ship and the earlier CV-2. The museum preserves the later ship after years of service and training; the archive photograph doesn't identify a public standing point on today's tour. [3–4,6–7]
 
 ## 3 · Then / now
 

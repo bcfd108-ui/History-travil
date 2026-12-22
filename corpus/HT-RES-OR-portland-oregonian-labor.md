@@ -6,7 +6,7 @@ Research checked 19 November 2026. Public archive visit, not a newsroom or print
 
 **Public anchor: Oregon Historical Society Research Library**, 1200 SW Park Ave, Portland, OR 97205. Library admission is free. The operator publishes **Tuesday 1–5 p.m.; Wednesday–Saturday 10 a.m.–5 p.m.**, local Pacific. Do not substitute the museum's broader opening schedule. No Sunday or Monday library visit is offered by this schedule. [1]
 
-The operator specifically posts **closed Thanksgiving, Thursday 26 November**. First visit each calendar year requires registration and current photo identification. Enter through the main lobby; staff direct researchers to the fourth-floor library by elevator. Bags go in lockers; use pencils rather than pens. Collections are non-circulating and storage is not open for browsing. Materials held off-site may require up to a week's notice. **The room is a verified public destination, but no particular original item has been reserved or confirmed ready.** [2]
+Check the library’s own holiday and short-day notices before leaving. First visit each calendar year requires registration and current photo identification. Enter through the main lobby; staff direct researchers to the fourth-floor library by elevator. Bags go in lockers; use pencils rather than pens. Collections are non-circulating and storage is not open for browsing. Materials held off-site may require up to a week's notice. **The room is a verified public destination, but no particular original item has been reserved or confirmed ready.** [2]
 
 For an unplanned visit, the workable fallback is reading the public online sources rather than promising an original newspaper or photograph on demand. This assignment made no request to staff. No operating newsroom, loading dock, press floor, former industrial interior or private workplace is part of the visitor plan.
 
@@ -14,15 +14,21 @@ For an unplanned visit, the workable fallback is reading the public online sourc
 
 ## 2. The story
 
-A newspaper reaches a reader as a seemingly finished object: a masthead, a headline, a sheet folded at the door. The labor story begins by taking that object apart. Reporting, composition, plate-making, paper handling, press operation and distribution are different jobs. Their cooperation can disappear from the reader's view precisely because the daily production sequence works.
+### The people who made the paper made another one
 
-**Named participant voice:** Gene Klare wrote in his 19 January 2001 *Northwest Labor Press* column, **“I worked as a union reporter at the Oregonian until 5 a.m. Tuesday, Nov. 10, 1959”**. He described honoring the stereotypers' picket lines and later working for the union-supported *Portland Reporter*. This is his own published recollection, written decades after the event and openly from a union perspective. It is not a neutral court finding or a recording newly transcribed for this dossier. [3]
+Gene Klare remembered the hour he stopped working for the *Oregonian*: five in the morning on November 10, 1959. He was a reporter, not a man who made printing plates. The plate makers had put up a picket line, and he decided not to cross it. In a column he wrote decades later, that is where he began: with the time his own job stopped. [3]
 
-Klare's 19 November 1999 column reproduces an earlier account by **George Roe**, an Oregonian printer and member of Multnomah Typographical Union No. 58. Roe described disagreement over staffing a plate-making machine, and the solidarity of other trades whose contracts were still in effect. That distinction matters: the people who made a paper were not interchangeable, yet their collective action could connect the composing room to the mailroom. Roe's 1980 original was not independently retrieved; this portion is a participant account carried within another participant's later column. [4]
+The building in the photograph is where the *Oregonian* worked then. You can see its big windows from the corner of Broadway and Columbia. What you can't see from there is how many people had to do their jobs in the right order for a paper to turn up on a doorstep. A reporter brought back a story. Someone set the type. The stereotypers made the plates that went on the press. Press workers and paper handlers kept it running. After that, the printed sheets still had to get out of the building.
 
-Independent archival context confirms the underlying rupture without requiring acceptance of every allegation in those columns. OHS's collection history records the 1959 strike at both the *Oregonian* and *Oregon Journal*, Newhouse's 1961 purchase of the *Journal*, and the latter paper's final closure in 1982. The guide describes a four-year dispute, a chronology that needs qualification below rather than silent harmonization. [5]
+George Roe worked as a printer. In a recollection later reproduced by Klare, he remembered a dispute about who would staff a new plate-making machine. That may sound like a narrow disagreement. To the people who made plates, it was a question about who would have work once the machine arrived. To other trades, it was a question about what would happen when a similar decision reached their own shop. Roe remembered people honoring the line even though their own contracts were still in force. His account gives a worker's view of that decision; it does not settle every claim he or management made about the strike. [4]
 
-The labor response was also productive work, not just withdrawal. The Labor Press's institutional archive records that Klare helped establish the *Portland Reporter*, published February 1960–September 1964, and worked in reporting, advertising and promotion. This makes the most compelling story moment a competing newspaper: workers attempting to preserve both a livelihood and a public voice. [6]
+Portland didn't wake up without a newspaper. The *Oregonian* and the *Oregon Journal*, normally competitors, put out joint issues. The Library of Congress catalog dates the joint run from November 11, 1959, to April 16, 1960. That Spring date tells us when the cataloged joint run ended, not when the strike ended. For a reader at home, a paper still arrived. For the people on the line, someone else was now doing the work that put it there. [10]
+
+Then some of those workers tried something harder than a picket line: putting out their own paper. The *Portland Reporter* began as a weekly in February 1960. It carried city news, sports and television listings, the ordinary things for which people buy a newspaper. Klare did reporting, advertising and promotion. The new paper had to sell ads, gather news, print it, and get it to readers, just as the other papers did. Giving the people on strike a voice was one aim. Giving a Portland household something it would choose to read again next week was another. [6][11]
+
+The *Reporter* became a daily but did not last. Multnomah County Library still lists surviving issues of the 1960–1964 run. That is not proof that the Oregon Historical Society has the same issues waiting at its desk. It does mean the competing paper can still be read as a paper, not just as a footnote in the story of the one that survived. [7][11]
+
+You can enter the public research library on Park Avenue without going near a newsroom. If you have two papers in front of you, start with the small print around the masthead. Compare the dates and the names. Then turn to an ordinary page. The local scores or the television listings might tell you more about the workers' bet than a strike editorial does: they were trying to make a paper somebody would miss if it stopped showing up. [1][2][7]
 
 ## 3. Then / now
 
@@ -57,6 +63,8 @@ This is a proposed interpretive sequence, not a booked program, verified exhibit
 
 ## 7. Photo record
 
+**First photograph, 2013:** Steve Morgan's west view of the 1948 Oregonian headquarters, taken from across Broadway and Columbia while it was still the paper's headquarters. It shows the historic workplace, not the 1959 picket or the public research library. Full-frame WebP resized from the source; CC BY-SA 3.0. No photo point is designated. [12]
+
 **Candidate archival image:** OHS's indexed catalog describes **“Oregon Journal pressmen with printing press,” 373G0463**, dated **1912–1924**, in Oregon Journal Photographic Negatives. The catalog describes eight unidentified men and a press. This is an earlier *Journal* production image, **not an Oregonian strike photograph**. [8]
 
 Repository: Oregon Historical Society Research Library.
@@ -86,7 +94,7 @@ Onsite question: Which workers are named in the account, and which essential pro
 [1] Oregon Historical Society, Research and Library, operator hours, free admission and public address.
 https://www.ohs.org/research-and-library/index.cfm
 
-[2] Oregon Historical Society, Plan Your Visit, registration, retrieval and reading-room rules; Thanksgiving closure.
+[2] Oregon Historical Society, Plan Your Visit, registration, retrieval and reading-room rules.
 https://www.ohs.org/research-and-library/about-the-library/plan-your-visit/index.cfm
 
 [3] Gene Klare, “Let Me Say This About That,” 19 January 2001. First-person participant column, not a neutral adjudication.
@@ -110,6 +118,15 @@ https://digitalcollections.ohs.org/oregon-journal-pressmen-with-printing-press
 
 [9] Congressional Record, 20 January 1960, contemporary local-number cross-check lead only; excerpt located, full passage not inspected.
 https://www.govinfo.gov/content/pkg/GPO-CRECB-1960-pt1/pdf/GPO-CRECB-1960-pt1-9.pdf
+
+[10] Library of Congress, *The Oregonian*, catalog note for joint issues, November 1959–April 1960.
+https://www.loc.gov/item/sn83025139/
+
+[11] Oregon Historical Society, Caleb Diehl, *The Portland Reporter*, founding and publication history.
+https://www.oregonencyclopedia.org/articles/portland_reporter_the/
+
+[12] Steve Morgan, *Oregonian Building from the west – sunlit*, October 5, 2013.
+https://commons.wikimedia.org/wiki/File:Oregonian_Building_from_the_west_-_sunlit.jpg
 
 ## 10. Locator record
 

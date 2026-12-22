@@ -16,13 +16,11 @@ Public museum and documentary reference only. No industrial visit, technical ins
 
 ## 2. The story
 
-**A directly examined worker voice.** Railroad worker **Alva F. Lyons** was interviewed by **Robert W. Delaney on June 29, 1982, in Durango**, for Fort Lewis College's Center of Southwest Studies. The downloadable transcript was retrieved and its Farmington passages read. Audio was not heard. [2]
+The trains carrying Farmington’s oil were what Alva Lyons remembered. In a 1982 interview, he told Robert Delaney that oil shipments and business connected to the local refinery had meant more work for the railroad. That's how one railroad worker remembered the shift, not a total of what the trains carried. [2]
 
-On printed page **5**, Lyons connects Farmington's oil economy to the railway's changing business. His short voice is **“a considerable increase in business over the years.”** This is a worker's retrospective economic observation, not a production statistic. Technical descriptions elsewhere in the interview are intentionally not reproduced. [2]
+For Christian Marquez, the industry showed up at home. In his 2020 essay, he remembers his grandfather Dean Bond earning a living as an electrician at a gas plant. After Dean died, his pension helped Bonna Bond raise their children. By the time Marquez was in high school, the industry was still the future a counselor could imagine for him. Marquez wanted university and a different kind of work. [3]
 
-**A family's later perspective.** In *Extraction Point*, **Christian Marquez** writes about returning to his hometown and remembers his grandparents **Bonna and Dean Bond**. He describes Dean's electrical work in the gas industry supporting the family and a pension helping Bonna afterward. Marquez also recalls resisting a school counselor's narrow career expectations and leaving for university. This is a directly read first-person family essay, not a recorded oral history. [3]
-
-**Original interpretation.** An industry can sustain one generation while feeling like a constraint to another. The two accounts should not be forced into agreement: Lyons describes expanding business; Marquez describes a descendant's changing expectations. Together they make energy history about choices and household continuity rather than machines alone.
+At Farmington Museum, those memories give you two ways to read the region’s energy history. Lyons tells you what the work meant for a railroad. Marquez tells you what a salary and then a pension meant for one family, and why a grandson might still choose to leave. Neither account tells you what work is available in Farmington today. [1][2][3]
 
 ## 3. Then / now
 

@@ -1,54 +1,38 @@
-**1. Trip gate — November 19, 2026 operator check. Public visitor interior per the detailed November–December schedule, Mon–Sat 8–5 CT, closed Thanksgiving and Christmas. Exterior from an open public sidewalk only. Recheck snow, event access and any installation barriers. [1]**
+**1. Trip gate — checked December 21, 2026.** The public visitor interior is at 604 North Main Street. Use the operator's detailed November–December schedule (Monday–Saturday, 8 a.m.–5 p.m. Central; closed Christmas Day), not its all-week banner. Check the [official visitor page](https://www.cornpalace.com/27/About-Us) before setting out. Stay on open sidewalks outside and respect any installation barriers.
 
-# Mitchell Corn Palace makers
-
-DRAFTED · South Dakota OP04 · Pending independent Dash QC
+# The hands behind Mitchell's Corn Palace
 
 ## 2. The story
 
-### A festival becomes a permanent job
+Stand back far enough to see a whole panel at the [Corn Palace](https://cornpalace.com/149/Corn-Palace-History). Then look at the edge of a shape. The colors change where one ear of corn ends and the next one begins. Someone had to grow corn in those colors, someone had to draw the design, and someone had to fasten the ears to the wall. The city says Dakota Wesleyan students have designed murals through a partnership that began with the 2019 designs. That's one part of the job, not the whole crew.
 
-In May 1923 the trade paper *The Billboard* published a statement by W. H. King, the incoming manager: “The first Corn Palace was held in Mitchell in 1892.” King recalled a small frame structure and then a succession of buildings and additions. He describes the 1921 building and a program for which acts were booked through national entertainment networks. His statement is a period manager’s account in a trade paper. Its attendance boasts and construction cost are his claims. The paper shows how a palace decorated with crops also became a venue where somebody had to book performers, seat patrons and prepare the building for a season. [2]
+Mitchell started its harvest festival in 1892. The Palace you can walk into today is the third building, finished in 1921. It had to work as a hall as well as look like a harvest. The city says Mitchell hosted its first boys' state basketball tournament that winter. The photograph here is of an **earlier** palace, dated 1908 in the Library of Congress. Look past the crowd to the rows of shapes under the windows. The building changed; decorating a building with crops did not.
 
-### A design becomes a wall
-
-The operator describes a partnership with Dakota Wesleyan University dating from the 2019 designs. The published 2026 design sheet credits the university’s students and the Corn Palace Entertainment Board. The city’s description of its ordinary production year adds a different kind of labor: growers provide colored corn and other plant material, and crews replace the exterior scene. Across the city’s historical list, drought in 2007 and 2023 kept the previous themes in place. In 2021 the published record says only five murals were replaced. A changed mural records agriculture as well as an artistic decision. [3–5]
-
-### Oscar Howe’s name in the record
-
-South Dakota’s state profile dates Yanktonai Dakota artist Oscar Howe’s Corn Palace design work from 1948 through 1971. A later photographic survey gives 1948 through 1972. At this stage the sources identify his design role and its long duration. Year-by-year drawings and installation credits are needed to distinguish a design date from the display season and to recover more crew names. Howe’s career gives the design work a person. King’s account gives the venue a manager. The installer on a ladder still deserves a name. [2,6,8]
+Oscar Howe, a Yanktonai Dakota artist, designed the exterior murals for decades starting in 1948. His name is known; the full list of people who put the designs on the walls isn't. The city's [mural chronology](https://cornpalace.com/150/Corn-Palace-Murals) records years when the growers had the last word: drought left the 2022 circus theme in place in 2023. The wall is both a picture and a record of what the season made possible.
 
 ## 3. Then / now
 
-The frame building King recalled belonged to the first 1892 event. The photographic survey and architectural history identify the present building as the 1921 one, with domes and minarets added in 1937 according to SAH Archipedia. The facade carries changing art on a surviving venue. Read each image’s date before comparing it to the current facade. [2,6,9]
+The 1908 archive image predates the current building. The domes and minarets on the current building were later additions, not a reason to identify an old photo by silhouette alone. Use the city photo gallery to compare years.
 
 ## 4. What’s still there
 
-- **Public interior:** operator-designated visitor space at 604 North Main Street when open. Summer tours are a separate offering. [1]
-- **Public exterior view:** mural faces visible from lawful, open public sidewalks. Exact sightlines, snow clearance and work barriers need an on-site check. [1,3]
-- **Not a visitor area:** active installation areas, staff access and backstage. [1,3]
+A working auditorium and a publicly visitable hall at the operator’s posted times; seasonal guided tours are separate. The exterior panels can be seen from open public sidewalks. Installation areas and backstage aren't part of the visit.
 
 ## 5. Trip-shaped stop progression
 
-1. Read King’s two building milestones before looking at the facade or a dated photograph. [2]
-2. From open public ground, compare the permanent building outline with the changing material. Visit the admitted public interpretation if open. [1,3,9]
-3. **Story landing — the building stays and the picture has to grow again.** Read the city’s note that drought held the same theme in 2023, then look at the scale of the current facade. During a closure use the dated design sheet and photographs remotely. [4,5,7]
+Look at one panel from across the street where safe, then look at the edge of one color from an open sidewalk. Inside, if open, compare the finished wall with the display about the making of it. If your visit falls during a seasonal closure, use the city's mural chronology or gallery rather than assuming the building will open.
 
 ## 6. Honest gaps and conflicting dates
 
-- The operator page’s all-week banner conflicts with its November–December and January–April blocks. Use the detailed Mon–Sat schedule. Thanksgiving is November 26, 2026. The posted policy also closes Christmas and New Year’s Day. [1]
-- The tourism listing describes approximately 20 workers and seven murals as a general pattern. A September 2025 news account reports a nine-mural contract for the 2026 theme. These differ in scope and date. The announcement does not establish final completion or the display present on this visit. [10,11]
-- State biography ends Howe’s run in 1971, while the photographic survey ends it in 1972. No individual installation payroll or complete run of signed designs was inspected. [6,8]
+The operator's Howe profile gives 1971 as his last year; the state historical society's photographic survey gives 1972. This story uses neither as an exact end date. It does not claim a final panel total for the current display or a roster of installers. The archival caption's bushel count has not been independently verified.
 
 ## 7. Photo record
 
-- *The Billboard*, May 26, 1923, printed p. 84, presents a decorated facade, a crowd and an inset portrait of King. Period reproduction inspected. [2]
-- State Archives Davison County guide lists 1939 image H92-053 and 1908 image H99-196. The archive frames were not inspected. [7]
-- Indiana University catalogs a 1930 Howard Collection view as VAD9735-000318. Direct repository fetch returned HTTP 401. No image inspection claimed. The 1923 and later Library of Congress records do not establish a verified public repeat position. No Photo Point. [12,13]
+First photo for review: an earlier Mitchell Corn Palace, 1908 per Library of Congress item 2005696050, George Grantham Bain Collection. It shows the decorated facade and festival crowd, not the entrance or the building now on the public route. Original monochrome scan, no reconstruction or crops. The 2000 street view of the post-1921 building is reference only: the photographer's own license is documented, but independent rights for the prominent mural artwork are not established in that item. No photo-point coordinates inferred.
 
 ## 8. Candidate finds
 
-Conditional photo find for field review: a finished panel edge showing the plant material and masonry in one frame from lawful public sidewalk. Check permissions, standing room and visibility in the field before activation.
+See the material at the edge of a panel only from an open public sidewalk. No new photo point or coordinates.
 
 ## 9. Source list
 
@@ -65,6 +49,8 @@ Conditional photo find for field review: a finished panel edge showing the plant
 11. Mitchell Now, September 4, 2025 installation contract report. https://mitchellnow.com/news/236632-mitchell-hires-contractor-for-corn-palace-mural-installation/
 12. IU, Roy W. Howard image record, indexed only; direct fetch HTTP 401. https://digitalcollections.iu.edu/concern/images/tm70n4503?locale=en
 13. Library of Congress, 2009 Carol M. Highsmith image. https://www.loc.gov/resource/highsm.04559/
+14. Library of Congress, 1908 predecessor, LCCN2005696050. https://www.loc.gov/item/2005696050/
+15. City operator Oscar Howe profile. https://cornpalace.com/DocumentCenter/View/885/Oscar-Howe?bidId=
 
 ## 10. Locator record
 

@@ -1,65 +1,66 @@
-# Burlington Depot, Beatrice, the station the Burlington built for itself alone
+# Burlington Depot, Beatrice: A station of its own
 
 Labeled research draft · On Old Ground · Nebraska · Gage County · December 2, 2026 Pacific
 
 ## 1. Trip gate
 
-The visit is a single railroad building at 118 Court Street in Beatrice: the Burlington Passenger and Freight Station, built 1906 for the Chicago, Burlington & Quincy Railroad and now the Gage County Historical Society's museum. It is a two-story brick station of 116 by 27 feet in the Neo-Classical Revival manner, with covered platforms and pavilions at both ends. This entry compiles to the depot as its National Register record (NRIS 75001092) documents it — one of the earliest listings in this wave, entered May 2, 1975.
-
-**Trip gate:** Go for a small-city station built as a one-off — not a stock plan — where a president's whistle-stop crowd of 12,000 once stood on the platform.
+At Second and Court streets in Beatrice, the old Burlington depot is now the Gage County Historical Society museum. From the street, look for the tall center section and the low wings. That difference in height tells you where passengers came in and where the work of getting them and their luggage onto trains spread out along the platform. Check the museum’s published hours before going inside.
 
 ## 2. Story
 
-Beatrice's railroads arrived early: the Crete–Beatrice line opened in December 1871, and by 1884 the town was a junction of three Wymore Division subdivisions. The 1890s were the heyday, with the Burlington, the Union Pacific and the Rock Island all in town. The first depot, a frame building of the early 1870s, was replaced in 1905–06 by this station — and the Burlington built it for itself alone, after negotiations for a union station with the Union Pacific stalled.
+For a time, the Burlington’s passengers in Beatrice went to a station the railroad shared with Union Pacific. The companies discussed a permanent station together, but the agreement didn’t come through. When the Burlington opened its own depot in 1906, it put the entrance under a canopy facing the street. Travelers could get out of a carriage under cover before walking into the two-story center of the building.
 
-The building cost $35,000, $5,000 over estimate: Omaha pressed brick with Bedford stone trim, a slate roof, tile floors and red oak trim. Its plan is the classic division of its era — a two-story central entrance element, men's and women's waiting areas, covered platforms with pavilions at each end, the baggage pavilion to the north and a dining pavilion to the south, and a porte-cochere at the street entrance. It was designed by W. T. Krausch with the Burlington's own architects and is not a stock plan — the nomination records it as unique on the Burlington's Nebraska lines. On October 1, 1908, President William Howard Taft's whistle-stop drew a crowd of about 12,000 to it. The dining pavilion came off after the 1930s decline, and the last Burlington passenger run left in February 1962. In March 1973 the railroad leased the station to the Gage County Historical Society at a nominal fee, and it has been a museum since. Significance is recorded under Architecture, Commerce and Transportation.
+There was no single waiting room. The plan separated men’s and women’s waiting areas. Outside, a covered platform tied the station together, with a baggage pavilion on the north end and a dining pavilion on the south. The railroad had to move bags and serve meals while passengers waited, and the building gave each of those jobs a place. The nomination credits W. T. Krausch and the Burlington’s architects and calls the design unique on its Nebraska lines. It went $5,000 over its $30,000 estimate.
+
+When passenger business declined, the dining pavilion came down. The last Burlington passenger train departed in February 1962, but the railroad continued to use the building for freight. In 1973, the historical society leased the depot. The people coming through the doors were no longer there to catch a train. They came to see what others in Gage County had kept.
+
+The street still gives you a good view of the entrance. The next thing to look for is where the low roofs meet the high center: the station was built not just to give people a place to wait, but to keep several kinds of work going at once.
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry shows the station in 1974, the year before listing: the south and east facades with the main passenger porte-cochere, a period pickup at the drive — the building in its railroad afterlife, two years into the historical society's lease. The nomination's case is the building's intactness as a one-off design. Later change is outside this record.
+The National Register file records the depot’s passenger layout and the loss of its dining pavilion. The 2012 photograph shows the later museum exterior from the southeast. The red caboose at left is separate from the station building. The museum is still identified by its operator at the Second and Court corner; the photo documents 2012, not current condition or hours.
 
 ## 4. Surviving features and access
 
 | | |
 | --- | --- |
 | Stable site name | Burlington Passenger and Freight Station (Burlington Depot), Beatrice |
-| Street address | 118 Court Street |
+| Street address | 101 N. Second Street (museum); 118 Court Street (nomination) |
 | Town | Beatrice |
 | County | Gage |
-| Present use | Gage County Historical Society museum (as nominated) |
-| What survives | The 1906 station: two-story central entrance element, men's and women's waiting areas, covered platforms with pavilions (baggage pavilion north; the south dining pavilion was removed after the 1930s decline), porte-cochere, Omaha pressed brick, Bedford stone trim, slate roof, tile floors, red oak trim |
+| Present use | Gage County Historical Society museum |
+| What survives | The 1906 station: two-story central entrance element, men's and women's waiting areas, covered platform features (the original south dining pavilion was removed), porte-cochere, Omaha pressed brick, Bedford stone trim, slate roof, tile floors, red oak trim |
 | Coordinate source and scope | The nomination form prints the site at 40°15′59″N, 96°45′09″W; the locator below converts the form's own figures. The parcel is less than one acre at 118 Court Street. |
 
 ## 5. Public progression
 
-- Approach from Court Street through the porte-cochere, the passengers' own entrance.
-- Walk the platform side for the two pavilions and the building's 116-foot length.
-- Finish inside if the museum is open: the waiting rooms are the plan the nomination describes.
+- Start with the view from public ground at Second and Court. The covered street entrance is the feature to pick out.
+- Compare the low wings and the two-story center without entering closed platform or track areas.
+- If the museum is open, use its designated entrance and look for the way the former passenger rooms fit together.
 
 ## 6. Gaps and conflicts
 
-- **The south dining pavilion does not survive** — removed after the 1930s decline, as the nomination records. Descriptions of the station as complete at both ends are outside this record.
-- **The 1975 record is a datasheet-era form** (Form 10-300 with Form 10-301a photograph forms), thinner than a modern nomination; where it is silent, this entry is silent.
-- The record's common name is "Burlington Northern Depot"; the historic name on the form is Burlington Passenger and Freight Station. Both are the same building at 118 Court Street.
+- The nomination identifies the property at 118 Court Street; the museum uses its public Second Street address for the same building.
+- The local accounts disagree on the year of Taft’s whistle-stop. No date, crowd size, or claim that he was already president is needed here.
+- The 1974 nomination photograph is useful evidence of the building’s condition at the time, but the form credits the Nebraska State Historical Society. Hosting by NPS alone does not establish reuse rights. Use the separately licensed modern photo as the first image.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** The Burlington station from the southeast in 1974: the south and east facades with the main passenger porte-cochere at the left, the two-story central block lettered for the Burlington Passenger & Freight Station, a period pickup parked at the drive. The frame is photograph 2 of 3 on the National Register property photograph forms for the Burlington Depot (NRIS 75001092), held by the National Park Service at NPGallery.
+Burlington depot from the southeast, March 12, 2012. Photograph by Ammodramus, CC0 1.0. The photo shows the former station in museum use. It does not show the depot in railroad service.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 75001092 — https://npgallery.nps.gov/AssetDetail/NRIS/75001092 (photo set PDF: https://npgallery.nps.gov/GetAsset/8887c26d-b4d0-4c53-901b-d2119903529e)
-- Photographer: Nebraska State Historical Society (photo credit as printed on the photograph form)
-- Date, as the record supports it: Dated by the property photograph form: 1974, Nebraska State Historical Society; negative filed at the Nebraska State Historical Society; the form describes the view as the south and east facades showing the main passenger porte-cochere (photograph 2 of 3).
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `ne-beatrice-burlington-depot-1c8dcf29a4.webp` — 1024 × 985 px, 96,712 bytes, SHA-256 1c8dcf29a44e3734622a30da137d13f7013161629a3a5bc2e934bfe12e5d5b5b.
-- Print credit: Nebraska State Historical Society, 1974. National Park Service, NPGallery — National Register property photograph forms for the Burlington Depot, Beatrice (NRIS 75001092).
+- [Exact photograph and author’s dedication](https://commons.wikimedia.org/w/index.php?title=File:Beatrice,_Nebraska_Burlington_depot_from_SE_1.JPG&oldid=1083138488)
+- [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)
+- Display file: `ne-beatrice-burlington-depot-e1b2b57481.webp`, 1600 × 615, SHA-256 `e1b2b57481b41ab34539b58b4d20600f25c2456ec49530ae2697aec94724b5e8`. Resized and encoded as WebP; no crop or content edits.
 
 ## 8. Optional observations
 
-Union stations were the era's civic fashion, and Beatrice almost had one. The Burlington's refusal is the reason this building exists in this form — a single railroad's architecture, argued in brick and Bedford stone, instead of a compromise.
+Pick out the street canopy before you look for the platform. The places where a traveler arrived and boarded were on different sides of the building.
 
 ## 9. Sources
 
-- National Register Nomination, Burlington Passenger and Freight Station (Burlington Northern Depot), NRIS 75001092 — National Park Service, NPGallery, with the property photograph forms (3 photographs, Nebraska State Historical Society, 1974). Listed May 2, 1975.
+- [National Register record, Burlington Depot, NRIS 75001092](https://npgallery.nps.gov/AssetDetail/NRIS/75001092): station plan, construction and rail service.
+- [Gage County Historical Society, museum locations](https://gagecountyhistory.org/our-locations): current museum identity, public access and lease history.
+- [Main Street Beatrice historical marker guide](https://mainstreetbeatrice.org/wp-content/uploads/2022/07/Historical-Markers-Walking-Tour.pdf#page=3): opening, freight reuse and museum lease.
 
 ## 10. Structured locator
 
@@ -71,6 +72,6 @@ Union stations were the era's civic fashion, and Beatrice almost had one. The Bu
 | Latitude | 40.26639 |
 | Longitude | -96.75250 |
 | Stable site name | Burlington Passenger and Freight Station (Burlington Depot), Beatrice |
-| Current site or collection | Gage County Historical Society, 118 Court Street, Beatrice |
+| Current site or collection | Gage County Historical Society museum, Second and Court, Beatrice |
 | Route or collection grouping | Central Plains wave — Burlington depots of Nebraska |
 | Search lead | Desk source pack, Central Plains, December 1, 2026; NPGallery NRIS 75001092 |

@@ -1,76 +1,69 @@
-**Trip gate · checked November 20, 2026 Pacific:** Crookston’s Central Park green space, Central Park Drive, is the public exterior reading anchor only when its signed day-use approach is open and safely passable. The city’s 2026 campground season ended in late September; November day-use road and path conditions are unverified. No campsite, riverbank, beet field or factory access. If uncertain, read off site. [1–3]
+# Work and a place to stay: Crookston’s beet families
 
-## 2 · Story — When work and a place to live arrived on different schedules
+## 1. Start at Central Park
 
-In October 1937, federal photographer Russell Lee made a picture of two people near Crookston. The two sit on the edge of a bed. A small bird rests in the man’s hand. A window and a shelf fit into the room behind them. The Library of Congress identifies them as newly married beet workers and preserves a note allowing that they may be Mexican or Mexican American. Their names and the location of that room are unverified. Five years before the United States and Mexico formalized a wartime labor agreement, the subjects already had a domestic life here, within a regional industry a photographer had come to record. [4–6]
+In June 1992, a Minnesota Public Radio reporter found a family cooking at picnic tables in Crookston’s Central Park. Two women were making tortillas and another was cooking. The family had traveled from southwestern Texas hoping to work in the beet fields. They were still waiting to hear when they could start, and they hadn’t found a place to rent. A picnic table could serve as a kitchen for an afternoon. It didn’t solve where everyone would sleep when the weather turned. [1]
 
-In 1992, Minnesota Public Radio’s Mark Zdechlik reported from Crookston as migrant families arrived to look for jobs and housing. An independent read of the publisher’s machine transcript identifies Armando Cuellar as a former migrant worker helping match workers and growers. Cuellar’s words in that transcript are “It depends on how the chemical applications work.” He was explaining why the amount of available work was uncertain. The quotation is from the publisher’s transcript, which warns of automatic-transcription errors; the audio has not been independently heard in this pass. [7]
+Central Park, off **Central Park Drive in Crookston, Minnesota**, is the place to read that story. The city lists public green space and a separate seasonal campground. Visit only from the signed public day-use approach when it is open and passable. The city gave a late-September end for the 2026 camping season; that does not establish winter day-use access. If the approach is closed or uncertain, read and listen from elsewhere. This stop does not go to a campsite, riverbank, field or factory. [2, 3]
 
-The report documents different accounts of who should provide housing. American Crystal’s office disclaimed a role with migrant workers, according to Zdechlik. The growers’ association director described steps some growers were taking, acknowledged shared responsibility and said some people arrived for whom growers had no work. Sister Justina Violet, who ran a shelter, argued that fields and factory depended on these workers and that workers should be housed. Proposed seasonal housing in the report was a plan contingent on funding. Its completion is unverified here. [7]
+## 2. Two things a family needed
 
-Ken Mendez, in a published 2024 interview, remembers his parents’ different routes into the region. His father came from Mexico to East Grand Forks in 1927. His mother arrived from Texas in the 1940s and helped welcome returning families. “When the families came up, they generally always seemed to stop at her house.” Mendez uses a family house to explain the social network behind the seasonal work. The identities of Lee’s subjects are a separate unresolved question. [4,8]
+Fifty-five years before the radio report, Russell Lee photographed two beet workers sitting on the edge of a bed near Crookston. A small bird is in the man's hand. The woman turns toward him. A window, a shelf and belongings crowd the wood-lined room. The Library of Congress caption identifies the couple as newly married; its catalog notes that they may be Mexican or Mexican American. The caption gives us a place near Crookston and the month, October 1937. It does not give their names or an address. It is a picture of a home at that moment, not a photograph of two people at their jobs. [4]
 
-## 3 · Then / now
+Lee’s assignment took him through Polk County during the harvest. Other photographs in the Library’s group record show workers in northern Minnesota fields, and the University of Minnesota Crookston later exhibited pictures from that body of work. One way to read the bedroom photograph is beside the field pictures: the people who harvested a crop also had to make a place to live. The photograph does not say how the couple found the room, who owned it, or what the harvest paid. It predates the 1942 wartime labor agreement between the United States and Mexico. It cannot show the couple arriving under that later agreement. [4–7]
 
-Then, crews worked beet fields, families had to find places to stay and local processors handled the crop. American Crystal dates dedication of its Crookston factory to 1954, later than Lee’s picture. Central Park is the public green-space anchor and is also named in the 1992 report as a place where families camped. The reported campsites and the 1937 photographed room have no verified visitor locations. The city now operates a separately scheduled campground there. [1–4,7,9]
+At Central Park in 1992, families were solving those same two practical questions, where to work and where to stay, under different circumstances. In the report, a woman explains that they may be working in another two weeks. In the meantime they’ll look in other towns for a house or apartment. Some relatives sleep in a screen shelter; others use a car. The reporter describes the cooking, washing and sleeping arrangements as work in their own right. The published transcript varies the spelling of the speaker’s name, so this account does not resolve it from the automatic text. [1]
 
-## 4 · Surviving features and access
+There’s another voice worth hearing in that report. Armando Cuellar, who had been a migrant worker himself, was helping match workers with growers at the Crookston job service office. He couldn't say how much work would be available. Growers were getting different results with their chemical applications, he explained, and it would take time to see what they needed. A family could already be in town before a grower knew whether to hire them. For someone living out of a car, two weeks was not a small interval. [1]
 
-| Historic location or feature | Lawful physical anchor and boundary |
-|---|---|
-| Central Park as named in the 1992 report. | **Public exterior when conditions permit.** Drive to a signed lawful day-use parking area from Central Park Drive, then use only the open interior green-space edge or short signed park approach. Turn back if the road or path is closed or slippery. The visitor anchor is general park space. [1–3,7] |
-| Locations of families' camps, private housing and Lee’s photographed room. | **Unresolved and excluded.** No search for a family campsite, modern campground pitch or household is part of a visit. [2,4,7–8] |
-| Fields and Crookston processing works. | **No public approach in this draft.** Research scope only. Stay away from fields, private yards, factory drives, loading areas and river access. [1,9–11] |
+The people Zdechlik interviewed did not agree about who should make housing available. Mark Weber of the growers’ association described some growers renting apartments for workers and trying to improve on-farm housing. Sister Justina Violet, who ran a shelter, argued that an industry that relied on field labor owed workers decent places to stay. The report describes a proposed seasonal housing development, contingent on funding. It doesn’t tell us whether the proposal was built. It does let us hear how a decision about who should pay looked from a shelter, a growers’ association and a family’s temporary kitchen. [1]
 
-## 5 · Trip progression
+Ken Mendez remembered another kind of arrival. In a 2024 MPR interview he said his father came from Mexico to East Grand Forks in 1927 and his mother came from Texas in the 1940s. When families returned to the valley, he recalled, they often stopped at his mother’s house. A house could be a place where people knew somebody when they first got to town. That is the Mendez family's recollection, not a way to identify the people in Lee's photograph. Set alongside the 1992 report, it adds something the argument about housing can miss: families were already helping each other find their footing. [8]
 
-Read away from camping areas, in the ordinary public green space if open. Start with the date of Lee’s frame and the later date of the factory. Read Cuellar and Mendez together. **Story landing — Somewhere for the family to stay.** Consider why having work lined up and having a place to stay were two different problems. The park visit is quiet witness only. Weather or access uncertainty moves the whole reading off site. [1–4,7–9]
+## 3. Then and now
 
-## 6 · Gaps and conflicts
+Central Park is named in the 1992 report and still appears in the city’s parks directory. Its present recreation and camping facilities are not evidence of where a family set up in 1992. Look at the public park as a whole. There is nothing to gain by trying to match a present campsite to a particular family. [1–3]
 
-- MPR’s 1992 story gives a broad regional arrival estimate and explicitly notes uncertainty. It cannot give a Crookston family count. The named parties disagree about responsibility and the availability of work, and the article preserves their distinct views. [7]
-- The city prints dates for camping, while its park directory lists day-use amenities without a verified November access statement. Winter approach, signs and footing need a field check. No camp or museum appointment is offered as a seasonal fallback. [1–3]
-- The MPR web-reader attempt returned a DisabledError; the original publisher HTML and machine transcript were subsequently obtained directly. Audio and housing-project completion were not verified. MSUM's S4868 locates growers' papers and oral-history descriptions; original interviews and payrolls were not obtained. [7,10–11]
-- The mirror displays January 1, 1937 as a date. LOC identifies October 1937. Use the repository’s month, no day, and preserve the discrepancy. No identities, parcel or probable campsite are inferred from the picture. [4,12]
+The photograph comes from the 1937 harvest near Crookston, not from the park. American Crystal dates dedication of its Crookston factory to 1954. It would put the story backwards to use that factory as the setting for Lee’s photograph. The public stop is the park, where there is a documented connection to the later account. Private houses, crop ground and the factory are not stops. [1, 4, 9]
 
-## 7 · Historical photo records
+## 4. What you can see
 
-**Photo adoption candidate for independent QC.** Library of Congress, Prints & Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives. Item 2017780835, reproduction LC-USF34-030842-D; Russell Lee, October 1937. Federal FSA commission corroborated by the parent lot. LOC rights advisory: no known restrictions. Direct item and JSON endpoints returned HTTP 403 to the local reader. The catalog metadata was available through the indexed LOC record and pixels were inspected in the linked display copy. The frame shows two people seated together inside a small wood-lined room, a bird held in one person’s palm, a bed, window and shelf. It is an actual Crookston-area historical interior, representative only of the regional labor story on this page and unrelated to the public stop. Exact credit: “Library of Congress, Prints & Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives,” Russell Lee, October 1937, 2017780835 / LC-USF34-030842-D. No verified modern frame or Photo Point. [4–5,12]
+On an open day, see the public green space the city lists along Central Park Drive. This account does not identify the 1992 picnic tables or any object used by the people in the report. No visit depends on a campground booking, a specific remnant or a museum exhibit. Use only the posted public approach; don’t continue into campsites, private ground or river access areas to follow the story. [2, 3]
 
-## 8 · Optional photo tags
+## 5. A short reading at the park
 
-Quiet witness stop. No participant photo tags or contribution requirement.
+Look at Lee’s photograph, then read the part of the radio story where the family talks about finding an apartment. In the photograph, two people have gathered their things in a room. In the report, a family was still looking for one. The two accounts are separated by decades and don’t describe the same people or the same arrangements. What they have in common is a question that's easy to leave out of a history of crops and factories: when the day’s work is over, where does the family go? [1, 4]
 
-## 9 · Sources
+## 6. What the sources leave open
 
-1. https://www.cityofcrookstonmn.gov/263/Parks
-2. https://cityofcrookstonmn.gov/390/Central-Park-Campground
-3. https://www.cityofcrookstonmn.gov/265/Trails-Nature-Amenities
-4. https://www.loc.gov/item/2017780835/
-5. https://www.loc.gov/item/2004678127/
-6. https://storage.googleapis.com/mnhs-org-support/mn_history_articles/58/v58i04p196-209.pdf
-7. https://archive.mpr.org/stories/1992/06/09/questions-for-migrants-arriving-in-crookston-area
-8. https://www.mprnews.org/story/2024/10/01/red-river-valley-man-preserves-legacy-of-hispanic-migrant-workers-who-settled-there
-9. https://www.crystalsugar.com/about-our-cooperative/history/
-10. https://www.mnstate.edu/library/university-archives/northwest-mn/collections/s4868
-11. https://www.mnstate.edu/library/university-archives/northwest-mn/collections/s4963
-12. https://picryl.com/media/newly-married-mexican-couple-beet-workers-near-crookston-minnesota
+- The photo record does not identify the couple, exact room or day. Use October 1937, not a mirror’s January placeholder. [4]
+- The 1992 report gives conflicting perspectives and an uncertain regional estimate. It cannot establish a Crookston head count or the fate of the housing proposal. The published transcript was read; unclear names were not resolved against the audio. [1]
+- The city’s park listing and camping page do not prove winter footing, an open gate or a specific accessible route on the day of a visit. [2, 3]
 
-## 10 · Locator
+## 7. Photograph
 
-| Field | Value |
-|---|---|
-| Stable site name | Crookston sugar-beet workers, interpreted at Central Park public green space |
-| Town | Crookston |
-| Public anchor | Central Park public green space |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | MSUM Northwest Minnesota Historical Center S4868 and S4963; LOC item 2017780835 |
-| Official register listing URL | |
-| Governing CFR/agency specification | |
-| Official manager/operator | City of Crookston (public park) |
+**Newly married beet workers near Crookston, October 1937.** A couple sit on the edge of a bed; the man holds a small bird. This is not Central Park or the family in the 1992 report. Photograph by Russell Lee. Credit: Library of Congress, Prints & Photographs Division, Farm Security Administration/Office of War Information Black-and-White Negatives, [item 2017780835](https://www.loc.gov/item/2017780835/), LC-USF34-030842-D. The item has no known restrictions and the collection is identified as public domain. The display copy is a full-frame WebP conversion of the Library’s service JPEG. [4]
+
+## 8. Optional observation
+
+Pick one detail in the picture that has nothing to do with beets. Start with the bird, the shelf or the window. What can you see for yourself, and what do you know only because the caption says it? There is no field search, photo assignment or location sharing.
+
+## 9. Sources
+
+1. [Mark Zdechlik, Minnesota Public Radio, June 9, 1992](https://archive.mpr.org/stories/1992/06/09/questions-for-migrants-arriving-in-crookston-area), report and published transcript.
+2. [City of Crookston parks directory](https://www.cityofcrookstonmn.gov/263/Parks), Central Park listing and attached map link.
+3. [City of Crookston, Central Park Campground](https://www.crookston.mn.us/390/Central-Park-Campground), 2026 season notice; not a day-use schedule.
+4. [Library of Congress, Russell Lee, item 2017780835](https://www.loc.gov/item/2017780835/), caption, rights and source image.
+5. [Library of Congress, Lee photograph group LOT 1137](https://www.loc.gov/item/2004678127/), 1937 fieldwork and regional context.
+6. [University of Minnesota Crookston, Stories of 1937 Sugar Beet Harvest](https://crk.umn.edu/news/stories-1937-sugar-beet-harvest-through-lens-photographer-russell-lee), scope of the 2019 exhibition; not a current exhibit listing.
+7. [Jim Norris, Bargaining for Beets](https://storage.googleapis.com/mnhs-org-support/mn_history_articles/58/v58i04p196-209.pdf), Minnesota Historical Society, wartime agreement and regional labor history.
+8. [Ken Mendez interview, MPR News, October 1, 2024](https://www.mprnews.org/story/2024/10/01/red-river-valley-man-preserves-legacy-of-hispanic-migrant-workers-who-settled-there), family recollection.
+9. [American Crystal Sugar Company: history](https://www.crystalsugar.com/about-our-cooperative/history/), Crookston factory date.
+
+## 10. Locator
+
+- Existing catalog slug: `MN-crookston-sugar-beet-workers`.
+- Public anchor: Central Park green space, Central Park Drive, Crookston, Polk County, Minnesota.
+- Approximate park reference: **47.773801, −96.601142**, rounded from the destination embedded in the city park directory’s map link. Not an access, campsite, family or photograph coordinate. No navigation change. [2]
+- Operator: City of Crookston. [2, 3]
+- Photograph: Library of Congress 2017780835 / LC-USF34-030842-D, LOT 1137.

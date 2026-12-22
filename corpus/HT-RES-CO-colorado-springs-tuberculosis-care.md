@@ -16,15 +16,13 @@ Winter weather, travel conditions and a particular day's unexpected closures wer
 
 ## 2. The story
 
-**One-minute hook:** in 1901, a Colorado Springs physician wrote not to a patient but to colleagues a century in the future. He thought the ordinary details of a working day might interest them more than a grand medical history.
+Charles Fox Gardiner made his calls in a two-wheeled horse-drawn gig. He had ridden horseback when he first came to Colorado Springs in 1887. By 1901, a few physicians had motor carriages, but the horse still carried him across a town he described as seldom taking him far from home. He wrote these details on August 3, 1901, for physicians who would read his letter a hundred years later. [3]
 
-**Charles Fox Gardiner's August 3, 1901 letter**, publicly transcribed by Colorado College Special Collections as **Century Chest transcription 62**, describes combining professional calls, reading, writing, family time and participation in a medical society. His daily work and social life occupied the same town, rather than separate worlds. [3]
+After lunch he saw people at home until four. Then he might go out on calls again, or take a drive with his wife. He usually studied from ten until midnight. Once a month the county medical society met to read and discuss papers. The letter gives us the timetable of one physician, in his own words, not everyone’s working day. [3]
 
-Near the close he asks his imagined future readers to remember **“that we did our best as you are doing.”** [3] This is a short written firsthand voice from a care worker, not a recording or a statement this dossier endorses about medical effectiveness.
+The Pioneers Museum’s account of nurse Florence Standish gives another way into the story. Its curator describes the work of supervising an institution and raising a family, and quotes an invitation Standish received to lead a facility in 1918. It is a different kind of source: a curator’s account with a letter quoted inside it, not a full account from Standish herself. These two records leave other people, including many nurses, domestic workers and the people receiving care, outside the frame. [3,5]
 
-**Original interpretation:** the letter creates an unusually useful distance. We can recognize a person's desire to do worthwhile work without adopting the assumptions of his era. Sympathy and criticism are not opposites. A historical worker can be sincere, socially situated and limited in knowledge at the same time.
-
-His account is also not everybody's Colorado Springs. The writer describes a professional's own routines and social circle. It cannot stand in for nurses, domestic workers, poorer households or the people receiving care. Reading for what is absent matters as much as reading his confident account of the day.
+Gardiner expected later physicians to see what his generation had missed. He asked them to remember “that we did our best as you are doing.” At the museum, listen for whose day gets described in that much detail, and whose work has to be pieced together from what survived. [3,4]
 
 ## 3. Then / now
 
@@ -68,19 +66,9 @@ The original Hoagland letter, a firsthand Standish narrative, exact exhibition i
 
 ## 7. Photo record
 
-**Photo Point (APPROXIMATE):**
+**Colorado Springs Pioneers Museum in the former El Paso County Courthouse, April 27, 2018.** This is the public reading anchor today, not a clinical site, an interior exhibit, or a historical photograph of Gardiner or Standish. ForgottenColorado, own work, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized to WebP without cropping and under the same license. [1,6]
 
-Historical image candidate: Florence Standish in U.S. Army uniform, captioned **circa 1918** on the curator's article. [5]
-
-Creator:
-
-Archive image ID:
-
-Rights/reproduction permission:
-
-Caption read; image not visually inspected, downloaded or licensed. No patient images are selected. No historic camera position, clinical location or then/now pair is claimed. A later photograph of the public museum would document today's interpretation, not the original workplace.
-
-The museum archive provides a photo-order and licensing process, which makes rights a separate inquiry rather than an automatic consequence of online display. [2] No form was submitted. The college transcript's availability similarly does not grant a license to reuse manuscript images.
+The curator’s circa-1918 Standish portrait remains a separate research lead; reuse rights have not been established. No patient image, historical camera position, Photo Point or any nonpublic route is supplied. [5]
 
 ## 8. Candidate finds
 
@@ -103,6 +91,8 @@ Reflection prompt: What does a worker's account tell us about a community, and w
 [4] CSPM, City of Sunshine: operator-published exhibition description; no installation inspection. https://www.cspm.org/exhibits/city-of-sunshine/
 
 [5] Leah Davis Witherow, CSPM, Caring for Tubercular Invalids: Florence Standish R.N.; curator's historical account and portrait caption. https://www.cspm.org/articles/florence-standish/
+
+[6] ForgottenColorado, Historic El Paso County Courthouse in Colorado Springs, Colorado, April 27, 2018. Photographer’s own work and item-level CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Historic_El_Paso_County_Courthouse_in_Colorado_Springs,_Colorado.jpg
 
 ## 10. Locator record
 

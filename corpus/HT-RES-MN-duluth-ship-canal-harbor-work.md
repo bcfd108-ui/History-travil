@@ -1,16 +1,22 @@
-**Trip gate · checked November 20, 2026 Pacific:** The Army Corps’ visitor-center partner lists the Lake Superior Maritime Visitor Center interior Thursday–Monday, 10 a.m.–5 p.m., and public grounds at 600 Canal Park Drive. Use only the open museum-side grounds in safe weather. Omit the exterior during ice, heavy spray or posted closures. [1–2]
+**Trip gate:** Start on the public grounds at the Lake Superior Maritime Visitor Center, 600 Canal Park Drive. Check the Army Corps' current hours before going if you want to see the exhibits. Watch from the museum side, where open. Stay off the pier decks and behind posted barriers; skip the outside visit if ice, heavy spray, or a closure makes it impractical. [1–2,10]
 
-## 2 · Story — What the dredger left for the shovels
+## 2 · Story — The last strip of gravel
 
-From the museum bank a ship appears to follow a remarkably simple line between pier heads. That line had to be invented. Before the cut, the bay’s natural entrance favored Superior on the Wisconsin side. The federal engineering record documents a local canal built by Duluth and railroad interests while the federal government was beginning separate harbor improvements. Work began in the fall of 1870. The survey gives a city-and-railroad project cost of $43,791.84, to be read as its reported cost. [3]
+Stand by the visitor center and look between the two pier heads toward Lake Superior. A ship can come straight in from the lake and, a short distance later, be inside the harbor. The land did not always make that trip possible. Minnesota Point separated Superior Bay from the open lake. The bay already had a natural entrance toward Superior, Wisconsin. Opening another entrance on the Duluth side would give Duluth a far more direct way to move cargo between the railroad and the lake. It would also change what was at stake for both towns each time somebody spent money improving the harbor. [2–4]
 
-In spring 1871, according to MNHS, frozen gravel stalled the steam dredger near the lakeshore. Residents worked by hand at the last obstruction, and water flowing from the bay helped enlarge the opening. The engineering survey reproduces the later story of April 30: “Every citizen of Duluth was called out with shovels and picks.” The quotation is the tradition reported by HAER. The known fall excavation and steam machinery put that sentence in perspective. MNHS points to Jerome Eugene Cooley’s 1925 reminiscences for the embellished injunction story. The first boat is generally identified by MNHS as the little steam tug *Frank C. Fero*, May 6. [3–4]
+The work had been talked about for years. The steam dredger did not arrive in spring 1871 to dig the whole thing in a few days. Excavation had started the previous fall. The engineering survey separates the locally backed canal from the federal government's early harbor work and gives the city-and-railroad job a reported cost of just under $44,000. By the end of April the excavation was close to the lake. Then, according to the Minnesota Historical Society, frozen gravel stopped the dredger near the shore. Looking down the length of the completed channel today, it is easy to miss what that meant. The workers had come nearly all the way through the point, and the part still standing between them and the lake was right in front of them. [3–4]
 
-The court date matters. HAER gives June 13 for the injunction, when the cut already carried water. Dredging and disputes about how the cut affected Superior continued. Federal navigation engineering later made the channel with its hard-sided edges that a visitor sees today. The cut also interrupted the road connection to Minnesota Point. The Detroit Publishing Company catalog dates an early bridge view to 1905, decades before the present vertical-lift operation. At the visitor center, a scale model or pilothouse replica helps put the deck crew’s problem alongside the engineers’ problem. [1,3–6]
+People went in with hand tools and worked on the last obstruction. The opening did not have to be dug at its full eventual width for water to start moving through. Once the cut admitted a flow from the bay toward the lake, that flow helped widen and deepen the first passage. The little tug *Frank C. Fero* is generally credited with taking the first boat through on May 6. Picture that tug, not a modern ore carrier. A narrow first passage could prove that water and a vessel could get through; it did not provide the canal, piers, lights and crossing equipment you see now. The later work of enlarging and protecting the entrance would go on. [3–4]
+
+The story Duluth told itself later put shovels in nearly everybody's hands and an officer on a train to enforce an order before they could finish. Residents did work by hand. The official dates do not support that particular race. The federal study puts the injunction on June 13, after the opening and the reported first passage. The Historical Society traces the more dramatic version in print to Jerome Eugene Cooley's 1925 recollections. There's a better story in the distinction. A machine did most of an excavation that took months. People finished a difficult piece of it by hand. A new connection that mattered to a town grew out of both kinds of work. [3–4]
+
+Getting boats through made another ordinary trip harder. Cutting the point interrupted the land connection across it. Look at the circa-1905 photograph from the Detroit Publishing Company and compare its crossing with what is overhead today. The high span in that photograph serves a transporter bridge: people and vehicles crossed in a suspended car, not on a roadway lifted as a unit. The present lift bridge answers the same question with a different machine. Until you look at the old picture it is possible to think only about the ships. The people who still had to get to the other side of the cut were part of the story too. [3,5]
 
 ## 3 · Then / now
 
-Then, a steam dredger and manual labor opened an artificial route through Minnesota Point. As channels, piers and crossing equipment changed, the cut became part of a federal navigation system. Today visitors can watch a working approach from the museum side. The NOAA Coast Pilot cites 33 CFR 117.661 for drawbridge operation. A vessel passing the bridge is incidental to a visit. [1,3–4,7]
+**Then:** Local backers opened a new route through Minnesota Point with a steam dredger, hand labor and an assist from the water itself. Federal harbor work later helped give that route lasting sides and a protected entrance. In the early twentieth century the transporter bridge carried another kind of traffic across the top of the canal's story. The 1905-era photograph shows that generation of crossing, not the day the canal opened. [3–6]
+
+**Now:** The bridge and the cut are still working infrastructure. From public ground on the visitor-center side you can read the lake approach, the pier heads, and the bridge in a single look. A ship is a bonus, not the point of timing this stop. The Army Corps announced the reopening of the visitor-center shoreline following protection work in 2026; that does not override conditions and notices the day you visit. [2,7,10]
 
 ## 4 · Surviving features and access
 
@@ -22,17 +28,15 @@ Then, a steam dredger and manual labor opened an artificial route through Minnes
 
 ## 5 · Trip progression
 
-Start with the center’s steam engine or models. In dry conditions, walk to the open grounds on the museum side and look along the cut toward the lake. **Story landing — Before June 13.** Read the court date at the edge of the public grounds while following the line through the two pier heads. In bad weather, use the models or the engineering drawing from indoors. [1,3–4]
+Start on the museum side of the canal. If the center is open, the exhibits put the vessel crew's job beside the history of the entrance. On open grounds, look lakeward along the cut and then turn back toward the bridge. Those are two different movements: through the point by water and across the cut by road. Bring up the old bridge photograph to see how an earlier crossing made the second movement possible without closing the first. You do not have to cross the bridge or walk out on a pier to see either relationship. [1–5]
 
 ## 6 · Gaps and conflicts
 
-- **The canal in three days.** The tradition preserved by HAER places the last manual work after word of a granted injunction had arrived. HAER dates the injunction June 13, after the May opening. MNHS describes real hand labor in late April following months of work and places the first reported passage on May 6. The whole canal story and the last breach describe different scopes. Cooley’s Internet Archive plaintext endpoint was inaccessible to the web reader and the 1870 *Duluth Minnesotian* issue was located bibliographically through MNHS. No verbatim newspaper quote is used. [3–4,9]
-- **Current hours.** The operator’s Army Corps page returned HTTP 403 to the web reader; the museum’s supporting association currently posts the ordinary hours. Holiday exceptions and condition of the exterior grounds need day-of confirmation. [1–2]
-- **Historic scope.** The North Pier Light’s registration concerns that structure, and the locator below uses the engineering survey for the broader canal. [3,8]
+The old three-day account does not establish either a three-day project or work in defiance of an already granted injunction. The dates distinguish the late-April hand work, the reported May 6 passage and the June 13 court order. A contemporary sortie or tug log was not verified here; the tug's status is the attribution reported by the Minnesota Historical Society. The Detroit collection's date is tentative and based on a 1906 catalogue, not a date on the negative. Current museum hours may vary by season or holiday. The North Pier Light's listing is for the light, not a National Register listing for the whole canal. [1–5,8–9]
 
 ## 7 · Historical photos
 
-**Held catalog lead.** Library of Congress Prints and Photographs Division, Detroit Publishing Company, “Aerial bridge, Duluth, Minn.,” catalog ID 2016799970, 1905 as cataloged. Item endpoint returned HTTP 403 in the direct and web openings. Pixels and full item-specific rights were unavailable. The public-domain basis and original photographer identification remain to be checked in the item record. No adopted frame or Photo Point. The separate North Pier engineering survey is available as a record of structure, without a proposed modern match in this pass. [5–6]
+**The transporter bridge over the Duluth Ship Canal, circa 1905.** Detroit Publishing Company, Library of Congress, LC-DIG-det-4a12863. This is the original bridge configuration, not the present lift span, and not the 1871 excavation. The Library of Congress identifies the item in the publisher's 1906 catalogue and reports no known restrictions on publication. The historic camera location is not a visitor instruction. [5]
 
 ## 8 · Optional photo tags
 
@@ -48,7 +52,8 @@ Pending field check and QC. A future voluntary view of the span and the cut is e
 6. https://www.loc.gov/item/mn0448/
 7. https://nauticalcharts.noaa.gov/publications/coast-pilot/files/cp6/CPB6_WEB.pdf
 8. https://npgallery.nps.gov/AssetDetail/NRIS/16000340
-9. https://archive.org/stream/recollectionsofe00cool/recollectionsofe00cool_djvu.txt
+9. https://archive.org/stream/recollectionsofe00cool/recollectionsofe00cool_djvu.txt (later recollections, identified by MNHS)
+10. https://www.lrd.usace.army.mil/News/News-Releases/Display/Article/4501926/us-army-corps-of-engineers-re-opens-the-lake-superior-maritime-visitor-center-s/
 
 ## 10 · Locator
 
@@ -56,15 +61,15 @@ Pending field check and QC. A future voluntary view of the span and the cut is e
 |---|---|
 | Stable site name | Duluth Ship Canal and Lake Superior Maritime Visitor Center |
 | Town | Duluth |
-| Public anchor | Lake Superior Maritime Visitor Center |
+| Public anchor | Lake Superior Maritime Visitor Center, 600 Canal Park Drive (Army Corps); museum-side public grounds only |
 | Latitude | |
 | Longitude | |
 | Coordinate source | |
-| Coordinate scope | |
+| Coordinate scope | Exact public entrance coordinates not verified; do not use the canal or bridge in their place |
 | National Register reference | |
 | HMdb marker ID | |
 | Archives West ARK | |
-| Archive collection identifier | HAER MN-10 |
+| Archive collection identifier | HAER MN-10; Detroit Publishing Company LC-DIG-det-4a12863 |
 | Official register listing URL | |
 | Governing CFR/agency specification | 33 CFR 117.661 (drawbridge operation) |
 | Official manager/operator | U.S. Army Corps of Engineers (visitor center and grounds) |

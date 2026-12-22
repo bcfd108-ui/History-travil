@@ -1,6 +1,6 @@
 # Gallup artisan labor: more than the finished piece
 
-NM OP03 • local research draft • checked November 19, 2026 • published personal testimony and a separate public cultural-center gate.
+NM OP03 • local research draft • regular public hours rechecked December 13, 2026 • published personal testimony and a separate public cultural-center gate.
 
 ## 1. Trip gate
 
@@ -14,13 +14,15 @@ No private trading post, workshop, artist home or community destination is inclu
 
 ## 2. The story
 
-**Named first-person artisan: Raymond C. Yazzie**, whose interview text is published by Northern Arizona University's Special Collections. He introduces his own clan relationships and discusses his Navajo family, mother Elsie, brother Lee and wife Colina. His mother encouraged workmanship and education; he remembers starting in a shop with cleanup work before apprenticeship. His wife contributed substantially to developing the business. [5]
+Raymond Yazzie's first job in Joe Tanner's shop was cleaning up after his older brother Lee. Lee was cutting stones. Raymond, who remembers being ten or eleven, had to clean the sticky residue off the sticks used to hold them. At the time of the interview, he laughed at the connection to something he still did when he came in to work: wipe the display cases. If you wanted to tell his story from the objects in those cases, you'd miss the way he got close enough to see how they were made. [5]
 
-His own succinct line is: **“I can never say to myself that I could have done all of this by myself.”** The web transcript was read; the separate full-text link failed, and the audio was not listened to. Interview date and accession number were not established. [5]
+There was a shop to learn in before there was a store of his own. He had already helped with bits of work for family members. His mother, Elsie, made jewelry and silver dinnerware; he remembered sanding pieces she was working on. She had not gone to school and wanted her children to get an education. When he talked about what he owed her, he didn't stop at the work itself. He remembered being taught to finish what he started as well as he could. Lee later taught him to cut stones. The brother he cleaned up after became one of his teachers. [5]
 
-**Attribution boundary:** This is one Diné/Navajo artist's published personal account, not a statement by the Navajo Nation government or a universal account of Native commerce. The university is the repository/publisher, not the sovereign cultural authority. His family testimony is used as personal experience, without extracting ceremonial knowledge or reproducing private-location descriptions.
+The other half of this story comes from Colina Yazzie. She told an interviewer about starting a store in Gallup with Raymond when their youngest child was small. She remembered perhaps one showcase of jewelry and a few rugs placed with them on consignment. There weren't many customers. They went to shows and met buyers who called later, even when the shop itself was slow. She worked part-time for another business while hers was getting established. Sometimes they closed their door to take care of family or go out of town to sell. Her account is about making a business fit around a household, not about a good piece of jewelry selling itself. [6]
 
-**Original interpretive voice:** A visitor sees a completed object. The maker sees years of learning, family help, uncertainty and decisions about what that work deserves. Roadside commerce can make those years disappear behind a price tag. This entry restores the people to the object without turning a living community into an attraction or a shop into a museum.
+Colina had seen a different kind of sale as a child. Her mother would lay out a finished rug at the trading post. Colina remembered transactions that paid partly in cash and partly in what the household could buy there. In Gallup, when artists brought work to the store she ran with Raymond, she said they generally wanted cash to pay bills. Those aren't matching accounts from either side of a single sale. They are her memories of two different points in her working life, and of how the people she dealt with needed to be paid. [6]
+
+Raymond and Colina told their stories separately, but both talked about getting help from other people. Raymond spoke about his mother and Lee. Colina named people who bought work or helped them through slow periods. None of them appears automatically in a display-case label. If you stop at the cultural center, start with a name on something you can actually see. The maker's name is the beginning of the story, not a list of everyone who made it possible.
 
 ## 3. Then / now
 
@@ -70,7 +72,7 @@ If closed, use the remote source only. No platform view, private-shop detour, co
 - Photo Point (APPROXIMATE): blank; a portrait does not establish a public visitor viewpoint.
 - Coordinates: blank.
 
-No photo selected for publication. Museum admission does not imply permission to photograph artworks, staff or visitors.
+**Proposed first photo:** John Phelan’s January 31, 2012 photograph of the rail side of the Gallup depot, the building that houses the cultural center. CC BY-SA 3.0. It shows the building, not a workshop, artwork, public approach or artist. The portrait remains held. [7–8] Museum admission does not imply permission to photograph artworks, staff or visitors.
 
 ## 8. Candidate finds
 
@@ -97,6 +99,12 @@ All blank. An eventual public photo tag requires an exact exhibit and current pe
 [4] https://www.gallupnewdealart.org/visitor-map-in-person-tours/ — local public-art interpretation project's indexed text read; confirms public center and holiday closure, not a dated holiday calendar. Other stops/routes not adopted.
 
 [5] https://library.nau.edu/speccoll/exhibits/traders/oralhistories/yazzie-r.html — university-hosted first-person interview text read. Separate https://library.nau.edu/speccoll/exhibits/traders/oralhistories/textfiles/yazzie-r.txt failed retrieval. Audio and portrait not inspected; personal recollection, not a current business guide.
+
+[6] https://library.nau.edu/speccoll/exhibits/traders/oralhistories/yazzie-c.html — Colina Yazzie’s separately published interview, including consignment, cash sales and how she and Raymond started the store. Date not inferred.
+
+[7] https://commons.wikimedia.org/wiki/File:Gallup_Amtrak_station,_Gallup_NM.jpg — John Phelan original photograph, own work, with image-specific license.
+
+[8] https://www.greatamericanstations.org/stations/gallup-nm-glp/ — Amtrak identifies the depot as the building that houses the cultural center.
 
 ## 10. Locator record
 

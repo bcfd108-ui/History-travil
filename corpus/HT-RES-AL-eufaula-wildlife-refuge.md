@@ -6,11 +6,11 @@
 *On Old Ground · Alabama OP01 · Labeled research draft.*
 
 ## 2. Story
-A river project and a refuge put two different federal purposes on the same regional landscape. The Army Corps of Engineers developed the Walter F. George Reservoir on the Chattahoochee. The Fish and Wildlife Service’s history records a December 1963 congressional appropriation for acquiring refuge lands and an October 6, 1964 permit from Army to Interior that established Eufaula National Wildlife Refuge. In its later official planning record, the Service explains, “The Service manages the refuge under a perpetual Lease Agreement with the Corps of Engineers.” Those instruments identify who acquired and manages the public landscape. [4–6]
+Late in the year, you can look out from Eufaula’s public upland platform and see water lying across what looks like a field. Come another season and that same ground may look dry. It is meant to change. The Fish and Wildlife Service describes managing the field for vegetation on moist soil, then flooding it in the fall. As wintering birds arrive, the water makes those food-producing areas available to them. A dry field is not proof that the refuge has failed, and a flooded one is not proof that it rained yesterday. [2,5]
 
-The refuge’s subsequent work gave fields and water a different calendar. The 2009 management plan describes growing vegetation on managed moist soils and making habitat available when different birds need it. The operator’s present wildlife drive description explains fall flooding of an upland impoundment and gives late fall and winter as the best season for viewing. Managers decide when to manage water and vegetation. Cycles in what visitors see can therefore be the result of work as well as rainfall and migration. [2, 5]
+That seasonal job grew out of a larger change on the Chattahoochee. The Army Corps of Engineers developed the Walter F. George Reservoir; the Fish and Wildlife Service records a congressional appropriation for refuge lands in December 1963 and an Army-to-Interior permit establishing the refuge on October 6, 1964. A later management plan describes the long-term lease under which the Service manages this land. The reservoir is one project; the timing of water on a particular refuge field is a different decision. You can see why both show up in the name of the place without treating them as the same job. [4–6]
 
-The landscape had owners and workers before the federal project. The official refuge and management histories explain the public agencies and their reasons for acquiring land more fully than they preserve each farm’s experience. The original condemnation files, deed sequence and testimony of families affected by the reservoir were not established in this pass. The account does not infer consent, compensation outcomes or the exact location of individual lost parcels. [4–6]
+The public papers are much clearer about the agencies than about families who had lived or worked on this ground before it changed. They do not settle what any individual household lost, whether it agreed to leave, or what it was paid. There is no former farm pin to follow here. From the landward public platform, when open, look for the contrast between standing water and the field edge from where you already are. The historical point is how deliberately a landscape can be operated, even when the work itself is out of sight. [1–6]
 
 ## 3. Then and now
 Today’s refuge contains upland and wetland units on two sides of the Chattahoochee. The modern viewing platform gives a public point from which to read a managed landscape in the Alabama Upland Unit. The approved scope is the platform’s landward approach only. The official map distinguishes public wildlife-drive roads, roads on levees, public platforms and areas closed to all entry. The landward platform approach can be identified on the map without using waterside segments. [1–3]
@@ -29,10 +29,12 @@ Follow posted refuge signs only as far as the landward approach to the named Upl
 ## 6. Gaps and disagreements
 - The projected treatments in the comprehensive plan are historic agency intentions. The current operator description carries visit access and field season. No former field line or family parcel was verified under the modern map. [1–5]
 - Refuge lands generally publish a wider daylight margin than the drive. The itinerary applies the drive’s sunrise–sunset hours. The current site identifies the closed visitor center despite older sources referring to a staff presence there. [1]
-- The provisional operator endpoint ending in `/visit-us` returned HTTP 404. The current FWS location page, drive description and dated modern map were read. Land-title records and an item-level public-domain historical photograph remain open. [1–6]
+- The provisional operator endpoint ending in `/visit-us` returned HTTP 404. The current FWS location page, drive description and dated modern map were read. Land-title records and a dated pre-refuge photograph remain open. The archival agency landscape frame cannot stand in for either. [1–6]
 
 ## 7. Historical photograph
-No historical frame adopted. The current federal visitor map was inspected for public boundaries. It is a modern map, outside the historical photo slot. No historic map placement or Photo Point assigned. [3]
+**The refuge landscape, as shown in a U.S. Fish and Wildlife Service fact sheet.** U.S. Fish and Wildlife Service, agency-credit photograph, public domain. This is the uppermost photo on page 1: open water and low vegetation under a distant tree line. The fact sheet identifies the refuge, not this frame’s unit, camera position or date. It is not a photograph of the Upland Platform or a promise of current water or conditions. No Photo Point. [7]
+
+The newer operator-site cover by Terry Brown is expressly all rights reserved and not used. No water-edge route is inferred from either image. [8]
 
 ## 8. Optional observations
 The anchor is for quiet observation. No field check or photography prompt is placed on wetland, shore or restricted habitat.
@@ -44,6 +46,9 @@ The anchor is for quiet observation. No field check or photography prompt is pla
 4. FWS official refuge history — https://www.fws.gov/refuge/eufaula/about-us
 5. FWS comprehensive conservation plan, institutional land management and purpose — https://www.fws.gov/sites/default/files/documents/Eufaula_NWR_CCP_and_EA.pdf
 6. U.S. Army Corps of Engineers official Walter F. George Water Control Manual — https://www.sam.usace.army.mil/Portals/46/docs/planning_environmental/docs/Agreements/Final/Appendix_E_WFG_WCP.pdf?ver=crPeo4e2ePialFdX4bgLNg%3D%3D
+
+7. FWS Eufaula National Wildlife Refuge fact sheet, p. 1, uppermost image marked “photo: USFWS”; no capture date or unit stated — https://www.fws.gov/sites/default/files/documents/fact-sheet-eufaula-national-wildlife-refuge.pdf
+8. FWS item-level credit and permission-only rights for the Terry Brown image (rejected) — https://www.fws.gov/media/mallards-and-northern-pintails-take-flight-over-eufaula-national-wildlife-refuge
 
 ## 10. Structured locator
 - Stable site name: Eufaula National Wildlife Refuge and Walter F. George reservoir landscape

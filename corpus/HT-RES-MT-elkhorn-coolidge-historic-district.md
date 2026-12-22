@@ -1,73 +1,72 @@
-# Elkhorn-Coolidge Historic District, the silver project the 1927 flood finished
-
-Labeled research draft · On Old Ground · Montana · Beaverhead County · December 1, 2026 Pacific
+# Elkhorn–Coolidge Historic District, Montana
 
 ## 1. Trip gate
 
-The district is remote mountain ground — the remains of the Elkhorn mine and mill and the townsite of Coolidge, on Forest Service Road 2465 in the East Pioneer Mountains southwest of Butte, in the Beaverhead-Deerlodge National Forest. It is reached by forest road and walked as ruins: a two-acre mill's skeleton, mine workings and a townsite strip along Elkhorn Creek. This is the corridor's backcountry entry, and the trip is part of the evidence.
-
-**Trip gate:** Go for the failure at scale — one of Montana's few large silver projects of the 1920s, built with a railroad, a mill and a town, and killed by a flood, its ruins spread across 105 acres of national forest.
+Coolidge was the town across Elkhorn Creek from a silver mine and a mill, southwest of Butte in the East Pioneer Mountains. Today the visit to plan for is a look at the townsite from the authorized public approach, if the road and trail are open. The mine, mill foundations, bridge and old grades are not an offered route. The Forest Service documented unstable ground, contaminated soil and falling rock on the mine side. A retired closure order does not make that side safe. Check current forest notices before you drive out and follow what’s posted when you arrive.
 
 ## 2. Story
 
-The first mine at the site was located in 1873 and produced small amounts of profitable silver ore into the early 1890s (Nomination §§7–8). The district's period of significance, 1911–1927, is the big project's: former Lieutenant Governor William R. Allen promoted the Elkhorn as one of the area's largest mining developments — a road and a narrow-gauge railroad built to the mine from Wise River and Divide, telephone and power lines run from Divide, lumber mills, tramways, a town named Coolidge on the flat east of Elkhorn Creek, and a great ore-processing mill on the bench west of the creek that covered approximately two acres and extended another 150 feet down the hillside. The nomination's significance statement is unusually candid: the Elkhorn is significant as an example of how a project of this magnitude can fail despite large-scale investment, systematic development, modern equipment and proven ore — and the 1927 Wise River flood is its Exhibit A, the unforeseen event that helped end the enterprise. The district covers approximately 105 acres; its significant dates are 1911, 1919, 1922 and 1927.
+When she was a girl in Coolidge, Elizabeth Patterson lived in a town with electricity and a telephone. A shower was another matter. Few of the houses or boardinghouses had proper bathing facilities, and Patterson remembered people going to the mill to get clean. Her father was William R. Allen, the promoter who meant to make this valley pay on silver ore. What she remembered was a smaller thing. You crossed from the place where you lived to the place the company built to process rock, because the company had put the good plumbing over there.
+
+The creek makes sense of both stories. The mine and mill were on the west side; the town occupied a narrow piece of ground on the east. When the mill was going up, some workers lived in tents set over board platforms. Other cabins and houses followed. There was a store where a miner could buy equipment and a household could get supplies. Some workers ate at the boardinghouse below the store. A school district was organized in 1918 for roughly twenty children. Grown people came here for wages, but a working week also meant getting a meal, getting the children to school and finding somewhere warm to spend a winter evening.
+
+The heavy machinery could not reach the site by wishing a mine into existence. Allen’s enterprise built a narrow-gauge railroad to connect with the outside railroad at Divide. Once the line was in place it could move the heavy materials and machines needed to build the mill. The company also ran power from Divide. These were investments in getting the plant to work, not things built after it had proved profitable. Standing in the valley today, it’s easy to think of the railroad as an accessory to a mine. At Coolidge the mine’s industrial scale depended on the railroad from the beginning.
+
+Getting the rock down the mountain was another transportation problem. At the upper workings there was a cable tram that made the weight of one car do the job of moving another. Loaded cars going down the hillside pulled the empty cars up. At the passing section they could get by each other. Below, the material could be moved to the mill on electric haulage. These were different moves on different parts of the line. A car reaching the mill wasn’t the same car that would carry concentrate away toward the smelter. The equipment makes more sense when you ask what had to happen to one load of ore before anyone could sell what was in it.
+
+The mill had two parallel processing sections. It was built to take a volume of material the workings could not deliver. By the accounts collected in the National Register nomination, only one of those sections was ever used. The company tried lower-grade ore as well as the better rock, but still could not supply enough. Debt came due in a weak economy. As expensive as the equipment was, another dollar still had to be found to develop the veins underground. By 1923 the enterprise was in receivership. The trouble had already reached the mill floor before a flood ever reached the railroad.
+
+By 1927 the bins held ore and six cars of concentrate were reported ready to ship. In June a dam on Pattengail Creek failed. Water swept down the lower Wise River valley, and the nomination describes roughly twelve miles of railway track washed out, along with several bridges. The material at the mill and the mills that could buy it were now on opposite sides of that break. The flood did not spoil a business that had been humming along at capacity; it hit one already having trouble doing enough business to pay for its own scale. It was a final blow to the big undertaking, not a clean end to all mining. Later reorganizations and sporadic work are on the record.
+
+It’s easy to imagine the town emptying the moment the tracks went out. The post office remained until 1932. The school outlasted the flood too, until falling enrollment made it hard to sustain. The place didn’t become a ghost town on one dramatic day. People had a home one month and then fewer neighbors the next. When the plant lost its future, those were the slower changes that broke a community apart.
+
+There isn’t a surviving mill building to walk through. Salvage took away the lower part in the late 1970s and the remaining upper part in 2000; the great foundation is what the nomination records afterward. In the 2019 photograph the most imposing piece of wood is already leaning and trees are growing up around the old work. Let the image tell you what a visit can’t safely show up close. Patterson’s memory still explains what looks like two unrelated clusters of ruins: one was the place people lived and the other was a piece of their everyday life.
 
 ## 3. Then and now
 
-The nomination-era photograph adopted with this entry shows the district's mill ruins as the nomination documents them. The ground today is the nomination's ground gone further into the forest: the mill's remains on the bench, the townsite strip across the creek, lodgepole pine regeneration over the logged slopes — a large industrial project being taken back by a mountain valley, which is the sight the trip makes.
+The 1922 mill was a new industrial building. The historical study describes a plant with electric motors and its own facilities for the people who worked there. Compare that account with the broken structures and regrown forest in Preston Keres’s 2019 Forest Service photograph. The photograph is not the same view as the 2007 foundation photograph, and shows no present-day access rights. The contrast is between a place once kept in motion and physical evidence left after work stopped. The wood ruin in the newer frame is not labelled as a particular building without an identified source.
 
 ## 4. Surviving features and access
 
-| | |
+| Field | Entry |
 | --- | --- |
-| Stable site name | Elkhorn-Coolidge Historic District |
-| Street address | Forest Service Road 2465, Wise River vicinity, East Pioneer Mountains (Beaverhead County) |
-| Town | Coolidge (townsite) |
-| County | Beaverhead |
-| Present use | National forest land, Beaverhead-Deerlodge National Forest |
-| What survives | The Elkhorn mine and mill remains (the mill covered ~2 acres), the Coolidge townsite, and the railroad and road grades of the 1911–1927 development |
-| Coordinate source and scope | The nomination's UTM references (Zone 12, points A–H) are district boundary points, not a single center point. No decimal pair is printed in this entry's locator; the district boundary in the nomination is the record's own locator. |
+| District | Elkhorn mine and mill remains and Coolidge townsite, Beaverhead County |
+| Visitor orientation | Wisdom Ranger District; approach from the Pioneer Mountains Scenic Byway toward Mono Creek, only as signed and open |
+| Access ceiling | Authorized townsite exterior only; no bridge crossing to mine or mill, entrance to ruins, tunnels, tailings or cross-country shortcuts |
+| Seasonal check | Confirm current road, gate and trail status. Snow, mud and rough road conditions can make this an impractical stop. |
+
+An older order prohibited the bridge crossing, mine and mill area, and Forest Road 2465A. Its printed end date was December 31, 2025. No replacement, rescission or current opening was verified for this entry. Do not treat expiry as clearance or use the general Recreation.gov description to override posted rules.
 
 ## 5. Public progression
 
-- Reads with Granite and Garnet as the corridor's mining-town set — three camps, three endings: closure in a day, fire and keeping, flood.
-- The district is the corridor's industry case study: the nomination itself argues the failure, which makes it the most quotable record in the wave.
-- For the visitor, the mill bench comes first; the townsite across Elkhorn Creek is the second half of the ground.
+If the public townsite path is open, stay on it. Start with the scale of the domestic remnants: low cabins and narrow scraps of ground where daily life had to fit. Use the creek and the nomination map to orient the mine side without walking over to it. If a gate, sign, snow or damage makes the approach unsuitable, this is a reading stop instead. The photograph and map are enough to see how the district fit together.
 
-## 6. Gaps and conflicts
+## 6. Gaps
 
-- **The promoter's surname prints as "Alien" in the scanned form's significance fields** — an OCR artifact of "Allen"; the narrative's William R. Allen, former lieutenant governor, is the person of record, and this entry prints Allen.
-- The nomination is the district's whole file in this packet; production figures beyond the record's statements are not imported.
+The district listing does not guarantee open access. The upper camp is a separate site; no route to it is included. Known debts, insufficient ore feed, and the flood are separate causes. The old proposed route to the mill is withdrawn. A coordinate for the named townsite does not locate an open trailhead, road or mine entrance.
 
-## 7. Historic photograph
+## 7. First photograph
 
-**Verified first photograph, adopted.** The Elkhorn mill foundation: the massive concrete foundation of the Elkhorn (Boston and Montana) mill, Site 98, on its bench west of Elkhorn Creek, the forested East Pioneer slopes rising behind — photograph 36 of the district photo set. From the National Register nomination photo set for the Elkhorn-Coolidge Historic District (NRIS 08000884), held by the National Park Service at NPGallery.
+[USDA photograph by Preston Keres](https://www.flickr.com/photos/41284017@N08/48762565526), September 14, 2019, on official assignment at Coolidge. [Original and rights statement](https://commons.wikimedia.org/wiki/File:20190914-FS-PJK-06356_TONED.jpg), U.S. public domain. Resized and converted to WebP. The person and ruin are part of a dated record, not directions. Mark Sant’s 2007 nomination photo remains a source for the foundation; archival custody does not by itself clear it for reuse.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 08000884 — https://npgallery.nps.gov/AssetDetail/NRIS/08000884 (photo set PDF: https://npgallery.nps.gov/GetAsset/52dd3b4a-0597-43e3-997c-c8776f2eca3e)
-- Photographer: Mark Sant
-- Date, as the record supports it: The nomination's photo log states photographs 36 and 37 were taken by Mark Sant in November 2007 (digital images); photographs 1–35 are Kate Hampton's, May 2006.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `mt-elkhorn-coolidge-historic-district-a9b911aaea.webp` — 1024 × 688 px, 83,074 bytes, SHA-256 a9b911aaeac666bbcd48bac8c18395a0f076af1193db9be5a72ca22132c305d6.
-- Print credit: Mark Sant, 2007. National Park Service, NPGallery — National Register photo set for the Elkhorn-Coolidge Historic District (NRIS 08000884).
+## 8. Optional observation
 
-## 8. Optional observations
-
-Most nominations argue that their subject succeeded at something. This one argues that its subject failed instructively — investment, system, equipment and ore all present, and a river in flood overruled them. It is the most honest significance statement in this wave, and the ruins make the argument without commentary.
+The company could send electric power up a valley where ordinary households did not have a shower. It takes both the engineering record and Patterson’s recollection to understand why.
 
 ## 9. Source packet
 
-- National Register Nomination, Elkhorn-Coolidge Historic District, NRIS 08000884 — National Park Service, NPGallery, with the nomination photo set.
+- [National Register nomination, Elkhorn–Coolidge, 08000884](https://npgallery.nps.gov/GetAsset/94ff7a26-7114-400c-86f6-18964633996d/): sections 7–8 and continuation pages 19–20 for machinery, Patterson’s recollection, school, receivership, washout and later work.
+- [Forest Service historical closure order and map](https://www.fs.usda.gov/sites/nfs/files/r01/beaverhead-deerlodge/publication/alerts/Elkhorn%20Mill%20and%20Mine%20Area%20Closure.pdf): scope, hazards and printed expiry. [Current forest notices](https://www.fs.usda.gov/r01/beaverhead-deerlodge/alerts) govern.
+- [Bureau of Reclamation-hosted Elkhorn Creek restoration proposal](https://www.usbr.gov/watersmart/cwmp/docs/2021/fy21_cwmpI_big_hole_watershed.pdf): watershed and mine-site context; a proposal, not a clearance.
+- [Coolidge locale record, feature 793857](https://geographic.org/geographic_names/usaname.php?fid=usageo_722&uni=793857): historic named location only.
 
 ## 10. Structured locator
 
 | Field | Entry |
 | --- | --- |
-| Town | Coolidge |
-| County | Beaverhead |
-| State | Montana |
-| Latitude | |
-| Longitude | |
-| Stable site name | Elkhorn-Coolidge Historic District |
-| Current site or collection | Beaverhead-Deerlodge National Forest |
-| Route or collection grouping | Northern Rockies corridor — mining spurs |
-| Search lead | Gemini Northern Rockies source pack, December 1, 2026; NPGallery NRIS 08000884 |
+| Townsite / county / state | Coolidge / Beaverhead / Montana |
+| Latitude / longitude | 45.48937 / -113.03643 |
+| Coordinate scope | Approximate locale point; not access, parking, a photo point, or a replacement for closure mapping |
+| District | Elkhorn–Coolidge Historic District; 08000884 |
+| Present management | Beaverhead-Deerlodge National Forest, Wisdom Ranger District |
+| Catalog grouping | Northern Rockies corridor |

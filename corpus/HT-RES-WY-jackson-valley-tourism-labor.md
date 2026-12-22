@@ -2,26 +2,27 @@
 Local research draft • WY OP03 • checked 19 November 2026 • not approved or published
 
 ## 1. Trip gate
-**Current mode: documentary / archive-only, not a museum visit.** History Jackson Hole's homepage explicitly posts **November 10–30 off-season closure**. Its general Visit page still displays regular Tuesday–Saturday 10 a.m.–5 p.m. hours. The specific closure takes precedence; the generic timetable is not evidence of an open door today. [1][2]
+**Current mode: documentary / archive-only, not a museum visit.** The November 10–30 closure has passed. The museum now lists regular Tuesday–Saturday hours and separate December events. Read remotely for this entry; a regular museum visit is separate and should be checked against the operator’s current notices. [1][2]
 
 The independently verified institutional anchor is **Jackson Hole History Museum, 175 E Broadway Ave., Jackson, WY 83001**. That is a printed campus address, not a surveyed entrance coordinate. [1] **A historic road or district pin is not a public entrance.** A historical ranch mentioned in testimony is not an alternate visitor waypoint.
 
 The Archives & Research Center is appointment-only and requests at least two weeks' notice. Its published process starts with a research inquiry, then an inventory, and only subsequently a possible appointment or copies. Nothing here books or initiates that process. Digital material is the usable present option. [3]
 
-No private home, guest ranch, working kitchen, staff space, horseback trip or operational access is included. After the closure, confirm actual reopening, admission and accessible public entrance before making travel plans. Winter surfaces and snow clearance were not field checked; no exterior walking circuit or drive-time promise is supplied.
+No private home, guest ranch, working kitchen, staff space, horseback trip or operational access is included. For a separate museum visit, confirm the day’s admission and accessible public entrance before making travel plans. Winter surfaces and snow clearance were not field checked; no exterior walking circuit or drive-time promise is supplied.
 
 ## 2. The story
-**Original interpretive angle:** the scenery did not cook breakfast. Tourism history becomes more revealing when the visitor's experience is placed beside the household work that made it possible. A spectacular landscape may attract a guest; food, warmth and somebody's time make the stay work.
 
-**Named primary voice:** Eva Topping's recollection appears in “Voices of JH Women: Highlights from the JHHSM Oral History Collection,” by Marnie Paulus and Nora DeWitt-Hoeger, in the museum's *Chronicle*, Volume 39, Issue 1, April 2019, pages 6–7. The printed record identifies **1983.0001.001, excerpt 16:41–19:15**. This is an institution-published selection from an oral history, not a newly conducted interview or a full recording heard for this draft. [4]
+Eva Topping could get two or three people around her little table. That was a problem the November the hunters camped in the homestead yard and came to the cabin to get warm. She remembered the temperature dropping to twenty below. The men wanted breakfast and a place out of the cold. She had dishes, a coffee pot and a griddle, but not enough seats to go with them. She fed them anyway. [4]
 
-Topping recalls the early Moosehead enterprise and visitors asking to be fed in a small homestead cabin. Her words are: **“So I started in with a coffee pot and a pancake griddle”**. The editors identify her earlier name as Eva Sanford and describe her 1924 arrival to teach, subsequent homesteading, and marriage to Fred Topping. Those biographical details are editorial context, not independently checked land records. [4]
+The detail she remembered was what the men did when the table was full: they lowered themselves onto their heels and ate from their plates. Then they got up and went out on horseback. They wanted dinner when they came back. The museum printed this part of Topping’s oral history across two pages. If you read only the first page, you reach the breakfast but miss how people ate it and how she connects the meal to the beginnings of Moosehead Ranch. [4]
 
-**Original narration for the visitor:** Imagine a brochure with two columns. One lists what a guest expects to enjoy. The other lists what another person must do for that enjoyment to happen. The second column is not a footnote. It is part of the destination's history.
+The editors identify her before her marriage as Eva Sanford, a teacher who arrived in Jackson Hole in 1924 and took up a homestead of her own. Fred Topping already knew the packing and hunting work, Eva recalled, and the two decided to take guests. What she describes is not a finished resort opening its doors. The first hunters had tents; the house had a table meant for a few people. Her account of food and a warm place explains something a list of cabins would miss: people were already asking the household to do the work of receiving them. [4]
 
-This account makes the theme specific without converting one woman's experience into the experience of every household. It does not establish wages, ownership shares, staffing levels, equitable division of work or whether every service was paid. Do not romanticize the work as effortless hospitality, or invent a conflict the testimony does not describe.
+Then came the cabins. Eva remembered getting logs up in winter when they could haul them on a sleigh with a team. She describes the axes and the saw that needed one person at each end. To the summer guest a cabin was a place to sleep. To the people cutting and hauling, it was winter work. Topping did not give a payroll or say which of those tasks everybody in the household did. What the excerpt preserves is her memory of the jobs that had to happen before a guest could arrive. [4]
 
-The point is not that visitors were wrong to come. It is that a complete visitor-economy story lets workers and household members remain visible alongside scenery and entrepreneurs. This entry is deliberately not a comprehensive history of settlement or Indigenous land relationships; that larger subject requires appropriate Tribal-published evidence rather than importing a tourism narrative as its substitute.
+White Grass was a different ranch in the same valley. The National Park Service describes its wranglers collecting saddle horses each morning and turning them out again at the end of the day. Guests and staff ate separately most of the week. The cook’s cabin, springhouse and icehouse stood behind the main cabin. There the buildings tell you something about who could see the work: a rider saw the horse ready by the barn, while the people making meals worked in another part of the grounds. Those are details from White Grass, not facts about the Toppings’ staffing or their kitchen. [5]
+
+The photograph shows Hammond Cabin at White Grass in 2009, during preservation work. It is not Eva’s cabin or a scene from the November she recalled. Start instead with her account in the museum’s Chronicle, and turn the page with her as the hunters finish breakfast and leave. After they go, there are still plates to clear and a second meal to make. That is her part of a day the guests might have remembered chiefly for the hunt. [4–6]
 
 ## 3. Then / now
 **Then:** a remembered household episode offers evidence about the relationship between receiving visitors and doing domestic work. Its recollected character matters: memory is a person's account, not a time clock or ledger. [4]
@@ -39,7 +40,7 @@ A future visitor may encounter relevant material in an admitted gallery, but a g
 
 ## 5. Trip-shaped stop progression
 **Current documentary version, editorial allowance 20–30 minutes:**
-1. Start with the institution's closure notice. The honest beginning is knowing why today's encounter is with a document rather than a building.
+1. Start with the museum’s published Chronicle and read across both pages of Eva’s excerpt.
 2. Identify the narrator, publication date, record number and excerpt timestamp. Separate the later editors' introduction from the remembered voice.
 3. Read the short quotation. Make two mental lists: what the guest receives; what work somebody supplies. This is an interpretive exercise, not an instruction to copy the whole copyrighted passage.
 4. Ask what the document cannot answer about pay, time, ownership and other workers. Leave those questions open.
@@ -50,7 +51,7 @@ A future visitor may encounter relevant material in an admitted gallery, but a g
 These durations are planning estimates, not operator programs. No linked ranch stop, private residence, winter walking tour or Route Group is activated. No purchase or travel arrangement was made.
 
 ## 6. Honest gaps and conflicting dates
-- The homepage's dated seasonal closure conflicts with generic Visit-page hours. Closure governs this draft's current mode. [1][2]
+- The November seasonal closure was a dated notice, not a standing winter closure. Current special-event notices are not a guarantee of ordinary gallery hours. [1][2]
 - An exhibition spanning the closure and a separately advertised November children's camp do not establish ordinary admission during it. [1]
 - The research appointment process is separate from museum admission and does not establish that an appointment can be obtained during closure. [3]
 - The archive number begins with 1983, but that alone is not proof of an exact interview date. Interviewer, complete recording, consent terms and full transcript remain unverified.
@@ -60,6 +61,8 @@ These durations are planning estimates, not operator programs. No linked ranch s
 - The article's neighboring Marge Ryan portrait is **not** an identified photograph of Eva Topping. Do not use adjacency as identity evidence.
 
 ## 7. Photo record
+
+**First photograph:** Hammond Cabin at White Grass Dude Ranch, 2009, during preservation work. NPS identifies the building and marks the image public domain. White Grass is a separately sourced comparison, not Moosehead, Eva Topping’s cabin, or a visitor waypoint. The full frame was resized and converted to WebP. [5–6]
 **No historical photograph selected for release.** The downloaded April 2019 newsletter's page 6 was rendered and visually inspected. It verifies placement of Eva's heading, record number and quotation. The visible inset portrait is associated with the neighboring Marge Ryan section; it must not illustrate Eva as if it were her likeness. [4]
 
 - Documentary source: *Chronicle*, Volume 39, Issue 1, April 2019, printed page 6, continuation page 7.
@@ -72,7 +75,7 @@ These durations are planning estimates, not operator programs. No linked ranch s
 - Latitude:
 - Longitude:
 
-Reading an institution's online publication does not transfer rights to its page design, portraits or audio. No image is embedded in this draft. No “then/now” recreation at a private home or ranch is proposed.
+Reading an institution's online publication does not transfer rights to its page design, portraits or audio. The selected NPS contextual photo is separate from those items. No “then/now” recreation at a private home or ranch is proposed.
 
 ## 8. Candidate finds
 Interpretive prompts only: distinguish a narrator's statement from an editor's introduction; name a form of labor hidden by a visitor-facing story; identify an unanswered question without guessing its answer. These do not require searching private ground or locating an object.
@@ -82,7 +85,7 @@ Interpretive prompts only: distinguish a narrator's statement from an editor's i
 - Object key:
 - Photo Point key:
 - Route Group key:
-- Visit release: archive-only in current closure; later public admission requires recheck.
+- Visit release: archive-only for this story; separate public museum admission requires recheck.
 - Interpretation release: local draft, no game or route activated.
 
 ## 9. Source list
@@ -94,12 +97,16 @@ Interpretive prompts only: distinguish a narrator's statement from an editor's i
 
 [4] https://jacksonholehistory.org/wp-content/uploads/04_19-Chronicle_FINAL_updated.pdf — institution-published *Chronicle*, April 2019, Volume 39, Issue 1, “Voices of JH Women,” Paulus and DeWitt-Hoeger, pages 6–7. PDF downloaded and text extracted; page 6 visually inspected. Selected primary testimony distinguished from editorial biography. Full original oral-history audio not heard; reproduction rights unresolved.
 
+[5] https://www.nps.gov/articles/recreation-dude-ranch-landscapes-grand-teton-national-park.htm — White Grass ranch layout and seasonal work. Separate operation from Moosehead.
+
+[6] https://npgallery.nps.gov/AssetDetail/59500b87-65d8-42b2-9d2d-a726fae34ac1 — item-specific public-domain image of Hammond Cabin 1156, 2009.
+
 ## 10. Locator record
 - Stable entry name: Jackson valley tourism labor — Eva Topping and the work of receiving visitors.
 - Division / dossier: WY / HT-RES-WY-jackson-valley-tourism-labor.
 - Public anchor: Jackson Hole History Museum; Archives & Research Center separately appointment-only.
 - Printed street address: 175 E Broadway Ave., Jackson, WY 83001. [1][2]
-- Permanent public entrance: designated museum admission entrance; exact doorway unverified and current seasonal closure applies.
+- Permanent public entrance: designated museum admission entrance; exact doorway unverified; check current schedules for any separate museum visit.
 - Latitude:
 - Longitude:
 - Coordinate source:
@@ -114,4 +121,4 @@ Interpretive prompts only: distinguish a narrator's statement from an editor's i
 - Operator: History Jackson Hole.
 - Visitor boundary: current online documentary encounter; later admitted public museum galleries only, research by separate confirmed appointment; no ranch, residence, kitchen, storage or staff access.
 - Rights gate: historical photograph, page reproduction and oral-history audio reuse unresolved; no media released.
-- Release state: local QC draft, archive-only November closure; no upload, contact, booking, approval or activation.
+- Release state: local QC draft, archive-only story; no upload, contact, booking, approval or activation.

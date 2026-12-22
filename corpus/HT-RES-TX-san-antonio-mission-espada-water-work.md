@@ -5,17 +5,11 @@ Research draft · Texas OP02 · Fred → Dash
 
 ## 2 · Story
 
-### A ditch that crossed a creek
+In 1895, farmers who held water rights near Espada organized to get their ditch working again. They cleared and altered the channel and repaired the diversion dam. The federal engineering record repeats an earlier observer's account of vegetables growing in abundance. It also records much higher cotton yield on one reported irrigated acre than on nearby dry ground. Those figures tell us why the water mattered, not what every field produced. [3]
 
-The open land around Mission Espada tells only half the story. Fields depended on a managed flow: a diversion dam fed a gravity ditch, and an aqueduct carried it over Piedras Creek. The federal Historic American Engineering Record dates the aqueduct to between 1731 and 1745. It documents the unequal stone arches, lime accumulation that helped cement the masonry, and later interventions that kept water moving. Its account of these structures is based on engineering observation and historical records [3–4].
+The ditch had a problem no amount of field work could solve on its own: it had to cross Piedras Creek without losing the fall that kept water moving. A stone aqueduct, dated by the engineering survey to 1731–1745, carried the water over the creek and on toward the mission fields. The survey describes two unequal arches and later repairs that kept the system useful long after it was built. [3–4]
 
-### Farmers took the ditch back into service
-
-Water rights holders reorganized in 1895 after a period of disuse. They cleaned and altered the channel and repaired the diversion dam. HAER quotes an earlier report describing vegetables growing “in the greatest profusion.” That is the earlier observer’s phrase as reproduced in HAER; the original report was not independently read. The engineering survey also gives a reported acre of irrigated cotton yielding about one bale against about a quarter bale on nearby nonirrigated ground. These are reported historical comparisons, without enough detail to project them across the valley [3].
-
-### The work had people behind it
-
-NPS uses the Contact Station’s loom to explain everyday work. The park’s colonial records describe what the institution recorded. The Tāp Pīlam Coahuiltecan Nation’s own published account identifies its enduring connection to the San Antonio missions. Keep those sources visible side by side when reading about colonial labor and the lives of families associated with the missions [2, 4–5].
+The public stop is at Mission Espada, where the Park Service uses a loom to talk about the work of daily life. The mission records show what the colonial institution wrote down. The Tāp Pīlam Coahuiltecan Nation tells of its own continuing ties to these missions. Read both accounts without asking the institution to speak for the families. The aqueduct in the photograph is a separate place, not an extension of this stop. [2,4–5]
 
 ## 3 · Then / now
 

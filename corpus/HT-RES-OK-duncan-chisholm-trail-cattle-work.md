@@ -1,21 +1,21 @@
-**1 · Trip gate** — Public Chisholm Trail Heritage Center galleries Mon–Sat 10–5 and Sun 1–5 Central, with admission. Memorial Park is a separate outdoor city destination, subject to posted access and weather. Holiday changes were not posted on the checked museum page. In poor weather use the museum if open. Checked November 19, 2026 Pacific [1–3].
+**1 · Trip gate** — Public Chisholm Trail Heritage Center galleries Mon–Sat 10–5 and Sun 1–5 Central, with admission. Memorial Park is a separate outdoor city destination, subject to posted access and weather. Holiday changes were not posted on the checked museum page. In poor weather use the museum if open. Ordinary hours rechecked December 17, 2026 Pacific; check the operator for holiday changes [1–3].
 
 # Duncan — the labor of getting a herd north
 Research draft · OK OP03 · Dash review pending
 
 ## 2 · The story
 
-### A river can take the whole day
+### Fifty still on the Texas side
 
-George C. Duffield was driving cattle from Texas toward Iowa in 1866. Near the Red River, his diary describes a cold morning with “all hands shivering.” On a subsequent day the work continued, and fifty cattle were still on the Texas side at the end of his tally. He records moving the last animal across near dusk on the final day. The same entry records Mr. Carr’s drowning. The pauses on the page show people and cattle having to endure the river a crossing at a time. They are not a generic illustration of a northbound arrow on a map. [4]
+After a day in the Red River in 1866, George C. Duffield wrote down what was left to do: fifty head were still on the Texas side. The next day his crew worked until dusk to get the last animal over. A man Duffield calls Mr. Carr drowned, and Duffield counted himself among those who barely escaped. Crossing a river was not a line on the itinerary. It was work that would not end just because the light was going. [4]
 
-That account survives here in the published diary transcription in the *Annals of Iowa*. This party’s destination was Iowa, and the ride preceded Joseph G. McCoy’s 1867 Abilene operation. Read Duffield in Duncan as an eyewitness to the work of a documented earlier drive, with no claim his party passed the Duncan site. [4–6]
+Turn the page and the herd is no longer even one herd. Several droves stampeded in the night, and the men spent the next day sorting cattle and looking for two missing riders. Duffield later recorded that they found the men with an Indigenous guide and 195 cattle, many miles from camp. It is one of the few places in this part of his diary where the tally comes with good news. [4]
 
-### How a town grew next to the work
+### What a store was doing out here
 
-McCoy established a market at the railhead in Abilene in 1867. The Oklahoma Historical Society’s route account places the commercial cattle corridor near Monument Hill and the Old Duncan Store after it crossed into Indian Territory. The OHS historical-markers register connects William Duncan’s store to the drovers who stopped along the way. The store is a clue to the kind of traffic a cattle trail produced. A town could grow where traveling crews needed to replace and buy supplies. The original store parcel and its remains still require verification. [5–7]
+Duffield was bound for Iowa. His diary tells us what a drive took, not that he passed this spot. A different business took shape the following year: the Abilene railhead gave drovers a market in Kansas, and a busy cattle corridor ran through what would become Stephens County. Along it stood a store associated with William Duncan, who later laid out the town. The Oklahoma Historical Society’s county history credits Silas Fitzpatrick with establishing the earlier store. The two records are enough to connect the store with trail traffic, not to give a single founder a settled date. [5–7, 16]
 
-The National Park Service study examines the Chisholm and Great Western trails as distinct subjects. The story here follows the corridor serving the Abilene market and the work of keeping animals and people moving, not a reconstructed single wagon track through modern Duncan. [5,8]
+At the Chisholm Trail Heritage Center, you can see a modern bronze of a herd in motion. Then read Duffield’s tally. The bronze shows the movement; the diary tells you how much of a day could pass before anything moved at all. If you also stop at the granite marker in Memorial Park, notice what it says about where you are standing: the trail was about two miles east. You can read the story here without looking for a crossing on somebody else’s land. [1, 4, 7, 9]
 
 ## 3 · Then / now
 
@@ -42,17 +42,17 @@ The National Park Service study examines the Chisholm and Great Western trails a
 
 ## 6 · Honest gaps and conflicting dates
 
-- The Duncan tourism summary describes the trail as running from the Fort Worth stockyards to Abilene and through modern Duncan. OHS describes several Texas approaches converging at the Red River and locates the route east of its modern town marker. Plan around the museum and park anchors and leave the exact route overnight stops and traces unresolved. [3,5,7]
-- The published *Annals of Iowa* diary was read in the Iowa repository’s extracted text. Its PDF screenshot endpoint returned HTTP 403. A separately published web transcription agrees on the shivering line, but its compiler flags altered presentation and uncertainty about the month headings. The handwritten original was not retrieved. [4,11]
-- The independently indexed Stephens County list returned HTTP 502. OHS’s broader marker list printed the two Duncan records. The trail landmark east of town remains outside the physical route. [7,12]
+- The OHS county history credits Silas Fitzpatrick with establishing Old Duncan Store circa 1867, and the OHS marker associates William Duncan with a store and later townsite. The exact sequence and original parcel are not settled here. [7, 16]
+- Duffield’s entries were checked in the scanned published diary transcription; the handwritten original was not examined. No Duncan route is attributed to his party. [4]
+- The marker is in Memorial Park; the known public museum anchor is separate. Exact trail traces and permission to visit them are not established. [1, 5, 7]
 
 ## 7 · Photo record
 
-No exact Duncan trail-ground historical frame was verified. LOC’s cataloged Fresno County cattle-loading view concerns California and is excluded. The proposed research locator for first-person recollections, *The Trail Drivers of Texas*, is a book, and its LOC item text check returned an internal error. A then/now frame and Photo Point are absent. [13–14]
+No first photograph approved. The 2008 public-domain Duncan roadside sign is not the Memorial Park granite marker, the museum, or an authenticated view of trail ground. J. Stephen Conn’s March 8, 2009 photograph is labeled as the Memorial Park monument, but its item-level license is not unrestricted reuse. No modern sculpture photograph is adopted without cleared photo and artwork rights. [17–18]
 
 ## 8 · Optional photo-tag observations
 
-A public-approach photograph of the modern drive bronze is an optional contribution candidate only after on-the-ground verification of footing and any photography limits. The museum visit and the reading are available independently of a photo. Duffield’s account of the drowning is quiet witness. [9–10]
+No visitor photo task or contribution path. Keep the history visit independent of photography.
 
 ## 9 · Source list
 
@@ -62,7 +62,7 @@ A public-approach photograph of the modern drive bronze is an optional contribut
 4. https://pubs.lib.uiowa.edu/annals-of-iowa/article/7710/galley/116434/download/
 5. https://www.okhistory.org/publications/enc/entry.php?entryname=CHISHOLM+TRAIL
 6. https://www.kancoll.org/books/mccoy/
-7. https://www.okhistory.org/about/markers.php?action=Search&county=%25%25%25%25%25%25%25%25%25%25%25%25%25&pageno=1&topic=%25%25%25%25%25%25%25%25%25%25%25%25%25
+7. https://www.okhistory.org/about/markers?action=Search&id=603 (OHS Memorial Park marker, distinct from the older crossing east of town)
 8. https://parkplanning.nps.gov/projectHome.cfm?ProjectID=30803
 9. https://onthechisholmtrail.com/
 10. https://www.visitduncan.org/attractions/chisholm-trail-heritage-center/
@@ -71,6 +71,10 @@ A public-approach photograph of the modern drive bronze is an optional contribut
 13. https://www.loc.gov/item/2017771963/
 14. https://www.loc.gov/resource/gdc.20013717/?sp=16&st=list
 15. https://duncanok.gov/DocumentCenter/View/115/Duncan-Comprehensive-Plan-PDF
+
+16. https://www.okhistory.org/publications/enc/entry.php?entry=ST030 (OHS county history, older store attribution)
+17. https://commons.wikimedia.org/wiki/File:Chisholmtrailduncan.JPG (excluded modern trail sign)
+18. https://www.flickr.com/photos/jstephenconn/4220574516/ (exact monument candidate; held on reuse)
 
 ## 10 · Locator record
 

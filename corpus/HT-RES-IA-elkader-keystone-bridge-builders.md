@@ -4,13 +4,19 @@
 
 Iowa OP06 · Draft for independent Dash review
 
-## 2. Story
+## 2. The second arch had to wait
 
-**The old iron span needed a decision.** The HAER history reproduces part of M. Tschirgi Jr.’s 1888 report on the earlier Turkey River bridge. He found the superstructure “both faulty in design and in very poor condition”. Those are the engineer’s words as transmitted by HAER, which cites the county newspaper. The full signed report was not recovered. The county hired him to design the replacement. The April 11, 1891 Engineering News report identifies the construction contract with Dubuque masons and contractors Byrne & Blake at $13,000. It describes the foundations and the local limestone used for the two arches. [4, 5]
+By Thanksgiving 1888, the first stone arch stood over the Turkey River. The workers had set its keystone. Its twin would not be finished until the following summer, after the crew had been cut back. The 1995 federal engineering history takes the keystone celebration from the local paper. The paper recorded the milestone, but it did not leave us a list of the people who set the stones. The finished bridge looks like one job; the record lets us see it as two seasons of work. [4]
 
-**One season was enough for one arch.** The federal engineering history records local labor on the first arch before winter and a reduced crew the next year. The work carried on to finish the second arch. It cites *The Register* and gives the final historic cost as $16,282.49 after additional work. The contract and final amount measure different things. The opening date and materials can be documented. The names and wages of individual stone cutters, haulers and masons on the workforce remain open. [4–6]
+For part of those two seasons there was another bridge in almost the same place. The old iron truss had been judged unsafe for its former job. Yet where the downtown needed to keep a crossing, the construction record says the old structure was kept in place during the work. The builders made use of it for the forms that held the new masonry, and it still gave people a way across. The downtown nomination, which treats this as a civic improvement rather than an isolated piece of engineering, confirms the construction arrangement. It is a better explanation of why the bridge stands exactly where it does than any story about a single dramatic stone. [4, 11]
 
-**The roadway and sidewalk above the stone have their own date.** Elkader’s account reports traffic reopening December 1, 2023 after the rehabilitation that began in 2022. It names modern contractors C. J. Moyna and Sons and Taylor Construction and distinguishes stone repair from replacement of the deck, drainage and cantilevered sidewalk. Some of what a visitor sees is renewed work on a standing arch structure. The study of the original stone and the contemporary work is stronger when each is dated. [2, 7, 8]
+One reason for keeping that crossing becomes clear back on Main Street. The east bank had the railroad depot grounds after the line arrived in 1886; the nomination places them blocks away from the downtown businesses, not next to their doors. On the west side, the rebuilt mill still served farmers from the surrounding county. A map may make them look close. Keeping a usable crossing meant they did not have to rely on the same fragile connection that floods and heavy use had repeatedly forced the county to repair. Bridge Street still joins those banks, though the railroad and mills should not be read as unchanged from 1889. [4, 11]
+
+The county hired Dubuque engineer M. Tschirgi Jr. first to assess the failing iron bridge, then to design what would replace it. Byrne & Blake, a Dubuque contracting and masonry firm, won the work for $13,000. That is the contract figure, not the amount ultimately spent. The final accounting cited in the engineering history is $16,282.49 and includes additional masonry, sidewalk work and other changes. Those two numbers do not tell us what a stonecutter was paid. [4, 5]
+
+Working with local stone did not put it at the bridge. The accounts connect the construction to Cole’s quarry and describe stones lost in the river in the effort to move them. The stone sourcing matters because the job was not just drafting an arch: someone had to get every block to the crossing before it could be set. Look at the wedge-shaped masonry around an arch from lawful public ground. The outline makes that work easier to read, even if a fence or the season keeps you from seeing the whole downstream face. Do not try to match the historical photographer's low riverbank position. [1, 4, 5, 11]
+
+The city reopened the bridge to traffic on December 1, 2023 after work that began in 2022. The reopening tells you when an important crossing returned, not that every part of it dates to 1889. The city describes new deck concrete, drainage and a rebuilt cantilevered walk, as well as work to secure and repair masonry. The original and modern crews did different jobs: the first made the arches stand and replaced an unreliable crossing; the later crews kept that old structure usable under a new roadway. Standing at the upper park, the thing to notice is how those two jobs occupy the same bridge. [2, 8]
 
 ## 3. Then and now
 
@@ -29,15 +35,17 @@ Iowa OP06 · Draft for independent Dash review
 
 ## 5. A short visit
 
-Begin at the open upper public approach. Read Tschirgi’s assessment of the former bridge, then the 1891 construction account. Compare the historical photograph with what is safely visible today. Land on **The second arch had to wait**, remembering the two building seasons and the local hands behind the stone. If current fences block the view, use the records remotely. [1–8]
+Start at street or upper park level and look from the span toward the downtown buildings. Where the arches are visible, compare the 2014 frame and the 1995 survey photograph with the parts you can see from open ground. Notice that the deck is one crossing while the stone below divides the opening in two. If fencing blocks the view, keep the visit at street level or use the records remotely. [1–3, 9]
 
 ## 6. Gaps and conflicts
 
 The 1891 engineering report gives two clear spans of 84 feet each. The register nomination prints an entire length of 346 feet, HAER gives 246, the Iowa DOT summary calls it 189 and the rehabilitation engineers describe the double-arch structure as 204 feet. Endpoints, measurement context and a possible transcription issue are unresolved. Keep these values source-specific and take none as a field measurement. The city’s dated reopening concerns the bridge, while its park notice separately closes access around the wall and to the lower patio. Later release of that park restriction was not located. Original crew payroll and the original signed condemnation report were unverified. [1–8]
 
-## 7. Historical photo records
+## 7. Photographs
 
-**Actual bridge historical comparative frame adopted in draft.** Repository Library of Congress Prints and Photographs Division, HAER IA-47-9 via Wikimedia Commons filename Elkader Keystone Bridge.jpg, survey digital ID hhh.ia0423. Public domain as federal survey work. Inspected pixels show two stone arches from downstream river level, water, bank vegetation and the courthouse cupola beyond the bridge. Printed credit: Joseph Elliott, Elkader Keystone Bridge, summer 1995, Historic American Engineering Record IA-47-9, Library of Congress Prints and Photographs Division. This view precedes the 2022–23 reconstruction. Exact modern low-bank repeat stance and public access were not established. No Photo Point. [9]
+**First photograph retained: stone arches and courthouse, 2014.** Kev319’s exact Elkader photograph shows the bridge over the Turkey River with the courthouse behind it. It predates the recent deck and sidewalk project. Credit: Kev319, [item record](https://commons.wikimedia.org/wiki/File:Keystone_Bridge_in_Elkader.jpg), [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The existing first photo is preserved, not replaced by the archive view or by an image of the rebuilding.
+
+**Separate historical reference: Joseph Elliott, summer 1995.** HAER IA-47-9 shows both arches and the courthouse tower beyond the span. This is a federal survey photograph in the Library of Congress, not an 1889 construction photograph and not evidence of a current public stance at river level. Stay at the open upper park or street boundary. [1, 9]
 
 ## 8. Optional photo-tag observation
 
@@ -55,6 +63,7 @@ Held for Gene’s authorization and a human check of the open upper public sight
 8. https://www.structuremag.org/article/preserving-the-historic-keystone-bridge/
 9. https://commons.wikimedia.org/wiki/File:Elkader_Keystone_Bridge.jpg
 10. https://npgallery.nps.gov/AssetDetail/NRIS/76000747
+11. https://elkader-iowa.com/lab/wp-content/uploads/2021/09/NR-Downtown-District-to-SHPO-6-2011.pdf (section 8, pages 9–11, downtown development and crossing).
 
 ## 10. Locator
 

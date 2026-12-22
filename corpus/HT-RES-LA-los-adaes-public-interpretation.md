@@ -8,11 +8,17 @@ November 20 steward check · Cane River National Heritage Area posts Wednesday�
 
 ## 2. Story
 
-At Los Adaes on January 24, 1738, the people who signed a power of attorney used their own names when they could write. The University of Texas archaeological project reproduces the signature portion. The inspected facsimile has a cluster of signatures and witness lines. The project caption identifies Lt. Joseph Gonzales and Mateo Ybarbo among the signers. It also identifies people whose witnesses signed for them, including Juan de Mora. That is one way a largely official archive preserves different levels of access to writing and representation. By the time the garrison and settlement were being evacuated in 1773, collective representation had become a question of how displaced households might find a place to live. [4–6, 13]
+Juan de Mora’s name survives on a paper from January 24, 1738, because somebody else could write it for him. Look at the bottom of the power of attorney: several people signed for themselves, including Lt. Joseph Gonzales and Mateo Ybarbo, while witnesses signed for others. The surviving image is only the signature portion, and the names come from the caption prepared by the researchers who put it online. But that small piece of paper shows something a map of Spanish Texas can’t: getting your name into the record could depend on who was standing beside you. [4, 13]
 
-Antonio Gil Ibarvo, also spelled Ybarbo, appears as the representative in the University of Arizona’s docket for the settlers’ 1773–74 petition. The document title describes the parties as “los vezinos del real presidio de los Adaes” (the residents of the royal presidio of Los Adaes, editorial translation). That quote is the archive’s transcribed document title. The underlying petition has not been read verbatim here. Archivist A. Nielsen’s 1989 summary says the petitioners told colonial officials that they had left property and improvements behind and found suitable farmland scarce around Béxar. The record tracks a request to resettle and the officials’ response. It reports the settlers’ claims about their circumstances, with no corresponding statement of Indigenous consent or perspective. [5–7]
+Los Adaes was the seat of Spanish Texas, though the place is now near Robeline, Louisiana. It was close to the French post at Natchitoches and a long way from Spanish supplies. A governor could write orders here. That didn’t mean he could find everything people needed to eat or cook with inside the presidio’s walls. The soldiers and their families lived in the same borderland as the Adai and other Caddo peoples and the French at Natchitoches. Some exchange was permitted, and some went on outside the rules. The distinction mattered to officials. It didn’t make the people on either side independent of one another. [2, 8–9, 18–19]
 
-The Spanish presidio once housed the administration for Spanish Texas. Juan Antonio de la Peña, who accompanied Aguayo, recorded that “The Marqués immediately set about selecting a site upon which to build the presidio” in the English translation excerpt printed by NPS. His account describes the choice of ground from the expedition’s perspective. A separate retrieval of the University of Arizona Press text returned only a privacy page, and The Huntington’s catalog record did not supply the relevant manuscript page. The quote is from the published translation excerpt. [2, 16–17] It depended in practice on relationships with nearby French and Indigenous people despite imperial restrictions. The NPS and Louisiana archaeology sources describe that daily exchange alongside the official rivalry. Archaeology can recover material traces of exchange that one executive order leaves out. Read the evacuation as loss of homes and work, and leave mission, archaeological and Tribal ground outside the itinerary. [2, 6, 8–9]
+There is a second record, underground, that doesn’t use anyone’s name. Among the things excavators found were locally made Native ceramics. Some pieces followed European vessel forms. Others include cooking vessels, and archaeologists found traces of use around cooking features. An archival researcher working with the archaeology project pointed out the mismatch: Native pottery is abundant in the material record and scarcely mentioned in the Spanish papers. The record can tell us what was in use. It cannot tell us who made or used a particular vessel, or tell us every circumstance under which it changed hands. Those limits are worth keeping. A pot isn’t a signature, but it can document work the person keeping the papers never thought to record. [18–20]
+
+When the settlers were removed to Béxar in 1773, correspondence and a petition picked up part of the story again. The University of Arizona catalog identifies Antonio Gil Ibarvo, also spelled Ybarbo, as their representative. In the archivist’s summary, petitioners said they had left their property and improvements behind and had trouble finding suitable farmland near Béxar. That is their case as summarized by an archivist, not a transcript of what they said, and not an account from the Indigenous communities whose land was bound up in the effort to resettle. Nor does the surname establish a relationship to the Mateo Ybarbo whose name appears on the earlier paper. [5–7]
+
+For the families who wanted to return east, leaving the old post was not the end of moving. The research tracks separate steps through later settlements rather than one return to the old fort. Some former residents eventually settled at Nacogdoches. The account also records different paths for Adai people after the mission and presidio closed, including people who stayed or returned to their homeland. There is no single migration here that can stand in for everybody. [6, 19, 21]
+
+Set the two documents beside each other. The first lets you see who signed and who needed help signing. The second, through its catalog, shows people acting through a representative after losing homes and work. Neither tells you the whole story. Between them sit the ceramics, the ordinary things used in a place where the written record is better at keeping a governor’s orders than remembering who cooked a meal. [4–6, 13, 18–20]
 
 ## 3. Then and now
 
@@ -45,7 +51,7 @@ Keep this as remote reading until the steward can verify a museum-only public ap
 
 ## 7. Historical photo records
 
-Historical photograph slot empty. The 1738 signature excerpt is a document, not a historical site photograph. Images in the operator and NPS listings are discovery candidates. This return verified neither item-level open rights nor a same-view historical/current pair. No Photo Point. [1–4]
+**Proposed first photograph.** [Jerrye & Roy Klotz MD, May 11, 2007](https://commons.wikimedia.org/wiki/File:LOS_ADAES.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The clearing and low timber outline identify the former presidio’s setting, not an original wall, a survey, or a route. The earlier photographer upload was used, before a later crop. Resized and converted to WebP. The signature image is a document, not a site photograph. No matched repeat view or Photo Point. [13, 22]
 
 ## 8. Optional photo and access observations
 
@@ -71,6 +77,12 @@ Remote official-source tips are welcome if they identify a signed, separate publ
 
 16. The Huntington, 1722 Peña edition catalog record (description only). https://www.huntington.org/collections/lib-144854
 17. University of Arizona Press Peña translation (privacy page returned on retrieval). https://open.uapress.arizona.edu/read/the-presidio-and-militia-volume2-part2/section/2100f987-fff6-4ade-9516-825e2a74f304
+
+18. George Avery and contributing site researchers, Los Adaes daily life and exchange. https://www.texasbeyondhistory.net/adaes/life.html
+19. Los Adaes research exhibit, Spanish, French and Indigenous histories. https://www.texasbeyondhistory.net/adaes/worlds.html
+20. Los Adaes research exhibit, archival and archaeological evidence. https://www.texasbeyondhistory.net/adaes/images/archival.html
+21. Los Adaes research exhibit, later settlements and Adai continuity. https://www.texasbeyondhistory.net/adaes/legacy.html
+22. https://commons.wikimedia.org/wiki/File:LOS_ADAES.jpg — Photographer’s own site photograph and item-level license.
 
 ## 10. Structured locator
 

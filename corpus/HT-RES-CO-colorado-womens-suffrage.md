@@ -14,15 +14,11 @@ The institution's printed address is **1200 Broadway, Denver, CO 80203**, indepe
 
 ## 2. The story
 
-**One-minute hook:** winning the 1893 campaign was not the end of political work. It created new questions about organizing, informed voting and whose contribution would be remembered.
+At one Denver polling place a woman arrived at half past five in the morning. She meant to cast the first ballot. Polls did not open until seven. In her account of November 6, 1894, Elizabeth Piper Ensley remembered young women lining up beside women with white hair. Others had been working before daylight, going house to house and bringing voters to the polls. Ensley did not name the early arrival. What she did record was how much work it took to turn a legal right into an ordinary morning at the polls. [4]
 
-The documentary edition identifies **Minnie J. Reynolds's “The Chance in Colorado,” September 2, 1893, Woman's Journal, page 276**, reprinted from the Colorado W.C.T.U. Bulletin. The indexed primary text announces that the question would go before voters on November 7 and distinguishes the measure from a constitutional amendment. Its editorial introduction describes Reynolds's press work and coalition-building. [3] This is direct campaign-era writing accessed through an indexed scholarly transcription, not an original newspaper image; only the beginning of the primary passage was recovered.
+A year earlier, Minnie J. Reynolds had a different problem: explaining what the men who could already vote would be deciding on November 7, 1893. In a September appeal reprinted in the Woman’s Journal, she explained that the measure was not itself a constitutional amendment. The state constitution allowed the legislature to extend voting rights, but the law could not take effect unless voters approved it. Read beside the governor’s subsequent proclamation, her article shows exactly where the campaign had to win: at the ballot box. [3][8]
 
-**Elizabeth Piper Ensley** supplies a fuller aftermath voice in *Election Day* (1894). The published excerpt states: **“Women will study politics.”** She discusses political clubs, organization and Black women's campaign work, while criticizing uneven support for women's enfranchisement among Black male colleagues. [4] Her argument does not reduce Black women to supporters of white leaders: they were political organizers with their own expectations and criticism.
-
-The National Park Service's historical account identifies Ensley as the association's **1893 treasurer**, connecting Black activists to the campaign. It describes collaboration among suffrage organizations, labor and Populist networks. [5] That interpretive account supports context; it is not a substitute for the women's documents.
-
-**Original interpretation:** read the two moments together. Before the vote, a journalist explains the opportunity. Afterward, a Black organizer asks what women will do with political power. The story becomes work before and after a victory, rather than a single congratulatory date.
+Ensley had been treasurer of the suffrage association during the 1893 campaign. In 1894 she reported that Black women had made speeches and organized clubs of their own. She singled out a Mrs. Olden who kept pressing for representation at the state party convention after others told her it was no use. Ensley also worried that women who did not know whether they could cross out a name on the printed ticket would stick with the party slate for fear of losing their vote. The early arrival and the uncertainty belong in the same story: getting through the door was a victory, but what happened at the ballot still mattered. [4][5]
 
 ## 3. Then / now
 
@@ -36,7 +32,7 @@ Ensley's own retrospective argument also has limits: it is advocacy about politi
 
 - **Public archive service:** access is by appointment; conflicting hours require confirmation. [1]
 - **Named campaign document:** Reynolds's 1893 article is identified and partially recovered through a scholarly edition. Full original inspection remains outstanding. [3]
-- **Named aftermath document:** Ensley's 1894 text is available in an indexed scholarly excerpt; the original periodical scan was not inspected. [4]
+- **Named aftermath document:** Ensley’s 1894 text is available in a full-issue scholarly transcription; the original image was not independently inspected. [4]
 - **Public historical interpretation:** NPS supplies context and a credited Ensley image lead. This is an online article, not a promise of a local exhibit. [5]
 - **Excluded:** former homes, offices, meeting rooms and any present occupant's premises. Historical association alone establishes no admission.
 
@@ -53,25 +49,17 @@ For a future approved archive visit, this sequence can guide requested materials
 
 ## 6. Honest gaps and conflicting dates
 
-**Material bibliographic conflict:** Alexander Street's heading labels Ensley's piece **June 9, 1894**, while its body citation gives **Woman's Era 1:9, December 1894, pages 17–18**. George Mason University's anthology bibliography independently gives December 1894. [4][6] December is better supported by the body citations, but the original issue remains unchecked; this draft uses 1894 and preserves the conflict.
+**Material bibliographic conflict:** Alexander Street's heading labels Ensley's piece **June 9, 1894**, while its body citation gives **Woman's Era 1:9, December 1894, pages 17–18**. George Mason University's anthology bibliography independently gives December 1894. [4][6] The Emory edition places the report in volume 1, number 9; the account describes the November 6, 1894 election, so it could not have reported that event in June. The conflicting date in the older index is retained here rather than repeated as the publication date. [4]
 
-Direct Alexander Street opens returned 403. Indexed publisher text supplied Ensley's excerpt and Reynolds's opening, not unrestricted access to the original issues. No audio or recorded historic voice was located; the short voice above is written testimony, not a recording.
+The Emory full-issue transcription was read, including the 1894 election account and Ensley’s remarks on Black political organizing. The original periodical image was not independently inspected. Binghamton’s documentary transcription supplies Reynolds’s 1893 campaign text. These are written records, not recordings. [3][4]
 
 Current physical-archive hours conflict as described in section 1. Older drop-in descriptions must not override today's appointment language. No 2026 holiday schedule, current exhibit, original-image rights or specific manuscript retrieval was verified. A later researcher should resolve these gaps, not silently change the appointment gate.
 
 ## 7. Photo record
 
-**Photo Point (APPROXIMATE):**
+**History Colorado Center, Denver, October 17, 2011.** The photographer Trueshow111 identifies the building and dedicates this own-work photograph under CC0 1.0. Original file visually checked. This is the exterior of the building that houses the research center, not a polling place, a portrait, the archive interior, or evidence of present access. No public entrance or camera coordinate has been inferred. [9][10]
 
-Candidate historical image: Elizabeth Piper Ensley, NPS article figure 3.
-
-Printed collection identifier: **F45641**, Western History Photographic Collections, Denver Public Library. [5]
-
-Creator/date:
-
-Rights/reproduction permission:
-
-Caption and credit read; image not visually inspected or downloaded. The credited repository identifier is not a reuse license, a confirmed date or an original camera location. No then/now pairing is proposed. No public photography permission inside the research center was established, and a researcher must not assume permission to photograph documents or other readers.
+**Historical portrait remains held:** NPS credits the Elizabeth Piper Ensley portrait to Denver Public Library's Western History Photographic Collections, F45641. No item-level open reuse statement was established, so it is not in this package. Photo Point remains blank. [5]
 
 ## 8. Candidate finds
 
@@ -89,15 +77,21 @@ Reflection prompt: How does the story change when Ensley's own assessment sits b
 
 [2] History Colorado Research Center page; direct access failed with 403, not read. https://www.historycolorado.org/research-center
 
-[3] Alexander Street documentary edition, Document 16, Minnie J. Reynolds, *The Chance in Colorado*, September 2, 1893; indexed text only, direct page 403. https://documents.alexanderstreet.com/node?page=1189
+[3] Minnie J. Reynolds, *The Chance in Colorado*, September 2, 1893, Woman’s Journal p. 276; Binghamton documentary transcription, read. https://womhist.binghamton.edu/colosuff/doc16.htm
 
-[4] Alexander Street, Document 27, Elizabeth Piper Ensley, *Election Day*, 1894; publisher-indexed excerpt read, conflicting header/body dates, direct page 403. https://documents.alexanderstreet.com/d/1000685480
+[4] Elizabeth Piper Ensley, *Election Day*, The Woman’s Era 1(9), in Emory’s full-issue transcription, read. https://womansera.digitalscholarship.emory.edu/volume-1-number-9/ ; older conflicting date: https://womhist.binghamton.edu/colosuff/doc27.htm
 
 [5] Jennifer Helton, National Park Service, *Woman Suffrage in the West*; historical interpretation and figure 3 credit. https://www.nps.gov/articles/woman-suffrage-in-the-west.htm
 
 [6] George Mason University Libraries, *African American Feminisms, 1828–1923* bibliography; indexed citation corroborates December 1894. https://masonlibraries.gmu.edu/dscff/s/aaaw/item/2060
 
 [7] State of Colorado, Hart Research Center job notice; historical institutional address, not current visitor schedule. https://www.governmentjobs.com/careers/colorado/jobs/newprint/4231408
+
+[8] Colorado governor’s proclamation, state library scan, p. 3, identifying the November 7, 1893 vote. https://spl.cde.state.co.us/artemis/sserials/s15el2internet/s15el21899internet.pdf#page=3
+
+[9] History Colorado, Stephen H. Hart Research Center, public address. https://www.historycolorado.org/story/2023/05/22/road-tripping
+
+[10] Trueshow111, public exterior photograph; original, identity and CC0 dedication checked. https://commons.wikimedia.org/wiki/File:HistoryColoradoCenter1.jpg
 
 ## 10. Locator record
 

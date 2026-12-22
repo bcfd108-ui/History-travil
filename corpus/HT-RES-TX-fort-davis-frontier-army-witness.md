@@ -5,17 +5,11 @@ Research draft · Texas OP04 · Fred → Dash
 
 ## 2 · Story
 
-### The fort ran on work
+A quartermaster at Fort Davis kept track of supplies, property and money. Henry Ossian Flipper arrived in November 1880 and took on that work as well as the acting commissary's duties. The post's soldiers had been doing work that wouldn't fit on a parade ground since the Army returned in 1867. They cut roads, and one infantry company put up more than ninety miles of telegraph line west of the fort. [3–6]
 
-The NPS dates the return of the post’s U.S. Army garrison to July 1, 1867, when four troops of the Ninth Cavalry under Wesley Merritt arrived to establish it again. The agency describes labor that was rarely captured in later heroic shorthand. Men cut roads and Company I of the Twenty-Fifth Infantry completed 91.5 miles of telegraph line west from the post to Eagle Springs under George Andrews. Communications, construction and keeping animals and supplies available were parts of military power. The historic park study locates a July 1880 post return in its bibliography, where the reader can pursue the personnel snapshot independently [3–4].
+In 1881, missing commissary funds put Flipper's accounts before a court-martial. The court acquitted him of embezzlement but convicted him of conduct unbecoming an officer. He was dismissed from the Army. Those are two different findings: the conviction did not establish that he stole the money. [5–6]
 
-### A quartermaster’s work became a legal case
-
-The park places Henry Ossian Flipper’s Fort Davis arrival on November 29, 1880. A graduate of West Point in 1877, he served here as quartermaster and acting commissary. His daily responsibilities involved money, property and records. When commissary funds were missing, failure to report the shortage promptly and subsequent accounting became the center of his prosecution. He was acquitted of embezzlement and convicted of conduct unbecoming an officer and a gentleman. The park’s account and its administrative history trace the events; the finding of guilt on one charge should never be written as proof of theft [5–6].
-
-### What the paperwork meant to him
-
-The fort history quotes Flipper as later writing that “the trap was cunningly laid and I was sacrificed.” This is his recollection as quoted in that study, whose notes identify supporting published sources. The original memoir page is still unverified. The park records the later military review and the presidential pardon of February 19, 1999. The paperwork that marked his career became the object of a later review on different terms [5–7].
+In October 1898, Flipper wrote to Representative John A. T. Hull while a bill to restore his rank was before Congress. He asked for “that justice which every American citizen has the right to ask.” Congress did not grant him that relief in his lifetime. The Army granted him an honorable discharge in 1976, and President Clinton pardoned him in 1999. The [National Archives publishes his letter](https://www.archives.gov/exhibits/featured-documents/henry-flipper), so the last word here need not come only from the record of the court. [5–7]
 
 ## 3 · Then / now
 

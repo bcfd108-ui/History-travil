@@ -16,13 +16,13 @@ Museum and public documentary interpretation only. Reflection for economic hards
 
 ## 2. The story
 
-**Amy Jaurequi's family account.** The museum publishes her Chihuahua Hill oral-history transcript. At **13:13**, she remembers her grandmother's kitchen: **“there was always food.”** The surrounding passage locates her own childhood memories in Silver City. [2]
+Amy Jaurequi remembered her grandmother’s kitchen behind the family grocery on Chihuahua Hill. She could go in and find something to eat. That is where her own memories begin, with people coming through in the early 1970s. The earlier story about the store came to her through her family. [2]
 
-Earlier, she recounts family migration connected with mining near Hurley and the family's later Silver City grocery business. She explains that some earlier information comes from cousin Rachel's written account. Her grandmother's extension of credit to miners during a strike appears as inherited family history, not Amy's eyewitness memory. [2]
+Her grandparents made tortillas and sold masa. In summer, adults would sit and talk near the shop while children played in the street. Jaurequi also spoke about neighbors who chose other stores because her family had come from Mexico. The grocery was a gathering place for some people, not a picture of a neighborhood without divisions. [2]
 
-**Original interpretation.** A mining household's story does not end at the workplace. A grocery ledger, meals and relatives' unpaid work can carry the consequences of an interrupted wage. The story's center here is care circulating through a household and neighborhood, not industrial production or strike tactics.
+In the family account, her grandmother let miners buy on credit during a strike. By the time Jaurequi’s father came through Silver City, the store was in debt and the roof needed work. He stayed to help repair it. The interview does not identify the strike securely or establish how much was owed. What it does preserve is the view from behind the counter: when wages stopped, the grocery still had to stay open. [2]
 
-**Keep the voices separate.** This is one descendant's published account, containing personal recollection and stories received from others. It is neither a company record nor proof that every local family experienced the same circumstances.
+The Silver City Museum holds the interview. Its building on Broadway is where you can start with the story, not where the family sold groceries. [1][2]
 
 ## 3. Then / now
 
@@ -72,7 +72,9 @@ Earlier, she recounts family migration connected with mining near Hurley and the
 
 **No invented pairing.** No modern camera position, lawful approach or surviving structure was verified for that archival frame. It must not become a field destination. No persistent individual image identifier was established from the landing page.
 
-**Rights and museum photography.** The museum says photo-prohibited exhibits will be marked and commercial imagery needs prior director approval. That does not grant reproduction rights for library images or the transcript. No image is cleared or attached. [1]
+**Rights and museum photography.** The museum says photo-prohibited exhibits will be marked and commercial imagery needs prior director approval. That does not grant reproduction rights for library images or the transcript. No library image is cleared or attached. [1]
+
+**First photo:** PA Stanley’s September 30, 2013 exterior of the Silver City Museum in the H.B. Ailman House, CC BY-SA 3.0; uncropped WebP conversion. It shows the public interpretation anchor, not the Jaurequi grocery, a family home, or the current accessible entrance. [5][6]
 
 **Then/now pair:** not verified. **Photo Point (APPROXIMATE):**
 
@@ -95,6 +97,12 @@ https://www.silvercitymuseum.org/608/Oral-Histories
 
 [4] Silver City Public Library, local-history resources and Ronald D. Pew image caption:
 https://silvercitypubliclibrary.org/resources-and-services/research-and-study/local-history-and-genealogy/
+
+[5] PA Stanley, original photograph and item-level license:
+https://commons.wikimedia.org/wiki/File:H.B._Ailman_House_1.jpg
+
+[6] Town of Silver City, museum building history and 312 W Broadway public address:
+https://www.townofsilvercity.org/593/Our-Buildings-Story
 
 ## 10. Locator record
 

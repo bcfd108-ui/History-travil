@@ -1,52 +1,47 @@
-# Cottonwood Air Force Station and the people who watched the sky
+# Cottonwood Air Force Station: The School Run Below the Radar
 
-Research draft · Cottonwood, Idaho County, Idaho · November 20, 2026
+## 1. Before you go
 
-## 1. Trip gate
-
-Reflection stop. The public stop is the Historical Museum at St. Gertrude, 465 Keuterville Road, Cottonwood. A short walk leads from museum arrival to the Welcome Center. The museum lists Monday–Saturday, 9 a.m.–4:30 p.m. Pacific, year-round, with a Thursday-through-Saturday Thanksgiving closure (November 26–28 in 2026). Its public galleries are indoors. Check with the museum before a winter trip specifically for the Air Force Station placard. A photograph documents the display in 2023. Its presence today is unconfirmed. The former radar grounds, correctional institution and residences are outside this visit. [1–3, 7]
+The public stop is the Historical Museum at St. Gertrude, 465 Keuterville Road, Cottonwood, Idaho. The museum posts year-round hours Monday through Saturday, 9 a.m. to 4:30 p.m. Pacific, with holiday exceptions. In 2023 a newspaper photographed an exhibit placard about the station. Its presence in today's galleries has not been confirmed. The visit is to the museum only, not the former radar grounds, prison or family housing. [1–3, 7]
 
 ## 2. The story
 
-In July 1958, fourteen airmen were in Cottonwood preparing a station that could not yet house them. The barracks furniture had not arrived. Major Frank S. Palmer and his family rented a house in town. Other airmen found apartments while the first contingent organized meals, supplies and vehicles. The Cottonwood Chronicle reported that equipment installation and outstanding contracts still stood between the new post and activation. A personnel arrival date alone gives a misleading picture of when the watch began. [4]
+The first airmen had arrived in Cottonwood, but the beds had not. In July 1958, the local newspaper counted fourteen men preparing an Air Force station that was still waiting for barracks furniture. Major Frank S. Palmer found a house in town for his family. Other airmen rented apartments. There were meals to arrange, vehicles and supplies to get in order, and installation contracts still to finish. On paper a squadron could move from Geiger Field to Cottonwood around July. On the ground it mattered whether a man who reported for duty had somewhere to sleep. [4, 5]
 
-The Air Force identifies the unit as the 822d Aircraft Control and Warning Squadron. It had formed at Geiger Field in Washington by February 1957 and moved to Cottonwood around July 1958. By July 2, 1959, the local paper described the squadron operating three radar towers on the butte. That month, construction superintendent Verl Rutter explained that an existing tower would come down to make way for a new one. He expected to hire local workers. Cottonwood was simultaneously a working station and a building site. [4, 5]
+A year later the work had changed, but the building was not done. The July 2, 1959, *Cottonwood Chronicle* described three radar towers in operation. Later that month construction superintendent Verl Rutter told the paper an existing tower was to come down to make room for another, and said he expected to hire people locally. An installation could be operating and still have work crews coming in. Idaho County places the start of operation in early 1959, in agreement with the federal history on the year. The 1958 arrival is a different event. The newspaper evidence establishes that the equipment was working by July 1959, not the date or hour of the first watch. [4, 8, 13]
 
-The job was to detect aircraft, report what operators saw and help direct interceptors. Cottonwood supplied information to a regional air-defense network. The 822d became the 822d Radar Squadron (SAGE) on September 1, 1960. SAGE stood for Semi-Automatic Ground Environment. The squadron came under the Seattle Air Defense Sector in June 1963. Defense Command's own planning history identifies Cottonwood as station SM-150. [3, 5, 6]
+The station tracked aircraft and passed what operators saw into a larger air-defense network. Cottonwood was only one part of that network. Its airmen belonged to the 822d; the Air Force records a change to the 822d Radar Squadron (SAGE) in September 1960. SAGE, the Semi-Automatic Ground Environment, was a regional system, not a machine that made the people of Cottonwood spectators. At the station someone still had to take a turn on watch, and down on the prairie there were people who remembered taking turns with nothing like the equipment on the butte. [3, 5, 6]
 
-There was a human network on the prairie, too. Dana Lohrey remembered taking turns with family members in Clearwater listening and watching for aircraft, using what he called “old wall-ringer telephones” to report contacts. He recalled reports going to Cottonwood or Spokane. His account spans the broader Ground Observer Corps era and cannot establish the first day Cottonwood received a call. Jim Rehder remembered riding to school in an Air Force vehicle that also picked up children from the station housing. In 1974 he went to work as a teacher at the correctional institution that followed the base. Local reporter Lorie Palmer, herself the daughter of a Cottonwood radar technician, recorded both recollections. [3]
+Dana Lohrey remembered family members looking and listening for aircraft in Clearwater and reporting what they noticed by telephone. He remembered calls going to Cottonwood or Spokane. His recollection comes from the wider Ground Observer Corps years; it is not a log that tells us which station took a given call. Its value is different. It describes the watch as something a family did together, taking turns while getting on with life at home. One person's account cannot stand in for the whole region, but it gives a scale that a defense map does not. [3]
 
-The announced defense cuts reached Cottonwood in November 1964. The Army's radar history attributes the early shutdown to a bearing failure in December. By May 1965, local coverage described crews removing equipment and personnel leaving for other assignments. In its unit lineage, the Air Force records June 25, 1965, as the squadron's discontinuation. These records document different endings for the equipment, the people and the organization. [3, 5, 8, 9]
+There was a smaller route from the military station into town. Jim Rehder remembered riding to school in an Air Force vehicle that collected children from the station housing. The housing annex had twenty-seven family units. It stood near town, not up beside the radar. That left three distinct places for the work of the station: the summit where people watched the sky, the lower post where airmen ate and slept, and the homes from which children went to school. Rehder's recollection puts a vehicle and children between two of them. You can understand what the station meant to Cottonwood without following that route today. [3, 10, 13]
 
-## 3. Then / now
+When the cuts were announced in November 1964, the station did not end on a single day. A federal history describes an equipment failure as part of the early shutdown; the local record shows people and equipment leaving in 1965. The 822d's formal discontinuation came June 25 in the Air Force lineage. Neither the personnel date nor the account of a failed bearing establishes the last time a person sat a shift at the station. The dates describe different parts of winding down a place where people had lived and worked. [3, 5, 8, 9]
 
-The Air Force spread the station over three places. The radar operators worked high on the butte. Airmen ate and slept at the lower support post. Family housing stood near town. A later account of the Corps of Engineers' property record identifies 27 original family units. The lower post became a Job Corps center, then the North Idaho Correctional Institution. Idaho's corrections department confirms it still operates there. Its resident-visiting arrangements are separate from the museum visit. [3, 7, 10]
+Rehder came back into the story in 1974, working as a teacher at the correctional institution on the lower property. That property had been used for Job Corps in between. The family houses could still be lived in. Reporter Lorie Palmer, whose father had worked as a radar technician, recorded the later sale of eighteen former homes to two local buyers. One buyer told her that keeping rentals available was a reason for the purchase. That is one buyer's stated purpose, not a count of available rentals today. The station's end emptied out a job, but it did not end the need for houses or teachers in Cottonwood. [3, 7, 10]
 
-The housing had another history after military service. Palmer reported that two local purchasers bought 18 of the former homes at a state auction. Keeping rental housing available in Cottonwood was one purchaser's stated reason. The houses belong in the story as homes and are outside the visitor boundary. [3]
+## 3. Then and now
 
-## 4. Surviving features
+A historic picture of the domes shows the work high on the butte. It cannot show what the base meant to people going to school or arranging housing. Looking at that picture alongside the oral accounts is a useful way to read it: what the camera takes in is a part of the station, not all of it. The summit, the lower property and the town housing have had different uses since the Air Force left. None is part of this visit. The museum at St. Gertrude is the public place to start. [1–3, 7, 10–12]
 
-| Feature | Dated evidence | Visitor access |
-|---|---|---|
-| Air Force Station placard | A 2023 newspaper image identifies a museum placard bearing “1958” and an aerial view. Today's exhibit inventory lists broader gallery themes. [2, 3] | Public museum during its posted hours. Display status awaits a dated observation. |
-| Former radar tower | Tom Page documented the tower structure on June 18, 2018, after its conversion to communications use. The date matters. Its present condition has no newer independent confirmation in this dossier. [11] | Historical reading only. |
-| Lower support grounds | The current operator identifies the property as an active state prison on the former station. [7] | Historical reading only. |
-| Family housing | The 2023 reporting documents the sale of part of the former housing development. [3] | Residential ground. |
+## 4. What survives
 
-## 5. Public visit and strongest story moment
+Idaho still operates the North Idaho Correctional Institution at the former lower post; that is not a heritage stop. A 2018 photograph shows the former tower in later service, but it does not establish its present condition. The 2023 article documents former housing and shows the museum's placard. The houses remain residential ground, and the placard's current location in the museum has not been verified. [3, 7, 11]
 
-Enter through the museum's public Welcome Center during posted hours. Ask whether the Air Force Station placard is on view. If it is, look first at what the aerial image leaves out. The towers explain why the Air Force chose a butte. Rehder's ride to school explains how the station became part of Cottonwood. If the display has rotated out, the dated newspaper account carries that story from anywhere. The visit ends at the museum. [1–4]
+## 5. The public visit
+
+Use the Welcome Center and galleries open to visitors. If the placard is on view, look at what the historic aerial can show, then consider the families it leaves outside the frame. If the display is not on view, the dated newspaper account includes the school-ride recollection. No secondary stop is needed. [1–3]
 
 ## 6. Gaps and disagreements
 
-- **First watch.** A later local account uses July 1, 1958, as the operational date. The July 10 Chronicle still describes preparation. The Army history gives 1959, and the July 2, 1959, Chronicle explicitly describes operating radars. The first logged watch remains unverified. [3–5, 8]
+- **First watch.** A later local account uses July 1, 1958, as the operational date. The July 10 Chronicle still describes preparation. The Army history gives 1959; Idaho County places operation in early 1959, and the July 2, 1959, Chronicle explicitly describes operating radars. The first logged watch remains unverified. [3–5, 8]
 - **Unit and service end.** The Army history assigns Cottonwood to the 821st. The Air Force's adjacent entries put the 821st at Baker, Oregon, and the 822d at Cottonwood. Period reporting also names the 822d. The veterans' site gives July 1, 1965, as its inactivation date. Use June 25 for formal squadron discontinuation, and keep the last operational shift open. [4, 5, 8, 9]
 - **Later use.** A summary of the 1990 property record gives 1972 for state acquisition. Local historical reporting gives 1974 and documents Rehder working there that year. Acquisition, lease and operational start may have had different dates. The conveyance instrument remains to be checked. [3, 7, 10]
-- **Current evidence.** The public museum is confirmed. The placard's current display status, present condition of the historic tower and original day of radar operation remain separate gaps. No sourced haunting tradition appears in the records used for this entry.
+- **Current evidence.** The public museum is confirmed. The placard's current display status, present condition of the historic tower and original day of radar operation remain separate gaps.
 
 ## 7. Historical photo record
 
-A Wikimedia Commons file credited to LarryB55 shows a large enclosed dome above a timbered hillside and a smaller dome on a separate tower. Its description dates the scene to about 1964. Its date field is November 8, 2011, and the upload followed the next day. The uploader declares own work and CC BY-SA 3.0. The image was inspected. Original exposure and scan provenance remain open, so it is retained as a candidate. The newspaper placard photograph and the 2018 site photographs are evidence citations only. No image has been adopted for display and no repeat-photo position is assigned. [3, 11, 12]
+A candidate Wikimedia Commons file credited to LarryB55 shows a large enclosed dome above a timbered hillside and a smaller dome on a separate tower. Its description dates the scene to about 1964. Its date field is November 8, 2011, and the upload followed the next day. The uploader declares own work and CC BY-SA 3.0. The image was inspected. Original exposure and scan provenance remain open, so it is retained as a candidate. The newspaper placard photograph and the 2018 site photographs are evidence citations only. The date fields give no known original exposure or digitizing date. The dated Idaho State Historical Society November 1964 aerial reproduced with the later site photographs is a separate candidate: it needs the exact holding record and item-level reuse terms. The current catalog image index lists the Commons derivative under this entry. Its source declaration is on record, but the original exposure remains unverified and no new image or repeat-photo position is proposed. The aerial is not a substitute without a holding record. [3, 11, 12]
 
 ## 8. Optional photo-tag observations
 
@@ -67,6 +62,9 @@ If you visited the Historical Museum at St. Gertrude, did you see the Air Force 
 11. Tom Page, dated June 18, 2018, Cottonwood photograph series and first-person captions. https://www.radomes.org/museum/parsehtml.php?key=CottonwoodAFSID.html&type=recent_html
 12. LarryB55, Wikimedia Commons file record, upload history and license. https://commons.wikimedia.org/wiki/File:FPS-24_and_FPS-6A_Radomes_at_Cottonwood_AFS_Idaho_1964.jpg
 
+13. [Idaho County Airport, local history context for Cottonwood Butte and station housing](https://www.idahocounty.org/tmp/airport/landing-zone/)
+14. [Lewis and Clark Trail Experience, Historical Museum at St. Gertrude: address and mapped point](https://www.lewisandclark.travel/listing/historical-museum-at-st-gertrude/)
+
 ## 10. Structured locator
 
 | Field | Value |
@@ -79,9 +77,9 @@ If you visited the Historical Museum at St. Gertrude, did you see the Air Force 
 | Visitor boundary | Museum public entrance and open galleries during posted hours. The station, prison and housing are outside this visit. |
 | Visitor access check | If you visited the Historical Museum at St. Gertrude, was the Air Force Station placard on display? Tell us what you saw or what museum staff said. |
 | Visitor photo subject | The museum’s public entrance sign |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
+| Latitude | 46.033 |
+| Longitude | -116.3905 |
+| Coordinate source | Approximate mapped museum-area point from the Lewis and Clark Trail Experience listing at the operator-confirmed address. Not a door, gate, route or historic property point. [1, 14] |
 | National Register reference | |
 | HMdb marker ID | |
 | Archives West ARK | |

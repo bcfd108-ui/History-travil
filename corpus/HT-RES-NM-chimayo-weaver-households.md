@@ -16,13 +16,11 @@ Chimayó household history with a separately verified Santa Fe museum anchor. No
 
 ## 2. The story
 
-**Irvin's published voice.** In his own artist statement, **Irvin Trujillo** identifies himself as a seventh-generation Rio Grande weaver and describes adapting inherited designs to his Hispanic history and contemporary experience. His short first-person line is **“Not knowing the final outcome makes each weaving a journey.”** This is a written artist statement, not an audio transcription. [5]
+Emily Trujillo remembers trying weaving at five. That didn't mean she knew it would be her work. She went to the University of New Mexico, and when she took up weaving seriously as an adult, she had to decide what to make with what her parents had taught her. On her own site she says some of her favorite pieces begin with music. You don't have to know a weave structure to understand that choice: she can bring a song she listens to now to a craft she first tried as a child. [7,10]
 
-**A livelihood was a choice.** The NEA's published interview recounts his move from engineering toward weaving and living in Chimayó. His father warned that starting a business would be difficult. Irvin also describes learning from historical museum pieces while developing new designs rather than simply repeating them. The interview was available in indexed text; the opened page exposed only its heading and image metadata. No recording was heard. [6]
+Her father made a different decision a generation earlier. Irvin Trujillo learned from his father, Jacobo Ortega Trujillo, earned an engineering degree, and left that profession to weave. In his own statement he describes using inherited designs without knowing exactly how the finished piece will turn out. Emily names both Irvin and Lisa as her parents and teachers. Reading their accounts together gives a fuller picture of how a craft travels through a household: somebody has to teach it, somebody has to choose to learn it, and neither can decide what the next weaver will make. [5–7,10–11]
 
-**Emily's different beginning.** In her first-person contribution to American Craft, **Emily Trujillo** recalls resisting expectations associated with parents Lisa and Irvin, studying at university and returning at twenty-five to learn weaving seriously. Her account connects inherited Rio Grande structures with present-day interests, rather than treating innovation as cultural abandonment. Published **November 6, 2025**, for the magazine's Winter 2026 issue. [7]
-
-**Original interpretation.** A family tradition is not an automatic career assignment. The strongest story is the repeated decision to learn: an inherited practice stays alive because successive people make room for their own lives within it.
+Santa Fe’s Museum of International Folk Art is a separate public stop. Irvin names it among the collections that hold his work, but that doesn't tell you what will be in a case when you arrive. If you go, read the maker's name on the label rather than assuming a similar-looking textile came from Chimayó. You can read Emily and Irvin's accounts wherever you are; the story doesn't require a workshop or home visit. [2,5,10]
 
 ## 3. Then / now
 
@@ -70,6 +68,8 @@ Chimayó household history with a separately verified Santa Fe museum anchor. No
 
 ## 7. Photo record
 
+**First-photo candidate.** John Phelan’s February 2, 2012 photograph shows the Museum of International Folk Art in Santa Fe, the separate public museum named above. It does not show the Trujillos, their work or Chimayó. The uncropped resized WebP retains the author’s CC BY 3.0 attribution. Neither an entrance survey nor a Photo Point. [12]
+
 **Named contemporary candidate.** American Craft captions a photograph of Emily examining an 1800s weaving with Lisa and Irvin; credit **Gabriella Marks**. Caption and credit were read; the image was not independently inspected, and no persistent item identifier or reuse license was established. It is not a historic photograph of the family's ancestors. [7]
 
 **NEA portrait candidate.** The NEA page labels its image as a man in a blue shirt at a loom, courtesy of the artist. Courtesy credit is not a public-domain declaration. [6]
@@ -112,6 +112,12 @@ https://americanarchive.org/catalog/cpb-aacip-3c32b8a181c
 
 [9] MOIFA visitor and photography rules:
 https://www.moifa.dca.nm.gov/visit/visitor-tips-and-guidelines/
+
+[10] Emily Trujillo, first-person biography and music inspirations: https://www.etweaves.com/
+
+[11] Smithsonian American Art Museum, Irvin L. Trujillo artist biography: https://americanart.si.edu/artist/irvin-l-trujillo-7081
+
+[12] John Phelan, original photograph and item license: https://commons.wikimedia.org/wiki/File:Museum_of_International_Folk_Art,_Santa_Fe_NM.jpg
 
 ## 10. Locator record
 

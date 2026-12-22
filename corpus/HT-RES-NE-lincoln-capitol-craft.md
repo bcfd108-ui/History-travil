@@ -1,22 +1,22 @@
-**1. Trip gate — Public Nebraska Capitol interior in posted hours, closed November 26–27, 2026. Follow posted entrances and check with the tour desk. The north stair closes for winter and is then expected to stay closed for the foreseeable future. Ground-floor entries reopen November 28 per the November 17 notice. The tower and observation decks are closed during HVAC work. Use only open, clear exterior paths. [1–3]**
+**1. Trip gate — The Capitol is open during [posted building hours](https://capitol.nebraska.gov/visit/building-hours/), except on Christmas Day and New Year’s Day. The exterior north stairs are closed for the foreseeable future; follow signs for a ground-floor entrance. The second-floor north door is the tour meeting point, not an instruction to climb the closed stairs. The tower and observation decks are closed during HVAC work. [1,2,13]**
 
 # Nebraska State Capitol — from clay to carved stone
 
-Nebraska OP05 · Draft research for Dash · November 19, 2026
+Nebraska OP05 · Draft research for Dash · updated December 21, 2026
 
 ## 2. The story
 
-### The architect and the work that went on
+### The stonecutters on the north arch
 
-Bertram Goodhue designed the third Nebraska Capitol, built in four phases from 1922 through 1932. Construction had to proceed around the functions of an operating seat of government. William Younkin’s construction photographs, published by the Office of the Capitol Commission, show a temporary covered walkway threading between parts of the outer square. Crews used it to move between construction zones. Staff and public later used it as completed sections came into service. [4,5,8]
+In one of William Younkin’s 1924 photographs, the north arch is wrapped in scaffolding. The Capitol Commission’s exhibit pairs it with a later frame in which the scaffold has spread out to reach four figures carved into the stone: Wisdom, Justice, Power and Mercy. The words above them were already cut into the limestone at an Indiana quarry. The figures took shape here, with people up on the scaffold. [5]
 
-Goodhue died in April 1924. In the Commission’s minutes and telegram text reproduced in the Capitol’s first-phase display, the Commission called his death “an irreparable loss of the master mind in the creation of our new Capitol.” It was signed by Governor Charles W. Bryan as chairman and R. L. Cochran as secretary. The work that continued after this statement is visible in the same publication. The photographs follow masons, stonecarvers, installers and the people who arranged their work. [5]
+Lee Lawrie modeled the ornament in clay. Approved designs went to Nebraska as plaster models, giving the people cutting the stone something they could turn and study before they put a tool to the building. The exhibit shows a stonecutter working on a capital based on an ammonite. It also shows carvers on the outside of the building working from suspended scaffold baskets. Their names are not given in the captions. [5,6]
 
-### The model, the cast and the hand on the tool
+### A new building around the old one
 
-The Commission exhibit gives the chain for sculptural work. Lee Lawrie modeled in clay in New York. After approval, plaster versions were sent to Nebraska. Stonecutters used them to work out full-scale ornament. The display shows the ammonite-inspired capitals being worked and identifies the temporary scaffolding used for relief carving in place. It also says the county names beneath the cornice were carved at an Indiana quarry. The job could move the design from New York in a cast, move stone already cut in Indiana, or bring people and tools right up to a facade in Lincoln. [5,6]
+The legislature and state offices did not leave the grounds while Bertram Goodhue’s Capitol went up. Look at the exhibit’s September 1924 photograph: the old Capitol is still standing inside the new one, and a temporary covered walkway links the new sections. Contractors crossed it first. Once offices occupied the first sections in 1925, staff and visitors crossed it too. Goodhue had died the previous April; his associates and the Capitol Commission kept the four-phase project going through completion in 1932. [4,5]
 
-Hartley Burr Alexander was the thematic consultant. On the north entrance, the Capitol’s exterior guide transcribes his inscription, “The Salvation of the State is Watchfulness in the Citizen”. Read that as a public sentence designed to take a particular place in the building. Then look at the arch, integrated relief and separate panels. Alexander supplied a verbal program, Lawrie shaped the sculpture, and the cutting and setting involved additional trades. The photographed men at work have yet to be individually identified in the records read here. [5–8]
+If you can see the north portal from an open public sidewalk, look for the four figures and then the words above them. One surface carries work done in two places. Hartley Burr Alexander’s separate inscription about a citizen’s watchfulness is part of the same approach. If the sidewalk is closed, the Commission’s archive and exterior guide let you make the comparison from home. [5,7]
 
 ## 3. Then / now
 
@@ -65,6 +65,8 @@ Candidate photo find, subject to field check — a visible joint between the por
 10. https://capitol.nebraska.gov/capitol-archive/
 11. https://capitol.nebraska.gov/about/office-of-the-capitol-commission/
 12. https://npgallery.nps.gov/AssetDetail/746e84de-4657-4f0f-96d6-e8004a82cd36
+
+13. https://capitol.nebraska.gov/event/capitol-closed-christmas-day-4/ (rechecked December 21, 2026)
 
 ## 10. Structured locator
 

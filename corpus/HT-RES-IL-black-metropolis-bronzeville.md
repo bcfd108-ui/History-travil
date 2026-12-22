@@ -1,80 +1,77 @@
-**1. Trip gate.** Use the public streetscape of Dr. Martin Luther King Jr. Drive in Bronzeville, Chicago: start at Alison Saar's Monument to the Great Migration at King Drive near 25th Street and walk south on public sidewalks and medians to the Victory Monument and Gregg LeFevre's bronze Bronzeville map at 35th Street. The Walk of Fame plaques are set into the sidewalks, medians, and crosswalks between 25th and 35th Streets. There is no gate, admission, or staffed hours for the streetscape itself; the landmark buildings along the way are separate properties with separate access, and several are working institutions or schools, not visitor interiors. No staffed Bronzeville visitor-center hours were verified this run (see Gaps). Daylight walking is the practical plan. Checked Nov. 21, 2026 Pacific. [1, 4, 5]
+**1. Trip gate.** Start at the Chicago Bee Branch of the Chicago Public Library, 3647 S. State Street, Chicago. The old newspaper building is visible from the public sidewalk. The library posts regular hours and holiday closures for anyone who wants to go inside. Its page also identifies accessible parking off State Street; this is not an accessibility check of the entire neighborhood walk. The Bronzeville Walk of Fame is a separate, outdoor stop on Dr. Martin Luther King Jr. Drive. Checked December 9, 2026. [1, 2, 4]
 
-# Black Metropolis–Bronzeville — the Great Migration's city within a city, and the Bronzeville Walk of Fame
-HT-RES-IL-black-metropolis-bronzeville · Illinois · Draft for independent Dash review
+# Black Metropolis–Bronzeville: A newspaper gets its own front door
+
+HT-RES-IL-black-metropolis-bronzeville · Illinois
 
 ## 2. Story
 
-In the early twentieth century, tens of thousands of Black Southerners came north to Chicago in the Great Migration, and restrictive covenants and discrimination confined most of them to a narrow South Side corridor — the "Black Belt." What they built inside that confinement was, in the National Park Service's Teaching with Historic Places account, a place literally built from the ground up with its own economic, social, and political establishment, directly supported by Black enterprise and capital: by 1920 the Black Metropolis held a population of 109,548 and stood as a virtually self-contained metropolitan development. The corner of State and 35th Streets became its Wall Street: Jesse Binga opened the Black-owned Binga Bank at 3633 S. State St. in 1908; Anthony Overton commissioned the Overton Hygienic Building in 1922 and the Chicago Bee Building in 1929; Robert S. Abbott's Chicago Defender, housed from 1920 at 3435 S. Indiana Ave., exhorted Southern readers northward and published Langston Hughes and Gwendolyn Brooks. Oscar De Priest's election in 1915 as the city's first Black alderman carried the district's organized political life into city government. Drake and Cayton's 1945 study gave the phenomenon its enduring scholarly name, Black Metropolis; the neighborhood's own name, Bronzeville, celebrated the community its residents had made. [2, 8]
+Look up over the entrance of the Chicago Bee Branch. The building was not drawn to look like a library. Anthony Overton commissioned it to give his newspaper a home on State Street, where a Black-owned bank, insurance offices, doctors' practices and shops had already made the neighborhood a place to do business. By the time the work began in 1929, the press did not have to borrow a storefront to have an address. The address was part of what the publisher had to say. [1, 3, 5]
 
-The district's military thread runs through the same streets. The Eighth Regiment of the Illinois National Guard — a Black regiment that served in France in World War I as the 370th U.S. Infantry — received the first armory built for a Black regiment, at 3533 S. Giles Ave., and its Victory Monument, sculpted by Leonard Crunelle and dedicated in 1927 (a Black doughboy figure was added atop it in 1936), stands at 35th Street and King Drive. The nine surviving structures of the Black Metropolis Thematic Nomination — eight buildings and that monument, centered near State and 35th — are the tangible remains the NPS lesson is built on: the Overton Hygienic Building, Chicago Bee Building, Wabash Avenue YMCA, Chicago Defender Building, Unity Hall, Eighth Regiment Armory, Sunset Cafe, Supreme Life Building, and Victory Monument. Six of the nine were individually listed on the National Register of Historic Places on April 30, 1986, under the thematic nomination; the same nine were designated a Chicago Landmark District on September 9, 1998. The district is not a National Historic Landmark district and not a National Register-listed district — a correction to looser descriptions, printed in Gaps. [1, 2, 3]
+Overton had already put his name on another building a few doors north. The Overton Hygienic Building, built in the early 1920s, served a business that made and sold beauty products to Black customers. It was also a place to rent an office. At a time when professional space was hard for Black Chicagoans to secure, those rooms mattered in a way a photograph of the facade cannot show. A customer could buy something downstairs; a professional could receive clients at an address of their own. The new Bee building answered another version of that problem: the people who made the paper could decide what belonged in it and put their name over its door. [3, 5]
 
-The commemoration layer came two generations later, on King Drive itself. In 1996 the City of Chicago erected Alison Saar's Monument to the Great Migration — a fifteen-foot bronze traveler, his suit woven from worn shoe soles, standing on a mound of soles, suitcase in hand, facing north — at the boulevard's north end near 25th Street. Between that monument and the Victory Monument at 35th, the Bronzeville Walk of Fame set bronze plaques for the neighborhood's own into the sidewalks, medians, and crosswalks of ten blocks: ninety-one plaques in the count the state tourism office publishes, honoring residents including Ida B. Wells, Gwendolyn Brooks, and astronaut Robert H. Lawrence Jr., with Gregg LeFevre's large bronze street map of Bronzeville fixed in the meridian sidewalk just north of 35th. In January 2023 Congress designated the Bronzeville-Black Metropolis National Heritage Area — the first National Heritage Area dedicated to the story of the Great Migration — running from 18th Street to 71st Street, Lake Michigan to Canal Street, with the Black Metropolis National Heritage Area Commission as its local coordinating entity. The heritage area is a landscape designation, not a park unit: the ground remains a living neighborhood. [1, 4, 5, 6, 7]
+The making of that little business district began well outside Chicago. Wartime factories needed hands in the 1910s. Rail lines linked Southern towns with Northern cities. People leaving the South were trying to get out from under Jim Crow as well as to find a living. Chicago offered jobs and a chance to build something new, but not the freedom to rent or buy wherever they could pay. Housing discrimination crowded newcomers into a narrow South Side corridor. That boundary was imposed on them; the shops, offices, churches and newspapers were not. Those were choices made by the people who came and by those already there. [3, 6]
+
+One of the other addresses to know is on Indiana Avenue. Robert S. Abbott's Chicago Defender took up quarters in a former synagogue there in 1920. The Defender had carried word of jobs and life in the North to readers far beyond Chicago. It was not Overton's Bee, and its building is not the one in the photograph. Stand on State Street and the distinction becomes useful: one neighborhood supported more than one independent Black newspaper. Its readers did not have to get every account of their own lives from a single publisher, let alone from a paper across town. [3, 5, 7]
+
+The Bee was a bet on a stretch of State Street that had already changed fast. In an earlier photograph in the National Park Service's lesson, Black-owned businesses occupy adapted older buildings farther up State Street. A fish seller, tailor and milliner could make use of what was there. By the 1920s, some of the district's owners were commissioning buildings for the work instead. The Bee's Art Deco street front belongs to that later moment. It was built for a trade with deadlines, readers and competitors, not as a monument for visitors. The dates vary a little across the building records, but they agree on when Overton made the decision: just as the long boom turned into the Depression. [1, 3, 5]
+
+A building could not protect a business from that downturn. The bank and other major enterprises faltered; in later decades clearance for redevelopment took whole blocks. The 1986 National Register account records both the losses and the buildings that still stood. Don't read the gaps between the landmarks as an open space left on the original plan. They are part of the later story. Nor do the surviving buildings tell everything: the address of a newspaper remains easier to point to than the shop tenants, printers and readers who once made it worth publishing. [3]
+
+The Bee building found another job. Chicago Public Library opened its branch there in May 1996, bringing together services formerly provided in two public-housing reading rooms. It kept the Bee name. A visitor can now come in from the same street for a book, a computer or a place to work. A newspaper and a branch library are different institutions, but the reuse makes sense in a way a commemorative plaque alone would not. This is still a public door to the printed word. [1, 2]
 
 ## 3. Then and now
 
-**Historic location.** The Black Metropolis core sits in the Douglas and Grand Boulevard community areas, centered near State and 35th Streets; the landmark district's nine structures stand between the Dan Ryan Expressway and King Drive, 31st Street and Pershing Road (39th). The Walk of Fame runs on King Drive between 25th and 35th Streets. The 2023 heritage area is far larger: 18th to 71st Streets, Lake Michigan to Canal Street. The three geographies are related and are not interchangeable. [1, 2, 3]
+The old commercial center clustered around State and 35th streets. Start at the Bee, then look for the Overton Hygienic Building at 3619–27 S. State from public ground. The two addresses show how close publishing, manufacturing and rented office space stood. The present-day library occupies the Bee, not the Overton Hygienic Building, and the neighborhood's public walk along King Drive is not the same as the State Street business strip. [1–5]
 
-**Lawful physical anchor.** The public sidewalks, medians, and crosswalks of Dr. Martin Luther King Jr. Drive between 25th and 35th Streets, Chicago — the Walk of Fame itself, bookended by the Monument to the Great Migration (north, near 25th St.) and the Victory Monument and bronze map (south, at 35th St.). Read landmark buildings from public ground only unless a building's own operator opens it: the Chicago Bee Building now houses a public library branch, the Eighth Regiment Armory is a working school, and the Wabash Avenue YMCA, Unity Hall, and Supreme Life Building are separate institutions with their own terms, none verified as visitor interiors this run. [1, 4]
+The named city landmark district is a group of eight buildings and one monument. The Walk of Fame is the avenue's later series of plaques. The national heritage area, designated in 2023, takes in a much larger part of Chicago's South Side. Treat those as three different things on the ground. The first photo shows one of the nine city landmarks and the present visitor anchor, not all of Bronzeville. [4–6, 9]
 
 ## 4. Surviving features and access
 
-| Feature | Access class | Evidence |
-|---|---|---|
-| Bronzeville Walk of Fame plaques, King Dr., 25th–35th Sts. | Public streetscape — sidewalks, medians, crosswalks | Enjoy Illinois records ninety-one bronze plaques embedded along ten blocks, naming Ida B. Wells, Gwendolyn Brooks, and Robert H. Lawrence Jr. among the honorees; plaque-count variance printed in Gaps. [4] |
-| Monument to the Great Migration (Alison Saar, 1996), King Dr. near 25th St. | Public monument in boulevard median | Enjoy Illinois describes the fifteen-foot bronze figure with suitcase; the HMdb marker record transcribes the City of Chicago's 1996 inscription explaining the shoe-sole suit and mound. [4, 7] |
-| Victory Monument (Leonard Crunelle, dedicated 1927), 35th St. & King Dr. | Public monument | NPS and the city landmark report place the monument in the district's nine structures, honoring the Eighth Regiment / 370th Infantry in World War I. [2, 3] |
-| Bronze map of Bronzeville (Gregg LeFevre), meridian sidewalk just north of 35th St. | Public streetscape | Enjoy Illinois records the large bronze map fixed on the meridian sidewalk. [4] |
-| The nine Black Metropolis landmark structures (Overton Hygienic, Chicago Bee, Wabash YMCA, Defender Building, Unity Hall, Eighth Regiment Armory, Sunset Cafe, Supreme Life, Victory Monument) | Exteriors from public ground; interiors by each operator only | City landmark designation report catalogs all nine with addresses; NPS records six as individually National Register-listed (Apr. 30, 1986). [2, 3] |
-| Bronzeville-Black Metropolis National Heritage Area (2023) | Landscape designation — no gate or single site | NPS gives the 18th–71st St. boundaries, the Great Migration and Civil Rights story, and the Commission as coordinating entity. [1] |
+- Chicago Bee Building: original newspaper building, now the public branch at 3647 S. State. Check branch hours for the interior. [1, 2]
+- Overton Hygienic Building: a separate building up the street. Exterior viewing only is established here. [3, 5]
+- Victory Monument: at 35th and King Drive; the city records it as a memorial to the Eighth Regiment, which served in France in World War I. View from public ground rather than assuming access to the median. [8]
+- Walk of Fame: plaques along King Drive; the migration sculpture near 25th and the Victory Monument at 35th mark the ends of the stretch described here. Other landmark interiors are not part of this stop. [4, 5]
 
 ## 5. Public progression
 
-Walk it north to south, the direction of arrival reversed: stand first with Saar's traveler at 25th Street, who faces north because the people he stands for were arriving, then walk the ten blocks reading plaques as a neighborhood reading its own roll — a journalist, a poet, an astronaut — and end at 35th Street, where the Victory Monument and LeFevre's bronze map let you look back at the whole ground at once: the regiment, the map, and, a block west, the State Street corridor where Binga, Overton, and Abbott built the Black Metropolis the plaques' honorees inherited. **Strongest story moment · A city within a city, built under confinement.** The covenants drew the boundary; the people inside it built a bank, two newspapers, an insurance company, a regiment's armory, and a musical culture that remade the country — and then, seventy years on, set their own names in bronze in the boulevard. Keep the posture reflective: this is a living neighborhood and other people's home ground, read from its sidewalks. [1–7]
+For one short visit, see the Bee's street front and use the library if it's open. Compare the two Overton addresses without assuming the second building is open. If you have more time, make 35th and King Drive a separate stop; that puts the regiment's memorial in view and the plaques within reach without turning ten blocks into a requirement. Use posted crossings. [2, 4, 5, 8]
 
 ## 6. Gaps and conflicts
 
-- Status correction: the sweep list described this ground as an "NHL district." It is not. The Black Metropolis–Bronzeville District is a Chicago Landmark District (designated September 9, 1998); six of its nine structures are individually listed on the National Register (April 30, 1986, Black Metropolis Thematic Nomination), and the district itself is neither a National Historic Landmark district nor a National Register-listed district. The 2023 National Heritage Area is a separate, larger designation. [1, 2, 3]
-- Plaque-count conflict printed in full: Enjoy Illinois' heritage account counts ninety-one Walk of Fame plaques; the same office's National Heritage Areas page describes "more than 100" honorees, and some accounts extend the Walk's plaques toward 47th Street or count over 120 mapped sites on the LeFevre map. The ninety-one figure describes the original 25th–35th installation as published; no reconciled current count was verified this run. [4, 5]
-- Victory Monument date variance: the dedication is given as 1927 in the landmark literature (Crunelle; doughboy added 1936) and as 1928 in some visitor listings. This dossier follows 1927 and prints the variance. [2, 3]
-- Monument name variance: the Saar sculpture appears as both "Monument to the Great Migration" (NPS, Enjoy Illinois) and "Monument to the Great Northern Migration" (the City of Chicago marker inscription as transcribed by HMdb). Both names are printed; the marker's own wording is "Great Northern Migration." [1, 4, 7]
-- No staffed visitor gate verified: older listings for a Bronzeville Visitor Information Center in the Supreme Life Building (3501 S. King Dr.) circulate in third-party guides with hours, but no current operator page confirming those hours was retrieved this run. The trip gate therefore rests on the public streetscape alone, and no interior stop is promised.
-- Interior access: no visitor terms for the Wabash Avenue YMCA, Unity Hall, Supreme Life Building, Sunset Cafe building, or Eighth Regiment Armory (a working school) were verified this run; the Chicago Bee Branch Library in the Chicago Bee Building operates on Chicago Public Library hours, not verified here.
-- Heritage-area implementation is young: Congress designated the area in the National Heritage Area Act signed January 5, 2023 (Public Law 117-339), with up to $10 million authorized over fifteen years in the legislative accounts; the NPS page lists the Commission as coordinating entity but publishes no visitor-center address or hours. Management-plan status was not verified this run. [1, 6]
+The Park Service places Bee construction in 1929–31; the library gives 1929–32. The nomination-based account references six individually listed sites; that count is not the city's nine-landmark designation. No current full plaque count, visitor-center hours, or continuous step-free route was established. The building pin below is approximate and is not an entrance or a route. [1–6]
 
-## 7. Historical photo records
+## 7. First photograph
 
-**Inspected frames held, none adopted.** The Enjoy Illinois heritage page carries (1) a ground-level photograph of a Bronzeville Walk of Fame plaque set in the sidewalk, and (2) a photograph of Saar's Monument to the Great Northern Migration — both inspected on that page this run, credited there to Enjoy Illinois' image library with no individual photographer credit or open rights statement shown, and neither is reproduced here. The NPS Teaching with Historic Places lesson is built on the Black Metropolis Thematic Nomination file and includes period photographs (including State Street, 1925, and the Overton and Chicago Bee buildings) in its Visual Evidence section; those frames were identified through the lesson's description this run but not individually opened, so none is adopted or credited here. A present-day aligned view of State Street, 1925 remains unverified. No Photo Point. [2, 4]
+Steven Kevil's photograph shows the Chicago Bee Building while it was serving as the branch library. The file was uploaded in March 2010; the photographer did not supply a separate capture date. CC BY 3.0, via Wikimedia Commons. The full frame was resized and converted to WebP; no crop. The picture is neither the Defender Building nor a photograph of the newspaper in operation. [9]
 
-## 8. Optional photo-tag observations
+## 8. Optional observation
 
-Quiet witness only. Reading and planning are free and available without an account, location sharing or contribution. The boulevard is a lived-in residential street; read plaques from the sidewalk and give residents their ground.
+Look for what changed and what didn't. The sign tells you who uses the building now. The street front tells you that somebody thought a community paper deserved to look as permanent as a bank. No photo, account, or contribution is needed.
 
 ## 9. Sources
 
-1. https://www.nps.gov/places/bronzeville-black-metropolis-national-heritage-area.htm
-2. https://www.nps.gov/articles/chicago-s-black-metropolis-understanding-history-through-a-historic-place-teaching-with-historic-places.htm
-3. https://ia800702.us.archive.org/5/items/CityOfChicagoLandmarkDesignationReports/BlackMetropolis-bronzeville_text.pdf
-4. https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/african-american-heritage-on-the-south-side/
-5. https://www.enjoyillinois.com/public/things-to-do/history/national-heritage-areas/
-6. https://www.durbin.senate.gov/newsroom/press-releases/congress-passes-durbin-duckworth-bill-to-create-national-heritage-area-in-chicagos-bronzeville-community
-7. https://www.hmdb.org/m.asp?m=308339
-8. https://go.gale.com/ps/i.do?p=GVRL&u=golibrary&id=GALE%7CCX3073200078&v=2.1&it=r&sid=bookmark-GVRL&asid=dd801299
+1. [Chicago Public Library, branch history](https://www.chipublib.org/about-chicago-bee-branch/)
+2. [Chicago Public Library, official hours, address and access](https://www.chipublib.org/locations/18/)
+3. [National Park Service, teaching dossier including the 1986 nomination excerpt](https://www.nps.gov/articles/chicago-s-black-metropolis-understanding-history-through-a-historic-place-teaching-with-historic-places.htm)
+4. [Illinois Office of Tourism, publicly interpreted King Drive sites](https://www.enjoyillinois.com/plan-your-trip/travel-inspiration/african-american-heritage-on-the-south-side/)
+5. [Commission on Chicago Landmarks, designated district and properties](https://webapps1.chicago.gov/landmarksweb/web/districtdetails.htm?disId=6); [individual Bee listing](https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1268)
+6. [National Park Service, National Heritage Area](https://www.nps.gov/places/bronzeville-black-metropolis-national-heritage-area.htm)
+7. [Commission on Chicago Landmarks, Chicago Defender Building](https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1271)
+8. [Commission on Chicago Landmarks, Victory Monument](https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1444)
+9. [Steven Kevil photograph and license](https://commons.wikimedia.org/wiki/File:Chicagobee1.JPG); [mapped building point](https://commons.wikimedia.org/wiki/Category:Chicago_Bee_Building)
+10. [National Register entry for the Chicago Bee Building](https://npgallery.nps.gov/AssetDetail/NRIS/86001090)
 
 ## 10. Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Black Metropolis–Bronzeville District and Bronzeville Walk of Fame |
-| Town | Chicago |
-| Public anchor | Bronzeville Walk of Fame, Dr. Martin Luther King Jr. Drive between 25th and 35th Streets, Chicago, IL |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source and scope |  |
-| National Register reference | Six district structures individually listed Apr. 30, 1986, Black Metropolis Thematic Nomination [2, 3]; the district itself is a Chicago Landmark District (Sept. 9, 1998), not NR-listed |
-| HMdb marker ID | 308339, Monument to the Great Northern Migration marker [7] |
-| Archives West ARK |  |
-| Archive collection identifier |  |
-| Official register listing URL |  |
-| CFR or agency specification | Bronzeville-Black Metropolis National Heritage Area, designated by the National Heritage Area Act, Public Law 117-339, signed Jan. 5, 2023 [1, 6] |
-| Official manager or operator | Black Metropolis National Heritage Area Commission (coordinating entity); streetscape is City of Chicago public ground [1] |
+| Municipality / county / state | Chicago / Cook / Illinois |
+| Public anchor | Chicago Bee Branch Library, 3647 S. State Street; public sidewalk for exterior |
+| Latitude / longitude | 41.82804, -87.62618 (approximate building point) |
+| Coordinate basis | Commons category point 41°49′40.94″N, 87°37′34.26″W, converted and rounded; address cross-checked against CPL and city. Not a surveyed point, door, district center, or Walk of Fame pin. |
+| Individual NRHP record | Chicago Bee Building 86001090; Black Metropolis thematic nomination [10] |
+| Local designation | Black Metropolis–Bronzeville District, Chicago Landmark, September 9, 1998 [5] |
+| Broader designation | Bronzeville–Black Metropolis National Heritage Area, a separate designation, 2023 [6] |
+| Anchor operator | Chicago Public Library [2] |

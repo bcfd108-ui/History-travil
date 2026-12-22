@@ -12,17 +12,12 @@ Use the public online sources remotely if those gates are unresolved. No visit, 
 **Permanent rule: a historic road or district pin is not a public entrance.** No former/current family home, mortuary, school, church, business, cemetery, airport or other operating premises is a stop in this dossier.
 
 ## 2. The story
-**Lincoln Ragsdale Jr.** recalls work in his family's Phoenix mortuary business in a published interview-based story by **Summer Cherland**. Its metadata dates the interview **November 10, 2023**, and names **Summer Cherland and Mary Nunn** as faculty interviewers. [1]
 
-He describes early transport work and later management, then adds a personal choice: **“the funeral home business was not my passion.”** The edited text was read directly, not the recording. Do not reenact his driving anecdote. [1]
+Calvin Goode wanted to keep taking mechanical drawing after he arrived at Carver High School in 1944. The segregated Phoenix school didn't offer it. A shop teacher made room for him anyway, in what Goode later called a “class of one.” He graduated in 1945. Four years later the principal offered him the school accountant's job, and Goode kept the books until Carver closed in 1954. Those are his recollections in a 2001 interview, not facts taken from a class register or payroll. [8]
 
-Interpretive thesis: a community history becomes more legible when visitors notice the work that families performed for each other, not only the buildings associated with prominent people.
+Lincoln Ragsdale Jr. remembered learning his family's business from the driver's seat. In his interview, he recalls taking families to funerals and churches in South Phoenix before he trained as a funeral director and took over daily management. The jobs looked different from each other, but both were work that families depended on. Ragsdale also said, plainly, that running the funeral home wasn't what he wanted to do for the rest of his working life. [1]
 
-### The class of one
-
-Calvin C. Goode’s September 19, 2001 interview gives another dimension to Black Phoenix community work. As a student he wanted to continue mechanical drawing. The segregated school did not have the course, but Goode recalls that a shop teacher “formed a class of one.” He graduated in 1945 and later returned as school accountant. He recalls keeping the accounts from 1949 until the school closed in 1954. This is Goode’s memory in the Historical League’s edited transcript, not independent inspection of his transcript, class register or payroll. [8]
-
-The federal nomination and the city’s property survey place the school in an established industrial district in 1926. The survey records that parents objected to the location. Put Goode’s particular classroom beside that civic record and Ragsdale’s account of family service work. The experiences are years and institutions apart. Together they return labor to a story that can otherwise reduce public life to landmark buildings. [1,8,10–12]
+The school and the mortuary belong to different parts of Phoenix's history. Read these stories side by side for what the people actually did: a teacher found space for a subject the school didn't offer, a former student came back to keep its accounts, and a family business took care of people another institution might not serve. Burton Barr is a place to read those accounts if you are in town, not the scene of either memory or the home of the Ragsdale papers. [1,3,5,8]
 
 ## 3. Then / now
 ASU's February 2, 2026 collection announcement identifies **Eleanor and Lincoln Ragsdale Sr.** as business owners and civil-rights advocates. It documents a family archive encompassing photographs, correspondence, interviews and other records, and describes the family's involvement in school desegregation and civic organizing. These are the archive institution's contextual claims, not quotations from Eleanor. [5]
@@ -59,6 +54,9 @@ Calvin C. Goode's interview of September 19, 2001, gives the school side of the 
 Carver’s site publishes office hours separately from museum admission. The office listing cannot establish a walk-in visit. For the school’s history, keep the 1926 opening or construction, 1945 graduation and 1954 closure distinct. The separate oral history interview of July 31, 2002 cataloged by ASU is a separate interview from the Historical League’s 2001 transcript. It was located as a catalog lead only. [8–13]
 
 ## 7. Photo record
+
+**First-photo candidate:** Visitor7’s photograph of Burton Barr Central Library, taken December 3, 2013. It shows the public reading venue, not Carver, the Ragsdales’ places of work, or a present-day access check. The full frame is resized and converted to WebP under CC BY-SA 3.0. [14]
+
 **Historical image candidate:** ASU captions a photograph of Eleanor and Lincoln Ragsdale Sr. with their children in front of the family mortuary. Repository credit is Ragsdale Family Papers / ASU Library. An individual archive image ID and reuse license were not established. No image downloaded or selected for publication. [5]
 
 The oral-history page's school photograph is credited courtesy of its narrator. Courtesy is attribution, not permission for this product. Its embedded image and video rights are not cleared. [1]
@@ -88,7 +86,7 @@ Witness-only reflection on exclusion and community work. No photo find.
 
 [7] ASU family-papers finding-aid endpoint; actual content blocked by verification page, retrieval lead only. https://aspace.lib.asu.edu/repositories/14/resources/1390
 
-[8] Calvin Goode interviewed by Pam Stevenson, Sept. 19, 2001. Historical League edited transcript, pp. 3–5. https://historicalleague.com/wp-content/uploads/2025/01/Goode-OH-20189a961bb1-b59c-402b-9849-a3ccb632b184.pdf
+[8] Calvin Goode interviewed by Pam Stevenson, Sept. 19, 2001. Historical League edited transcript, pp. 3–5. https://www.historicalleague.org/userfiles/file/Goode-OH-20189a961bb1-b59c-402b-9849-a3ccb632b184.pdf
 
 [9] George Washington Carver Museum and Cultural Center, current visit and accessibility policies. https://www.thecarveraz.org/visit-us-1
 
@@ -99,6 +97,8 @@ Witness-only reflection on exclusion and community work. No photo find.
 [12] NPS asset record, Phoenix Union Colored High School, 91000543. Related interpretation anchor only. https://npgallery.nps.gov/AssetDetail/7908532e-94ad-498c-8ca2-398555baa9fa/
 
 [13] ASU Library, separate Calvin C. Goode interview, July 31, 2002, catalog lead. https://aspace.lib.asu.edu/repositories/2/archival_objects/289128
+
+[14] Visitor7, original library exterior and item-level license: https://commons.wikimedia.org/wiki/File:Burton_Barr_Central_Library-1.jpg
 
 ## 10. Locator record
 

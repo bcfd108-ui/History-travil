@@ -1,22 +1,26 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** Pony Express National Museum, 914 Penn, lists Mon–Sat 9–5 and Sun 11–4, with Mon–Sat closing at 4 from Dec. 1 through Mar. 1. Use open sidewalks in safe weather. Treat Patee House as a separate public exterior stop in this draft. [1, 2, 8]
+**1. Trip gate · Checked December 7, 2026.** Pony Express National Museum, 914 Penn, lists Mon–Sat 9–5 and Sun 11–4, with Mon–Sat closing at 4 from Dec. 1 through Mar. 1. Use open sidewalks in safe weather. Treat Patee House as a separate public exterior stop in this draft. [1, 2, 8]
 
-# St. Joseph Pony Express Stables — A horse saddled, a pouch still waiting
-
-Missouri OP01 · Draft for independent Dash review
+# St. Joseph Pony Express Stables: Before the rider could leave
 
 ## 2. Story
 
-**A stable already stood here before the service started.** The federal building survey names Benjamin Holladay as the builder of the 1858 timber structure. The NPS trail page describes its first use serving a freight and stage business, with the express company acquiring the stable in 1860. Horses had to be housed and saddled. A former hotel down Penn Street housed the office and riders. The NPS account for Patee House describes staff sorting, cancelling and packing letters into a leather saddle cover with secure pockets. A fast dispatch took two workplaces. [2, 3, 8]
+At 914 Penn Street there is an arch big enough for stable work. The brick around it helps date the view: it belongs to a building remade after the Pony Express, on the site where horses were readied for the service. Look down Penn toward the old hotel. Those two places did different work. Here a horse could be fed, kept and saddled. At the Patee House, clerks had to sort and cancel letters, then fit them into the pockets of a leather cover called a mochila. A rider could leave as soon as the animal and the letters were both ready. [2–3, 8–10]
 
-**Salt Lake City counted the hours differently.** On April 11, 1860, Elias Smith’s *Deseret News* reported the westbound express leaving St. Joseph “at 6:30 p.m.” on April 3 and arriving in Salt Lake City at 6:25 p.m. April 9. The article calculated a local time difference and described the speed as a striking change for a community accustomed to much older news. That is a newspaper’s report from a receiving city, with no reporter identified as a witness at the stable. The departure time was checked against the printed page scan. [4]
+The stable went up in 1858, two years before the Pony Express. The federal building survey names Benjamin Holladay as its builder and records a timber structure sixty feet wide and 125 feet long. Stalls occupied the ground floor; above them the hayloft ran the length and width of the building. The National Park Service says it first served the local freight and stage business. The Pony Express company acquired it in 1860, using space that was already set up to keep horses. When you see a replica saddle or a restored shop today, that geography of work is the point; the artifact itself needs its own label and date. [2–3]
 
-**The later accounts disagree about who carried the first dispatch.** The museum names Johnny Fry and puts the start at 7:15 p.m., after a late rail delivery and a cannon. The NPS stable page names Billie Richardson, who it says rode from this stable to Patee House to collect the pouch. The NPS trail FAQ presents Fry as the usual attribution and Richardson as a competing one. The NPS Patee House page gives a first-departure association to the hotel, where the mail work took place. Read the building roles and the differences separately. No single departure minute or rider is adopted here. [2, 4–8]
+Word of the first westbound run survives in a newspaper printed far from the stable. In the April 11, 1860 *Deseret News*, the St. Joseph departure was reported as 6:30 p.m. on April 3. Salt Lake City received the express on April 9 at 6:25 p.m., its local time. The article worked out the time difference and measured what quick delivery meant in a place accustomed to reading older news. Its description comes from the city that got the mail, not a reporter identified at the stable door. [4]
+
+In St. Joseph, the museum tells a different version of the send-off. Its timeline puts waiting mail on a delayed train across Missouri, connects the stable with Johnny Fry and gives a cannon signal at 7:15 p.m. The National Park Service’s stable page has Billie Richardson leave this stable and collect the mail cover at the Patee House. The Park Service’s own trail FAQ credits Fry as the name usually given, while expressly keeping Richardson in contention. Even the loading location varies between the accounts. Keep the two buildings clear and leave the first rider and exact minute open. [2, 5–8]
+
+Look at the arch again in Jack Boucher’s color photograph from 1986. The storey above it is low, with a pair of windows, and the ornamental brick front is doing most of the work of announcing a public place. In 1888 brick walls went in inside the failing timber walls, according to the survey, and parts of the timber exterior were later removed. The National Park Service summarizes the change as replacement, with some wood reused. Karl Goetz’s 1950 renovation aimed to recover the 1888 appearance, not roll the building back to the morning the mail first came through town. [2–3, 9–10, 13]
+
+The easy story is to stop at a rider’s name. The better visit puts a person at the stable and a person at the hotel desk, with a load still moving across Missouri. All three needed to meet before anything could move west. You can still make sense of those jobs from the Penn Street frontage, even when the museum doors are closed. [1–8]
 
 ## 3. Then and now
 
 The historic location is the Pike’s Peak Stable parcel at present 914 Penn Street. The HABS survey reports a 60-by-125-foot 1858 frame building, with brick walls put inside the timber walls in 1888 and later removal of frame walls. The NPS interpretation says the brick building replaced the wood structure and reused some posts and beams. The 1950 Goetz Foundation restoration sought the late nineteenth-century appearance. The museum retains the site and later stable fabric. The precise extent of original timbers accessible to visitors remains unresolved. [2–3]
 
-The lawful physical anchor is the **Pony Express National Museum’s signed visitor entrance and open Penn Street sidewalk**, a drive-up/short walk. The Patee House public street frontage at 1202 Penn is a separate anchor in the route draft. It has no claim here to a cleared joint admission or entry schedule. [1–3, 8]
+The lawful physical anchor is the **Pony Express National Museum’s signed visitor entrance and open Penn Street sidewalk**, a drive-up/short walk. The Patee House public street frontage at 1202 Penn is a separate exterior reference, not a stop added by this entry. It has no claim here to a cleared joint admission or entry schedule. [1–3, 8]
 
 ## 4. Surviving features and access
 
@@ -29,17 +33,17 @@ The lawful physical anchor is the **Pony Express National Museum’s signed visi
 
 ## 5. A short visit
 
-Start on the open sidewalk at the stable facade. If the museum is open, read its mail and stable interpretation. At the public front, read the receiving city's newspaper report next to the two later rider attributions. Finish with **A horse saddled, a pouch still waiting**, the transition between ready animal and sorted mail. Use the museum’s published virtual tour and digitized newspaper when local weather cancels the exterior. [1–8]
+Start on the open sidewalk at the stable facade. If the museum is open, read its mail and stable interpretation. At the public front, read the receiving city's newspaper report next to the two later rider attributions. From the sidewalk, look back at the arch and consider what the stable supplied before a pouch could leave town. Use the museum’s published virtual tour and digitized newspaper when local weather cancels the exterior. [1–8]
 
 ## 6. Gaps and conflicts
 
 Retain Fry at 7:15 p.m. in the museum timeline, Richardson in the NPS stable account, and the April 11 *Deseret News* 6:30 p.m. dispatch report. NPS FAQ explicitly keeps rider attribution unsettled. Descriptions of the 1888 work differ in emphasis. HABS describes brick walls built inside older ones and removal of frame walls. NPS describes replacement with reuse of some wood. Neither authorizes identification of every visible timber. [2–7]
 
-The HABS main item returned 403 in the web tool, while the LOC JSON, HABS data PDF and color JPEG succeeded directly. The Patee House operator website returned web-tool 400 timeout and raw HTTP 503. The supported stop is the public exterior at Penn and 12th, with ordinary interior access held. An original April 3 St. Joseph newspaper and stable employment ledger were not retrieved. [3, 8–11]
+The stable is this entry’s public anchor. Patee House appears here as a separate building with a separate admission schedule, not a joint ticket or guaranteed interior visit. An original April 3 St. Joseph newspaper and stable employment ledger were not retrieved. [3, 8–11]
 
 ## 7. Historical photo records
 
-**Adoption block · Historical photograph of the actual stable.** Library of Congress Prints and Photographs Division, Historic American Buildings Survey, MO-1851-4 (CT), digital frame 572243c. The inspected color transparency shows a red-brick north front, paired upper windows, stable arch, an adjoining curb and a marked street crossing. The HABS caption identifies Jack Boucher, April–May 1986. Federal staff photograph in the public domain. Credit **Library of Congress, Prints and Photographs Division, Historic American Buildings Survey, MO-1851-4 (CT), Jack Boucher, April–May 1986**. The 1986 image shows the restored brick-era appearance. Modern frame and lawful repeat camera stance have yet to be field-verified. No Photo Point. [3, 9–10, 13]
+**The north front in 1986.** Library of Congress Prints and Photographs Division, Historic American Buildings Survey, MO-1851-4 (CT), digital frame 572243c. The inspected color transparency shows a red-brick north front, paired upper windows, stable arch, an adjoining curb and a marked street crossing. The HABS caption identifies Jack Boucher, April–May 1986. Federal staff photograph in the public domain. Credit **Library of Congress, Prints and Photographs Division, Historic American Buildings Survey, MO-1851-4 (CT), Jack Boucher, April–May 1986**. The 1986 image shows the restored brick-era appearance. The full frame, including the archival border, is retained without cropping. The historic view is not a suggestion to stand in the street, and there is no photo task. [3, 9–10, 13]
 
 ## 8. Optional photo-tag observation
 
@@ -68,9 +72,9 @@ Held for field check and authorization. Stable frontage is a possible voluntary 
 | Stable site name | Pony Express Stables, St. Joseph |
 | Town | St. Joseph |
 | Public anchor | Pony Express National Museum |
-| Latitude | |
-| Longitude | |
-| Coordinate source and scope | |
+| Latitude | 39.75617 |
+| Longitude | -94.84863 |
+| Coordinate source and scope | Approximate museum point from the map linked by the operator [1], rounded. Not the photo stance, surveyed entrance, or a navigation-pin change. |
 | National Register reference | 70000322 [12] |
 | HMdb marker ID | |
 | Archives West ARK | |
@@ -81,4 +85,4 @@ Held for field check and authorization. Stable frontage is a possible voluntary 
 
 ## Connected ground — The Pony Express Eastern Divisions, 1860–1861
 
-This stable was the eastern terminus of the Pony Express in 1860–61; westbound mail sorted at the Patee House office passed next through the Kansas stations at Marysville and Hollenberg and the Nebraska crossing at Rock Creek.
+This stable was the eastern terminus of the Pony Express in 1860–61; the westbound network included the Kansas stations at Marysville and Hollenberg and the Nebraska crossing at Rock Creek.

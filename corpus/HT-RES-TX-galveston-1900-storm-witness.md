@@ -5,11 +5,11 @@ Research draft · Texas OP01 · Fred → Dash
 
 ## 2 · Story
 
-Weather Bureau forecaster Isaac Cline’s written report describes the September 8, 1900 storm from the office and his home. In his account observer J. L. Cline took readings while Isaac went to the bay and Gulf. The report records the 3:30 p.m. observation: “Gulf rising, water covers streets of about half of city.” It also describes the failure of telegraph wires and the use of a remaining telephone connection to Houston. These are the Weather Bureau’s recorded observations through a digital reproduction of the historic printed report. [3–4]
+On the afternoon of September 8, 1900, the Weather Bureau office in Galveston was still taking readings. J. L. Cline stayed with the instruments while Isaac Cline went out to see the bay and the Gulf. By 3:30 p.m., the office recorded water in the streets of about half the city. When the telegraph wires failed, the report says, there was still a telephone line to Houston. [3–4]
 
-Cline later writes of a sharp rise at his doorway, people sheltering at his residence and the loss of his wife when the building fell. His report is an eyewitness’s account and also an official employee’s effort to set down a timeline. It is not a count for every neighborhood. Rosenberg Library’s archive preserves a separate letter from a survivor identified as “Charlie” to his wife, dated September 12. The source’s catalog and initial scan page are available. The letter was not fully transcribed in this run. [3–6]
+Later in that same report, Cline writes about people sheltering in his home. He describes the water rising at the door, the building giving way and the death of his wife. The report is both an office record and one man's account of what happened to his household. It can't tell us what happened in every street. A letter in the Rosenberg Library archive, dated September 12, offers another survivor's account. The catalog identifies the writer as Charlie; only the first scan page and the catalog were checked, not a complete transcription. [3–6]
 
-The History Center notes that no exact death total exists, reports the frequently accepted estimate of more than 6,000, records accounts as high as 12,000 and favors 7,000–8,000. It also prints a difference between the federal census count and directory population estimate. The museum offers a way to stay with the human record while the exact totals remain open. [1,6]
+The History Center gives several estimates for the lives lost and says there is no exact total. The two documents don't settle that number. They record two things people were still trying to do: get a message out of the city, and write to someone who would be waiting to hear. [1,3–6]
 
 ## 3 · Then / now
 

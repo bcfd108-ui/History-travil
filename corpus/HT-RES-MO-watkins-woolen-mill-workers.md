@@ -1,47 +1,61 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** Use the signed historic-site visitor center at 26600 Park Road North, 9:30–4:30 Mon–Sat and 10:30–4:30 Sun Nov. 1–Apr. 14, closing at 5 in season. Verify mill tour availability and safe paths. The separate campground and campground road are closed in Nov.–Dec. 2026. [1–4]
+**1. Trip gate.** Use the historic-site visitor center at 26600 Park Road North, near Lawson. Check Missouri State Parks for hours and mill tours before leaving. The campground and its road are separately closed for November and December 2026; they are not the approach for this visit. [1–4]
 
-# Watkins Woolen Mill — The workers between the belts
+# Watkins Woolen Mill — Mandy Dangley’s name in the mill record
 
-Missouri OP02 · Draft for independent Dash review
+## 2. The story
 
-## 2. Story
+### Eleven years old, a twister
 
-**The work began before a loom moved.** The updated landmark nomination identifies immigrant carder Thomas McGerty, who had trained in Europe. Its company-record summary identifies eleven-year-old Mandy Dangley as a twister in 1866 and records women weaving in the 1860s. Sorting and carding prepared the fiber. Around the power train, placing looms face to face could let a weaver tend several ordinary machines, while a broad or fancy loom demanded closer attention. The nomination reconstructs these jobs from the equipment and archival sources. No personal account by McGerty or Dangley has been retrieved. [5]
+The company records give Mandy Dangley a name, an age and a job. She was eleven in 1866 and worked as a twister. They do not tell us what she thought of the work or how she came to be there. Standing in a mill where the machines survive, it is tempting to fill in what the record leaves out. The better question is what had to happen between the wool arriving and cloth leaving, and how a child could already have a place in that work. The updated landmark nomination also records women weaving and children carrying messages or supplies. It does not say Mandy performed those other jobs. [5]
 
-**A sales notice described what the factory wanted a customer to know.** In the *Liberty Tribune* of Oct. 27, 1882, W. L. Watkins & Son announced that “OUR WOOLEN MILLS” were “in full operation.” The printed advertisement offers custom work including spinning and roll carding. It puts a public sales voice beside the quieter archive of wages, housing and tasks. The two quoted phrases were checked against the newspaper image. They announce operating status at the time of the advertisement and do not establish a year-round schedule. [6]
+The wool reached a series of workers before it made cloth. Someone had to prepare the fiber, and carding made it possible to spin it. The mill then had to get motion to the machines and attention from the workers to the right places. The nomination identifies Thomas McGerty, a carder trained in Europe, and records at least twenty women working as weavers from 1863 to 1866. The names and counts are uneven. They give us more than the owner’s story, but they do not put every worker on a particular floor or explain what happened to each worker after leaving. [5,7]
 
-**Wages could mean several things.** The nomination discusses daily rates, cash and farm goods recorded in store ledgers, and piece rates for weavers. Its cited 1872 letter from John Watkins describes evaluating a prospective carder called John Rupp. A recommendation is evidence of hiring needs, not proof that Rupp worked here. Workers could shift to agricultural tasks in the off-season. Three people identified as enslaved by Watkins in census schedules cannot be assigned to individual mill jobs from those tabulations. The loss and coercion in the labor record calls for quiet witness. [5]
+### The way the looms faced
 
-## 3. Then and now
+The nomination notes that the arrangement of looms depended on where the mill’s shared drive could reach. Ordinary looms set face to face could let one weaver watch several, while a broad or fancy loom could take one person’s closer attention. A photograph of an empty floor would show the machines but not that difference in the demand on the person between them. The distance from one machine to the next was part of the job. So was watching several things at once. A visitor today may be able to see the arrangement. That is not the same as hearing an operator explain how she kept up. [5,7,10]
 
-The historical location is the Watkins family’s integrated milling and farm complex, including the woolen factory whose construction state interpretation dates to the Civil War era. Production equipment remains an important source for how work was arranged. The nomination describes worker housing and archaeological traces separately from the currently public mill and museum. [5, 7–8]
+The mill’s papers tell us that weavers were paid for the work they turned out, while other accounts describe daily wages or payment that could combine cash with farm goods. Those are distinct ways of keeping account. A loom’s recorded output was not necessarily the same thing as a worker’s cash in hand. Housing and farm work appear in the broader record too. The mill and farm were close enough to share labor and goods without every person there being paid alike or doing the same work in each season. [5,7,8]
 
-The lawful anchor is the **Watkins Woolen Mill State Historic Site Visitor Center/Museum**, 26600 Park Road North near Lawson. Use the signed historic-site driveway and visitor lot, then the designated visitor paths. The public mill interior requires the operator’s tour and available staffing. The state directs visitors to call for tour times. The visitor center is the ordinary interior alternative. Keep the campground road, east-dam day-use parking and closed recreation facilities outside this visit. [1–4]
+### A letter looking for skill
 
-## 4. Surviving features and access
+In 1872 John Watkins wrote to his father recommending John Rupp, a prospective carder he had encountered while traveling on business. Rupp reported previous experience. Here the archive opens a small window onto hiring: the Watkins family was looking for someone who could already do a particular job. What has not been found in this review is the next page of Rupp’s story. The recommendation does not establish that he accepted a job, traveled to Missouri or worked alongside Thomas McGerty. It belongs beside the record of people known to have worked at the mill, not folded into that record as another name on the payroll. [5]
 
-| Feature | Access class | What it shows |
-|---|---|---|
-| Visitor Center/Museum | Ordinary public interior on posted days | Interprets the industry and labor. Archive and conservation rooms are not destinations. [1, 3] |
-| Mill exterior and designated approach | Public while open and passable | Building scale and machine-power organization can be read without mill entry. [1–2, 5, 7] |
-| Mill floors and machinery | Operator-led tour only | Preserve barriers and posted tour boundaries. [1, 5, 7] |
-| Worker-house traces and closed recreation areas | Historical evidence or closure hold | No visit to archaeological ground or closed access roads. [1–2, 5] |
+Who was able to make a choice about working here is a separate question. The landmark nomination identifies census evidence that Watkins enslaved three people when the mill was starting up. Those records are not a job list for the factory. It would be wrong either to turn them into named mill assignments or to leave slavery out because the machinery record is easier to read. The mill stood inside a larger farm and household enterprise. Accounts of hired carders, paid weavers and coerced labor cannot be combined into an undifferentiated story of employment. [5,8]
+
+### What the customer saw
+
+In October 1882, a notice in the *Liberty Tribune* told readers the Watkins mills were operating and taking custom work, including spinning and roll carding. An advertisement describes what the firm offered at the time it paid to put the notice in front of customers. It does not tell us a child's hours or whose hands did a particular order. Read it against the company record that names Mandy. One piece of paper says what you could get made. The other gives an uncommon glimpse of a person who helped make the mill run. [5,6]
+
+Missouri State Parks describes a gradual decline in production after the mid-1880s. What survives makes it unusually easy to study the spaces where the work happened. It is still much harder to find the words of the people who spent their time there. As you look at the mill, start with the machinery if that is what catches your eye. Then put a name in the room. Mandy Dangley is not a stand-in for every young worker. One surviving record makes it possible not to lose sight of her. [5,7,8]
+
+## 3. Then / now
+
+The brick factory belonged to a complex that combined textile production with farming and other work. The intact mill and much of its equipment are now interpreted at a state historic site. Its machinery, the archive that names workers and the remains of their housing are separate forms of evidence. The public visitor center is not a historic workroom, and the visitor route does not extend to archaeological features just because the nomination describes them. [1,3,5,7–9]
+
+## 4. What survives and what is open
+
+| Feature | What a visitor can use |
+|---|---|
+| Visitor center and museum | Open on the operator’s posted days, subject to closures. |
+| Exterior of the woolen mill | View from open designated historic-site paths. |
+| Mill interior and machinery | Operator-led visit when tours are available. |
+| Worker-housing traces and recreation closures | Context only; not part of this route. |
 
 ## 5. A short visit
 
-Start at the visitor center with McGerty’s and Dangley’s documented occupations. Follow open signs toward the mill. Inside only on a scheduled operator tour, read how belts and shafting distributed motion to the workstations. Finish with **The workers between the belts**. Pair the newspaper’s sales message with the difference between a pay rate and a worker’s experience. Read from the museum if tour access is unavailable, or use the newspaper and nomination remotely in severe weather. [1–8]
+Start at the visitor center with the three things the company record says about Mandy Dangley. Follow signs for the mill if the path is open. From outside, consider where the material had to enter and where people had to work to turn it into the finished product. If a tour is running, compare the placement of the ordinary looms with what the landmark nomination says about attending them. If the interior is closed, use the state’s virtual tour and the newspaper instead. No change to the existing public approach is proposed. [1–3,5–8,12]
 
-## 6. Gaps and conflicts
+## 6. Gaps
 
-The newspaper is a dated advertisement. Its claim of full operation coexists with evidence of seasonal variations, and says nothing about an individual pay packet. Piecework and daily-rate figures have different scopes. Company and family records named some workers but the original store ledger, Rupp letter and individual payroll evidence were not retrieved. The direct updated-nomination URL returned an HTML “404 – Page not found” page, while the indexed PDF text delivered the cited pages. The HAER west-view web item returned HTTP 403 and the initial raw item JSON request timed out. The oral-history collection was available as a catalog description about the preservation organization, rather than firsthand nineteenth-century worker evidence. Current holiday coverage remains to confirm because the operator labels the displayed list 2025–26. [1, 5–7, 9]
+No firsthand account by Dangley or McGerty is established here. The hiring letter proves a recommendation, not employment. Ledgers and machine records quoted by the nomination are not an individual pay packet. Census records do not establish specific tasks for the people Watkins enslaved. Availability of a tour and winter path conditions depend on the date. The November and December 2026 campground closure is not a closure of the entire historic site. [1,5,6]
 
-## 7. Historical photo records
+## 7. Photograph
 
-**Held candidate.** Library of Congress Prints and Photographs Division, Historic American Engineering Record, HAER MO-1-101 (CT), west view of mill. The federal index identifies the frame, but actual pixels were not retrieved. The raw item metadata request timed out after 18 seconds, with zero bytes. Without pixel inspection, a rights-checked adoptable frame and a matched modern view remain absent. No credit published as an adopted image and no Photo Point. [10–12]
+Keep the existing 2019 photograph of the brick mill, taken June 5 by CalendarGuy, credited CC BY-SA 4.0. It shows the surviving building, not a historic shift, living workers, a tested viewpoint or a guaranteed path. The HAER west-view candidate remains a separate record and is not substituted for this photo. [10,11]
 
-## 8. Optional photo-tag observation
+## 8. Field-only observation
 
-Held for field review. A voluntary photograph of the mill’s exterior from a lawful designated stance could be considered after human verification and Gene’s authorization. Worker losses remain witness-only.
+From an open public path, look for the way the tall window bays divide the brick wall. On a tour, see whether the interior arrangement corresponds to what you expected from outside. No field observation, camera alignment, object, or new stop is claimed.
 
 ## 9. Sources
 
@@ -52,12 +66,11 @@ Held for field review. A voluntary photograph of the mill’s exterior from a la
 5. https://mostateparks.com/sites/mostateparks/files/Watkins-Mill-2024-NHL-Update.pdf
 6. https://cdm16795.contentdm.oclc.org/digital/api/collection/libertytrib/id/59084/download
 7. https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000416.pdf
-8. https://www.watkinsmill.org/history
+8. https://mostateparks.com/basic-page/watkins-woolen-mill
 9. https://collections.shsmo.org/manuscripts/kansas-city/k0826
 10. https://www.loc.gov/resource/hhh.mo0394.photos/?sp=8
-
-11. https://tile.loc.gov/storage-services/master/pnp/habshaer/mo/mo0300/mo0394/data/mo0394cap.pdf
-12. https://www.loc.gov/resource/hhh.mo0394.photos/?sp=8&fo=json
+11. https://commons.wikimedia.org/wiki/File:Watkins_Mill_located_near_Kearney,_Missouri._Watkins_Mill_State_Park.jpg
+12. https://dnrservices.mo.gov/videos/4WAT_360Tour/
 
 ## 10. Locator
 

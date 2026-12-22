@@ -1,47 +1,50 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** Use Maple Leaf Park and nearby public sidewalks in passable daylight. The optional Katy Depot interior posts Mon–Sat 9–4 through Dec. 15 and weekdays 9–4 from Dec. 16 to Mar. 31, with holiday and weather closures. Use the operator’s online material if both stops are shut or icy. [1–3]
+**1. Trip gate.** Start at Maple Leaf Park in downtown Sedalia, Missouri, where Main Street meets Lamine Avenue. Read the memorial from the open public sidewalk. The original club room is gone. For an indoor stop, check the Katy Depot's posted visitor hours before leaving; it is a separate building. If sidewalks are icy or closed, compare the two scores linked below from home. [1–3, 7–8]
 
-# Sedalia — The names that made it into print
-
-Missouri OP05 · Draft for independent Dash review
+# Sedalia — The names on the music
 
 ## 2. Story
 
-The 1899 copyright deposit makes a town, a composer and a publisher legible on a single sheet. The printed cover inspected in the Library of Congress reproduction reads “COMPOSED BY SCOTT JOPLIN” and gives Sedalia and John Stark & Son. It has a 50-cent price. The Library describes two copies sent for copyright registration and reports one cent per sale for Joplin. The deposited music and its wrapper document a commercial collaboration. The wrapper carries a racial caricature of the era, discussed in the Library’s account. The document gives Joplin a visible credit and also reveals the terms on which a publisher presented his work to a mass market. [4–5]
+The music went out under one man's name. The cover of the 1899 *Maple Leaf Rag* copyright deposit names Scott Joplin as composer, John Stark & Son as publisher, and Sedalia as the place of publication. You could buy it for fifty cents. Its picture traded on a racist caricature; inside was a Black composer's music, printed with his name on it. Both things are on the same piece of paper. Neither needs to be explained away to tell the story of how the rag went from Sedalia to a piano somewhere else. [4–5]
 
-There were other hands and ears on that music. The biography’s account of Arthur Marshall quotes his memory of Joplin asking him to “play that piece again” at the square piano. This is a brief quotation from the printed account of Marshall’s later recollection. The biography also reproduces a portion of the Dec. 23, 1898 club agreement and names Joplin and Marshall among the first members. Its transcription of a club business card calls Joplin “the entertainer” and prints 121 East Main for the club. The memorial’s present park address, 105 North Lamine, belongs to the visitor anchor. The same book transcribes 1899 newspaper coverage of local Black ministers who called for closing the club. A published rebuttal came from the president of the separate Black 400 club. The Maple Leaf Club’s own response is absent from this account. These records preserve disagreement within the town. The biography identifies Scott Hayden as a friend and collaborator of both men. The printed *Sunflower Slow Drag* cover names Joplin and Hayden together, whereas the Library’s item metadata names Joplin alone. The Mississippi State University catalog credits both. The cover’s two names are the basis for this dossier’s joint attribution. [6–8]
+Arthur Marshall remembered working at a square piano while Joplin listened and had him play a passage again. The account was written down later and doesn't give us the sound of that room, but it preserves something easy to miss when looking at a finished score: the work took repetition, and somebody else was there. Marshall appears alongside Joplin in the account of the Maple Leaf Club's 1898 agreement. The club's business card, transcribed in the same book, identifies Joplin as its entertainer and puts the club on East Main Street. The paper trail reaches all the way from the work of playing to the business of putting the name on a card. [6]
 
-A St. Louis newspaper clipping as transcribed in that biography presents conductor Alfred Ernst as discovering Joplin in 1901. The article’s racialized hierarchy of musical skill and its promise of instruction are part of its frame. The score and the named Sedalia musicians show a working musical network already in place. The scores document a route from repeated practice and performance to a product people could carry home. [4, 6–8]
+For Sedalia's Black residents, the club wasn't a place everyone saw the same way. Local Black ministers called for its closure, and the president of a different Black club answered their criticism in the newspaper. The accounts are preserved in the biography, which does not give us a reply from the Maple Leaf Club itself. It's tempting to turn this corner into a simple story about a town discovering a gifted musician. The newspaper exchange shows a town already arguing about who could gather where and how it wanted to be known. [6]
+
+Put the *Maple Leaf Rag* next to *Sunflower Slow Drag*. The latter cover names Scott Hayden too. One digital catalog field gives only Joplin, but you can see both names on the sheet, and the Mississippi State collection credits both. Hayden had worked with Joplin; the cover is evidence of that partnership, not just a reason to add another name to the story. You can read the music without being able to play it: in this case, the first thing worth noticing is the credit. [7–8]
+
+By 1901, a St. Louis newspaper was giving a conductor credit for discovering Joplin. Read that beside the earlier printed music and the paperwork from Sedalia. Joplin already had a publisher, fellow musicians and a local audience; the St. Louis writer arrived late to that story. None of those records establish how each note of the rag was made, or where Joplin first played it. They do tell us much more than the newspaper's discovery story did. [4, 6–8]
+
+The old room is gone, but Sedalia has continued to make room for the music. In June 1990, the photographer Infrogmation took a picture at the town's Scott Joplin Ragtime Festival. A man at an upright piano and another with a banjo sit in front of a brick wall. The photo doesn't take us inside the old club. What it shows is later players making the music in the same town, for people who came to hear it in person. [19]
 
 ## 3. Then and now
 
-**Historical locations.** The Maple Leaf Club was a Black social and musical venue, memorialized at the corner of Main and Lamine. The old club interior is absent. A photograph captioned as Carl Abbott’s Recreation Center in a later account concerns a subsequent use of the site. The city's preservation plan associates John Stark's music business and the published rag contract with the Pythias Building. The dossier keeps both businesses separate and makes no claims about surviving layouts or private interiors. The Katy Depot is a separate surviving 1890s rail building and an optional interpretation stop. [2–3, 6, 9–11]
+A business card puts the Maple Leaf Club at 121 East Main. The park and memorial carry a current address on North Lamine, at the same corner; the mailing address of a park is not the address of an old upstairs room. You can see the memorial today. Don't expect to find a club entrance or a surviving performance space. [2, 6, 9]
 
-**Lawful physical anchor.** Drive up to lawful downtown parking and use the open city-side steps or sidewalk approach to Maple Leaf Park, 105 N. Lamine Avenue. Remain on public paths and marked crossings. The park and its marker form a short walk from the public way. A separate drive-up fallback is Sedalia Katy Depot, 600 E. Third Street, during normal visitor hours. Closed businesses, residential addresses, former club fabric and rail rights of way stay out of the walk. [1–3, 9]
+The publisher was a different business at a different address. The city preservation plan associates the Pythias Building with Stark's business and the signing, while the biography gives an East Fifth Street office address in the summer of 1899. Neither justifies pointing at any particular door as the room where the contract was signed. Katy Depot, meanwhile, is a real, surviving railroad building with a separate visitor stop and an online tour. It is useful for understanding the railroad town around this music, not for placing the club inside the depot. [1, 6, 10–12]
 
-## 4. Surviving features and access
+## 4. What survives
 
-| Feature | Access class | What survives |
-|---|---|---|
-| Maple Leaf Park and marker | Ordinary public exterior when the approach is open | Memorial installed in 1961, at the reported site, with names of Joplin, Stark, Marshall and Hayden. [2, 9] |
-| Downtown commercial streets | Public sidewalks and crossings | Late nineteenth-century streetscape context. Access to shops and upper floors is individual and outside this plan. [2, 10] |
-| Katy Depot | Separate museum/visitor interior and lawful public approach | Restored Missouri, Kansas & Texas depot; its virtual tour offers a ragtime listening link. [1, 3, 11–12] |
-| Former club room and unverified publisher interior | Documentary ground | No physical reconstruction or room-level passage is established. [6, 9–10] |
+- **Maple Leaf Park:** The public memorial names Joplin, Stark, Marshall and Hayden. The city documents the downtown location; use the sidewalk when open. [2, 9]
+- **The paper records:** The copyright deposit, printed covers and the club records quoted in the biography survive as reading material. Do not treat a later reprinting as the original Sedalia deposit. [4–8, 13–15, 17]
+- **The Katy Depot:** The surviving Missouri, Kansas & Texas depot is worth a separate visit. Use the visitor entrance and public approaches only; no railroad property is part of this stop. [1, 3, 11]
 
 ## 5. A short visit
 
-Begin at the separate Katy Depot if open, or arrive directly at the park. At Main and Lamine, see the memorial from the open public approach. Finish with **Two names on the same sheet**. Read the park marker’s names, then compare the sole composer credit on the 1899 *Maple Leaf Rag* with the two composer names on *Sunflower Slow Drag*. The pair tells a larger story about working musicians than a single famous name on a monument. When sidewalks ice over, read the scores remotely or visit the open depot. [1–9, 12]
+Pick up the story on the corner of Main and Lamine. Read the names on the monument first, without looking them up. Then open the two score covers and see which names appear together. If you have time for a second stop, use the staffed visitor facilities at the depot during posted hours, or open its online tour. The point of the visit isn't to find a room that no longer exists. It's to stand in the town that put the composer, the publisher and the people he made music with on the same public monument. [1–9, 12]
 
-## 6. Gaps and conflicts
+## 6. What we don't know
 
-The biography places the Stark offices at 114 East Fifth in the summer of 1899. The city plan points to the Pythias Building as shop and contract setting. The exact business and signing room remain under review. The Library of Congress says the club is a possible inspiration for the title. The biography also offers a tree, popular waltz and railroad-associated possibilities. The club site marker commemorates the people and venue and cannot resolve the title’s origin. The 1899 Sedalia copyright deposit is distinct from the 1904 and 1911 printings in separate Library records. The Missouri Historical Society catalog describes a Stark St. Louis copy dedicated to the club and dated 1899. That catalog entry does not by itself establish the text of the Sedalia deposit. The original signed royalty contract and full club agreement were not retrieved. The 1898 Sanborn volume was identified at the Library of Congress. No individual sheet was adopted as a footprint match. NPS lists the separate Katy Depot as 79001388 at 600 E. Third, while the city’s preservation guidelines assign 79001350 to the depot. Use the federal depot identifier and keep its scope distinct from the Maple Leaf Park anchor. [4–11, 13–18]
+The title of the rag may well point to the club, but the Library of Congress calls that connection possible and the biography reports alternatives. The club memorial cannot settle a question about what Joplin intended. No signed original contract or full club agreement was located in the records used here. The Library's account gives a penny per sale; that is its account of the terms, not a count of what Joplin earned. An 1898 Sanborn volume is available, but no sheet is adopted as proof of a room or footprint. The depot's federal listing is NRIS 79001388; a different number appears in the city guidelines and is not used here. [4, 6, 11, 16, 18]
 
-## 7. Historical photo records
+## 7. The photograph
 
-**Site photograph absent for adoption.** The Sedalia Ragtime Archive/Syncopated Times illustration captioned Carl Abbott’s Recreation Center is a candidate for a later building at the site. The inspected illustration shows the later recreation-center sign across a two-story street frontage, with parked vehicles in front. The photo’s exact item accession, maker, date and open reuse evidence were not established. Research-only credit as printed: Sedalia Ragtime Archive and the Syncopated Times, via the University Press of Florida online edition, photographer uncredited, undated. No adopted frame or repeat viewpoint. The Library of Congress reproduced Joplin’s period portrait from the *American Musician and Art Journal*, June 17, 1907. It is a person record and does not establish the Sedalia club room. The inspected 1899 score cover is documentary evidence, with the original printed item and a modern documentary reproduction kept distinct. No Photo Point. [4, 6]
+Infrogmation of New Orleans photographed the Scott Joplin Ragtime Festival in Sedalia in June 1990. The supplied full-frame WebP shows a piano player and a banjo player at the festival. The record does not name those players or identify the spot shown. It is a photograph of later music-making in Sedalia, not of the original Maple Leaf Club, the park memorial, or the 1890s musicians. CC BY-SA 3.0; full frame converted to WebP. [19]
 
-## 8. Optional photo-tag observation
+The Smithsonian catalogs a possible historical view titled *Maple Leaf Club Bar* and two related records. Permission to reuse their image bytes has not been established. A separate image of Carl Abbott's Recreation Center in the biography shows later use of the site; the archive credit there is not a license. No club image is substituted or treated as cleared. [6, 20–21]
 
-A voluntary photo of the commemorative marker might be considered after a sidewalk field check and Gene's authorization. Preserve the reading for everyone without an account, location sharing or contribution.
+## 8. Optional observation
+
+Compare Joplin's name on both scores and find the second composer on *Sunflower Slow Drag*. There's no need to photograph the monument or add anything to an account. [5, 7–9]
 
 ## 9. Sources
 
@@ -63,20 +66,18 @@ A voluntary photo of the commemorative marker might be considered after a sidewa
 16. https://www.loc.gov/resource/g4164sm.g4164sm_g048661898/
 17. https://www.loc.gov/item/2023864266/
 18. https://www.sedalia.com/wp-content/uploads/City-of-Sedalia-Historic-Preservation-Guidelines-Final-3-Web.pdf
+19. https://commons.wikimedia.org/wiki/File:1990SedaliaJoplinFestBanjoPiano.jpg (photographer's record and license)
+20. https://sova.si.edu/record/nmah.ac.1323/ref4605 (Schiedt Collection catalog, H-3248)
+21. https://www.americanhistory.si.edu/it/collections/archival-item/sova-nmah-ac-1323-ref4607 (H-3249B, usage conditions apply)
 
 ## 10. Locator
 
-| Field | Verified value |
+| Field | Source and value |
 |---|---|
-| Stable site name | Maple Leaf Park and the Maple Leaf Club memorial, Sedalia |
-| Town | Sedalia |
-| Latitude | 38° 42.638′ N |
-| Longitude | 93° 13.598′ W |
-| Coordinate source and scope | HMdb marker location only, not the club room or a photo stance [9] |
-| National Register reference | 79001388, separate Katy Depot fallback [11] |
-| HMdb marker ID | 85277 [9] |
-| Archives West ARK | |
-| Archive collection identifier | Charles H. Templeton Sr. sheet music collection, 32278011445636, box 137 folder 4, and Cassidy Collection Lib0004, object 84451 [8, 15] |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/79001388 |
-| Governing CFR or agency specification | |
-| Official manager or operator | City of Sedalia downtown park anchor; Sedalia Heritage Foundation at the independent Katy Depot visitor facility [1–3] |
+| Place | Maple Leaf Park, Sedalia, Pettis County, Missouri [2, 9] |
+| Public anchor | 105 N. Lamine Avenue, at Main Street; public sidewalk [2, 9] |
+| Latitude / longitude | 38.710633, -93.226633; converted from 38° 42.638′ N, 93° 13.598′ W [9] |
+| Scope of point | Approximate memorial point from the marker record; not a room, door, or photography stance [9] |
+| Historic address | 121 East Main as transcribed from club business card [6] |
+| Separate depot | 600 E. Third Street; federal register 79001388; not the club site [1, 11] |
+| Archive IDs | Schiedt NMAH.AC.1323 ref4605; Templeton 32278011445636 box 137 folder 4; Cassidy Lib0004 object 84451 [8, 15, 20] |

@@ -1,16 +1,20 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** Missouri Mines Powerhouse Museum lists Wed–Sun 9–5 in November and Apr–Oct, weekends 9–5 Dec–Mar. Check the park status and current holiday hours. Approach signed visitor space only, with exterior interpretation weather-dependent. [1–3]
+**1. Trip gate · Checked December 7, 2026.** Missouri Mines Powerhouse Museum lists Wed–Sun 9–5 in November and Apr–Oct, weekends 9–5 Dec–Mar. State buildings close on official state holidays; check the park status before leaving. Approach signed visitor space only, with exterior interpretation weather-dependent. [1–3]
 
-# Missouri Mines — The mill ran on more than ore
-
-Missouri OP01 · Draft for independent Dash review
+# Missouri Mines: The jobs between the shaft and the mill
 
 ## 2. Story
 
-**From four shafts to one mill.** The 1915 U.S. Geological Survey chapter reported that the Federal Lead Company “operated 4 shafts during 1915,” with 1,355,000 tons of crude ore mined and milled. The report lists the mill’s jigs, tables and vanners. Those machines separated material mechanically so the company could ship concentrate. The published figure is company operations at this complex for one year, distinct from the equipment rating of 4,600 tons per day. The short quotation is from the readable federal report text, printed p. 115. [4]
+The walk starts at the powerhouse, but look at the covered passage outside before you go in. It hangs between industrial buildings, high over the ground. The ore had a longer trip than the people who brought it out of the mine. It still had to reach the mill and be separated from the rock that had come up with it. That second job explains why so much of the old Flat River complex stands aboveground.
 
-**One surviving company voice.** The State Historical Society identifies mining engineer Harry Adelbert Guess as general manager at Flat River and keeper of 17 outgoing letterbooks for 1907–1913. The catalog names shipping, production, labor relations and pollution as subjects. The indexed items are management correspondence. The finding aid gives access to the outline and the dates. The letters themselves were unavailable in the online record consulted. A second collection identifies monthly statistical reports prepared by company officers in 1918–1921. Neither source can stand in for a worker’s own words. [5–7]
+The federal geologists who tallied production for 1915 put the scale of that job in numbers. Federal Lead Company operated four shafts and mined and milled 1,355,000 tons of crude ore that year. The same report gives a daily mill capacity of 4,600 tons, a different figure from what actually went through the works. Its equipment list includes jigs, tables and vanners. Different machines did parts of the concentrating: the valuable material had to be separated mechanically before it could be shipped as concentrate. The year-end number is easy to find. The names of the people who kept the material moving are not. [4]
 
-**A district worker has a name.** The *Lead Belt News* of Oct. 15, 1948 reported the death of Earl Limbaugh, a 27-year-old employee who operated a rotary dump at St. Joseph Lead Company’s No. 12 mine at Elvins. Its local historical transcription says he had been “in continuous service with the lead mining company since May, 1941.” The newspaper named Delbert Dalton as the locomotive engineer working nearby. The two jobs put underground rail transport and unloading in the same account. This incident was in nearby Elvins, a separate mine. It is regional evidence and gives no basis to put either man in the Federal mill or to visit any accident ground. The wording is from a transcription, with the original issue and employment records held. [8]
+Some of that story survives in letters Harry Adelbert Guess sent to his bosses in New York. When the surviving letterbooks open in 1907, Guess is a milling superintendent who spends much of his time on Flat River. By late summer 1908 he is directing the mine and mill; that October he starts signing his Flat River letters as manager. The State Historical Society's finding aid for the seventeen volumes says he wrote about recruiting eastern European immigrants for shoveling, which the archivists describe as the least desired job. It also describes his reports of injuries and deaths and his efforts to keep company settlements low. These are the archivists’ descriptions of what the manager wrote, not the workers’ testimony or records of how each family was paid. The business series has three missing books. [5–7]
+
+Guess also wrote about farmers and ranchers downstream. They alleged lead pollution had damaged crops and livestock along the Big River. The case was still unresolved where the letterbooks end. The company recorded what left the mill as product, while the people downstream were asking a different question: what else had left the property, and who was responsible for it? A later Missouri Senate technical report gives a broader account of historic waste sources; it is not the court record and does not establish a settlement for those families. [6, 9]
+
+In the mining gallery you can compare a small ore car with a much larger electric locomotive. The park says the collection draws from the Old Lead Belt across different periods, so do not read a particular exhibit label as a Federal mill employment record. A surviving newspaper account does give names to two jobs in the district. In October 1948, the Lead Belt News identified Earl Limbaugh as the worker on a rotary dump and Delbert Dalton as an engineer working nearby at No. 12 mine in Elvins. Limbaugh died on the job. Their work links rail haulage to unloading, but neither man belongs on a Federal mill payroll in this story. No. 12 was a separate mine, and the account consulted is a local transcription. [8, 13]
+
+The old shower room now houses a theater. The operator describes a short film about underground mining and ore milling in the district. If it is playing, watch after seeing the machinery: it is easier to follow the succession of jobs once there is a physical distance between the little car and the mill buildings outside. The available sources identify the film’s subject, not the rights to reuse its frames. [2, 3, 13]
 
 ## 3. Then and now
 
@@ -33,13 +37,11 @@ Use the museum entrance from signed visitor parking. Begin with the underground 
 
 ## 6. Gaps and conflicts
 
-The operator dates donation of the complex and adjoining land to late 1975, while the technical report dates an approximately 8,000-acre donation for St. Joe State Park to 1976. The records may describe separate tracts or stages. The relevant deed records were not read. The operator says the mine-mill area was separately designated a state historic site in 1980. Do not treat designation, cessation and donation as one date. [2, 9]
+The park dates the donation of the Federal complex and adjoining land to late 1975; a later technical report dates a larger land donation for St. Joe State Park to 1976. They may describe different tracts or steps. The deeds were not examined. The complex became a separate state historic site in 1980, which is not its closing date. Company production figures, managerial correspondence as described by the archive, and the regional newspaper account establish different things. No Federal rank-and-file employee is identified here by name, and the original 1948 issue has not been inspected. [2, 4–9]
 
-The USGS PDF opened in the web retrieval with readable report text. A separate raw file request did not complete within 12 seconds, so the passage was not image-checked. A 49,647,523-byte historical economic-history scan returned web-tool 400, content length too large. The letters in R0520 and statistical reports in R0540 were reachable as catalog records only in this pass. The name of a Federal rank-and-file mill employee, an original issue for Limbaugh, and the claimed dates of specific equipment on museum display remain open. The operator’s 2025–26 holiday heading does not establish Thanksgiving 2026 hours. [1, 4–8, 11]
+## 7. Photograph
 
-## 7. Historical photo records
-
-No adopted frame. The operator includes current facility imagery and describes an edited film from the 1950s, but exact still-frame identification, checked pixel-to-site match and reuse rights for the film have not been established. No verified dated historical comparison frame or matching modern stance. No Photo Point. [2–3]
+The Federal complex in Park Hills on June 20, 2010, photographed by Kbh3rd. The frame shows a covered industrial passage and masonry mill buildings; it is not an example of the mill running or of current public access into those buildings. [14] Image: CC BY-SA 3.0, resized and converted to WebP without cropping. The photographer's coordinate is not the public museum point.
 
 ## 8. Optional photo-tag observation
 
@@ -59,6 +61,8 @@ Held. Existing public museum interpretation is available without participation. 
 10. https://mostateparks.com/sites/mostateparks/files/4MIN_ColorMap.pdf
 11. https://upload.wikimedia.org/wikipedia/commons/0/06/Lead_and_zinc_in_the_United_States%3B_comprising_an_economic_history_of_the_mining_and_smelting_of_the_metals_and_the_conditions_which_have_affected_the_development_of_the_industries_%28IA_leadzincinunited00ingarich%29.pdf
 12. https://mostateparks.com/historic-site/missouri-mines-state-historic-site
+13. Missouri State Parks, Powerhouse Museum, exhibits, theater and operator’s coordinates: https://mostateparks.com/key-location/powerhouse-museum
+14. Kbh3rd, original photograph and item-level license: https://commons.wikimedia.org/wiki/File:MO_Mines_SHS_Federal_Mill_jun06_1.jpg
 
 ## 10. Locator
 
@@ -67,9 +71,9 @@ Held. Existing public museum interpretation is available without participation. 
 | Stable site name | Missouri Mines State Historic Site, Federal mine and mill |
 | Town | Park Hills |
 | Public anchor | Missouri Mines Powerhouse Museum |
-| Latitude | |
-| Longitude | |
-| Coordinate source and scope | |
+| Latitude | 37.837778 |
+| Longitude | -90.508611 |
+| Coordinate source and scope | Missouri State Parks Powerhouse Museum page [13]. Operator’s museum point; not a surveyed threshold, photo stance, or proposed change to the live map pin. |
 | National Register reference | |
 | HMdb marker ID | |
 | Archives West ARK | |

@@ -16,13 +16,11 @@ If the exhibit gate cannot be confirmed for the intended day or access needs, us
 
 ## 2. The story
 
-**One-minute hook:** a grocery-store sign can look like ordinary lettering. A family member remembers whose hand painted it, and suddenly the business becomes a record of childhood work.
+David Lee remembered the walk-in refrigerator at Alan’s Market as a place to cool off. During Tucson’s humid monsoon weather, the shop’s evaporative cooler didn’t do much. So he timed the job of stocking beer and soda for when he wanted a few minutes inside the cold room. His parents ran the store in Barrio Hollywood. He helped whitewash the building, too. As for the sign, he wrote, “the imperfect black lettering is my doing.” You can hear the pride in a detail he could easily have left out. [2]
 
-TCCC publishes a first-person recollection by **David Lee**, son of the owners of **Alan's Market** in Barrio Hollywood, described as founded in the 1950s. He remembers helping his parents, whitewashing the building and painting its lettering. His short voice: **“the imperfect black lettering is my doing.”** He also remembers timing stocking chores to enjoy the walk-in refrigerator's cooling during humid weather. [2]
+Lucy Estella Lim grew up in a different market family. In its introduction to her recorded interview, the University of Arizona Libraries describes her remembering a Chinese-Mexican childhood in the 1950s and 1960s, including growing up around her family’s store. The two accounts don’t describe one household. Lee’s gives us a particular task on a humid day; Lim’s points to another family’s experience. The university links a short audio excerpt for anyone who wants to hear Lim’s recollection in her own voice. [3]
 
-This is a named family worker's published recollection, not an anonymous illustration of immigrant enterprise. The quotation was read on the community institution's webpage; no original interview audio, recording date or transcript accession was established.
-
-**Original interpretation:** the detail matters because family labor can disappear behind the word “owner.” Someone stocks, cleans, paints and learns how a working day feels. Looking for those acts in a historical account makes a family business legible without pretending every child experienced it in the same way. The remembered lettering is not claimed to survive today.
+The place to read about those stores today is the Tucson Chinese Cultural Center, not the old market address. The center says its grocery-store storyboards are free to see when it’s open. Look for a store you’ve never heard of and a detail a family member thought worth keeping. A painted sign or a stocking chore tells you who helped keep the doors open, even when their name never appeared on the storefront. There’s no claim that Lee’s lettering survives, or that any former grocery is open to visitors. [2]
 
 ## 3. Then / now
 

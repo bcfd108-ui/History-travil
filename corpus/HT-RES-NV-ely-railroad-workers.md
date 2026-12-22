@@ -1,92 +1,58 @@
-# Ely railroad workers: the work that counted, and the work that kept memory alive
-Local research draft • Nevada OP02 • checked 2026-11-19 • no publication or route activation
+# Who kept the railroad’s books? Two working lives in East Ely
 
-## 1. Trip gate
-**Public anchor: East Ely Railroad Depot Museum / Nevada State Railroad Museum, East Ely.** This is the state-operated upstairs depot museum, not an excursion ticket or permission to explore railway property. Its operator prints **1100 Avenue A, Ely, Nevada 89301**, entrance beside the NNRY gift store/admission office, upstairs in the main depot. Published hours are Monday–Saturday **8 a.m.–4:30 p.m.**, Sunday **8 a.m.–4 p.m.** The site footer and homepage say admission is free; the location page's body only explicitly mentions free admission for state museum members. Use the broader free-admission statement provisionally, with this wording inconsistency retained. [1–2]
+## 1. The stop
 
-These are published general hours, not a verified November holiday opening or same-day weather clearance. No dated winter exception was established in the pages read. Exact accessible entrance, elevator provision and weather-related closure procedure remain unverified. Snow/ice and winter daylight are planning constraints, not grounds for inventing a safe approach. If the public door is unavailable, use the reading-only version below rather than substituting railway grounds.
-
-**A historic road or district pin is not a public entrance.** No track, yard, shop, staff room, excursion, locomotive experience or private property is included. Nearby programs require their own authorization and are not the stop proposed here. The archive is separately appointment-only. [3–4]
+Start upstairs in the East Ely Railroad Depot Museum at 1100 Avenue A in Ely, Nevada. The state museum gives its entrance as the one beside the Nevada Northern Railway gift store and admission office. It publishes Monday through Saturday hours of 8 a.m. to 4:30 p.m. and Sunday hours of 8 a.m. to 4 p.m. Its location page has both a general free-admission listing and a narrower statement about free admission for state museum members; check the museum's own notice before making a trip on that basis. Holiday opening and a step-free path to the upstairs galleries are not established here. The state galleries are the stop, not the rail yard or the separate excursion operation. [1]
 
 ## 2. The story
-**Original interpretive angle:** a railway can be remembered through the labor that made other labor count. A pay record connects the spectacular machine to an ordinary person's household. Preservation later required another kind of service work, often less visible than the equipment it kept in public memory. These are questions for interpretation, not claims that every worker experienced the same history.
 
-The museum's Secretary's Office account identifies **Pearl Brown**, hired in **1924** as bookkeeper and paymaster, working for more than two decades. It identifies her desk and original payroll records as exhibited material. This is institutionally attributed worker evidence, **not a retrieved first-person statement by Brown**. No quotation has been invented for her, and her personnel record or an item-level ledger accession has not been retrieved. [5]
+The thing to look for upstairs is a desk. The state museum identifies it as Pearl Brown’s, and says she came to the Nevada Northern Railway in 1924 as a bookkeeper and paymaster. She stayed more than twenty years. The desk doesn't have the size or the drama of an engine. But if you want to understand the railroad as a place where people went to earn a living, it may tell you more. The museum displays payroll records that tracked employees’ hours and miles. Somebody had to turn the work done out on the line into numbers that could be entered in a book. Brown was one of the people whose job was to keep those records. [2]
 
-A separate named first-person voice is **Rae Nell O'Donnell**, whose essay is bylined to her on the railway museum's website, posted September 5, 2007. She describes growing up in Ely and later volunteering with her husband Jerry after the railroad's museum transition. Her stated work included concessions, ticket selling and narration over eighteen years. Her phrase **“helped to sell tickets”** anchors this dossier in actual public-facing labor rather than an imagined paid railway career. Her account also recalls a gendered limit on her earlier ambitions. It is a retrospective personal essay, hosted by the institution, not a payroll record or recorded oral-history transcript. [6]
+Think about the difference between an hour and a mile on such a page. One measures time on the job; the other a distance worked. Neither tells you on its own what the day was like. But a book that accounts for both gives a reader somewhere to start. The museum places Brown among more than 275 people working for the line in 1924. A clerk and a track worker would have seen very different stretches of the railroad on an ordinary day. Both worked for the same company. The locomotive needed people who understood its machinery, and those people needed an office that could account for the work they did. [2]
 
-The essay's later excursion narrative is **not** used as a visitor program, instruction, access precedent or operational explanation. Nor is its relative eighteen-year interval converted into an unsupported exact hiring date.
+The railroad itself grew out of the copper business. The National Register history describes loaded ore cars sent to the smelter and empties returned to the mine. It also records ordinary journeys that had nothing to do with buying or selling copper: schoolchildren coming from McGill, passengers going to Cobre to meet other trains, and workers taking the train to the mill. That last distinction is easy to miss. The company wasn't just paying railroad workers to move ore for the mine; the railroad also carried workers to jobs away from its shops and depot. An ore shipment could explain why the line was financed. It couldn't, by itself, explain why the line mattered to all the people in town. [3]
 
-**One-minute hook, original:** Who made sure the people behind the trains were counted? Begin with the paymaster, then listen to a woman whose later work helped the town tell its railway story to visitors.
+Rae Nell O’Donnell remembered the railway first as a passenger. She grew up in Ely and heard the engines from town. Some of her classmates came in by train during the school year. In summer, she remembered riding to McGill to swim. Her account, posted by the railway museum in 2007, puts a children's trip alongside the heavy industrial business in the district history. The two accounts don't document a specific train or carriage in common. They do make sense of the same railroad from different places: one traces a regional system, the other remembers what a girl could do because it ran. [3–4]
 
-## 3. Then / now
-Then, office labor generated the records through which employment can still be studied. Now, records and surviving office settings allow public interpretation without approaching working equipment. The state museum describes historic general offices; the adjacent railway foundation is a distinct provider of other programs. [3]
+O’Donnell had wanted to work on an engine. Looking back, she remembered that the work she dreamed of was treated as men’s work. The railroad she did get to work on was the one that came after the old commercial operation. She and her husband Jerry volunteered when a museum board was taking it on. Over the next eighteen years, she recalled working concessions, selling tickets and narrating some trips. Those jobs mattered even when she could still say she'd never been in the cab. Visitors needed somebody to get them aboard, tell them what they were seeing and make the day run. She was already doing a part of that. [4]
 
-The two women belong to different institutional eras. Brown's paid administrative role is not equivalent to O'Donnell's stated volunteer service. The comparison is interpretive, not evidence that they met or shared a job. It also avoids making Ely a repeat of a generic transcontinental station story: the focus is a copper-region community's paperwork and later visitor-facing memory work.
+Set the desk beside that recollection. Brown’s records made paid work visible to the railroad while it was running. O’Donnell’s voice helped make the place intelligible to visitors after the museum took shape. These are different institutions and different kinds of work. There is no evidence here that the women knew one another, and a later volunteer shift shouldn't be passed off as proof of what a 1924 employee did. That's what makes them worth keeping apart. At the same depot you can ask not only who did the work, but who kept the evidence and who later told people what it meant.
 
-A historical injury reference, if encountered in the gallery, should be treated quietly. No injury reenactment, score, timed challenge or collectible tragedy.
+## 3. Then and now
 
-## 4. What's still there
-The operator describes original records and office machines in the **Payroll Office**, and Brown-related material in the **Secretary's Office**. Those are published permanent-gallery claims, not a live inventory check of individual objects today. Do not promise a particular ledger page will be available or legible. [5,7]
+The passenger arriving in East Ely once came for a train or railroad business. A visitor going up to the state galleries now can linger over a kind of work ordinarily done away from the platform. The office setting gives the payroll its scale: a record made at a desk concerned people working all over the system. You don't need to handle a ledger to see the relationship. The museum's account of the display and the National Register's account of the jobs the line performed can be read together without pretending either is a full record of a worker’s day. [2–3]
 
-For deeper research, the institution reports payroll volumes from the first months of operation into the 1950s, with broader collections covering 1905–1983. **Collections access requires an appointment**; a normal gallery visit does not confer handling, scanning or archive access. No appointment was requested. [4]
+The district nomination describes a much larger working complex than the upstairs museum alone. It includes shops and stores and records that were still there when the district was documented. The state museum and the railway museum share the historic setting, but a state-gallery visit is not a pass to see every piece of it. The distinction matters especially if you have come in winter and find a door closed. The depot photograph shows the building in summer, not current access. [1, 3, 6]
 
-No O'Donnell exhibit was established at the state museum. Her account is a companion reading from a different operator, not an object guaranteed to be there.
+## 4. What survives
 
-## 5. Trip-shaped stop progression
-**Proposed single-anchor visit, not a mapped walking route.** Sequence is interpretive and can be adjusted to the museum's actual open-room arrangement. Allow roughly 30–60 minutes as an editorial estimate, not operator duration.
+The Secretary’s Office gallery identifies Brown's desk and payroll records as part of its display. That's the museum's description of what it interprets, not a promise that a given ledger is on view. The research library separately describes railroad payroll volumes reaching back to the opening years and continuing into the 1950s. Archival access is by appointment. An upstairs gallery visit is enough for this story; nobody needs to request a worker’s file or look for a particular name in a book. [2, 5]
 
-1. **Before arrival:** read the short personal passage in [6]. Set the distinction between historical employment and later volunteer labor. Check the museum's current public-door notice, especially around winter holidays.
-2. **At the designated museum entrance:** confirm the upstairs gallery can be entered by your party. If access or hours fail, stop here; do not seek a back entrance or substitute grounds.
-3. **Payroll Office, if open:** use the displayed office setting to ask what evidence makes a person's work visible. No touching, transcription of private data or hunting for a named employee entry is required. [7]
-4. **Secretary's Office, if open:** connect the institution's attribution to Brown with the category of record she produced. Keep the archive distinct from the display. [5]
-5. **Strongest story landing:** in an authorized public gallery space, bring the two eras together: a person counted work; another helped preserve its public meaning. Ask, “What work disappears when we only remember the machine?” This is an original reflection, not a plaque quotation or answer key.
+## 5. How to read the place
 
-**Archive-only fallback:** read the operator's two office descriptions beside the O'Donnell essay. No excursion booking, separate tour, trackside photograph or travel between operational buildings is necessary to complete that interpretation.
+If the gallery is open, start with the desk rather than trying to take in the whole railway district at once. Look at how much space an office took beside a railroad built to move an extraordinary weight of material. Then read the first part of O’Donnell’s essay. Notice what she remembers of the trains she rode as a girl and what she says she did as a volunteer. These are the kinds of things a paymaster’s entry wouldn't have been written to tell you. If the upstairs door isn't available, the museum gallery description and O’Donnell’s essay work as a short reading together without adding another stop or walking into the yard.
 
-## 6. Honest gaps and conflicting dates
-- The museum About page calls the depot built in **1905**; its exhibit index says completed in **1907**. The Payroll Office text mentions railroad building completed in **1906**. These may refer to different construction scopes, but that reconciliation has not been proved. Do not print a single settled depot completion year. [3,7–8]
-- General winter hours are documented; exact 2026 Thanksgiving/Christmas exceptions and same-day opening are not.
-- Upstairs access is established; a step-free public route is not.
-- Free-admission wording differs between page body and sitewide footer. [1–2]
-- Brown's own spoken/written narrative, wage evidence and item-level record identifiers remain gapped.
-- O'Donnell's account is firsthand but retrospective and institution-hosted. No independent employment or volunteer ledger was retrieved. Her account must not be presented as typical of all women or workers.
-- No verified present display of either woman's portrait; no permissions or bookings made.
+## 6. Gaps in the record
 
-## 7. Photo record
-**Verified contextual photograph, not a historic worker portrait:** the museum About page captions director **Sean Pitts**, center, showing records to visitors in **2016**, photographer **Romona Robbins**. The linked image was downloaded and visually inspected: three people around an open oversized volume in a wood-trimmed office; the central person points into the volume. Identities beyond the caption are not inferred. [3,9]
+The state museum's About and exhibits pages give different depot dates: built in 1905 and completed in 1907. The railroad's own construction chronology is a separate question. The dates may reflect different stages or scopes, but this account does not settle that. Brown’s role is attributed by the museum; no statement in her own words, pay figure or item-level payroll accession was confirmed. O’Donnell’s account is her later recollection, not a signed volunteer register or a timetable. No dated holiday opening or step-free entrance was confirmed. [1–5, 7]
 
-Exact web filename: **East-Ely-Depot-Museum_Sean-Pitts-center_-2016-768x512-1.jpg**. This is a web-file identifier, **not a catalog accession**. Photographer and date are caption-sourced. The pictured volume is not identified here as Brown's ledger. The photograph demonstrates later interpretation work; it is not evidence of an earlier payroll transaction.
+## 7. Photograph
 
-Archive accession: **blank**. Historic Brown/O'Donnell image: **GAPPED**. Reproduction rights: **HOLD**, no explicit reuse license retrieved. Public availability is not permission to republish. Photo Point: **blank**; no historic-camera position or printed doorway coordinate justifies even an APPROXIMATE point. Do not recreate the image by entering restricted archive space.
+East Ely Depot exterior, July 4, 2024. Photograph by Jeremy Thompson, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), resized for display. The depot is the building housing the state galleries, not a photograph of Brown, O’Donnell or a historical shift. The museum's separate 2016 photograph of a records demonstration is not used: no reuse license for it was established. [6]
 
 ## 8. Candidate finds
-- Candidate find key: **blank**
-- Hunt key: **blank**
-- Object key: **blank**
-- Photo Point key: **blank**
-- Route Group key: **blank**
 
-A later, operator-verified public interpretation could ask visitors to distinguish a work record from a recollection. No current field answer, chained find, stamp or collection activity is activated. Archive documents and personal records are not scavenger-hunt objects.
+None activated. There is no marked photo point or route, and no archive object to collect or handle.
 
-## 9. Source list
-[1] State museum, Location, Hours & Admission; directly read location, upstairs entrance, hours and inconsistent admission wording: https://www.elyrailroadmuseum.org/location-hours-admission/
+## 9. Sources
 
-[2] State museum homepage; directly read free-admission statement and general hours: https://www.elyrailroadmuseum.org/
-
-[3] State museum, About; directly read operator distinction, historical-office description, conflicting construction date and photograph caption: https://www.elyrailroadmuseum.org/about-the-museum/
-
-[4] State museum, Research Library; directly read collection scope and appointment gate, no records requested: https://www.elyrailroadmuseum.org/research/
-
-[5] State museum, Secretary's Office; directly read Brown attribution and described display: https://www.elyrailroadmuseum.org/exhibits/secretarys-office/
-
-[6] Rae Nell O'Donnell, *I Finally Got To Blow the Whistle!*, September 5, 2007; directly read first-person account, using only community and volunteer-work passages; operational narrative excluded: https://nnry.com/i-finally-got-to-blow-the-whistle/
-
-[7] State museum, Payroll Office; directly read described gallery and 1906 wording: https://www.elyrailroadmuseum.org/exhibits/payroll-office/
-
-[8] State museum, Exhibits; directly read permanent-gallery index and 1907 completion claim: https://www.elyrailroadmuseum.org/exhibits/
-
-[9] State museum linked photograph, visually inspected; reuse license not established: https://www.elyrailroadmuseum.org/wp-content/uploads/sites/6/2023/03/East-Ely-Depot-Museum_Sean-Pitts-center_-2016-768x512-1.jpg
+1. [East Ely Railroad Depot Museum: location, hours and admission](https://www.elyrailroadmuseum.org/location-hours-admission/), the state museum's visitor information.
+2. [Secretary’s Office gallery](https://www.elyrailroadmuseum.org/exhibits/secretarys-office/), museum attribution for Brown, employee count and described payroll display.
+3. [National Register district nomination](https://npgallery.nps.gov/GetAsset/64f0709e-29f5-49bb-b774-80a6f49bdcef), especially Sections 7 and 8 on the physical complex, copper traffic and ordinary passengers.
+4. [Rae Nell O’Donnell, “I Finally Got To Blow the Whistle!”](https://nnry.com/i-finally-got-to-blow-the-whistle/), railway museum posting, September 5, 2007.
+5. [East Ely research library](https://www.elyrailroadmuseum.org/research/), collection scope and appointment policy.
+6. [Jeremy Thompson’s original Flickr item](https://www.flickr.com/photos/rollercoasterphilosophy/53838025560/) and [licensed file record](https://commons.wikimedia.org/wiki/File:East_Ely_Depot_of_the_Nevada_Northern_Railway_Museum_-_July_2024_-_01.jpg), modern exterior.
+7. [State museum About page](https://www.elyrailroadmuseum.org/about-the-museum/) and [depot exhibit](https://www.elyrailroadmuseum.org/exhibits/nevada-northern-railway-depot/), 1905 and 1907 wording, respectively.
 
 ## 10. Locator record
 - Stable entry name: Ely railroad workers: paperwork and public memory

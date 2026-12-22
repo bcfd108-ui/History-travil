@@ -1,24 +1,16 @@
-**1. Trip gate — November 19, 2026 NPS check. Visitor center on its winter schedule and closed Thanksgiving Nov. 26. Designated grounds and trails sunrise–sunset when open and safe. Summit Road has separate hours and weather or rockfall closures. This stop uses the visitor-center area and leaves the summit optional. [1,2,3]**
-
 # Scotts Bluff and Mitchell Pass — the road the wagons chose
 
-DRAFTED · Nebraska OP02 · Pending independent Dash QC
+## 1. Trip gate
+
+Start at the Scotts Bluff National Monument visitor center, 190276 Old Oregon Trail, Gering. NPS lists winter hours of 8:30 a.m.–4:30 p.m. Mountain, with closures on December 25 and January 1. Grounds and designated trails have separate sunrise-to-sunset hours when open. Check notices before walking the pass. Summit Road is a separate drive and is not needed for this stop. [1–3]
 
 ## 2. The story
 
-### A bluff a traveler had to get around
+On August 13, 1851, Elias Smith thought the road was about as good as he could ask for. His journal records roughly seventeen miles that day. One group still fell behind: they had stopped that morning to set wagon tires. The entry puts Smith at Scotts Bluff but does not settle which pass he used. It gives us a better measure of the journey than a mileage figure on its own. A road could be good and a wagon could still need work before it got down it. [7]
 
-Coming west on the North Platte, a traveler could see the bluffs before being able to read a route through them. In a June 9, 1849 entry reproduced in the NPS handbook, Alonzo Delano described “many fantastic shapes” as his party approached. The handbook places the main wagon movement of these years farther south through Robidoux Pass. It quotes Bennett Clark's 1850 description of bluffs that “sweep around rain-bow like.” These are published reproductions of period voices, with the day and route arguments coming from the surrounding handbook. [4,5]
+Two years earlier, Alonzo Delano had written about the shapes he could see as his party came toward the bluffs. Seeing them was not the same thing as finding a way through. Parties generally went around to the south by Robidoux Pass. NPS dates wagon-road work in what was then called Devil’s Gap to 1850. The diary NPS quotes as William Lobenstine’s puts practical passage in 1851 and estimates that the cut saved eight miles. Keep both dates. One is about work on the road; the other is a traveler’s account of using the shortcut. The eight miles are his estimate, not a distance calculated from today’s trail. [4–6]
 
-### A shorter passage made practical
-
-The Park Service dates construction of a wagon road through Devil's Gap, later called Mitchell Pass, to 1850. It quotes William C. Lobestine describing the pass as made usable in 1851 and saving eight miles. The Nebraska State Historical Society's journal article reproduces his account from a printed diary edition and compares it with the older route. Construction, first successful use, and wider adoption are distinct claims. A reader should retain both years. [4,6]
-
-Elias Smith's August 13, 1851 journal provides a different kind of evidence. “Road first best,” reads the Church History Library's published transcription. His party went about 17 miles that day. One group lagged after stopping to set wagon tires in the morning. The dated entry names Scotts Bluff, and the precise cut he used is unconfirmed in that passage. A good road and a working wagon were separate problems, and the 17 miles describe a day's travel, not the distance between today's visitor centers. [7]
-
-### The shape of the decision
-
-The present visitor area makes the choice legible without using the summit. From the open section of designated Oregon Trail path near the visitor center, or from the public base viewpoint, compare the opening between the bluffs with the country an earlier party had to go around. The later motor road and its tunnels are a different chapter in crossing the bluff. Period observers can speak for their own journeys. A place-specific Tribe-published account is an open research item. No site of Indigenous activity is a stop here. [2–4,8]
+From the signed Oregon Trail Pathway, look for the broad hollow rather than two parallel wheel marks. NPS calls that hollow a swale and says the individual ruts here have eroded. The passage was narrow enough to put wagons in single file. The hollow is what remains of repeated travel, not a track that can be assigned to a particular wagon or to Smith’s party. The paved county road and the summit tunnels belong to later ways of crossing the same ground. [2,8,9,12,13]
 
 ## 3. Then / now
 
@@ -51,7 +43,7 @@ NPS cultural landscape report, fig. 2-12, prints a 1932 SCBL Archives image and 
 
 ## 8. Field-only proposed observations
 
-Field-only candidate: photograph the pass opening from an NPS-designated public base viewpoint if staff and conditions allow. Keep off the traces and road shoulder. Answer key:
+From the designated viewpoint, compare the hollow with a pair of wheel ruts. NPS identifies the broad hollow as a swale and says the individual ruts have eroded. Where that view is inaccessible, use the NPS photo and wayside online. [12,13]
 
 ## 9. Sources
 
@@ -67,16 +59,21 @@ Field-only candidate: photograph the pass opening from an NPS-designated public 
 10. https://npgallery.nps.gov/AssetDetail/3a23048f-abb3-408c-8e7f-95c3519aa76f
 11. https://www.nps.gov/scbl/learn/management/superintendent-s-compendium.htm
 
+12. https://www.nps.gov/places/oregon-trail-pathway.htm — designated trail and the history of the cut
+13. https://www.nps.gov/places/wagon-swales.htm — distinguishes the swale from eroded individual ruts
+14. https://www.nps.gov/planyourvisit/event-details.htm?id=C7388BB9-BB00-60A7-F2F234EFCD41B151 — NPS visitor-center location, not a current event
+15. https://npgallery.nps.gov/AssetDetail/d5c06b459fc24e4a9505c6a5fbed1ca9 — existing Grant photograph, HPC-000756
+
 ## 10. Structured locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Scotts Bluff National Monument — Mitchell Pass visitor area |
 | Public anchor | Scotts Bluff National Monument — Mitchell Pass visitor area |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source |  |
-| Coordinate scope |  |
+| Latitude | 41.828690 |
+| Longitude | -103.707291 |
+| Coordinate source | NPS theater-event venue coordinates, matched to visitor-center street address in current NPS directions [2,14] |
+| Coordinate scope | Public visitor-center orientation point; not an 1851 wagon position, an archival camera point, or a new trail waypoint |
 | National Register reference | 66000117 (national monument record) [10] |
 | HMdb marker ID |  |
 | Archives West ARK |  |

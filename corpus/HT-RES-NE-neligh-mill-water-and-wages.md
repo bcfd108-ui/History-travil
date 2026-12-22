@@ -1,68 +1,71 @@
-**1. Trip gate — November 19, 2026 NSHS check. Off-season public interior Mon–Fri 10 a.m.–4:30 p.m. CT when staffed. Call ahead. Exterior only on open public visitor paths with clear footing. Check holiday hours and river conditions. [1]**
+# Neligh Mill: a flour mill on the Elkhorn
 
-# Neligh Mill — water, grain and the people who kept the mill running
+Neligh, Antelope County, Nebraska · On Old Ground
 
-DRAFTED · Nebraska OP03 · Pending independent Dash QC
+## 1. Trip gate
 
-## 2. The story
+The brick mill at N Street and Wylie Drive isn't just a shell with a few farm tools inside. Much of the machinery is still in place. That's the reason to stop: you can start with the river outside and follow its old work into the building, through the grinding and sorting and out again as sacks of flour. Check the [state historic site's current opening and staffing information](https://history.nebraska.gov/neligh-mill-state-historic-site/) before you go. Stay on the designated visitor ground; neither the old dam nor the viewpoint in the photograph is part of this visit.
 
-### What made the first flour
+## 2. Story
 
-John D. Neligh began the building in 1873. The National Register nomination says financial reverses forced a sale to Lambert and Gallaway, who completed the mill. In the 1882 printed county history, the mill ground “within a fraction of 7,500 bushels of wheat” during its first two and a half months. The digitized transcription dates the start to October 10, 1874. The figure gives scale in wheat received and ground during an interval. It is different in kind from later pounds of flour per day. The book identifies the mill's brickmaker as John J. Crawford and describes local clay. The nomination's middle initial differs. Both tie the building itself to work done nearby before it could mill a bushel. [2–4]
+Before there was flour, somebody had to make the bricks. The early county history describes local clay and gives the brickmaker's surname as Crawford. Decades later, the National Register nomination also names Crawford but gives him a different middle initial. We can put his work in the story without pretending we know which initial was his. Those bricks give the building much of its character now. For the men trying to open a mill in the 1870s, they were one of the big jobs to get through before a bushel of wheat could pay anybody. [2, 3]
 
-### A river was part of the machinery
+John D. Neligh began the building in 1873. He didn't finish it. The National Register account describes financial trouble and a sale to Lambert and Gallaway, who got the mill into production in October 1874. The early county history put the amount of wheat ground in the first two and a half months just shy of 7,500 bushels. That's grain taken in, not flour shipped out, and it says nothing by itself about profit. But it puts a real load of work behind the opening date. There was a crop to deal with and now somewhere local to take it. [2, 3]
 
-The state account describes W. C. Gallaway improving the brush dam, rebuilding the flume and installing a horizontal turbine. The nomination describes the cable that carried power to the mill. Follow that sequence from water to drive works to grinding. When the river gave either too little or too much water, the state history says production could be limited. It describes the 1886 replacement of the stone burrs with seven stands of Allis rollers and gives a capacity of 140 barrels of flour a day at that stage. The nomination records later additions and gas or diesel engines so the mill could use power beyond the river. It says a severe flood destroyed the concrete dam in 1920. [3,4]
+The mill needed more than a building full of machinery. The Elkhorn was close enough to supply power, but the water also had to be raised and sent where the mill needed it. The early system used a brush dam. What looks like a crude pileup in the historical photographs had a specific job: hold enough water above the mill's intake to drive a turbine. The water went down a flume; the turbine's power had to make it back to the mill building. The register describes a cable drive. Water going one way and power coming back the other is the relationship to look for when you see the grounds. [3–5]
 
-### The people outside the production numbers
+Then the mill owners had to decide whether the machinery that had got them started would keep them in business. In 1886 they changed from millstones to steel rollers. This was more than putting a newer grinder in the same spot. The milling and sorting equipment had to work together so that what came out of one machine arrived at the next in the condition it needed. The state history gives the 1886 equipment a capacity of 140 barrels of flour a day. A later state account gives a peak of 98,000 pounds daily for the 1900–20 era. Those figures refer to different equipment and aren't two independent estimates of the same day's work. The difference that you can see on site is simpler: there are rows of machines doing jobs that an earlier mill had done a different way. [4, 6]
 
-The published historic photo of employees in 1911 gives the operation human scale. Read it with the early account's named trades and the state history's story of flour sales and commercial orders. One can reasonably infer that keeping processes in sequence required people on the floor, but the evidence here cannot assign an individual shift or payroll amount. The state flour display describes a peak of 98,000 pounds per day during 1900–20. Read that as the operator's stated peak. The earlier 140-barrel capacity is for another configuration. The original staffing books and wage sheets remain open. [2,4–6]
+Look at the state archives' 1911 group photograph before you get too absorbed by the machinery. Workers stand alongside sacks marked So-Lite. The sacks aren't an accessory somebody put in a museum scene; they were what the men could set out in front of the camera to show what they did. The same records preserve the names of products more readily than those of individual workers. We have no payroll to tell us what the people in the picture earned or even which machine each one tended. What they made is legible in the photo. Much of how they made a living is not. [5, 7]
 
-## 3. Then / now
+In 1903 a stronger, higher dam took the place of the brush dam. The extra head helped power more equipment, and according to the historical society the arrangement supplied power to Neligh's first electrical grid as well. That is a good measure of how closely the town and the mill depended on each other. It is also a reminder that the river which made the whole arrangement possible could take it away. The newer dam did not end the trouble with high water. After a flood in 1915 the company installed a diesel engine. The owners tried water again, but the flood of 1920 settled it. The mill went on. It had changed its power source without having to move off the riverbank. [3, 7]
 
-The brick mill, grain-processing equipment, and office give a visitor several parts of an industrial workflow. The state identifies the flume and penstock as reconstructions and the dam as remnants. The nomination documents the 1959 end of flour milling, while feed milling and grain storage continued at a reduced level. Public interpretation is operated as a historic site. [1,3,4]
+Flour production ended in 1959. Feed work continued for another decade, so the end of flour sacks was not quite the end of work at the mill. The state historic site preserves the building and interprets equipment that stayed when production stopped. When you come out and look back at the Elkhorn, the mill can seem to be facing the wrong way if you think only of the town streets. Think instead of the men who built the flume and tried twice to get steady power from that stretch of water. For them the river was the front of the business. [1, 3, 7]
 
-## 4. Surviving features and present access
+## 3. Then and now
 
-| Feature | Access class |
-|---|---|
-| Mill and restored office | Public interior when the operator confirms staffing and admission. |
-| Reconstructed flume and penstock | View from open designated visitor ground. |
-| Dam remains and river bank | Distant view from permitted public ground only. No access onto dam remains. |
-| Historic mill drives and machinery | Interpretive view from visitor spaces under operator rules. |
+In the working years, the public didn't come to look at a turbine. People came with grain, went to work, or dealt with the mill as a business. Machines like the rollers and sifters stayed behind. The office is restored, and the flume and penstock the state interprets are reconstructions. The actual dam is represented by remains, not by a whole dam with an assured path across it. [1, 3]
 
-## 5. Public trip-shaped progression
+Ammodramus photographed the mill in snow in 2010. You can pick out the brick mill, the red lower portions and industrial structures behind it. Read the background as it was on that February day, not as an inventory of what stands now. The photograph is a good introduction to the building's size and position without making it necessary to stand where the photographer did.
 
-1. Confirm staffing before going. Begin at the office with the milling chronology and exhibits. [1,4]
-2. Trace the water path in the site's interpretation and compare it with the surviving power and processing equipment where accessible. [1,3,4]
-3. **Strongest story moment — The people in the 1911 frame.** Look at the employee photograph and then toward the floor where water power became flour. Finish by separating named trades from wages the record has yet to establish. If conditions or staffing close the visit, use the published sequence and photographs remotely. [2–6]
+## 4. What survives and where to go
 
-## 6. Gaps and conflicts
+| | |
+| --- | --- |
+| Place | Neligh Mill State Historic Site, Neligh |
+| Address for a visit | N Street and Wylie Drive, as listed by the state operator |
+| Main stops | The mill and its machinery, the restored office, and the outdoor interpretation where open |
+| Keep separate | The historic dam remains, the riverbank, the separate bridge record and any unposted access |
+| Locator basis | Approximate center of the original nomination's property rectangle, not a surveyed modern pin or visitor entrance |
 
-- Andreas prints John J. Crawford. The nomination prints John H. Crawford. No signed brickmaking record was retrieved. Andreas and the nomination describe different ownership and machinery stages. The state account focuses on Gallaway. [2–4]
-- Wheat bushels over the startup period, 1886 barrels per day and later peak pounds per day are distinct measurements. No complete ledger or signed wage schedule was retrieved. [2,4,6]
-- The nomination treats Gold Medal brand origin as reported. The state flour page gives payment and exclusivity in May 1940. The brand transaction record was not retrieved. [3,6]
-- The individual NPGallery item returned an internal error. The official NPS 2010 weekly list independently prints 69000128 and distinguishes the boundary and component entries. The nomination PDF was retrieved separately. [3,8,9]
+## 5. A short visit
 
-## 7. Historical photo records
+Start with the office and the exhibit. If the mill interior is open, look for a roller and a sifter and ask what job each one did with the same grain. Outside, pick up the water story where the state interpretation shows the route of the water. This is a better sequence than trying to match the 2010 camera position or looking for a way onto the old dam. If the interior is closed, use the archived employee and flood photographs to get the parts of the story you can't see from an open public path. [1, 5, 7]
 
-NSHS publishes images of the mill about 1885 and 1909, the waterwheel about 1900, the dam around 1910, the 1914 flood, and the 1911 employees. Read the employee photo as an archival group view. Dam and water-system alterations and a lack of a confirmed public repeat position prevent a visitor Photo Point from this batch. [3,5]
+## 6. What the records leave open
 
-## 8. Field-only proposed observations
+- The early county history gives the brickmaker as John J. Crawford; the signed nomination records John H. Crawford. Neither is a signed record of the brick order.
+- No complete payroll was retrieved, and the flour brands visible in records do not establish anybody's wages or assignment.
+- The state flour account describes a later exclusive-rights deal for the Gold Medal name. The transaction document wasn't retrieved; it doesn't belong in the story as a settled claim about the brand's origins.
+- The district additions and bridge have separate register documentation. The original mill rectangle is a rough archival locator only. No river, bridge, driveway or mill access has been inferred from it.
 
-Field-only candidate: compare an operator-labeled reconstruction detail with a surviving machine component. Photograph only when permitted. Answer key:
+## 7. First photograph
+
+**Neligh Mill in snow, February 10, 2010.** [Ammodramus, original photograph](https://commons.wikimedia.org/wiki/File:Neligh_Mill_from_SW_bridge_1.JPG). The photographer released this own-work frame into the public domain. The display is a resized, uncropped version. It is not from the working years and does not establish any current access from the bridge. The [1911 crew photograph](https://history.nebraska.gov/neligh-mill-at-150/) is linked separately, not republished.
+
+## 8. One thing to look for
+
+A flour sack looks simple next to all this machinery. Find a picture of the filled sacks before looking at a sifter. The distance between those two things is what people at Neligh came to work to close every day.
 
 ## 9. Sources
 
-1. https://history.nebraska.gov/neligh-mill-state-historic-site/
-2. https://kancoll.org/books/andreas_ne/antelope/antelope-p3.html
-3. https://npgallery.nps.gov/GetAsset/a06eb912-7133-458b-ab39-3ec4703c1872
-4. https://history.nebraska.gov/neligh-mill-state-historic-site/history-of-the-neligh-mill/
-5. https://history.nebraska.gov/neligh-mill-state-historic-site/historic-photos-of-neligh-mill/
-6. https://history.nebraska.gov/neligh-mill-state-historic-site/flour-facts/
-7. https://www.nebraskalegislature.gov/laws/statutes.php?statute=82-125
-8. https://home.nps.gov/subjects/nationalregister/upload/weekly-list-2010-national-register-of-historic-places.pdf
-9. https://npgallery.nps.gov/AssetDetail/NRIS/69000128
+1. [Nebraska State Historical Society, site and access](https://history.nebraska.gov/neligh-mill-state-historic-site/).
+2. [Andreas's 1882 county history, transcribed](https://kancoll.org/books/andreas_ne/antelope/antelope-p3.html).
+3. [Neligh Mill National Register nomination 69000128](https://npgallery.nps.gov/GetAsset/a06eb912-7133-458b-ab39-3ec4703c1872), description, significance and original geography table; [2010 NPS list](https://home.nps.gov/subjects/nationalregister/upload/weekly-list-2010-national-register-of-historic-places.pdf) for separate component and boundary actions.
+4. [Nebraska State Historical Society, mill history](https://history.nebraska.gov/neligh-mill-state-historic-site/history-of-the-neligh-mill/).
+5. [Nebraska State Historical Society, historic photographs](https://history.nebraska.gov/neligh-mill-state-historic-site/historic-photos-of-neligh-mill/).
+6. [Nebraska State Historical Society, flour records and interpretation](https://history.nebraska.gov/neligh-mill-state-historic-site/flour-facts/).
+7. [Nebraska State Historical Society, mill at 150](https://history.nebraska.gov/neligh-mill-at-150/), including 1911 group photograph RG3551-0-26 and flood and dam images.
 
 ## 10. Structured locator
 
@@ -71,10 +74,10 @@ Field-only candidate: compare an operator-labeled reconstruction detail with a s
 | Stable site name | Neligh Mill State Historic Site |
 | Town | Neligh |
 | Public anchor | Neligh Mill State Historic Site |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source |  |
-| Coordinate scope |  |
+| Latitude | 42.12611 |
+| Longitude | -98.03056 |
+| Coordinate source | National Register nomination 69000128, original geographic-data table; approximate rectangle midpoint |
+| Coordinate scope | Archival property reference only; original datum not identified; not the public entrance, bridge, or route |
 | National Register reference | 69000128 (main Neligh Mill; separate boundary and component entries in official list) [8] |
 | HMdb marker ID |  |
 | Archives West ARK |  |

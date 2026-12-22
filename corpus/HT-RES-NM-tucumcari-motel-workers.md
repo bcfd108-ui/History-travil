@@ -14,13 +14,17 @@ Sunday/Monday are outside published opening days. Thanksgiving/Christmas closure
 
 ## 2. The story
 
-**Named first-person hospitality voice: Lillian Redman**, the former Blue Swallow operator. The present motel's historical account reproduces her statement: **“I end up traveling the highway in my heart with whoever stops here for the night.”** This is a personally attributed quotation published by a successor business, not an interview recording independently reviewed here. Its original interview date is unresolved. [3]
+On a February evening in Tucumcari, Michael Wallis saw Lillian Redman put down her paperwork and step outside the Blue Swallow. She watched the light go, then went back in for a sweater and finished what she had been doing. Some rooms were taken. There were still rooms to let. Wallis watched her wait for another car to turn off the road. The scene survives in his article, reprinted in the Congressional Record in 1989. The paperwork belongs in the picture as much as the neon. [5]
 
-A separate university finding aid supplies a tangible primary-source lead: the OSU-Tulsa Michael Wallis Route 66 archive lists Redman's printed welcome letter and another copy addressed to Mr. and Mrs. Wallis, signed **December 18, 1988**. The catalog entry was read, not the letter itself. No text from that unseen letter is reconstructed. [4]
+A motel guest might see the sign, pull in, sleep and leave without learning what the work took. Redman knew some of them for years. She told Wallis about a couple who first came on their honeymoon and came back for the same room on later anniversaries. He describes her giving arriving guests a welcome card and greeting them at their doors in the morning. This was the operator telling a reporter what her work had become, and the reporter depicting the place he saw. It does not tell us the shifts, pay or conditions of anyone else who worked there. [5]
 
-**Original interpretive voice:** A neon sign promises a room. Someone has to turn that promise into a welcome. Redman's words locate the work in attention to people who will soon leave again. That is an unusual kind of continuity: the faces change, while the person greeting them keeps the place recognizable. The surviving letter offers a way to study that welcome as a deliberate part of service, not simply nostalgia attached to a building.
+Before the Blue Swallow, Wallis says Redman had worked as a waitress and cook at Fred Harvey establishments. The two jobs put her in front of travelers moving at different speeds, on different schedules. At the motel, the next arrival depended on who saw the sign and decided to stop. Redman told Wallis that when the old highway lost its traffic she felt as if she had lost a friend. That was her description of the change, not a count of cars or rooms sold. [3,5]
 
-This is an owner-operator perspective. It does not establish the experiences, pay or conditions of every employee. No housekeeper's voice or complete staffing record was retrieved.
+An earlier version of this entry noted a welcome letter in the Michael Wallis papers in Tulsa. The inventory describes a signed copy addressed to the Wallises and dated December 18, 1988. Wallis separately recounts a card handed to guests. The original in Tulsa was not opened here, so we cannot say those versions were identical. What the two records do give us is something more definite than a reputation for friendliness: she put a welcome into writing that people could take with them. [4,5]
+
+The buildings explain some of the work. The National Register nomination describes an L-shaped court, garage spaces between guest units and a separate office and manager’s residence. Redman could be at work in the same cluster of buildings where a guest had only come to sleep. In the 2012 photograph, it is the tall blue sign that catches your eye. Look a little lower and there’s the office. One draws in a driver. The other is where a traveler becomes a guest, with a room to find and a morning to plan. The photograph was taken well after Wallis’s visit and does not show Redman or any of the guests he met. [5–7]
+
+Tucumcari’s Historical Museum is the public stop for this entry, not the motel. Start with Wallis’s account if what you want is Redman’s story; the museum’s collections are a different way to spend time with the town. Don’t count on seeing her letter in a case. The evidence here takes you as far as the paperwork on her desk, the card she gave travelers and the light she turned on while she waited. [1,4–5]
 
 ## 3. Then / now
 
@@ -56,9 +60,11 @@ If closed, keep the entry remote. No after-dark sign hunt, lodging detour, guest
 - The quotation's original interview provenance remains open; a successor operator's publication is not an unedited firsthand recording. [3]
 - The university finding aid is dated September 2016. Current item availability, handling restrictions and reproduction rights need verification before research travel or publication. [4]
 - No original welcome-letter text, census/payroll, named hired-worker testimony or current motel artifact display was inspected.
-- A Congressional Record PDF search lead was attempted but exceeded retrieval limits; it contributes no quotation or verified narrative here. [5]
+- Wallis’s signed article was verified on printed pages 8785–8786 of the May 10, 1989 Congressional Record. That is a publication date, not the date of his February visit. [5]
 
 ## 7. Photo record
+
+**First photograph:** Ammodramus, February 2, 2012, Blue Swallow Motel office and sign on East Tucumcari Boulevard. CC0 1.0. This is the motel after Redman’s tenure, not a photograph of her or the museum entrance. Full frame converted to WebP. No Photo Point. [6–7]
 
 **Cataloged candidate only:** the OSU-Tulsa finding aid's Tucumcari subsection, folder 3, Blue Swallow Motel, describes a souvenir postcard showing the entrance and neon sign. Physical PDF page 27. [4]
 
@@ -95,7 +101,11 @@ Blank until an exact public exhibit and photography permission are verified. No 
 
 [4] https://tulsa.okstate.edu/site-files/documents/library/wallis_r66_newmexico.pdf — OSU-Tulsa Michael Wallis Route 66 archive New Mexico finding aid, revised September 2016. Relevant Tucumcari/Blue Swallow entries read, physical PDF page 27; original items not inspected.
 
-[5] https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt7/pdf/GPO-CRECB-1989-pt7-2-1.pdf — official PDF lead attempted; content too large for retrieval. Not used as inspected testimony.
+[5] https://www.govinfo.gov/content/pkg/GPO-CRECB-1989-pt7/pdf/GPO-CRECB-1989-pt7-2-1.pdf — Michael Wallis, “Route 66: Cruising Down America’s Mother Road,” as reproduced May 10, 1989, Senate pp. 8785–8786. Author’s depiction and attributed Redman recollections are separate.
+
+[6] https://commons.wikimedia.org/wiki/File:Blue_Swallow_Motel_from_SW_2.JPG — original photographer’s exact item and CC0 dedication.
+
+[7] https://npgallery.nps.gov/NRHP/GetAsset/NRHP/93001210_text#page=6 — nomination continuation for the Blue Swallow Motel; the architecture and office relate to the motel, not the historical museum.
 
 ## 10. Locator record
 

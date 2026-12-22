@@ -4,20 +4,21 @@ Division CO OP06 • Local research draft • Checked November 19, 2026 UTC • 
 ## 1. Trip gate
 **Use published accounts remotely now; a physical archive visit is conditional, not booked.** CU Boulder's Rare & Distinctive Collections (RaD) explicitly welcomes the public by appointment in Norlin Library M350B, third floor. The current operator page requires registration and requests through Aeon; same-day appointments and general drop-ins are not accommodated. Only authorized reading-room access is proposed, not entry to stacks or other university spaces. [1]
 
-The current hours page lists Monday–Thursday appointments, 10:00–16:00, weekends closed, and **November 23–27 closed**. Friday's 11:00–15:00 listing specifically says student drop-in hours: it is not a public walk-in promise. The posted fall semester ends December 11; later winter-break service remains unverified. General building hours are not collection access, and the page warns that building access can require a Buff OneCard. [2]
+The reading room normally offers appointments Monday through Thursday. Check the operator's hours for exceptions and rely on the confirmed booking, not general Norlin hours or student-only access. No specific winter appointment is verified. [1,2]
 
 No appointment, material request, permission, accessibility arrangement or same-day door condition has been confirmed. Ice, weather, elevator availability and an accessible entrance-to-reading-room journey have not been field-tested. If any gate is unresolved, retain the complete remote-reading version.
 
 **Permanent rule: a historic road or district pin is not a public entrance.** No former organizational address, home, school, sensitive meeting location or present service recipient's location is supplied. The archive's public address is a visitor locator, not a historical-event point.
 
 ## 2. The story
-**Mardi Moore**, an adult community organizer, speaks in Caitlin Rockett's January 29, 2015 *Boulder Weekly* profile about making local LGBTQ support reach more of Boulder County. Her account describes organizational work, not just public reputation: deciding whose needs receive programming, funding and attention. A concise excerpt is **“get resources assigned to all the alphabet.”** [3]
 
-This is a published interview containing her directly attributed words. It is not an inferred identity from a photograph or association. The full article was read, but intimate family detail, private addresses, traumatic episodes and unrelated locations are deliberately not reproduced. No raw recording or signed release was inspected. Publication establishes a public account, not blanket consent to commercial reuse or a new interview. [3]
+Emily Howard spent the fall of 2021 sorting the Boulder Gay Liberation collection with senior archivist Ashlyn Velte. She inventoried the material and wrote notes so that other people could find their way through it. The pieces Howard especially liked were the dance flyers. Amid the records of organizing and campaigning, here was evidence that people also made time to get together and enjoy themselves. [4]
 
-A second firsthand perspective concerns the work of preserving community memory. **Emily Howard**, who processed the Boulder Gay Liberation collection, explains in the university's 2023 published account why dance flyers mattered: **“It's nice to see the joy and celebration present there as well.”** This is Howard's account of archival work, not a claim to have participated in the 1970s organization. [4]
+When Mattie Hough later visited the reading room with a museum studies class, those papers were ready to use. Hough went through newsletters, clippings, directories and flyers to make a student exhibition. First someone saved those things, then someone sorted them, and then another person could sit down and read them. The university's 2023 account records each stage. It does not establish that the exhibition is still open. [4]
 
-Together these accounts suggest an interpretive question: what practical labor lets a community become visible on its own terms? The proposed answer follows resources and records rather than turning someone else's disclosure or suffering into entertainment.
+There was a different kind of work going on outside the library. In a 2015 interview, Mardi Moore described trying to make Out Boulder serve people beyond the city and direct programming and resources toward transgender people. That interview is a snapshot of organizing at the time, not a directory of services today. [3]
+
+At Norlin, start with the dance flyers as Howard remembered them, even if you never open a box. A notice that once told people there was somewhere to go can also tell a later reader something about who made that evening possible. The library is where the papers can be studied now, not where the dances are known to have taken place. [1,4]
 
 ## 3. Then / now
 - The university describes the Boulder Gay Liberation collection as documenting a campus organization during the 1970s and early 1980s, donated by former member **Stanley Hohnholz**. The donated materials and later processing are distinct historical layers. [4]
@@ -47,17 +48,16 @@ The strongest moment is the recognition that community history includes the deli
 ## 6. Honest gaps and conflicting dates
 - The older colorado.edu research page says to arrange visits by email, while the current libraries.colorado.edu page directs registration and requests through Aeon. Use the current operator workflow, not an old cached instruction. No account was created. [1,7]
 - Public appointment-only wording and Friday student drop-in hours have different scopes. Do not merge them into general Friday admission. [1,2]
-- The hours table gives a fall-semester range but does not print a year in that heading. Its displayed November closure is recorded as current-page evidence, not an independently confirmed reservation for any date. [2]
+- Historical fall hours are not treated as a future appointment; winter access depends on the operator's current calendar and confirmation. [1,2]
 - The Carnegie item URL did not yield the interview. A direct retrieval redirected to a general local-history page. Search-index metadata alone is not the recording. No exact quotation is taken from OH3136. [5,8]
 - The catalog spelling Mardell and article spelling Mardi are retained as source labels; this dossier does not invent an explanation or infer personal identifiers. [3,5]
 - No complete oral-history release, item-level image rights, complete finding aid, or physical accessibility audit was obtained.
 
 ## 7. Photo record
-Selected image: **none**. Archive image ID: . Photo Point (APPROXIMATE): . Coordinates: .
 
-The university article captions a 1977 *Life* magazine image associated with the collection, but no original image record or reproduction license was inspected. A caption is not a reusable image license. No faces are identified beyond what a named source explicitly publishes, and no visitor photograph is requested. [4]
+**Norlin Library exterior, March 5, 2020.** This is the building holding the appointment-only reading room, not a historic organizing venue, an archive interior, or a verified route to the room. Lambroscues, own work, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized uncropped to WebP under the same license. [9]
 
-The Carnegie oral-history search record states noncommercial attribution terms. Those terms do not clear a commercial travel product, and they are not a substitute for checking the actual item. Newspaper and university images likewise remain unlicensed for this dossier. [3–5]
+The university article's 1977 *Life* image and the historic flyers are not reused. No Photo Point or coordinates are assigned for the image. [4]
 
 ## 8. Candidate finds
 **None. Reflective interpretation only.** No identity guessing, coming-out exercise, name hunt, private-address visit, tragedy scoring or compulsory personal testimony.
@@ -81,6 +81,8 @@ Find key: . Next-stop key: . Completion stamp: . Field verification: .
 
 [8] Carnegie OH3136 item target; web cache miss, direct request redirected to general local-history service page rather than interview: https://localhistory.boulderlibrary.org/islandora/object/islandora%3A105607
 
+[9] Lambroscues, Norlin Library north-side exterior, March 5, 2020, own work and item-level CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Norlin_Library_CU-Boulder.jpg
+
 ## 10. Locator record
 - Stable name: CU Boulder Rare & Distinctive Collections Reading Room, Norlin Library M350B.
 - Town: Boulder
@@ -92,4 +94,4 @@ Find key: . Next-stop key: . Completion stamp: . Field verification: .
 - Register URL: .
 - CFR/spec: operator research registration and reading-room policy [1]; no special legal access conclusion.
 - Operator: University of Colorado Boulder, University Libraries, Rare & Distinctive Collections.
-- Status: local draft; remote reading usable, physical visit conditional, media permissions unresolved. No upload, outreach, appointment or route activation.
+- Status: local draft; remote reading usable, physical visit conditional; modern archive exterior licensed, historical media permissions unresolved. No upload, outreach, appointment or route activation.

@@ -1,89 +1,63 @@
-# Flagstaff observatory workers: the person behind the word “computer”
+# Flagstaff observatory workers: Elizabeth Williams and the work before the discovery
 
-AZ OP02 • local research draft • checked November 19, 2026 • public interpretation only; no research-facility access.
+On Old Ground · Flagstaff, Arizona
 
 ## 1. Trip gate
 
-**Public anchor: Lowell Observatory's public visitor program, 1400 W Mars Hill Rd, Flagstaff, AZ 86001.** The operator publishes noon–10 p.m. Monday and Wednesday–Sunday, closed Tuesday. Listed holiday closures include Thanksgiving, Christmas Eve, Christmas Day and New Year's Day. General admission does not require a reservation; Premium Access does. No ticket purchased or reservation made. [1]
+Go to Lowell Observatory on Mars Hill, not to a research gate. Start at public visitor admission, **1400 W Mars Hill Road**. The [observatory’s visitor page](https://lowell.edu/visit/) is the place to check the day’s hours, holiday closures and weather notices. It lists Christmas Day as closed. The [Pluto Discovery Dome](https://lowell.edu/campus/pluto-discovery-telescope/) has its own posted public offerings. The story on this page does not require clear skies, access to an archive, or entry to a working observatory room.
 
-The operator warns of mountain weather, walking and inclines, and recommends layers and a forecast check. No day-specific snow, ice, road or pedestrian safety assessment was made. Prefer a daytime public-gallery visit for this historical entry; do not make successful stargazing a condition of completing its story. [1]
+When you get there, spend a minute thinking about all the work an observation leaves behind. Someone had to reduce the numbers, check mistakes and tell the next person what to do with them. One of the people who did that was Elizabeth Langdon Williams.
 
-**A historic road or district pin is not a public entrance.** Enter only through authorized public admission and remain in spaces opened to visitors. This draft excludes working instruments, staff rooms, research sites, archives storage and employee housing. A public ticket is not access to every observatory building or research facility.
+## 2. Story
 
-Admission price and specific show inclusions need a fresh ticket-page check before purchase. The visit page's wording both includes theater experiences and mentions paid show add-ons; no package entitlement is inferred. The page also carries a dynamic open/closed label, which is not a reliable stand-alone dated closure notice. [1]
+On November 4, 1909, Elizabeth Williams wrote to Wrexie Leonard about a mistake. The [Lowell Observatory Archives record](https://collectionslowellobservatory.omeka.net/items/show/44) identifies it as an error in the calculations for *Planets and Their Satellites*. The catalog describes the letter but does not tell us which line went wrong or how the mistake was fixed. What it does preserve is that Williams spotted a problem worth writing about and that Leonard was someone she wrote to about it.
 
-## 2. The story
+There is no telescope in that small piece of work. It would be easy to pass over the letter on the way to a photograph of a dome, a glass plate or the marks that famously moved. But if you want to know how an observatory worked, the letter is a good place to begin. Before anyone can trust a result, the number has to survive someone else's attention.
 
-**Named historical worker: Elizabeth Langdon Williams.** Lowell's institutional exhibit describes her employment from 1905 as a human “computer,” beginning in its Boston office. It places her move to Flagstaff in **April 1919**, where calculation and correspondence continued. It states that after she married fellow employee George Hall Hamilton in 1922, Constance Lowell asked the couple to leave because of the marriage. This is the archive's historical interpretation, not a personnel file independently inspected here. [2]
+By then, Williams had graduated from the Massachusetts Institute of Technology with honors. Percival Lowell hired her in 1905. The [observatory’s account of her career](https://collectionslowellobservatory.omeka.net/exhibits/show/women-in-astronomy/elizabeth-langdon-williams) calls her a computer. That was a job held by a person. In her case the work began in Lowell’s Boston office, where she performed calculations associated with his search for an unknown planet. The 1909 letter should not be pictured as something she sent from a room on Mars Hill.
 
-**Specific primary archival record:** a handwritten letter by Williams to Percival Lowell, dated **August 15, 1910**, cataloged as **Omeka item 2**. The item's record was read. Its manuscript image and complete text were not available in the rendered record, so no firsthand quotation is invented. Importantly, this is evidence from her **Boston period**, not a letter claimed to have been written in Flagstaff. [3]
+A second document gives the work a more specific address in the history of the search. The archive holds a [letter Williams sent to Lowell on August 15, 1910](https://collectionslowellobservatory.omeka.net/items/show/2), about calculations involving Planet X and Uranus. Lowell was trying to use apparent irregularities in the motion of known planets to direct a search for one not yet known. His project was a hypothesis, not a description of a planet anyone had seen. Williams's task was to turn part of that question into calculations that could be checked and used. The published item description identifies the subject; it does not give a defensible single figure to quote or prove a particular telescope was pointed because of that letter.
 
-**Original interpretive voice:** Before “computer” named a machine on a desk, it could name the person doing the work. An observatory's public story often points upward, toward an object discovered. This story turns the attention back toward employment: who performed the patient intellectual labor, how their contribution entered the record, and what conditions determined whether they could keep doing it. A signature and a job title can make that work visible without turning a worker into a footnote to someone else's fame.
+That distinction matters. Work can be necessary to a search without making its original hypothesis right. Williams did not discover Pluto, and it doesn't honor her work to assign her an observing night that belonged to someone else. She worked on an earlier search that asked where to look and why. The discovery that came later involved a different kind of work: taking plates and comparing them to see if anything had moved.
 
-No mathematical procedure, instrument operation or present research workflow is reproduced. This is a labor-and-recognition history, not an astronomy operations lesson.
+In April 1919 Williams moved from Boston to Flagstaff. The observatory's biography records not just continuing calculations but also correspondence. The mails and the mathematics belong together. A result sitting on one desk does not help the observer who needs to decide what to do next. And it is no use posting a beautifully written letter if the numbers inside it have not been checked. Both jobs had to happen.
 
-## 3. Then / now
+The record also identifies an exchange with Thomas B. Gill about preparing a least-squares method for machine computation. The [archive item](https://collectionslowellobservatory.omeka.net/items/show/14) gives different years in its title and date field, so it is safer to leave the exchange undated here. Least squares is a way to fit a result to observations that don't all agree exactly. The item description shows that getting such work onto a machine was itself a subject for practical correspondence. It does not say which machine was used in Flagstaff or show that the method was adopted there.
 
-The historical institution depended on people whose work can be traced through correspondence and other records. Today the public visitor program and the archival catalog offer different kinds of access. A museum experience is not the same as a research appointment, and a digital record is not proof that its original is currently exhibited. [1,3]
+In 1922 Williams married George Hall Hamilton, who also worked at Lowell. According to the archive’s biography, Constance Lowell asked the couple to leave because she considered continued employment there inappropriate after their marriage. Hamilton went to work at Harvard’s Jamaica station. Williams’s departure is part of the story of this workplace, not a footnote to the discovery. The observatory had used her calculations and correspondence for years. Its institutional account also records the condition under which that work ended.
 
-Lowell's online *Women in Astronomy* exhibit presents Williams alongside Wrexie Louise Leonard and Elizabeth Roemer using multiple record types. Their careers are distinct; neither Leonard's observing records nor Roemer's later career is attributed to Williams. [4]
+Clyde Tombaugh identified Pluto in 1930. A visitor can see why his story is usually told with a photographic pair: as the [observatory archive explains](https://collectionslowellobservatory.omeka.net/exhibits/show/historic-buildings/pluto-discovery-telescope-dome), he compared plates exposed on two different January nights to find a moving point. The comparison is wonderfully concrete. So is a letter about a mistake, once you remember that someone had to have the skill to see it and the judgment to write it down. Those were different jobs, performed by different people. Both belong in a visit to Lowell.
 
-The appropriate comparison is not “a modern machine replaced this woman.” It is how the language of work can hide the person who performed it. Do not imply that any present exhibit, current employee or modern machine corresponds directly to the 1910 letter.
+## 3. Then and now
 
-## 4. What's still there
+Then, Williams's work traveled between desks. Her early letters belong to the Boston period; her move makes her subsequent work part of Flagstaff's own story. The archived portrait and catalog records help put a person behind a job title people now usually apply to a machine. They do not identify a surviving room as her workspace.
 
-The verified holdings evidence comprises the item-level letter description and a separately cataloged photograph, **Omeka item 1**, identified as Elizabeth Langdon Williams, circa 1920. The latter lists its creator as unknown. Both records require written permission from Lowell Observatory Archives for public use. [3,5]
+Now the visitor campus can make a different part of the work visible. The lead photo shows the Joe Orr Telescope Plaza in 2022. The photograph is a view of a modern public observing facility, not a view of Williams’s office or the instrument used to discover Pluto. The discovery dome is a separate visitor stop. If it is open, use it to compare work you can see, such as the telescope and its supporting structure, with work you cannot see from the dome floor: computations, corrections and letters.
 
-These records establish archival survival, not a guaranteed public display or an invitation to retrieve originals. No Williams artifact was inspected in person, and no current floor display of her material was independently established. The public-history visit can use the catalog as a digital companion without promising an object in a case.
+## 4. What survives and what can be visited
 
-The operator's page titled “Accessibility & Inclusion” primarily contains an employment-policy statement dated 2011. It does **not** establish visitor entrance geometry, wheelchair circulation, winter surface clearance or accessible viewing arrangements. Those visitor-specific details remain open. [6]
+| Place or record | What it contributes |
+| --- | --- |
+| Public visitor campus | The visitable anchor on Mars Hill; follow current admission and posted access |
+| Pluto Discovery Dome | The preserved astrograph and public interpretation of the later photographic search |
+| Lowell Observatory Archives | Catalogued letters and portrait; online records, not a promise of physical archive entry |
+| Joe Orr Telescope Plaza | A modern public observing place, shown in the photograph |
 
-## 5. Trip-shaped stop progression
+## 5. On the ground
 
-The public anchor is Lowell Observatory, 1400 W. Mars Hill Road, Flagstaff, and its public visitor interpretation. The worker this entry follows, though, survives in the observatory's archive rather than in any established display. [1]
+Start with the public program board. If the discovery dome is open, see it before reading the 1910 letter record. The letter is short to find and the archive description is enough to place it. If the sky is clouded or the dome closed, the contrast between paper work and telescope work is still there. Don't ask to be shown an office that the record has not identified.
 
-Elizabeth Langdon Williams went to work for Lowell in 1905 as a human “computer” — the job title, before it named a machine, for the person who did the calculations. She began in the Boston office and moved to Flagstaff in April 1919, where calculation and correspondence continued. After she married fellow employee George Hall Hamilton in 1922, Constance Lowell asked the couple to leave because of the marriage. That account is the archive's institutional exhibit narrative, not a personnel file inspected for this dossier. [2]
+## 6. What is still unknown
 
-Two cataloged records carry her name: a handwritten letter from Williams to Percival Lowell dated August 15, 1910 (Omeka item 2 — written in her Boston period, not Flagstaff), and a photograph of her dated circa 1920 (Omeka item 1, creator unknown). Both require the Lowell Observatory Archives' written permission for public use, and no current floor display of her material is established. [3,5]
+No manuscript wording is reproduced here. The cited descriptions do not settle the faulty calculation in the 1909 letter, the conflicting years on the Gill item or a precise Flagstaff desk. Williams’s portrait and archival scans remain link-only under the holding collection’s stated rights terms. No Williams exhibit, archive appointment or specific observing session is promised.
 
-## 6. Honest gaps and conflicting dates
+## 7. Lead photograph
 
-- **1910 versus 1919:** the primary letter predates the Flagstaff move. Its catalog cannot be used as proof of an on-site Flagstaff working day. [2–3]
-- The biography is institutional interpretation; a contemporary employment or dismissal record has not been retrieved. Its account should retain attribution. [2]
-- No manuscript transcript or audio was read/heard; the primary artifact is identified through its exact catalog record. A later pass may inspect the original digital image if legitimately available, but the present draft does not claim that work complete. [3]
-- The photograph date is approximate, not an exact exposure date. Its location and photographer are unknown in the consulted metadata. [5]
-- No current Williams-specific exhibition, archival appointment policy, retrieval time or current original-item availability verified.
-- Public ticket price, show package details, date-specific weather closure and visitor accessibility are not resolved. A generally advertised winter schedule does not certify safe conditions. [1,6]
-- No claim that Williams alone discovered Pluto, that a hypothesized object was established by the letter, or that public visitors may inspect working research equipment.
+[Mukhtiaraliunar, *Lowell Observatory, Flagstaff*](https://commons.wikimedia.org/wiki/File:Lowell_Observatory,_Flagstaff.jpg), April 15, 2022. Photographer’s own work, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Full frame resized to WebP, same license. The observatory and plaza names are visible on the exterior.
 
-## 7. Photo record
+## 8. One thing to notice
 
-**Candidate: Elizabeth Langdon Williams, Omeka item 1.** Metadata read; photograph not visually inspected because the rendered record did not expose an image for inspection. [5]
-
-- Exact catalog URL: https://collectionslowellobservatory.omeka.net/items/show/1
-- Identifier: Omeka item 1, catalog identifier only.
-- Subject: Elizabeth Langdon Williams, per archive.
-- Date: circa 1920, per archive.
-- Creator: unknown, per archive.
-- Format: black-and-white photograph, per archive.
-- Separate accession number: blank.
-- Location: blank.
-- Rights: written permission required for public use; none obtained.
-- Photo Point (APPROXIMATE): blank.
-- Coordinates: blank.
-- Release: HOLD; no publishable image asset produced.
-
-Do not infer a modern comparison point, crop an uninspected image, or assume that its age grants permission. Source linking and reproducing an archival photograph are different actions.
-
-## 8. Candidate finds
-
-- Find key: blank.
-- Hunt key: blank.
-- Object key: blank.
-- Photo Point key: blank.
-- Route Group key: blank.
-
-No telescope, drawer, plaque or historic work station is made into a physical challenge. An optional reading exercise distinguishes catalog evidence from biography; it does not require handling materials or locating staff spaces. Gender discrimination is addressed reflectively rather than turned into a reward mechanic.
+The easiest work to picture is not always the easiest work to do. On the way out, remember two objects: the plate that showed something had moved and the letter saying a calculation had gone wrong.
 
 ## 9. Source list
 

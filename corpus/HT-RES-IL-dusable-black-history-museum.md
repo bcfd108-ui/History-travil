@@ -1,79 +1,72 @@
-**1. Trip gate.** Use the staffed DuSable Black History Museum and Education Center at 740 East 56th Place, Chicago, IL 60637, in Washington Park. The museum's own visitor page lists hours of 10 a.m.–5 p.m. Tuesday through Sunday, last admission 4:30 p.m., closed Mondays, free admission on Wednesdays, and a holiday-closure list (New Year's Day, Easter, Memorial Day, July 4th, Labor Day, Thanksgiving, day after Thanksgiving, Christmas Eve, Christmas). The museum states it is ADA compliant, with a limited number of wheelchairs available first come, first served, and service animals welcome. Confirm current hours before driving. Checked Nov. 21, 2026 Pacific. [1]
+**1. Trip gate.** Visit the DuSable Black History Museum and Education Center at **740 East 56th Place, Chicago**, in Washington Park. The museum posts Tuesday through Sunday, 10 a.m.–5 p.m., last admission at 4:30 p.m., with free general admission on Wednesdays. Check its visitor page for holiday closures and any special admission terms; the regular schedule does not establish access to the separate Roundhouse. The museum reports accessible facilities and a limited supply of loan wheelchairs. Checked December 9, 2026. [1, 6]
 
-# DuSable Black History Museum and Education Center — the museum that began in a Bronzeville living room
-HT-RES-IL-dusable-black-history-museum · Illinois · Draft for independent Dash review
+# DuSable Black History Museum: Making room for a museum
+
+HT-RES-IL-dusable-black-history-museum · Illinois
 
 ## 2. Story
 
-The museum was chartered on February 16, 1961, as the Ebony Museum of Negro History and Art. Its founders — artist and teacher Margaret Taylor-Burroughs, her husband Charles Burroughs, and fellow Chicago citizens including Gerard Lew, Eugene Feldman, Bernard Goss, and Marian M. Hadley — built it to correct an omission: Black history and culture were, in the museum's own account, overlooked by most museums and academic establishments of the time. The first museum occupied the ground floor of the Burroughses' own home at 3806 S. Michigan Avenue in Bronzeville. Burroughs recalled clearing the furniture out of the first-floor parlor for the museum, collecting objects as neighbors heard what they were doing and brought things in, and teaching classes in how to teach Black history; school students began visiting. [1, 2, 3, 5]
+Before there were galleries in Washington Park, there was a parlor on Michigan Avenue with furniture that had to go somewhere else. Margaret Taylor Burroughs remembered clearing the room on the first floor of the house she shared with Charles Burroughs. People had heard what they were doing and brought things in. A collection was taking shape because neighbors knew where to find the people who would look after it. The museum that opened in 1961 started with that practical exchange: someone had kept an object, and someone else made space to show what it meant. [2–4]
 
-In 1968 the museum took the name it still carries, for Jean Baptiste Point du Sable, the Afro-French fur trader the Encyclopedia of Chicago identifies as Chicago's first non-Indigenous permanent settler. The renamed DuSable Museum of African American History outgrew the Michigan Avenue house. In 1973 the Chicago Park District granted the use of a park administration building in Washington Park — a building that had also served as a Chicago police lockup — and the museum moved to its present ground at 740 E. 56th Place. Across the street from its first home, the South Side Community Art Center, which Burroughs had also helped found, the young museum had formed part of a Bronzeville cultural corridor; in Washington Park it became a larger civic institution, hosting political fundraisers, community festivals, and social and civic events for Chicago's Black community, and serving as a model emulated by Black museums founded in other American cities. [2, 3, 5]
+Burroughs knew what it took to teach a subject that was hard to find in the usual places. She was a teacher as well as an artist, and the early museum was not only a room to look around. In her account, there were school visitors and classes for people who wanted to teach Black history themselves. A student could see that the subject involved things made and saved by people, not only names on a school handout. A teacher could leave with somewhere to start. Neither needed to wait for a larger museum to give them the room. [2–4]
 
-The building grew with the institution. In 1993 a new wing named for Harold Washington, Chicago's first African American mayor (1983–87), added exhibition space, an auditorium, and a research library, including a permanent exhibition on Washington's life and public service. The museum's permanent presentation also includes "Freedom: Origin and Journey," tracing the African American experience through successive periods. In 2016 the museum became a Smithsonian Institution affiliate. In 2022 it adopted its present name, DuSable Black History Museum and Education Center. The museum describes itself as the nation's first museum devoted entirely to the history and culture of the African American community and as its longest-standing independent keeper; Britannica describes it as the oldest independently owned museum in the United States dedicated to African American history and culture. Both phrasings are printed in the Gaps section rather than merged. [1, 3, 4]
+Charles Burroughs and other collaborators made this an institution, not a single artist's private collection. The early name, Ebony Museum of Negro History and Art, tells a reader what kind of place the founders intended it to be. Art was in the name alongside history. Margaret Burroughs had also helped build the South Side Community Art Center, across Michigan Avenue from the house. The two organizations were distinct, but their proximity helps explain the setting: artists and educators were already making public places for work that other institutions often set aside. The city's later museum building did not invent that community; it gave the museum more room to serve it. [2–4, 7]
+
+The name changed to honor Jean Baptiste Point du Sable, the trader of African descent whose settlement is part of the history of early Chicago. The name is not an address. The museum devoted to collecting Black history did not occupy his home, and his own story is not limited to the objects on view here. By the early 1970s the museum moved away from the Burroughs home to the former park administration building in Washington Park. Its own project page and its archival finding aid give different years for that move. The distinction a visitor needs is firm even if the date has a wrinkle: the first parlor was on Michigan Avenue; the museum you can enter is on East 56th Place. [2, 3, 5, 6]
+
+At Washington Park, the museum inherited rooms originally built for different public work. The old headquarters served the park system; it was not designed as an African American history museum. The new occupant changed what it meant to go through the door. What had started as a collection in a house now had a place that could serve more readers, school groups and neighbors at once. The building gave the museum an institutional address without making the years of finding, keeping, and teaching from the collection any less important. [2, 3, 5, 8]
+
+A later addition honored Harold Washington, Chicago's first Black mayor. Wendall Campbell designed the wing in the early 1990s; the museum records its completion in February 1993. That is a second change visible in the campus, not a reason to date the whole place to 1993. The Roundhouse is different again. It was a park stable before later plans incorporated it into the museum grounds. A visitor who sees references to all three buildings should not expect the same hours, entry terms or exhibits in each. [5, 6]
 
 ## 3. Then and now
 
-**Historic location.** Two grounds carry this story. The founding ground is the Burroughs home at 3806 S. Michigan Avenue in Bronzeville, where the museum began in 1961; that house is a separate historic property (see Gaps). The museum's working home since 1973 is the former South Park administration building in Washington Park at 740 E. 56th Place. [2, 3, 4, 5]
+At 3806 South Michigan Avenue, visitors once came to the Burroughses’ first-floor museum. That house is part of the founding story, but no interior visit there is offered in this entry. In Washington Park, use the current museum's staffed entrance at 740 East 56th Place. The first photo shows the Washington Park museum in its later public life. It is not a view of the founders' parlor and does not reproduce the original park administration use. [1, 3–5, 9]
 
-**Lawful physical anchor.** DuSable Black History Museum and Education Center, 740 East 56th Place, Chicago. Enter through the museum's public entrance during staffed hours; the surrounding Washington Park grounds are public park ground. The Michigan Avenue founding house is not this dossier's anchor and no interior access to it is promised here. The museum's campus also includes a second Burnham-designed structure south of 57th Street (the former stables/roundhouse), leased from the Park District in the early 2000s for rehabilitation as event space; its public visitor terms were not verified this run and it is not a promised stop. [1, 4]
+The place has grown beyond the small-room scale Burroughs remembered. The archive still holds materials relating to how the museum ran, alongside records of her work as a writer, teacher and artist. The finding aid is a way to see what kinds of work the museum depended on before and after the move. It does not promise that every listed item is displayed, digitized, or available at the admissions counter. [3]
 
 ## 4. Surviving features and access
 
-| Feature | Access class | Evidence |
-|---|---|---|
-| Former South Park Administration Building (D.H. Burnham & Co.), Washington Park | Staffed museum interior | The Cultural Landscape Foundation records the museum's 1973 relocation into the former South Park Commission headquarters and describes the terrace, sunken lawn, and sculpture garden of works by African American artists on the campus. [4] |
-| Harold Washington Wing | Staffed museum interior | Britannica records the 1993 wing, named for Mayor Harold Washington, adding exhibition space, an auditorium, and a research library; the wing holds the permanent Washington exhibition. [3] |
-| Permanent exhibitions, including "The Harold Washington Story" and "Freedom: Origin and Journey" | Staffed museum interior | Britannica names both permanent exhibitions and gives a collection of more than 15,000 pieces; collection-size variance is printed in Gaps. [3] |
-| Washington Park grounds and sculpture garden | Public park ground | TCLF describes the campus within Washington Park at its 57th Street entrance, with the sunken lawn hosting the sculpture garden. [4] |
-| Founding house, 3806 S. Michigan Ave. | Documentary ground for this dossier — not the anchor | Smithsonian Magazine and BlackPast record the 1961 founding on the ground floor of the Burroughs home at this address; no visitor terms were verified this run. [2, 5] |
+- **Main museum:** Former park headquarters, now the staffed institution. Use the museum's current visitor page for hours, admission and parking. [1, 5, 8]
+- **Harold Washington Wing:** A later museum addition designed by Wendall Campbell, not the first home of the collection. [5, 6]
+- **Roundhouse:** A separate former park stable. The project page establishes the building's history and reuse plan, not a walk-in schedule. [5, 6]
+- **Burroughs house:** Founding site on Michigan Avenue. No public interior access verified here. [3, 4]
 
 ## 5. Public progression
 
-Begin inside the museum: the founding story first — a parlor cleared of furniture in 1961 — then the permanent exhibitions, with the Harold Washington Wing as the second half of the visit, since Washington's mayoralty is part of the same civic story the museum was built to tell. Step out to the terrace and sculpture garden afterward and read the building itself: a park administration headquarters, briefly a police lockup, turned by a community-founded museum into its permanent home. **Strongest story moment · The parlor.** In 1961 the museum was one cleared room in the founders' own house, stocked with what neighbors carried in. Everything at 740 E. 56th Place — the Burnham building, the Washington Wing, the Smithsonian affiliation — grew out of that room. Keep the visit unhurried; this is a working community institution, not a roadside stop. [1–5]
+Start at the staffed museum. Pick one object on display and read who made it, collected it or kept its story. A quilt or work of art is not interchangeable with the label next to it. Someone decided the thing was worth keeping and made sure it could be seen. That's a way into the history Burroughs described without needing to recreate her first room or see anything in particular that day. [1–4]
 
 ## 6. Gaps and conflicts
 
-- Building date variance: secondary accounts give the administration building's design as c. 1915 by D.H. Burnham and Company; the Cultural Landscape Foundation dates the former South Park Commission headquarters to 1910. Both dates are printed; the dossier does not choose between them. [4]
-- Wing date variance: Britannica and the museum's standard accounts date the Harold Washington Wing to 1993; TCLF records architect Wendall Campbell designing the 25,000-square-foot wing in 1992, dedicated to Washington. The 1992 design / 1993 completion reading is plausible but is not asserted here as resolved. [3, 4]
-- Collection size variance: Britannica gives more than 15,000 pieces of art and memorabilia; BlackPast gives more than 13,000 artifacts, works of art, and books; a 2010 obituary account gave more than 100,000 pieces including manuscripts and papers. No single figure is treated as exact here. [3, 5]
-- "First / oldest" phrasing: the museum's own visitor page calls it the nation's first museum devoted entirely to African American history and culture and the longest-standing independent keeper of Black America's history; Britannica calls it the oldest independently owned museum of its kind in the United States; Smithsonian Magazine calls it the oldest independently owned museum of Black culture in the United States. The claims agree in substance and differ in wording; all are attributed, none is restated as this dossier's own finding. [1, 2, 3]
-- Register-status confusion in secondary listings: some travel listings state flatly that the museum was designated a Chicago Landmark and added to the National Register in 2004. TCLF's more precise record is that both campus buildings are contributing features of the Washington Park nomination listed in 2004 and of the Chicago Park Boulevard System Historic District listed in 2018. This dossier follows the contributing-feature record and prints the flatter claim as unverified. [4]
-- Hours: the operator page checked this run gives Tuesday–Sunday 10 a.m.–5 p.m., last admission 4:30 p.m. Third-party listings retrieved in the same search gave Wednesday–Sunday 11 a.m.–4 p.m. and other variants. Follow the operator page and confirm before a time-critical visit. [1]
-- The founding house at 3806 S. Michigan Ave. is described in secondary accounts as a Chicago Landmark and National Register listing in its own right (as a former railroad workers' social club and boarding house); its nomination record was not retrieved this run, and no access terms are stated for it here.
+The archival finding aid and Cultural Landscape Foundation date the relocation to 1973; the museum's Roundhouse page says 1971. This draft treats the early 1970s as settled and the exact transition as unresolved. The archive is not a count of objects on view. No current Roundhouse hours or founding-house interior access were verified. The museum coordinate below is approximate and does not locate the admissions door. [1, 3, 5, 6]
 
-## 7. Historical photo records
+## 7. First photograph
 
-**Inspected anchor frame held, none adopted.** Smithsonian Magazine's article carries a photograph of the Burroughs house, captioned as the house whose main-floor parlor held the original museum, credited to Wikimedia Commons on that page. The image was inspected on the Smithsonian Magazine page this run; no separate negative number was shown, and the underlying Commons credit and rights were not independently opened this run, so no image is reproduced or cleared here. No inspected historical photograph of the Washington Park building in its administration or lockup era was retrieved this run. A present-day aligned view of the founding parlor remains unverified. No Photo Point. [2]
+TonyTheTiger photographed the Washington Park DuSable Museum in January 2007; the Commons file was first uploaded to Wikipedia that month. This is the later, level-adjusted (by Hohum) revision of the photographer's image. CC BY-SA 2.5, full frame resized and converted to WebP without crop. It does not document the 1961 parlor or guarantee the appearance of the entrance today. [9]
 
-## 8. Optional photo-tag observations
+## 8. Optional observation
 
-Quiet witness only. Reading and planning are free and available without an account, location sharing or contribution.
+The photos and records are enough for a reader who isn't going to Chicago. If you do visit, you don't owe the museum or this catalog a photograph to make the stop count.
 
 ## 9. Sources
 
-1. https://dusablemuseum.org/visitor/
-2. https://www.smithsonianmag.com:443/smart-news/americas-oldest-museum-black-culture-started-living-room-180965354/
-3. https://www.britannica.com/topic/DuSable-Museum
-4. https://www.tclf.org/dusable-black-history-museum-and-education-center
-5. https://blackpast.org/african-american-history/dusable-museum-african-american-history-1961/
-6. https://blackpast.org/african-american-history/burroughs-margaret-1917/
-7. https://artsandculture.google.com/partner/dusable-museum-of-african-american-history
-8. http://www.dusablemuseum.org/
+1. [DuSable Museum, current visitor information](https://dusablemuseum.org/visitor/)
+2. [DuSable Museum, institutional history](https://dusablemuseum.org/about-us/)
+3. [Margaret Burroughs papers, Black Metropolis Research Consortium](https://bmrc.lib.uchicago.edu/portal/view/?id=BMRC.DUSABLE.BURROUGHS_MARGARET.xml)
+4. [Smithsonian Magazine, excerpts from Burroughs' 1999 interview](https://www.smithsonianmag.com/smart-news/americas-oldest-museum-black-culture-started-living-room-180965354/)
+5. [Cultural Landscape Foundation, the Washington Park campus](https://www.tclf.org/dusable-black-history-museum-and-education-center)
+6. [DuSable Museum, historic Roundhouse and expansion chronology](https://dusablemuseum.org/roundhouse/)
+7. [Library of Congress, Margaret Burroughs interview finding aid](https://findingaids.loc.gov/repositories/3/archival_objects/4017)
+8. [National Park Service, Washington Park](https://www.nps.gov/places/washington-park.htm)
+9. [Exact photograph, licenses and file revision](https://commons.wikimedia.org/wiki/File:The_DuSable_Museum.jpg); [museum map point](https://commons.wikimedia.org/wiki/Category:DuSable_Museum_of_African_American_History)
 
 ## 10. Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | DuSable Black History Museum and Education Center |
-| Town | Chicago |
-| Public anchor | DuSable Black History Museum and Education Center, 740 East 56th Place, Chicago, IL 60637 |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source and scope |  |
-| National Register reference | Contributing building, Washington Park listing (2004) and Chicago Park Boulevard System Historic District (2018), per TCLF [4]; no individual NRIS number asserted |
-| HMdb marker ID |  |
-| Archives West ARK |  |
-| Archive collection identifier |  |
-| Official register listing URL |  |
-| CFR or agency specification | Smithsonian Institution affiliate (2016) [2, 3] |
-| Official manager or operator | DuSable Black History Museum and Education Center, on Chicago Park District ground in Washington Park [1, 4] |
+| Municipality / county / state | Chicago / Cook / Illinois |
+| Lawful public anchor | Staffed museum, 740 East 56th Place, Chicago |
+| Approximate latitude / longitude | 41.79210 / -87.60730 |
+| Coordinate basis | Commons museum category point 41°47′31.56″ N, 87°36′26.28″ W, converted and rounded; museum address cross-checked with operator. Not a measured entrance. |
+| Register context | Washington Park contributing campus structures, not an individual museum listing [5, 8] |
+| Visitor operator | DuSable Black History Museum and Education Center |

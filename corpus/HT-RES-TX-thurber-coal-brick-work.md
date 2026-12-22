@@ -1,64 +1,55 @@
-**1 · Trip gate** — Public Gordon Museum interior Tue–Sat 10 a.m.–4 p.m., Sun 1–4 p.m. Central, with specific holiday hours unverified. Use the signed I-20 frontage-road entrance only when its gate is open; defer in severe weather. No access to historic mine or company parcels. Operator checked November 20, 2026 Pacific [1–2].
+# Thurber: The town that sold coal and paving brick
 
-# Thurber — coal under the town, brick under other cities
-Research draft · Texas OP03 · Fred → Dash
+## 1. Before you go
+The public stop is Tarleton State University’s W. K. Gordon Museum and Research Center, 65258 Interstate 20, with a Mingus, Texas, mailing address. The [museum’s visit page](https://www.tarleton.edu/gordoncenter/plan-your-visit/) lists Tuesday through Saturday from 10 a.m. to 4 p.m. and Sunday from 1 to 4 p.m. Check the operator for changes before going. The museum is where this visit takes place. The old town, remaining industrial structures and photographs are not directions to enter former company property.
 
-## 2 · Story
+## 2. What the company wanted to sell
+In the 1911 *Texas Almanac*, Arthur S. Goetz was the person to write if you wanted a sample of Thurber paving brick. His name is printed near the bottom of an advertisement from the Texas and Pacific Coal Company. The same page offers coal to customers who needed to run locomotives or boilers. What you bought from Thurber could disappear into a furnace on the trip across Texas or stay under your feet in the street for decades.
 
-### The company built the town that it paid
+Goetz was the company’s general sales agent. The advertisement is his firm speaking to customers, not a miner’s letter or a count of what the plant actually shipped. It named cities where the firm said its bricks had been used and made the case for brick against competing paving materials. The copy tells us what the company wanted a buyer to notice. It doesn’t name the person who pulled a load from the ground or who stacked the bricks.
 
-Thurber worked as a company town. The state library’s Railroad Commission exhibit describes a business that owned the houses, stores and services as well as mines, and paid in company scrip. Tarleton’s history records the fence and exclusion of organizers, and the recruitment of workers from a wide range of places. The exhibit dates successful United Mine Workers organization to 1903. The fence and scrip placed commercial control inside the workers’ home lives; the union story belongs beside the company’s sales literature [2–3].
+Those jobs were connected. Tarleton’s history describes shale going to the brick plant on a dedicated rail line and small coal firing the kilns. One business produced fuel; the other put some of that fuel to work. A photograph held by the Gordon Research Center shows men stacking brick at the plant. The catalog doesn’t identify them by name or establish a date, so it isn’t an illustration of Goetz’s particular order. It is evidence of the physical work behind the kind of sale he advertised.
 
-### The same company sold the fuel and the street
+Within town, the company’s reach was different. The Texas State Library’s account describes a business that owned housing, stores and local services as well as mines. The trade between buyer and seller here didn’t end when a shipment left on the train. Some workers received scrip they could spend at company stores. A household buying food at the end of a shift was dealing with the same company that provided pay and housing. Families found ways to make lives there, but the company’s ownership mattered when workers tried to bargain over the conditions of their jobs.
 
-The 1911 Texas Almanac page names Edgar L. Marston, W. K. Gordon and general sales agent Arthur S. Goetz. The inspected company ad tells buyers to write Goetz “for samples, prices and such other information as is desired.” On that same page the firm sells coal to locomotive and boiler customers and claims brick projects across Texas. The sales copy competes directly with asphalt and other materials. Tarleton’s industrial history explains how small coal fired the kilns and a dedicated spur carried shale [2, 4].
+People had come from many places to work in Thurber. The university and the state’s library describe recruitment and the variety of communities that formed in town. The company sought to exclude organizers. In 1903 the United Mine Workers organized the miners at Thurber. That was before the paving advertisement went to press. Read the two dates together: workers could change the relationship with their employer, and the company could still be selling the town’s output to buyers across Texas. Neither cancels the other.
 
-### One market left, then the other
+The markets changed again. Railroads moving from coal to oil cut into the company’s coal business. Thurber’s brick competed with cheaper asphalt, and its makers faced a contracting market. Tarleton dates permanent mine closure to 1926 and kiln closure to 1930. The state library says most miners had left by the end of 1927. Those are milestones for different things: the work underground, the people leaving and the work at the kilns. The town didn’t empty on one day.
 
-As railroads converted away from coal, the mines lost a main customer. The paving business faced cheaper asphalt and the contraction of the Depression. Tarleton dates permanent mine closure to 1926 and kiln closure to 1930. Stores and people did not disappear in the same year. The state library describes most miners having left by the end of 1927. The two timelines describe different events [2–3].
+The advertisement is still a good place to end the story. Goetz had two products to sell from one town and could explain each in terms that mattered to a buyer. What people at the other end of those deals needed was work that would last. In Thurber, one kind of work outlasted the other for a while. Some of the paving outlasted both.
 
-## 3 · Then / now
+## 3. Then and now
+The Texas and Pacific Coal Company’s ad didn’t need to explain where Thurber’s workers shopped or how the company’s rules affected their lives. It needed to sell fuel and pavement. The state library’s account of the company town supplies that missing side. Read them beside a photograph or object in the museum. A product sample tells you what the firm could send out. It cannot, on its own, tell you what it was like to take a shift turning raw material into something the firm could sell.
 
-**Historic place.** Thurber company town, pits, industrial works, housing lots and rail infrastructure [2–3, 5].
+The brick smokestack in the lead photo is a surviving piece of the company town, not a photograph of men at the brick kilns. Tarleton identifies the surviving stack across the interstate from the museum. The 2013 photograph shows the brickwork and a company marker below it; it documents the structure, not the opening or access rules of any property.
 
-**Lawful physical anchor.** Tarleton’s W. K. Gordon Museum and Research Center public galleries, 65258 I-20, Mingus mailing address. Drive up at Exit 367 using the signed frontage road and make the short walk from museum parking inside its open gate. Historical parcels, smokestacks and old foundations outside the museum visitor footprint stay outside the trip. The research collection is an evidence locator [1–2].
+## 4. What survives
+The Gordon Museum interprets the making and decline of the company town. Its collections and galleries are independent of the former mine and plant property. The larger historical district includes resources from the town’s working years. The register entry protects the distinction between a named historic place and a museum people are invited to enter. It does not establish public access to each structure.
 
-## 4 · What’s still there
+The advertisement survives in a digitized copy of the almanac. The stacks of bricks in the Gordon Research Center’s historical photograph are a separate piece of evidence. You can look at both without knowing who the men were or whether a brick on a particular present-day street came from the load they handled.
 
-| Feature | Access |
-|---|---|
-| Public industrial-history galleries | Public interior on operator open days [1] |
-| Museum parking and signed approach | Public visitor approach inside the open museum gates [1] |
-| Former company mercantile, icehouse smokestack and foundations | Tarleton identifies private property; there is no access in this dossier [2, 5] |
-| Historic kiln line, shale workings and mine openings | No verified public ground [2, 5] |
+## 5. In the museum
+Start with the story of the company town, then look for the objects or labels that explain how coal and brick were related. Compare a material sample or a photograph of the plant with the line in the advertisement asking people to write for samples. The document gives you the name of someone who sold the product. Let the object make you think about the people whose work made it saleable, even when a name isn’t available.
 
-## 5 · Trip-shaped stop progression
+If you can’t get to the museum, the almanac and the archive’s worker photograph make a short reading pair. There’s no substitute route to an old mine, rail spur, kiln or smokestack.
 
-1. Start at the public visitor museum with the overview of company wages, scrip and town ownership [1–3].
-2. Compare the company’s 1911 coal and brick pitches on the actual Almanac page, keeping its claims as advertisements [4].
-3. **Strongest story moment — The coal that made the street.** Read the small-coal firing account inside the visitor gallery beside the company’s brick sales pitch. The trade left its work in distant city streets even as much of the company town became private or disappeared [2, 4–5].
+## 6. What the record leaves open
+No particular shipment, surviving street or identified worker has been matched to the 1911 advertisement. Claims in the company’s copy are attributed to the company. The named closure years follow Tarleton’s history and are not dates for the last family leaving. The date and identities in the photograph of men stacking brick remain unknown. This entry does not verify exhibit availability, holiday hours or a legal approach to any former industrial site.
 
-## 6 · Honest gaps and conflicting dates
+## 7. The photograph
+[Thurber’s surviving brick smokestack, by Nicolas Henderson](https://www.flickr.com/photos/texasbackroads/10999189166/), June 22, 2013, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). The image shows the tall brick stack and company marker, not the museum door or an operating kiln. The display copy applies the camera orientation and scales the complete frame without cropping. The historical photograph of men stacking bricks is linked only; it is not the lead image and no reuse permission is assumed.
 
-The digitized Texas Miner landing item was located, but the specific Feb. 10, 1894 page reader reported inaccessible during retrieval [7]. The company ad is a separate successfully read original, and an individually attributed worker testimony remains open. The period ad’s statements of superiority and sales placement are company claims [4]. The college’s permanent mine closure in 1926 and the state library’s report of departures by the end of 1927 are retained as distinct milestones [2–3]. The archived negative’s date and reuse terms are unresolved [6].
+## 8. Visit boundary
+Use only the museum’s designated public visitor areas. No route or hunt is offered, and the photograph does not establish a place to stand today.
 
-## 7 · Historic photo record
-
-**Adoption held.** W. K. Gordon Research Center for the Industrial History of Texas, Lorenz Collection, GRDN_2004.24.16, ark:/67531/metapth1951530. The inspected image shows fencing and open earth in front of roofed industrial buildings with chimneys visible in the background. Photographer unknown and repository date unknown; open rights were not established. Proposed credit if cleared: “W. K. Gordon Research Center for the Industrial History of Texas, Lorenz Collection, GRDN_2004.24.16, photographer unknown, undated, via The Portal to Texas History.” No surviving aligned feature or lawful repeated camera position established. No Photo Point [6].
-
-## 8 · Optional photo-tag observations
-
-Optional pending field and Dash review: a handheld photo of a labeled industrial artifact in the public gallery, subject to operator photography rules. Photograph only from the museum’s signed public space. Contribution is voluntary, and reading and planning require neither account nor location permission.
-
-## 9 · Source list
-
-1. https://www.tarleton.edu/gordoncenter/plan-your-visit/
-2. https://www.tarleton.edu/gordoncenter/thurber-history/
-3. https://www.tsl.texas.gov/exhibits/railroad/other/coal-thurber.html
-4. https://texashistory.unt.edu/ark:/67531/metapth123781/m1/7/
-5. https://npgallery.nps.gov/AssetDetail/NRIS/79002936
-6. https://texashistory.unt.edu/ark:/67531/metapth1951530/
-7. https://texashistory.unt.edu/ark:/67531/metapth200451/m1/1/
+## 9. Sources
+[1] [Tarleton State University, W. K. Gordon Museum: Plan Your Visit](https://www.tarleton.edu/gordoncenter/plan-your-visit/), public entrance, hours and separate historic smokestack.
+[2] [Tarleton State University, History of Thurber](https://www.tarleton.edu/gordoncenter/thurber-history/), fuel, shale transport and plant history.
+[3] [Texas State Library and Archives Commission, Texas and Pacific Coal Company](https://www.tsl.texas.gov/exhibits/railroad/other/coal-thurber.html), scrip, housing, union organization and departures.
+[4] [Company advertisement in the 1911 Texas Almanac](https://texashistory.unt.edu/ark:/67531/metapth123781/m1/7/), via UNT.
+[5] [National Register district record](https://npgallery.nps.gov/AssetDetail/NRIS/79002936), historic district, not a blanket access determination.
+[6] [Thurber Brick Plant](https://texashistory.unt.edu/ark:/67531/metapth1951530/) and [Men Stacking Bricks at Thurber Brick Plant](https://texashistory.unt.edu/ark:/67531/metapth1951538/), Gordon Research Center on UNT.
+[7] [Nicolas Henderson, original photo record](https://www.flickr.com/photos/texasbackroads/10999189166/) and [Commons file with license review](https://commons.wikimedia.org/wiki/File:Smokestack,_Thurber._Texas_(10999189166).jpg).
 
 ## 10 · Locator record
 

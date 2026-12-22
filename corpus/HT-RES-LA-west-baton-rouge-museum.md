@@ -4,15 +4,21 @@ Labeled research draft · Regional March · Louisiana OP03 · November 20, 2026 
 
 ## 1. Trip gate
 
-November 20 operator check · Port Allen museum and tours Tuesday–Saturday 10 a.m.–4:30 p.m., Sunday 2–5 p.m., closed Mondays and holidays. The grounds can be walked during the visit, and historic building interiors require museum staff. Check holiday hours and severe-weather changes before leaving. [1–2]
+December 14 operator hours rechecked · Port Allen museum and tours Tuesday–Saturday 10 a.m.–4:30 p.m., Sunday 2–5 p.m., closed Mondays and holidays. The grounds can be walked during the visit, and historic building interiors require museum staff. Check holiday hours and severe-weather changes before leaving. [1–2]
 
 ## 2. Story
 
-The museum uses three relocated Allendale cabins to tell a story that outlasted emancipation. Its accounts name Maria Jackson as a field worker, Harriet Jackson as a cook, and Stephen Jackson as a driver, a position with responsibility for supervising field labor in a system run by an overseer. The museum’s interpretation places the three relatives at Allendale during the years before the Civil War. The descriptions matter because the words “plantation labor” can otherwise make different jobs, obligations and exposures sound interchangeable. At each step, keep the museum’s research attribution attached to the names. No household testimony or payroll naming the Jacksons was read for this return. [2–4]
+Start with three names: Maria Jackson, Harriet Jackson and Stephen Jackson. The museum in Port Allen identifies Maria as a field worker, Harriet as a cook and Stephen as a driver who supervised other field workers under an overseer. They were relatives, and they were enslaved at Allendale. Their jobs put them in different places in the working day. Listing all three as plantation workers would be accurate as far as it went. It would miss much of what the museum has recovered. We don’t have a firsthand account from the Jacksons here, and nothing read for this entry puts any one of them in any particular cabin on the museum grounds. [2–4]
 
-During the war, the museum says Union occupation was followed by the burning of the mill and main house. Some enslaved people were taken away by Barnabus Stevens, who managed the property while Henry Watkins Allen was away. The museum records that others fled or were dispersed. After the war, the buildings, ownership and forms of labor changed. The 1908–09 trade directory pairs “Kahao, M. J.” with Allendale and Lobdell in West Baton Rouge. Those printed entries show how an industry directory followed the business. Look for the people who produced the cane in a different archive. LSU’s Mss. 3824 finding aid identifies a cane record book and business papers, along with photographs and some copied material. A finding aid identifies where records may be found. It cannot establish what a particular worker was paid. [3–7]
+Another name in the museum’s record is Valery Trahan. He carried things for Henry Watkins Allen: bags, messages and papers. He polished silver and shined shoes. You can picture the small jobs that kept the owner’s day moving without pretending that this was ordinary employment. Trahan had been bought. The museum’s material puts him near Allen, but it does not give us Trahan’s own account of how he felt about the work. The names and duties give us more than a generic account of how sugar was made, and less than a biography. [3–4]
 
-A 1996 preservation survey also records an elder’s recollection that two cabins moved in the 1950s after most of the surviving buildings had settled into positions around the 1930s. The elder is unnamed in the printed passage. The later move into Port Allen brought some structures into a public museum with staff interpretation. Writing as the museum’s director, Julia Rose calls the work “interpreting difficult knowledge.” The supported comparison in these rooms is about changed labor and family life. It does not require putting a named Jackson relative in a room without a verified household record. [2, 5, 8]
+The campus lets you see the buildings at the scale of a household. The museum moved the first Allendale cabin there in 1976 and two more in 2006. Staff use the first to interpret enslavement, the next to tell the story of Reconstruction and Jim Crow, and the third to show rural life in the 1950s and 1960s. Those are the periods presented inside, not three construction dates. The museum says the third house was assembled from salvaged wood in the 1890s and remained inhabited at Allendale until 2004. It had no plumbing. One house can carry several eras without looking much different from the path outside. [2]
+
+The work also carried on through changes that a restored room cannot show by itself. A cane industry directory for 1908–09 gives a line to M. J. Kahao, Allendale and Lobdell. That helps locate a business at a moment in time. It says little about the people cutting the cane. LSU’s finding aid points to a cane record book and other Allendale papers, but the finding aid isn’t itself a wage record, and this entry doesn’t infer what an individual worker was paid. The sources get clearer about some people than others. That’s a feature of the surviving record, not a reason to invent the middle. [5–7]
+
+The museum has a different building on the same campus that helps make the contrast legible. The Aillet House was built for a sugar farmer around 1830. According to the museum, enslaved laborers built it with local cypress, hewing and pegging the wood and filling the frame with a mud-and-moss mixture. The house came to the museum in 1990. It came from a different property, and its broad porch belongs to a planter’s house, not to the Allendale cabins. The lead photograph shows that porch. If you compare it with the cabins during a tour, you are looking at buildings that have been brought together to help explain different lives, not a plantation arrangement preserved in place. [2, 11–12]
+
+On a staffed tour, notice how little room it takes for the story to shift from a business to a household. The business is easy to find in the trade directory. The scale of the rooms is easy to see in the buildings. Between them are people like Maria, Harriet and Stephen, whose names are available because someone did the work to recover them. The room gives you its dimensions. It does not tell you who slept in the corner. [2–8]
 
 ## 3. Then and now
 
@@ -43,7 +49,7 @@ Check in at the main museum. Ask which structures staff can open on today's tour
 
 ## 7. Historical photo records
 
-Historical frame held. The parish museum displays an early photograph of cabins and a church and the museum director’s publication gives later exhibit photographs. No item-level open reuse and structure identity basis was established for an archive photograph of the named relocated cabins. Same-view pair absent. No Photo Point. [2–3, 8]
+**Proposed first photograph.** [Tjean314, March 3, 2007](https://commons.wikimedia.org/wiki/File:Aillet_House.jpg), Wikimedia Commons, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). The museum campus’s relocated Aillet House, not the Allendale cabins or their original site. Full frame converted to WebP. The displayed historical photos of Allendale cabins remain held because item-level reuse rights have not been established. No repeat view or Photo Point. [2–3, 8, 11–12]
 
 ## 8. Optional observations
 
@@ -61,6 +67,9 @@ If you were already at the open public entrance, a text note can tell us what yo
 8. Julia Rose, director’s first-person interpretation account, AASLH Technical Leaflet 255. https://static1.squarespace.com/static/60ccce040bf15d757ac803ea/t/61eae28ef67ff54b51ec8595/1642783374686/tech%2Bleaf%2B255.pdf
 9. Parish oral history collection overview. https://wbrcouncil.org/482/Collections
 10. Parish historical marker page. https://wbrparish.org/262/Allendale-Plantation
+
+11. https://npgallery.nps.gov/AssetDetail/NRIS/91001046 — Aillet House listing, not the museum campus or Allendale.
+12. https://commons.wikimedia.org/wiki/File:Aillet_House.jpg — Photographer’s original, with named site and item-specific rights.
 
 ## 10. Structured locator
 

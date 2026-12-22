@@ -1,63 +1,47 @@
-# Fremont, Elkhorn and Missouri Valley Railroad Depot, Douglas's unchanged 1886 depot
+# Douglas: three jobs under one depot roof
 
-Labeled research draft · On Old Ground · Wyoming · Converse County · December 1, 2026 Pacific
+## 1. Start at the Railroad Museum and Visitor Center
 
-## 1. Trip gate
+Use the public arrival at [121 Brownfield Road, Douglas, Wyoming](https://www.cityofdouglas.org/Facilities/Facility/Details/Railroad-Museum-and-Visitor39s-Center-qu-4). That's the city’s visitor address for Locomotive Park and the museum housed in the old depot. The National Register record uses 100 Walnut Street. Those addresses serve different records; neither is a reason to approach from the tracks.
 
-The depot stands in Douglas as the town's founding railroad building: a one-story wood depot of 1886 on its original parcel by the tracks. The nomination's finding is its rarity — a standardized Chicago & North Western depot that the record shows never departed from its 1886 configuration. It is read from the street and the trackside; the ground is town ground.
+The [museum visitor listing](https://douglas.brightrtravel.com/static-pages/douglas-railroad-museum-visitor-center) and city page disagree on winter hours, including Saturday. Check the museum's posted hours before going, especially on a weekend or holiday. Don't assume the display cars are open when the building is closed.
 
-**Trip gate:** Go for the unaltered article — an 1886 balloon-frame depot on a railroad-tie foundation that the nomination documents as never rebuilt, in the town the railroad itself created.
+## 2. A place for a passenger, a clerk and a crate
 
-## 2. Story
+A passenger waiting for a train, a clerk keeping the office and someone moving freight all needed a different part of the same small building. In Douglas, the railroad put those jobs under one roof. The waiting room, office and freight room are legible in the [National Register nomination](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94000741_text). Outside, the projecting bay and broad freight doors give away some of that division without a floor plan.
 
-Douglas began with the railroad: the Fremont, Elkhorn and Missouri Valley Railroad — by then under Chicago & North Western control — reached the site in 1886, and the depot was built that year to the line's standardized plan (Nomination §§7–8; Supplementary Listing Record). The nomination describes a one-story wood depot, balloon frame on a railroad-tie foundation, measured at 64 feet 2 inches by 26 feet 2 inches, and states its central finding plainly: there is no evidence the depot ever differed from its 1886 configuration — no additions, no rebuilds, the standard plan intact. The parcel of record is small, 0.04 acre, the depot's own footprint ground. The Register record was amended by a Supplementary Listing Record that set the period of significance at 1886–1944, and the depot was listed on August 3, 1994. The nomination's narrative also carries the depot's wartime chapter: on August 23, 1943, a train brought 412 Italian prisoners of war to Douglas for the internment camp outside town — the depot was the arrival point, and the men passed through the building this entry documents (Nomination §8).
+The Fremont, Elkhorn and Missouri Valley Railroad reached Douglas in 1886, under Chicago & North Western control. The builders followed a standard depot plan. A standard plan made it easier for the railroad to put familiar working spaces in another new town. More than a century later, it lets a visitor read the building the same way: start with what a door was built to do.
 
-## 3. Then and now
+## 3. Who came through
 
-The nomination-era photograph adopted with this entry shows the depot as the record describes it: the long one-story frame building with its standardized depot form — waiting room, office and freight room under one roof — standing by the tracks. The building's significance is precisely that so little has happened to it: where most small depots were enlarged, moved or demolished, Douglas's kept its 1886 shape, and the photograph is the comparison view for that claim.
+In August 1943 a train brought Italian prisoners of war to Douglas for the camp outside town, according to the nomination. The station that linked Douglas to ordinary travelers and freight also brought people who had not chosen the journey. The record ties their arrival to this depot; it doesn't tell us what they saw or said inside. The camp is part of the history, not an additional stop in this entry.
 
-## 4. Surviving features and access
+## 4. What survives
 
-| | |
-| --- | --- |
-| Stable site name | Fremont, Elkhorn and Missouri Valley Railroad Passenger Depot |
-| Street address | 100 Walnut Street, Douglas (Converse County) |
-| Town | Douglas |
-| County | Converse |
-| Present use | Standing depot building on its original 0.04-acre parcel |
-| What survives | The original 1886 depot: one-story wood balloon-frame building on a railroad-tie foundation, in its documented 1886 configuration |
-| Coordinate source and scope | The nomination prints a UTM reference — Zone 13, easting 467300 — but the northing's final digits are ambiguous in the scanned form. A partial grid reference cannot be converted honestly, so no decimal pair is printed in this entry's locator; the ambiguity is carried in §6. |
+The 1994 nomination found no evidence the depot's basic configuration had departed from the original plan. That's a finding about layout and form at the time of nomination, not a claim that the museum is untouched today. The city reports that railroad service ended in 1970 and the building reopened in 1995 after renovation. The modern depot houses the visitor center; the display equipment around it represents railroad history and isn't a reconstruction of one departing train.
 
-## 5. Public progression
+## 5. One thing to look for
 
-- Opens the corridor's Wyoming stem: Douglas, Cheyenne, Laramie and Centennial read as one railroad-built landscape, from this 1886 standard-plan depot to the grand Cheyenne head house.
-- The August 1943 prisoner-of-war arrival ties the depot to Wyoming's home-front internment history — the camp it served is the second half of the story the nomination tells.
-- For the visitor, the depot comes first; its unaltered form is the exhibit.
+From the public museum area, look for the projecting window and the wider freight door. The station makes more sense when you picture a place for the clerk to look out and another place to bring a load in. No access to the operating railway or siding is part of the visit.
 
-## 6. Gaps and conflicts
+## 6. What remains uncertain
 
-- **The depot's dimensions conflict inside the record:** the nomination measures the building at 64 feet 2 inches by 26 feet 2 inches; an 1886/87 newspaper account carried in the nomination gives 30 feet by 24 feet. Both print; the nomination's own measured figures are this entry's.
-- **The UTM northing is ambiguous in the scan** — its final digits cannot be read with confidence, so the grid reference is not converted and the locator stays blank.
-- **The period of significance was amended:** the Supplementary Listing Record sets 1886–1944; earlier form printings differ, and the amended period governs.
+The nomination's measured dimensions differ from an early newspaper description it reproduces. No size is presented as settled here. The nomination scan's incomplete grid reference has not been converted to a pin. The supplemental National Register record sets the period of significance at 1886–1944. Current door-by-door access and holiday hours weren't confirmed.
 
-## 7. Historic photograph
+## 7. Photo record
 
-**Verified first photograph, adopted.** The Douglas depot from the southeast: the long one-story frame building — gabled end, bay window and freight doors — with a passenger car at the left and tank cars on the siding at the right. The photo set's caption card gives the view as the southwest front and northwest side of the Chicago & North Western passenger depot at 100 Walnut Street. The frame is a page render from the National Register nomination photo set for the Fremont, Elkhorn and Missouri Valley Railroad Passenger Depot (NRIS 94000741), held by the National Park Service at NPGallery, the set's embedded images being corrupt in the digitized file.
+The Douglas depot, September 28, 2017. Resized and converted to WebP. [Chris Light, Wikimedia Commons](https://commons.wikimedia.org/wiki/File:C%26NW_Depot_2017-09-28_1546.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The earlier 1994 Richard Collier photograph remains a research reference; no item-specific reuse grant was established. The new lead shows the depot in museum use, not an 1886 or track-access view.
 
-- Source record: National Park Service, NPGallery, National Register asset record for NRIS 94000741 — https://npgallery.nps.gov/AssetDetail/NRIS/94000741 (photo set PDF: https://npgallery.nps.gov/GetAsset/f259ee74-e4b7-4775-b059-5b973dfc7c9c)
-- Photographer: Richard Collier
-- Date, as the record supports it: Dated by the photo set's caption card: May 9, 1994, Richard Collier.
-- Rights: Public domain — the photo set is U.S. Government National Register documentation, distributed by the National Park Service without restriction.
-- Local file: display WebP `wy-fremont-elkhorn-missouri-valley-depot-0db072116a.webp` — 1024 × 811 px, 120,498 bytes, SHA-256 0db072116afbfef90a5d163beedf1dd03f9e55bc60533f187fda7f4d063e4c45.
-- Print credit: Richard Collier, 1994. National Park Service, NPGallery — National Register photo set for the Fremont, Elkhorn and Missouri Valley Railroad Passenger Depot (NRIS 94000741).
+## 8. Public boundary
 
-## 8. Optional observations
+Use the museum's public entrance and marked visitor space. Don't enter the tracks, walk around closures or assume access to a display car.
 
-Standard plans were meant to make every depot the same; time made this one singular. The nomination's quiet sentence — no evidence it ever differed — is the whole case, and it is the rare depot entry where the absence of change is the documented fact.
+## 9. Sources
 
-## 9. Source packet
-
-- National Register Nomination with Supplementary Listing Record, Fremont, Elkhorn and Missouri Valley Railroad Passenger Depot, NRIS 94000741 — National Park Service, NPGallery, with the nomination photo set.
+- [City of Douglas facility page](https://www.cityofdouglas.org/Facilities/Facility/Details/Railroad-Museum-and-Visitor39s-Center-qu-4): public address, depot use, retirement and reopening.
+- [Museum visitor listing](https://douglas.brightrtravel.com/static-pages/douglas-railroad-museum-visitor-center): posted visit guidance and separate seasonal hours, not reconciled with the city timetable.
+- [National Register nomination and supplemental record](https://npgallery.nps.gov/NRHP/GetAsset/NRHP/94000741_text): 1886 plan, fabric, wartime arrival and amended period.
+- [National Register photo set](https://npgallery.nps.gov/GetAsset/f259ee74-e4b7-4775-b059-5b973dfc7c9c) and [NPS rights guidance](https://www.nps.gov/subjects/nationalregister/national-register-content-and-copyright.htm): historical reference only without file-level clearance.
 
 ## 10. Structured locator
 

@@ -1,115 +1,72 @@
-**1. Trip gate — November 18, 2026 — archive-only. Heating repairs closed the BLM center November 3. Mid-December is an estimate. No exterior stop. [1–3]**
+# Fort Benton river labor: the work behind an arrival
 
-# Fort Benton river labor: arrival was somebody else's work
-Local research draft • MT OP02 • checked 19 November 2026 • not approved or published
+## 1. Where to begin
 
-**Current mode: archive-only.** BLM's October 29, 2026 announcement closes the Missouri Breaks Interpretive Center beginning November 3 for heating repairs, with reopening anticipated in mid-December. An anticipated month is not a confirmed reopening date. The center's current visitor page repeats that closure. Do not send a visitor there on the strength of ordinary winter hours. [1][2]
-
-**Potential public anchor after confirmed reopening:** Missouri Breaks Interpretive Center, 701 7th Street, Fort Benton, MT 59442. BLM prints a normal winter schedule of September 7, 2026–May 23, 2027, Monday–Friday 8:30 a.m.–4:30 p.m., closed weekends and federal holidays; admission is free. That timetable is subordinate to the repair closure. [1]
-
-The Heritage Complex operator separately lists Old Fort Benton, Museum of the Northern Great Plains and Museum of the Upper Missouri in a season ending September 30, 2026. No winter appointment was verified or requested. Its general complex address is not the BLM center's entrance. [3]
-
-**A historic road or district pin is not a public entrance.** No waterfront excursion substitutes for the closed museum. Any later riverside addition would require its own current public-access and surface check. No riverbank descent, ice crossing, boat boarding, ship works, private lot or industrial property is included. A historical account of reaching a landing is not a modern approach instruction. Winter daylight, weather and walking surfaces remain unverified; this draft supplies no sunset time or safe-weather guarantee.
+For now, read this story from home. The Bureau of Land Management closed the Missouri Breaks Interpretive Center at 701 7th Street, Fort Benton, for heating repairs on November 3. On December 12 the visitor page still carried the closure notice. Mid-December was the expected reopening, not a confirmed date. Check the [BLM visitor page][1] before planning a stop. Once the center is open, use its public entrance and check the hours for your visit. The address is not a way down to the historic landing. [1,2]
 
 ## 2. The story
-**Original interpretive angle:** a port is not simply a place where a boat appears. It is where one person's arrival depends on other people's repeated physical work, and where an outward journey may become a return journey. The interpretive question is who disappears when a river economy is reduced to a picture of a steamboat.
 
-**Named primary voice:** Leonard Whiting Gilchrist kept an 1866 journal while traveling aboard the *Agnes* toward Fort Benton. James E. Potter published an edited version in *Nebraska History* 58 (1977), pages 266–300. The edition's introduction says Gilchrist briefly built flatboats at Fort Benton for returning emigrants and miners. That employment claim is Potter's editorial biography, not a surviving work order examined here. [4]
+Two steamboats tied up near Cow Island in June 1866. Leonard Whiting Gilchrist, traveling toward Fort Benton aboard the *Agnes*, went over to visit the *Lillie Martin*. What he recorded was not an impressive engine or a captain greeting his passengers. The crews of both boats were gathering what wood they could find. He noticed how little grew near the bank and how the cottonwood and ash had thinned out as the boats came upriver. The crews needed fuel whether the wood was convenient to reach or not. [4, printed pp. 295–296]
 
-In the June 26 entry, discussing the journey at Cow Island rather than work on the Fort Benton levee, Gilchrist writes: **“The crews of both boats were employed in gathering up the scanty wood that is here to be found.”** The wording on printed page 296 was visually checked against the downloaded scan. [4]
+Gilchrist was a passenger, not a deckhand. His diary lets us see a task from near at hand without giving us the names of the people doing it. It also tells us that, the preceding season, most boats had stopped at Cow Island or below. Freight that could not go farther by water had to go to Benton by wagon. The two facts belong together. A boat could stop because the river made it stop, and when that happened, the cargo became somebody else's work. [4]
 
-**Original visitor narration:** The picture invites us to watch the boat. The sentence asks us to notice the crews. A machine can dominate a photograph while the people sustaining it become almost invisible. Read the sentence again without imagining a heroic captain at its center. What changes when the work, rather than the vehicle, becomes the subject?
+The journal makes it hard to picture the voyage as one engine running steadily from Nebraska City to the levee. Above Cow Island, Gilchrist recalled a bend where the *Agnes* gave ground against the current before she could get around. The boats spent time tied to shore. On another stretch he described a mate going out with six men and a line. At the rapids, the work required people on the water and the bank as well as people aboard. His estimate of how far the boat slipped back is a passenger's estimate, not a survey of the river. The delay and the work are the point. [4, printed pp. 295–297]
 
-This interpretation does not establish individual crew members' names, wages or working hours. It also does not turn Gilchrist into an employee of the *Agnes*. He is the named witness; the crew members in the quoted observation remain unnamed. The named witness's later building work and the observed crews' work are different kinds of evidence.
+The surviving diary does not describe unloading at Fort Benton. It ends June 28, two days before the arrival dated in James E. Potter's 1977 edition. Potter's introduction, not a dated journal entry, says Gilchrist stayed briefly in town and built flatboats for returning emigrants and miners. He went back downriver by flatboat himself that fall, as far as St. Joseph, Missouri. The place where his passenger story ends is just about where his work story begins. We don't know a buyer's name, what Gilchrist charged, or how many boats he built. It is enough to know the returning travelers needed someone who could build them a boat. [4, printed pp. 267–268]
 
-**Geographic and chronological limit:** the journal ends June 28, two days before the edition dates the vessel's arrival at Fort Benton. It cannot be presented as Gilchrist's firsthand diary of unloading there on June 30. [4] Cow Island is source context only, not a second itinerary stop or mapped target.
+A separate photograph shows the *Nellie Peck* at the Fort Benton levee in 1872. Look first at the freight already on the bank. When a boat like this made it through, those piles still had to be handled, sorted and moved again. There is no manifest attached to the frame. It cannot tell us what was in an individual sack, who owned a stack, or which hands moved it. It fixes one real transfer point in a way the earlier diary does not. This is the *Nellie Peck*, six years after Gilchrist's trip, not the *Agnes* arriving. [5,8]
 
-The edition contains outsider descriptions of Native people. They are not adopted as an authoritative Tribal voice. This narrowly scoped labor draft does not provide a comprehensive account of Indigenous trade, sovereignty or displacement; that requires appropriate Tribal-published interpretation before expansion. No sacred-place search is proposed.
+That transfer mattered because Fort Benton linked a long river voyage to overland destinations. The National Historic Landmark documentation treats 1860–1890 as the period of national significance for steamboat transportation. It describes how the fur trade gave way in importance to the mining traffic of the 1860s and trade with the Canadian West in the 1870s. The kinds and destinations of freight changed. The need for hands on the boat, on the levee and on the overland route did not disappear. [6]
 
-The Gilchrist journal describes work within a voyage. S. J. Morrow’s 1872 photograph of the *Nellie Peck* supplies the view from shore. Start with the piles of freight in the foreground. The vessel has brought the goods upriver, but their journey overland still requires hands, wagons and time. In the same book, the *Nile* buys cordwood from Beidler and Johnson during its 1869 Fort Benton voyage. The two accounts expose different jobs usually credited to a single captain. [5]
+Those sources see the river mostly through a passenger, a photographer and institutions that kept records of commercial transport. That is not the whole history of the Missouri or of its Indigenous communities. The fact that merchants could describe Fort Benton as a head of navigation tells us where their boats usually stopped. It does not describe the river's earlier and continuing significance to the people who lived along it. [1,4,6]
 
-The shallower *Chippewa* accompanied the deeper *Spread Eagle* on the 1859 expedition. The university study distinguishes the clerk tracking goods from the eighty deck hands who left St. Louis aboard the *Spread Eagle*. In 1860 the *Chippewa* and *Key West No. 2* reached Fort Benton on July 2. The eighty belong to the earlier departure, not the later landing. [6]
+## 3. Then and now
 
-## 3. Then / now
-- **Then:** a travel journal records what its author noticed. It is not a payroll, crew roster or complete port ledger.
-- **Then, a separate evidentiary layer:** an editor supplies biographical context for the witness. The reader must be able to distinguish that layer from the dated entries.
-- **Now:** a public interpretive building can offer an accessible place to read and discuss such evidence when its operator actually opens it. A functioning historical destination and a currently closed visitor door can coexist.
+A traveler who reached Fort Benton by steamer met an exchange between river and land. A traveler who comes today can start in an interpretive building, when it is open, and see a replica pilot house and freight wagon in the same visit. Look at both. The pilot house helps explain how people got the vessel up the river; the wagon is a reminder of what happened after it stopped. They are teaching objects, not equipment known to have served on the *Agnes*. [1,4]
 
-Original comparison prompt: *What work would a pretty picture leave out?* This can be answered from a documented text at home. It does not require locating a lost worksite or claiming to stand where a particular crew stood.
+The historical photograph gives the transfer a shoreline and a load you can see. It does not give you a public camera location to reproduce it from. Compare the scene with what the museum illustrates indoors; no exact camera alignment or current permission to enter the levee is claimed here. [1,5,8]
 
-## 4. What's still there
-BLM identifies museum and theater interpretation and replicas of a freight wagon and steamboat pilot house. These are interpretive features, not proven objects used by Gilchrist or the *Agnes*. The operator describes accessible interior and grounds; no independent field accessibility audit occurred. [1]
+## 4. What survives
 
-No surviving Gilchrist-built flatboat, authenticated personal tool, house, employer's shop, landing surface or exact workplace was verified. Do not substitute an attractive structure for a missing artifact. The documentary voice is the supported surviving connection in this draft.
+The BLM center lists a museum, theater and displays concerning the river and the people who used it. Its freight wagon and pilot house are replicas. The operator also describes the exhibit interior as accessible when open. Nothing here identifies a particular preserved flatboat as Gilchrist's or a surviving boat part as belonging to his voyage. The journal and the Morrow photograph are the surviving pieces of evidence used in this story. [1,4,5]
 
-The repair notice's discussion of broader monument recreation does not establish access to a particular town riverfront walkway. It warns that winter snow and ice increase outdoor difficulty. [2] Those wider activities are outside this visitor-center-only scope.
+The museum operator's posted 2026 summer-season dates for the separate Heritage Complex do not establish winter access there. Neither a closure at the BLM facility nor a historical photograph of a landing is a reason to substitute a stop at the water. [1–3]
 
-## 5. Trip-shaped stop progression
-**Current archive-only version, suggested 20–30 minutes, editorial estimate rather than an operator program:**
-1. Start with the closure notice. Establish that history remains available even when its visitor building is not.
-2. Introduce the named witness and separate his journey from his later building work. Do not draw an operational boat route.
-3. Read the short crew-work quotation with its true location and edition-page label visible.
-4. Finish with the strongest story moment: name one kind of labor that disappears when the boat becomes the whole story. An honest answer may also name what the source does not tell us.
+## 5. How to read the place
 
-**After reopening, conditional public-building version, suggested 35–50 minutes:**
-1. Recheck the dated BLM alert and actual visitor admission before travel. Enter only through the designated public visitor entrance during confirmed opening.
-2. Use available public river-economy interpretation as visual context; the specific exhibition's availability must be confirmed that day.
-3. Compare a replica's interpretive role with the journal's evidentiary role. Neither proves the identity of an individual historical worker or object.
-4. End indoors with the same crew-work reflection, not a walk down to the water. If the museum remains closed, retain the archive-only version.
+Start with the photograph and pick out the freight before looking at the hull. Next, read the two pages around the June 26 diary entry. The two records answer different questions. The photograph shows the cargo reached a bank at Fort Benton. The diary tells you why getting a boat and its load that far was work, even on days when nobody had a cargo receipt to write. When the center reopens, look for an object that explains what happened between one of those moments and the other. If it remains closed, the same comparison works at home. [1,4,5]
 
-No stop-to-stop driving time, mileage, river route or Route Group is created. The story's strongest ending is a changed reading of the evidence, not an exposed physical location.
+## 6. What the record leaves open
 
-## 6. Honest gaps and conflicting dates
-- **Closure overrides generic hours.** Search summaries and the Heritage website's summer timetable cannot establish November access. Mid-December is an expectation, not a guaranteed appointment. [1–3]
-- The closure announcement calls December 1 a Monday, although its stated year is 2026. That unrelated campground line is not used for this itinerary; do not silently repair it into a recreation-access claim. [2]
-- Journal date versus arrival date is not an inconsistency to erase: the surviving narrative stops before arrival. The flatboat occupation comes from editorial biography.
-- Original manuscript repository/accession, complete employment record, crew identities, compensation and employer relationship remain unverified.
-- The photograph candidate below has a publication locator, not an independently verified camera date or image accession.
-- No reopened-door confirmation, holiday exception, exact public doorway, current restroom provision, snow clearance or field mobility check was obtained.
-- Tribal-authored coverage, women's labor, multilingual worker voices and comparative wages are substantive research gaps, not invitations to invent a representative composite person.
+The June 26 entry looks back over recent days; its date is not a timestamp for the wood gathering. Cow Island is not Fort Benton. The diary ends before arrival and we have no firsthand unloading account from Gilchrist. Potter's biography is the basis for the flatboat work, not a payroll or contract. The names and pay of the crews in the wood-gathering episode remain unknown. The state archive deposit is described in the edition, but the precise manuscript accession was not verified. The center's actual reopening still needs confirmation. [1,2,4]
 
-## 7. Photo record
-**Record A: document-page evidence, not a site photograph.** Source [4], printed page 296, PDF page 32 including the digital cover. Downloaded scan visually inspected; quote checked. Edition credited to James E. Potter; the cover asserts Nebraska State Historical Society copyright except separately credited material and directs reuse inquiries. The modern edition's scans and editorial apparatus are not automatically reusable because the diary dates from 1866. Publication/reproduction clearance remains HOLD.
+## 7. Photograph
 
-**Record B: historical photograph lead only.** The edition's preliminary image list identifies a Fort Benton levee image from Hiram M. Chittenden's *History of Early Steamboat Navigation on the Missouri River*. The specific image was not visually inspected in this pass; original negative/print ID, photographer, date and exact rights were not verified. Do not publish, crop or use it to establish a present camera position.
+S. J. Morrow's 1872 view of the *Nellie Peck* and freight on the levee, reproduced in Joseph Mills Hanson's 1909 *The Conquest of the Missouri*. The 1909 date is the publication, not the exposure. The State Historical Society of Missouri finding aid independently describes the vessel, place, work and year under P0021-00207. The subject is Fort Benton river freight, not the BLM building or the earlier diary party. [5,8]
 
-- Exact publication locator: *Nebraska History* 58 (1977), 266–300. [4]
-- Individual photographic accession ID:
-- Approved reuse license:
-- Photo Point (APPROXIMATE):
-- Latitude:
-- Longitude:
-- Current comparison photograph: not taken.
+## 8. What to look for
 
-No photo match or approximate point is justified yet. Document-page QA does not amount to visual verification of the historical levee image.
+If you visit after reopening, pick one detail of the replica wagon that would matter to someone loading it and one detail of the pilot house that would matter before a boat could tie up. Then look at the freight piles again. Keep the historic landing as subject matter, not a new route or riverside search.
 
-**Additional historic photograph.** S. J. Morrow, *Nellie Peck* at the Fort Benton levee (1872), reproduced in [5]. Freight stacks and hull identify the activity. No current public camera position or facing verified.
+## 9. Sources
 
-## 8. Candidate finds
-Research-only possibility: compare a documented passage with an actually available public museum display after reopening. No object hunt is authorized and no marker or cache is proposed.
+[1]: https://www.blm.gov/programs/national-conservation-lands/montana-dakotas/upper-missouri-river-breaks/interpretive-center
+[2]: https://www.blm.gov/announcement/missouri-breaks-interpretive-center-temporarily-closes-heater-repairs
+[3]: https://fortbentonmuseums.com/
+[4]: https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1977LWGilchrist.pdf
+[5]: https://www.flickr.com/photos/internetarchivebookimages/14580026629/in/photostream
+[6]: https://irma.nps.gov/DataStore/Reference/Profile/2311447
+[7]: https://mhs.libraryhost.com/repositories/2/archival_objects/87231
+[8]: https://files.shsmo.org/manuscripts/columbia/P0021.pdf#page=17
 
-- Candidate find key:
-- Hunt key:
-- Object key:
-- Photo Point key:
-- Route Group key:
-- Access release: HOLD, archive-only now.
-- Interpretation release: local draft, not approved.
-
-## 9. Source list
-[1] https://www.blm.gov/programs/national-conservation-lands/montana-dakotas/upper-missouri-river-breaks/interpretive-center — current operator page read; closure banner, winter timetable, public address and exhibit descriptions. Normal timetable is not current admission permission.
-
-[2] https://www.blm.gov/announcement/missouri-breaks-interpretive-center-temporarily-closes-heater-repairs — October 29, 2026 operator announcement read; November 3 closure and anticipated mid-December reopening. Broader recreation discussion not adopted as itinerary.
-
-[3] https://fortbentonmuseums.com/ — Heritage Complex operator homepage read; explicitly dated 2026 museum seasons and separate summer interpretive-center information.
-
-[4] https://history.nebraska.gov/wp-content/uploads/2017/12/doc_publications_NH1977LWGilchrist.pdf — edited primary journal PDF downloaded and relevant text read; printed p. 296 rendered and visually inspected. Editorial introduction distinguished from journal; source cover rights read. Original manuscript not inspected.
-
-[5] Library of Congress, The Conquest of the Missouri, Morrow photograph and Marsh biography. https://tile.loc.gov/storage-services/public/gdcmassbookdig/conquestofmissou03hans/conquestofmissou03hans_bw.pdf
-
-[6] Montana State University, study of upriver narratives, pp. 81–84, 122–123. https://scholarworks.montana.edu/bitstreams/3b63f5c3-3942-4217-b31e-0c14ab07c439/download
-
-[7] Montana Historical Society, James Chambers journal (primarily Fort Sarpy), box-folder 1 / 13, MC-004. Finding aid only. https://mhs.libraryhost.com/repositories/2/archival_objects/87231
+1. BLM Missouri Breaks Interpretive Center, visitor boundary, location, displays and current closure banner.
+2. BLM, October 29, 2026 heater closure announcement.
+3. Fort Benton Heritage Complex, separate seasonal operations.
+4. Leonard W. Gilchrist, 1866 journal, ed. James E. Potter, *Nebraska History* 58 (1977), pp. 266–300. Introduction pp. 267–268; late upriver entries pp. 295–297.
+5. Joseph Mills Hanson, *The Conquest of the Missouri* (1909), Morrow plate; Internet Archive Book Images page extract.
+6. National Park Service, Fort Benton Historic District NHL nomination update, transportation significance.
+7. Montana Historical Society, James Chambers journal finding aid, separate archival lead.
+8. State Historical Society of Missouri, Trail Photograph Collection, P0021-00207.
 
 ## 10. Locator record
 - Stable entry name: Fort Benton river labor — Missouri Breaks Interpretive Center and Gilchrist journal.
@@ -130,5 +87,5 @@ Research-only possibility: compare a documented passage with an actually availab
 - Governing CFR/spec:
 - Operator: Bureau of Land Management; public-private partnership identified with City of Fort Benton and River and Plains Society. [1]
 - Visitor boundary: future admitted public museum interior only; no riverbank, boats, private property or works extension.
-- Rights gate: archival image and scan reproduction HOLD; no permission requested.
+- Rights gate: 1872 Morrow photograph in the 1909 published plate is public domain in the U.S.; modern Gilchrist scan and other photographs are not cleared by this finding.
 - Release state: local draft for QC; current archive-only gate; no upload, contact, booking, approval or activation.

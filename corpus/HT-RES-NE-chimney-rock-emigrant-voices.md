@@ -1,4 +1,4 @@
-**1. Trip gate — November 19, 2026 NSHS check: Abbott Visitor Center Tue–Sat 9 a.m.–4 p.m. MT Oct. 1–Apr. 30, closed Nov. 26–27 and state-observed off-season holidays. Use designated public viewing only when open and weather permits. Keep off the formation. [1,2]**
+**1. Trip gate — Start at the Abbott Visitor Center at 9822 County Rd 75, Bayard. Check the operator’s current hours and holiday closures before driving. Use designated public viewing ground only when open and weather permits. Stay off the formation. [1,2]**
 
 # Chimney Rock — two emigrants and one landmark
 
@@ -6,19 +6,21 @@ DRAFTED · Nebraska OP01 · Pending independent Dash QC
 
 ## 2. The story
 
-### What travelers saw before they arrived
+### The needle on the horizon
 
-The spire stood apart from the long walls of the North Platte bluffs. Charles B. Darwin, traveling west in 1849, described a “needle form cloud piercing” in the diary edition published by the Nebraska State Historical Society. He dated his Chimney Rock account Monday, June 25, 1849. Writing from a steep spot, he described how small his horse appeared below him. His account joins a shape visible at a distance to a precarious place encountered up close. This draft uses the edited diary, with its omissions and editorial notes. The Chimney Rock manuscript leaf was not inspected. [3]
+From the Abbott Visitor Center, look past the low ground for the thin shaft above the bluff. It is easy to pick out the rock and much harder to judge how far away it is. On a route that asked travelers to reckon with river bends, sand and other moving parties, this was one thing they could point to from miles away. The National Park Service describes it as a landmark travelers used to judge their progress west along the Platte. [1,2]
 
-James Mason Hutchings, in the July 16, 1849 entry of the separately published diary transcription, wrote “This I visited” after his party came opposite Chimney Rock. He estimated the shaft at about 120 feet above its base. He recorded stopping to carve lower down than other climbers and told of a fatal fall. The incident is Hutchings's report. The underlying event has not been independently established. His narrative records risks and choices by one party. The present itinerary stays on the public side of the landmark. [4]
+Charles B. Darwin put Chimney Rock in his diary on June 25, 1849. In the published edition, his first image is a needle piercing the clouds. Then the view comes down to earth: from a steep spot he could see his horse below, small enough to change the scale of everything around him. That is Darwin's vantage as the edited diary preserves it, not an invitation to find the spot. [3]
 
-### A number depends on where it starts
+### What the wagon party kept doing
 
-The state historical society presently estimates 325 feet for the complete formation and 120 feet for the spire. Its exhibit also reproduces David Cosad's historical 360-foot estimate for the whole feature and Eugene Ware's 85-foot estimate for the chimney itself. Keep the starting and ending points attached to each figure. These are reported estimates with unlike observers, dates and baselines. They do not establish a measured erosion rate. [5]
+James Mason Hutchings noticed the rock on July 15, riding with a company through heavy sand. The next morning the road was firmer. When they came opposite it, Hutchings left the party to look more closely. From far off it reminded him of a factory chimney; close up, he saw names cut into the soft material and decided against putting his own as high as others had. He reported that someone fell and died, but the entry does not say enough to establish who or independently confirm what happened. Two hours later he caught up with the party. The others had continued west while he looked. [4]
 
-### From an uncertain distance to a familiar shape
+### Where the measurement begins
 
-Chimney Rock served as a shared reference for separate westbound parties. Read the two dates before looking out. One man turns it into a needle against the sky. The other starts with distance and winds up writing about the human consequences of reaching the feature. The modern visitor can see how a common silhouette became a shared reference even when estimates and lived experiences differed. The emigrant diaries speak for their writers. A place-specific Tribal voice remains an open source task. [1–5]
+From designated public viewing ground, trace the rock with your eyes twice: first from the foot of the formation, then from the shoulder where the shaft starts. The Nebraska State Historical Society estimates 325 feet for the whole formation and 120 for the spire. Hutchings also estimated 120 feet for the shaft, not the whole rock. The state history records David Cosad's 360 feet from bottom to top and Eugene Ware's 85 for the chimney alone. Those numbers don't tell you how much rock disappeared between visits. Some did not measure the same thing in the first place. [1,4,5]
+
+The two diaries are accounts by emigrants in 1849, not the history of everyone who knew this ground. This account does not have a place-specific Tribal source. The view worth making here is the one you already have from the visitor area: a tiny needle against the sky that was recognizable long before the people watching it could tell how close they were. [1–5]
 
 ## 3. Then / now
 

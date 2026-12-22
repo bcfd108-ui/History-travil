@@ -6,13 +6,11 @@
 *On Old Ground · Alabama OP01 · Labeled research draft.*
 
 ## 2. Story
-The Waddell house was a working family’s home before it became the center of a museum farm. The park’s research follows Leska H. Waddell from his parents’ family in Dale County to the house he bought near Dothan in 1906. It reproduces a federal census occupational description of his father Sidney as a “saw mill man”. The park finds his sons listed as lumber cutters or haulers. The line about Sidney’s occupation is a reported census transcription. The inference that he owned the mill remains the park researchers’ interpretation. [2]
+Start with the space under the Waddell house. Raised masonry piers let air pass beneath the floor, and openings at either end of the long hall helped move air through the rooms. Those details tell you how a family lived with the Wiregrass heat before they tell you anything about a museum. If the door is closed, you can read the raised floor from outside. [1, 2]
 
-Leska married Mattie Gypsy Hall in 1909. The operator’s account describes grain, peanut and cotton growing, rented acreage and money lent on credit. It also records family traditions about Gypsy’s butter beans and Leska’s resistance to modernizing the house. That account identifies more kinds of work than can be seen in a single piece of machinery. The name of a household owner survives in records more readily than the names of the tenant families who farmed its land. [2]
+Leska Waddell bought the house in 1906 and married Mattie Gypsy Hall three years later. The park's account follows the family from sawmill work into a household that grew grain, peanuts and cotton and rented out land. It remembers Gypsy for her butter beans. The written record is much clearer about the owners than about the families who farmed the rented acres. [2]
 
-The building worked with the weather. Raised masonry supports admitted air underneath; opposing openings and a large central hall could move air through the house. A visitor following that hall can see how the building was meant to be used. It stood on another property and was moved to the park after the family donated it in 1978. Landmark’s mission brought rural structures into a new arrangement for teaching and preservation. [2, 3]
-
-Brown’s Crossroads School came from a separate community in Dale County. The park traces it from rural one-room teaching to church use and later restoration. The school closed in 1929 during consolidation; Richard Douglas Brown donated the building on the family’s behalf in 1991. Its presence beside a farmstead in the museum does not put the Waddells’ farm and the school at one original site. [3, 4]
+The house and school sit near each other now because people moved them here, not because the Waddells' farm once stood next to Brown’s Crossroads School. The family donated the house in 1978. The Dale County school, which closed during consolidation in 1929, came from a different community and was donated in 1991. One building shows how a household made its rooms work; the other shows how a teacher made one room work for several ages. [2–4]
 
 ## 3. Then and now
 The present museum landscape deliberately places working-farm interpretation, relocated buildings and artifacts together. The Waddell house and Brown’s Crossroads schoolhouse retain separate histories. Period construction, later repairs, a moved structure and new museum interpretation are all visible in a single visit. Alabama’s published government manual identifies the Alabama Agricultural Museum development as based at Landmark Park. [1–5]
@@ -36,6 +34,8 @@ Enter Landmark Park through admissions. Follow the signed farmstead walk and beg
 ## 7. Historical photograph
 No historical frame adopted. The museum’s web photographs document the current display in part. No inspected, item-level public-domain period photograph was identified for either the Waddell property or Brown’s Crossroads school. No Photo Point assigned. [2–4]
 
+**Proposed first photograph (modern):** Carol M. Highsmith’s 2010 Library of Congress photograph shows a log building and fencing at Landmark Park’s living-history farmstead, not the Waddell House, the school or either original parcel. The LOC item and Highsmith archive rights note support public-domain reuse. [7, 8]
+
 ## 8. Optional observations
 If already inside Landmark Park, share a dated text observation naming which of the Waddell House and the schoolhouse were open during routine admission. Use the public farmstead approach only. Voluntary and pending review.
 
@@ -46,6 +46,9 @@ If already inside Landmark Park, share a dated text observation naming which of 
 4. Operator’s archival Brown’s Crossroads School page and relocation account — https://oldsite.landmarkparkdothan.com/browns-crossroad-school/
 5. Alabama Legislative Services Agency 2022 Government Manual, Agriculture, Alabama Agricultural Museum Board — https://alison.legislature.state.al.us/files/pdf/lsa/ALI/Publications/Alabama_Government_Manual_15th_Edition_%282022%29.pdf
 6. Earlier operator visit endpoint — https://landmarkparkdothan.com/visit/plan-your-visit/
+
+7. Library of Congress, Carol M. Highsmith, Landmark Park, April 3, 2010 (LC-DIG-highsm-06423) — https://www.loc.gov/item/2010637837/
+8. Library of Congress, Highsmith archive rights and restrictions — https://wwws.loc.gov/rr/print/res/482_high.html
 
 ## 10. Structured locator
 - Stable site name: Landmark Park / Wiregrass Farmstead

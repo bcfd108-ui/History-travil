@@ -13,13 +13,11 @@ Manuscript research requires registration/identification and staff retrieval; cl
 **Permanent rule: a historic road or district pin is not a public entrance.** No residence, worship space, shop workroom, school, private courtyard or historical business address is an authorized stop in this dossier.
 
 ## 2. The story
-**June Yasuno Aochi (Yamashiro) Berk**, interviewed by **Brian Niiya on December 18, 2018**, recalls postwar Denver through cramped housing, friendships and family work. In segment 9, girls make social space in hotel corridors and form a club. In segment 10, she describes her mother and brother making manju while she sold at the front of the family store. The shop also connected people moving between regions. Her compact explanation is **“this is how our store operated.”** [5]
+June Berk worked the front of her family’s Denver shop. In the back, her mother and brother made manju. Her brother had come back to help and learned to make them; her mother already knew how. Berk remembered the other people who worked there, too. The shop depended on skills that were not always visible from the counter. [5]
 
-This is neighborhood-making through labor and relationships, not a story that begins or ends with a monument. The transcript also recalls racist harassment and support across community lines. It should not be reduced to a cheerful account of effortless resettlement. The interview heading and segments 9–10 were read, not the recording or entire interview. [5]
+In her 2018 interview, Berk recalled customers stopping at the shop after leaving wartime incarceration camps, and meeting people traveling between the East and the West Coast. The shop was a business, but it was also somewhere people could stop while deciding what came next. That is one family’s memory of postwar Denver, not a claim that every arrival followed the same path. [5]
 
-The Japanese American Resource Center of Colorado describes community identity as repeatedly built and remade, and frames its own Legacy Project across prewar, wartime, postwar and later generations. This community-published statement supplies a present-day preservation perspective, not an endorsement of this travel draft. [6]
-
-The documentary thread extends beyond one family. Colorado State Library's collection report identifies **Toshiro Tsubokawa** as publisher of the 1962 *Rocky Mountain Journal*, predecessor to *Rocky Mountain JIHO*. It records DPL's contribution of original issues to digitization. That is direct institutional evidence about preservation and collections; no individual newspaper article is presented as read. [7]
+The surviving newspaper record catches another kind of work. The Colorado State Library identifies Toshiro Tsubokawa’s Rocky Mountain Journal as the predecessor of the Rocky Mountain JIHO. Denver Public Library contributed original issues to digitization, including ten copies of the Journal from spring 1962. At the library or from home, read the two records for what each can tell you: the interview takes you behind one shop counter; the newspapers show what people made public in print. [5,7]
 
 ## 3. Then / now
 - The principal testimony concerns **postwar Denver**, remembered decades later. It is not an Amache school account and does not imply all Denver arrivals came from one incarceration site. [5]
@@ -53,11 +51,9 @@ The strongest moment is the ordinary labor behind a place people remember. This 
 - No claim of a current Japantown exhibit at DPL, physical retail continuity, or permission to enter Sakura Square interiors is made.
 
 ## 7. Photo record
-Selected image: **none**. Archive image ID: . Photo Point (APPROXIMATE): . Coordinates: .
+**Denver Public Library Central Library exterior, May 31, 2018.** Sarbjit Bahga identifies this as an own-work photograph, licensed [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); uncropped, resized to WebP, with the same license retained. It shows the public research anchor, not the Berk shop, a historic Japantown street, a current exhibit, or an inspected entrance. [2,9]
 
-The Densho transcript carries Copyright © 2018 Densho, All Rights Reserved. The JARCC page also reserves rights. No commercial reproduction, interview still, portrait, family photograph or newspaper scan is cleared. A repository's ability to supply copies is separate from permission to publish them. [5,6]
-
-No current community member or visitor is to be photographed for a historical comparison. No then/now location is assigned. The unverified DPL catalog lead remains a lead, not an image selected for use. [8]
+No reuse of family portraits, interview stills or newspaper images is claimed. The DPL catalog lead remains unverified; neither a Photo Point nor new coordinates are assigned. [5,6,8]
 
 ## 8. Candidate finds
 **None. Reflection and source reading only.** No identity-based scavenger hunt, private-business entry, worship observation, residential photograph, reenactment or scoring.
@@ -71,10 +67,12 @@ Optional private reflection: What does a newspaper preserve that an interview do
 [2] DPL Central Library, public address/hours and accessibility features: https://denverlibrary.org/content/central-library
 [3] DPL Holidays & Closures, 2026 and 2027 separately labeled: https://www.denverlibrary.org/content/holidays-closures
 [4] DPL Using the Historical Collections, Central Library manuscript procedure: https://history.denverlibrary.org/about/using-historical-collections
-[5] Densho, June Yasuno Aochi (Yamashiro) Berk, interview December 18, 2018, header and segments 9–10 read from retrieved HTML; not the complete interview: https://ddr.densho.org/media/ddr-densho-1000/ddr-densho-1000-453-transcript-d9dd7e5e76.htm
+[5] Densho, June Yasuno Aochi (Yamashiro) Berk, interview December 18, 2018, header and segments 9–10 read from retrieved HTML; not the complete interview: https://ddr.densho.org/interviews/ddr-densho-1000-453-10/ ; direct segment 10 transcript: https://ddr.densho.org/media/ddr-densho-1000/ddr-densho-1000-453-10-transcript-6a0c652522.htm
 [6] Japanese American Resource Center of Colorado, Legacy Project, community-published institutional account: https://jarcc-denver.org/legacy-project/
 [7] Leigh Jeremias, Colorado State Library, November 8, 2023, digitization/collection report: https://www.coloradovirtuallibrary.org/csl-news/chnc-the-largest-digital-collection-of-colorado-based-japanese-american-newspapers/
 [8] DPL catalog lead only, direct retrieval failed, excluded from substantive evidence: https://digital.denverlibrary.org/nodes/view/1549842
+
+[9] Sarbjit Bahga, Central Library exterior, photographer’s item (date, identity and CC BY-SA 4.0 checked): https://commons.wikimedia.org/wiki/File:Denver_Central_Library.jpg
 
 ## 10. Locator record
 - Stable name: Denver Public Library Central Library, Special Collections & Archives; Denver Japanese community digital-reading dossier.

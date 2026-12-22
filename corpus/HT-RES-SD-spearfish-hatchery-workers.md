@@ -1,67 +1,48 @@
-**1. Trip gate — U.S. Fish and Wildlife Service checked November 19, 2026. Public grounds dawn to dusk year-round, weather and posted barriers permitting. Museum and other staffed interiors are seasonal, generally mid-May through September. Archive access by appointment. [1,2]**
+# The water that made Spearfish's hatchery work
 
-# Spearfish hatchery workers and the spring supply
+## 1. Before you go
 
-DRAFTED · South Dakota OP05 · Pending independent Dash QC
+Start on the public walks at the D.C. Booth Historic National Fish Hatchery in Spearfish. The U.S. Fish and Wildlife Service lists the grounds as open dawn to dusk year-round. The museum and other staffed interiors generally open mid-May through September; hours can shorten when volunteers aren't available. The archives are by appointment. In winter, plan for the walk, not the buildings, and stay out of posted work areas. [Fish and Wildlife Service visitor information](https://www.fws.gov/locations/dc-booth-national-fish-hatchery) · [Booth Society visitor information](https://dcboothfishhatchery.org/visit-us/).
 
 ## 2. The story
 
-### A hatchery runs on dependable water
+In July 1899, the government accepted a hatchery and an icehouse in Spearfish. The hatchery still wasn't ready for fish. The crew had to put in troughs and faucets and make trays for the eggs. By July 29, roughly 100,000 trout eggs were incubating. The water that kept them alive came from cold springs high enough above the site to flow down by gravity. [U.S. Fish and Wildlife Service station history](https://www.fws.gov/locations/dc-booth-national-fish-hatchery/about-us).
 
-The federal crew did more than tend eggs. In the commissioner’s printed 1902 report, the Spearfish entry headed with Superintendent D. C. Booth’s name records “a decrease in the volume of the spring-water supply.” The station used its regular force when people could be spared from fish work and hired temporary help to develop the springs. The contributor’s credit in the heading does not identify the individual who wrote each sentence. [3]
+Then came the other water. A summer storm swept sawdust, old lumber and muck from the former sawmill site into the reservoir and left sediment in ponds and troughs. Look at the stone edges from the path and imagine the difference between the water the crew had to deliver and the runoff it had to turn away. Keeping one out of the other was part of raising fish, not decoration around the ponds.
 
-The Service says the site was chosen for cold springs high enough to feed the hatchery by gravity, plus access to the regional railroad. When the federal government accepted the hatchery building and icehouse in July 1899, the crew still had to make trays, set troughs and install faucets before receiving eggs. The agency’s chronology records that 100,000 eggs were being incubated by July 29. It also describes a storm that sent refuse from the old sawmill operation into the spring reservoir and through the ponds. Limestone and cement channels, bridges and bulkheads became part of the response. [4]
+By the 1902 report, the station had built an 82-foot stone barrier across the canyon outlet and cut a channel to join its earlier storm drain. The station credited the diversion with improving the share of eggs that hatched. But the springs were also declining. When hatchery work allowed it, the regular crew went to work developing the springs with temporary help. The report identifies their superintendent, D.C. Booth, but doesn't name those workers. [1902 federal report, printed p. 68](https://upload.wikimedia.org/wikipedia/commons/5/5b/Report_of_the_Commissioner_for_the_year_ending_June_30%2C_1902_%28IA_reportofcommissi001902%29.pdf#page=86).
 
-### The same workers had to keep two kinds of water apart
+## 3. What changed
 
-In the 1902 report the crew describes building a stone bulkhead 82 feet long across the canyon outlet and connecting a new channel to earlier storm drainage. Even incomplete, the channel carried off ordinary runoff. The station credited keeping surface water away from the hatchery supply with improving the proportion of eggs that hatched. At the same time the crew had to increase the spring flow that fed the ponds. The stonework a visitor sees is evidence of moving unwanted water away and carrying useful water where it was needed. Individual surviving walls still need identification before they can be called the 82-foot bulkhead. [3,4]
+The water problem didn't go away after that report. In 1923 the station reported removing eight of its early plank ponds to make room for a concrete reservoir. Its purpose was practical: hold water for times when the city supply to the hatchery dropped. The ponds, masonry and pipes belong to multiple generations of work. Don't assume any particular wall you see today is the 82-foot barrier, or that the water in the modern pond follows the 1899 route. [1923 federal fisheries report](https://www.govinfo.gov/content/pkg/GOVPUB-C1_200-fe71f13093016416de1da352beed1628/html/GOVPUB-C1_200-fe71f13093016416de1da352beed1628.htm).
 
-### The work continued between stations
+## 4. What you can see
 
-The report describes eggs from Yellowstone being packed in refrigerator cases, carried 74 miles by wagon to Cinnabar, Montana, and sent by rail to Spearfish. It reports 382,000 fry distributed or planted from that sequence. Its separate figures for eggs held at Yellowstone, transport batches and fry cannot be used as a verified survival rate for one shipment. The visitor railcar is a replica used to interpret this transport system. [2,3]
+Look for where a pond is meant to hold water and a channel is meant to move it. If the museum is open, the old hatchery building gives you the other end of the story: why the crew needed water inside, over eggs in troughs, rather than just in a pretty pond. The exhibit railcar is a replica. The 1902 report describes eggs packed in refrigerator cases and carried by wagon to Cinnabar, Montana, before the rail leg to Spearfish. The report's egg and fry totals refer to different stages; they don't establish a survival rate for a shipment. [1902 station report](https://upload.wikimedia.org/wikipedia/commons/5/5b/Report_of_the_Commissioner_for_the_year_ending_June_30%2C_1902_%28IA_reportofcommissi001902%29.pdf#page=86) · [Booth Society railcar description](https://dcboothfishhatchery.org/visit-us/).
 
-## 3. Then / now
+## 5. A short stop
 
-The building now used as a museum was built for hatchery work. Public paths pass the ponds and surviving water-system features. Federal archives now preserve fisheries records and equipment, and the Service describes continuing production. Early rail and wagon logistics are interpreted in the replica car. [1–4]
+Take the public pond walk. Pick out one edge where water is held and, if visible from the path, one place where it appears to flow away. That's the work to look for, even if the museum doors are shut. No approach to the working water system is needed.
 
-## 4. What’s still there
+## 6. What's not known
 
-| Feature | Access class |
-|---|---|
-| Public walks, pond walls and ordinary visitor overlooks | Public exterior while open. Observe waterworks from the path. |
-| 1899 hatchery building, Booth House and replica fish car | Exterior from public ground. Public interior when seasonally staffed and posted open. |
-| Archives and operational water system | Archive access by appointment. Hatchery work zones outside the visitor progression. |
+The station's founding in 1896 and the building's acceptance in 1899 are different dates. No exact wall, modern intake, camera position or water route is assigned from historical descriptions. The early photographs on the federal history page can be viewed there; this entry does not reproduce them or give a historic vantage point as a destination.
 
-## 5. Trip-shaped stop progression
+## 7. Photo
 
-1. Use the signed hatchery entrance from town and start on the public pond path. [1,2]
-2. Compare pond edges and water-control masonry with the operator’s 1899 and early-1900s views. If staffing permits, visit the museum and replica railcar. [1,2,4]
-3. **Strongest story moment — The water they needed and the water they fought.** Read the spring-supply passage beside the ponds and look for the difference between a holding basin and a channel carrying water away. Use the federal photograph and report from home during an exterior closure. [3,4]
+The pond and visitor center in August 2018, not the 1899 hatching room and not an identified historic bulkhead. [Mr. Satterly / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:D.C._Booth_Historic_National_Fish_Hatchery_rainbow_trout_pond_and_visitor_center_in_Spearfish,_South_Dakota.jpg), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Resized and converted to WebP without cropping.
 
-## 6. Honest gaps and conflicting dates
+## 8. Reflection
 
-- FWS uses 1896 as the establishment date and records acceptance of the building in 1899. These are different milestones. The generic 9–6 header does not override the detailed seasonal interior schedule or year-round dawn–dusk grounds rule. [1,4]
-- NPS prints 78003438 and a separate 92000241 boundary increase. A direct NPGallery asset retrieval returned an internal error. The NPS weekly list and its scope were read. The station report did not identify the temporary workers by name. [3,5,6]
-- An item-level archive ID for the published historic photos and positive identification of the surviving 82-foot bulkhead are still open. [3,4]
+What would go wrong first if clean supply stopped or if runoff went into the hatchery? The workers at Spearfish had to prepare for both.
 
-## 7. Photo record
+## 9. Source notes, checked December 21, 2026 UTC
 
-- FWS’s 1899 hatching-room photograph is credited to the National Fish & Aquatic Conservation Archives. The record identifies the room and the troughs. The historic room setup cannot be matched to an established public standing point from the evidence retrieved. No Photo Point. [4]
-- FWS’s other 1899 photograph places earthen raceways in front of the hatchery and icehouse. The site history places those raceways south of the hatchery, but the raceways are poor modern control points. No frame-specific Photo Point. [4]
-- Early-1900s FWS pond image. **APPROXIMATE Photo Point.** The relative position is on the pond side south of the 1899 hatchery, facing generally north toward the hatchery and the cliff behind it. The surviving building is the far anchor. The stone-walled ponds and the bridge between ponds are near anchors, and the FWS site history locates the ponds south of the building. Confidence moderate for the side and general facing, low for the exact camera spot. Compare only from signed public walks. Field verification required. [1,4]
-
-## 8. Candidate finds
-
-Field-check only. Proposed photo tag: a pond-side stone edge with the old hatchery in the same frame from the public walk. Confirm sightlines and safe standing room before any activation.
-
-## 9. Source list
-
-1. U.S. Fish and Wildlife Service access and detailed hours. https://www.fws.gov/locations/dc-booth-national-fish-hatchery
-2. Booth Society visitor information. https://dcboothfishhatchery.org/visit-us/
-3. U.S. Commission of Fish and Fisheries 1902 report, Spearfish station, pp. 68–69 (digitized print). https://penbay.org/cof/cof_1902_3.pdf
-4. U.S. Fish and Wildlife Service station history and historical photographs. https://www.fws.gov/locations/dc-booth-national-fish-hatchery/about-us
-5. National Register official weekly list, January 1993. https://www.nps.gov/subjects/nationalregister/upload/weekly-list-1993-national-register-of-historic-places.pdf
-6. Attempted direct NPGallery asset (internal error). https://npgallery.nps.gov/AssetDetail/NRIS/78003438
+- [U.S. Fish and Wildlife Service, hatchery](https://www.fws.gov/locations/dc-booth-national-fish-hatchery) and [Booth Society](https://dcboothfishhatchery.org/visit-us/) — public grounds, seasonal buildings, appointment-only archival facility and replica.
+- [U.S. Fish and Wildlife Service, station history](https://www.fws.gov/locations/dc-booth-national-fish-hatchery/about-us) — early acceptance and incubation, gravity supply and storm history.
+- [1902 Report of the Commissioner of Fish and Fisheries](https://upload.wikimedia.org/wikipedia/commons/5/5b/Report_of_the_Commissioner_for_the_year_ending_June_30%2C_1902_%28IA_reportofcommissi001902%29.pdf#page=86) — printed p. 68, water works, labor and transport. The heading identifies the superintendent, not the writer of every sentence.
+- [1923 federal fisheries report, Spearfish station](https://www.govinfo.gov/content/pkg/GOVPUB-C1_200-fe71f13093016416de1da352beed1628/html/GOVPUB-C1_200-fe71f13093016416de1da352beed1628.htm) — replacement of early plank ponds with water storage. No surviving feature attributed to that job.
+- [National Register weekly list](https://www.nps.gov/subjects/nationalregister/upload/weekly-list-1993-national-register-of-historic-places.pdf) — inherited registry references in locator, unchanged.
 
 ## 10. Locator record
 

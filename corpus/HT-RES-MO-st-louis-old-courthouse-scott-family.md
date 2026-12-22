@@ -1,16 +1,18 @@
-**1. Trip gate · Nov. 20, 2026 Pacific.** Old Courthouse interior 9–5 daily except Thanksgiving, Christmas and New Year’s Day, per NPS. Use open Fourth Street sidewalks and posted NPS entries in all seasons, avoiding icy or closed paths. Quiet witness throughout. [1–2]
+**1. Trip gate · Checked December 7, 2026.** Old Courthouse interior 9–5 daily except Thanksgiving, Christmas and New Year’s Day. The 2026 park compendium lists 4 p.m. closings on Christmas Eve and New Year’s Eve. Use open Fourth Street sidewalks and posted NPS entries in all seasons, avoiding icy or closed paths. Quiet witness throughout. [1–2, 19]
 
-# Old Courthouse — Two petitions for freedom
-
-Missouri OP01 · Draft for independent Dash review
+# Old Courthouse: Harriet Scott filed in her own name
 
 ## 2. Story
 
-**Harriet Scott filed in her own name.** On April 6, 1846, her petition asked Judge John M. Krum to let her bring suit against Irene Emerson. It described being brought from Virginia, taken to Fort Snelling, taken to Fort Jessup and returned to Fort Snelling before being brought to St. Louis. In the archive’s transcription she was “entitled to freedom.” The record shows her mark on the petition and again in the sworn statement. This is the language of a legal pleading and the mark of the petitioner. The person who put the words on paper is a separate question. [3]
+In the transcript of Harriet Scott’s petition, her mark appears under the request to sue and again under her sworn statement. She brought that request here on April 6, 1846, against Irene Emerson. The court document describes being taken from Virginia to Fort Snelling, then Fort Jessup, back to Fort Snelling, and eventually to St. Louis. The archive preserves the language of a legal filing. The thing it shows plainly is who made the claim: Harriet asked for her own freedom. [3]
 
-**Dred Scott’s petition traced a different itinerary.** His filing of the same day named residence in Illinois as well as at Fort Snelling. It later placed him at Jefferson Barracks, hired to Captain Bainbridge. The signed pleading as transcribed says “he is entitled to his freedom.” Read the two filings side by side. The particular places and movements were material to each claim and cannot be combined into a single trip by treating the Scotts as one litigant. [4, 5]
+Dred Scott filed that day, too. Put the two records side by side and the geography changes. His petition identifies residence in Illinois as well as Fort Snelling and describes being hired out to Captain Bainbridge at Jefferson Barracks. Where each person had been taken, and where they had lived while held in slavery, mattered to their claims. The records do not add up to one shared itinerary. On the street outside the courthouse today, it is possible to see one memorial to two people and still miss that they entered this court record separately. [3–5, 8]
 
-**A ruling in one case could bind the other.** Both filed again in July 1847. A written stipulation filed February 12, 1850 tied Harriet’s judgment to the outcome in Dred’s case. A later clerk’s note records the decision for the defendant and its effect under the agreement. The local jury found for Dred in 1850. The Missouri Supreme Court reversed in 1852, and the U.S. Supreme Court ruled against him in 1857 in the later federal suit. The state case and the federal case had different defendants. The renewed filings and the agreement are what connect Harriet’s independent legal act to the better-known federal case. [5–7, 16–18]
+The circuit court’s papers show how much stood between filing a claim and obtaining freedom. Both filed again in 1847, but the State Archives case indexes say the later suits were withdrawn so the unresolved original cases could continue. In 1850, after a local jury found for Dred, lawyers agreed that the outcome of his case in the Missouri Supreme Court would determine Harriet’s case as well. The agreement, filed February 12, bears the names of counsel. It links the outcomes; it does not give us Harriet’s own words about the arrangement. A clerk afterward entered the consequence for her case. Missouri’s highest court reversed the earlier result in 1852. [5–7, 16–17, 22–23]
+
+The federal action came later, involved a new defendant, and reached the United States Supreme Court in 1857. That Court denied Dred Scott relief. The order did not free the family. Look instead to a separate entry in the St. Louis Circuit Court record that May: Taylor Blow acknowledged the execution of a deed of emancipation. On May 26, 1857, Dred and Harriet appeared and Judge Alexander Hamilton approved the papers. The State Archives account follows the family into ordinary work in St. Louis after emancipation: Dred at Barnum’s Hotel, Harriet taking in laundry, and Dred carrying it when he was not at the hotel. The suit is famous; the court entry and that account tell you something about life after it. [5, 18]
+
+The stop is small enough to begin outside and stay outside if you wish. The dome is the part of the building most people recognize, but it was added in 1862. It had not yet taken that form when the Scotts brought their petitions or when the jury heard Dred’s case. The visitor rooms and label text help make the legal record readable today. They do not establish the exact place where Harriet stood to make her mark. [1, 8–10]
 
 ## 3. Then and now
 
@@ -29,17 +31,19 @@ The lawful physical anchor is the **Old Courthouse public entrance and Scott exh
 
 ## 5. A short visit
 
-Start on the public Fourth Street approach. Notice the dome, then enter if the building is open. Read the Scott interpretation and the short excerpts from both separate petitions. Finish at **Two marks on two petitions**. Pause with the fact that Harriet had to seek freedom in her own name and that the legal process eventually tied her case to Dred’s. If the building is closed or sidewalks are unsafe, read the two records remotely. [1–8]
+Start on the public Fourth Street approach. Notice the dome, then enter if the building is open. Read the Scott interpretation and the short excerpts from both separate petitions. Look for Harriet’s petition first. Then read the 1850 agreement and notice how the court file comes to tie two cases together. If the building is closed or sidewalks are unsafe, read the two records remotely. [1–8]
 
 ## 6. Gaps and conflicts
 
 The State Archives introductory paragraph broadly groups the free-residence arguments together, naming Rock Island and Fort Snelling. The petitions distribute the places differently. Harriet’s own filing names Fort Snelling and Fort Jessup, while Dred’s names Illinois and Fort Snelling. NPS’s landscape summary says “the Scotts” lost and later won at circuit level. The record of separate filings and the signed stipulation and clerk’s note are more precise for each person's procedural history. “Opened 1845” and “completed 1862” describe different construction milestones. [3–8, 16–17]
 
-Harriet’s WashU image viewer and PDF links both returned web-tool 500 after redirect from the wustl.edu host to washu.edu. The direct Missouri Archives Bicentennial People page returned HTTP 403 in the raw request. The hosted court transcriptions were readable. Quoted wording is attributed to those transcriptions. Exact courtroom attribution, modern matched photograph and surveyed public camera stance remain held. [3, 4, 12–14]
+WashU’s item transcriptions support the filings and agreement. No precise filing room or original courtroom fabric is assigned to either petitioner. The modern courtroom exhibits are interpretation, and the Supreme Court decision was a separate federal proceeding. [1, 3–4, 16–18]
 
-## 7. Historical photo records
+## 7. Photographs
 
-**Adoption block · Historical view of the actual courthouse.** Repository Library of Congress Prints and Photographs Division, Detroit Publishing Company Photograph Collection. Item LCCN 2003669789, digital ID cph.3b46499, original Detroit Publishing no. 14481. The original JPEG pixels show the courthouse’s dome, two columned façades, a curving street track, and people at the corner. This is the post-trial dome. The repository dates the Detroit Publishing Co. view c.1902 and records no known restrictions on publication. Public domain based on that early published commercial view. Credit **Library of Congress, Prints and Photographs Division, Detroit Publishing Company Photograph Collection, Detroit Publishing Co., c.1902, LCCN 2003669789, cph.3b46499**. This is a historical reference frame. A verified modern matching frame and a lawful repeat stance are absent. No Photo Point. [11, 15]
+The lead NPS photograph looks down on the Old Courthouse from the Gateway Arch. Its green dome and columned portico can be distinguished at the bottom center of the frame. The image shows the courthouse in the modern city and is not the view from the sidewalk. NPGallery credits the National Park Service and marks the original public domain. The display is converted to WebP and resized without cropping. The catalog’s 2010 creation field is not a verified exposure date. [20]
+
+For a closer historical look, the Library of Congress holds a Detroit Publishing Company photograph from around 1902. The columns, dome and street track show a later city than the one in the petitions. This is a reference link, not a matched pair from the same viewpoint. [11, 15]
 
 ## 8. Optional photo-tag observation
 
@@ -66,6 +70,11 @@ Quiet witness only. The courthouse and Scott memorial remain reading and reflect
 16. https://digitalexhibits.library.washu.edu/s/ccr/item/108438
 17. https://digitalexhibits.library.washu.edu/s/ccr/item/108439
 18. https://www.govinfo.gov/app/details/USREPORTS-60/USREPORTS-60-393-2/context
+19. NPS 2026 Superintendent’s Compendium, holiday hours: https://www.nps.gov/jeff/learn/management/superintendent-s-compendium-for-2026.htm
+20. NPS exact Old Courthouse photo and public-domain credit: https://npgallery.nps.gov/AssetDetail/68BFA3E9-155D-4519-3EAF7C1DC95505A7
+21. NPS Old Courthouse reopening event location: https://www.nps.gov/planyourvisit/event-details.htm?id=84E15F55-0839-1A00-6D45B0747B43A308
+22. Missouri Judicial Records, Harriet Scott index entry: https://s1.sos.mo.gov/Records/Archives/ArchivesMVC/JudicialRecords/Detail?id=523867
+23. Missouri Judicial Records, Dred Scott index entry: https://s1.sos.mo.gov/Records/Archives/ArchivesMVC/JudicialRecords/Detail?id=523866
 
 ## 10. Locator
 
@@ -74,9 +83,9 @@ Quiet witness only. The courthouse and Scott memorial remain reading and reflect
 | Stable site name | Old St. Louis Courthouse |
 | Town | St. Louis |
 | Public anchor | Old St. Louis Courthouse |
-| Latitude | |
-| Longitude | |
-| Coordinate source and scope | |
+| Latitude | 38.625703 |
+| Longitude | -90.189309 |
+| Coordinate source and scope | NPS Old Courthouse reopening event listing [21], a building reference only, not a surveyed entrance, trial room, or camera point. |
 | National Register reference | 66000941, Jefferson National Expansion Memorial listing, courthouse component [8, 10] |
 | HMdb marker ID | |
 | Archives West ARK | |

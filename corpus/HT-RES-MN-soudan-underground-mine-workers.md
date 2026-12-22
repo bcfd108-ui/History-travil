@@ -1,72 +1,78 @@
-**Trip gate · checked November 20, 2026 Pacific:** Minnesota DNR’s ordinary underground tours are closed for the season and return Memorial Day weekend. Use signed public surface areas only where open, in daylight and with safe footing. DNR lists a limited hunt November 28–December 13, 2026. Check the park map and posted closures before using trails. [1–3]
+## 1 · Where to start
 
-## 2 · Story — The cable that joined two workplaces
+At Soudan, the best place to begin an underground story is above ground. The headframe over No. 8 shaft, the engine house and the old dry house stand close enough to see why none could have done its work alone. Minnesota DNR directs winter visitors to the mine entrance at **1379 Stuntz Bay Road, Soudan**; the summer mine entrance is **1302 McKinley Park Road**. At the December 9, 2026 check, DNR said its regular underground tours return Memorial Day weekend. A building or trail on the park map isn't a promise that its door or gate is open today. Stay in signed public areas. [1–3]
 
-Start above the shaft. For a miner, a shift underground depended on people working overhead. The National Historic Landmark file describes the engine house with a 600-horsepower motor, a 39-foot cable drum and 3,000 feet of cable. It gives 1,000 feet per minute as the hoisting speed for rock and ore. Keep that number with the hoist’s industrial work. The DNR describes the current passenger descent separately, about three minutes to level 27. [2,4]
+## 2 · The people at either end of the cable
 
-Early miners worked open pits. As work went underground, the necessary surface plant grew around the shaft. The landmark file lists air compressors, generators, the drill shop and a dry house with 200 lockers. A drill bit that wore down on ore could be sharpened in the shop above. The dry house is a reminder of how a shift ended for a person, as the crusher and conveyor show what happened next to the ore. The federal survey also records the trolley and a miners’ lunchroom. [4–5]
+In a photograph from 1890, people stand in the Soudan pit with a small rail car behind them. The rock face fills the background. Some of the workers stand up on the cut, while most look toward the camera from the floor below. The Minnesota Historical Society calls them miners and gives the place and year, but doesn't give their names. The picture is from the open-pit years. It doesn't show the inside of the later mine or document anybody's descent down No. 8. [4–5]
 
-The landmark investigator reported a third-generation retired miner’s recollection of his grandfather: “in the open pit days the wagon went by every day with the bodies.” The investigator does not provide a death count or identify that grandfather. The recollection records what a mining family carried forward about the pits. Read it quietly. [4]
+From the public surface circuit, look up at the headframe before looking down. Once work moved underground, getting people and ore between levels depended on someone who spent the shift above them. In the engine house, the hoist operator could see where the cages were by reading two position dials. As the drum wound one cable, the other unwound. In the DNR's account of the engine house, the east and west dials show the cages at opposite ends of the shaft. That's how the mine looks from the hoist operator's chair. Below ground, a miner waiting at a landing had a different view of the same job. [4,6]
 
-Charlemagne Tower’s railroad linked the ore to Two Harbors on Lake Superior. The Two Harbors dossier follows the same journey to the docks. The landmark file gives more than 568,000 long tons shipped and 1,800 men employed at the 1892 peak. These are the file’s figures. A payroll and reporting-period definition were unavailable. [4,6]
+The landmark inventory records a 600-horsepower motor, a 39-foot drum and 3,000 feet of cable. It gives 1,000 feet a minute for hoisting ore and rock. That's an industrial figure, not the speed of today's passenger trip. It explains why the engine house is more than a shed under a tower. A person there had to control a machine doing work at the other end of a long cable, out of sight. The headframe is the part of that job you can see from the yard. The dials show what the operator needed to know when the cage had disappeared down the shaft. [2,4,6]
 
-## 3 · Then / now
+The visitors' train on level 27 makes another part of the old shift easy to miss. DNR says the miners walked the roughly three-quarter-mile drift now covered by the train. They still had to get up into the stope, the place where the ore was taken out. Rock broken there came down to a lower level through an opening called a raise. It could then be moved to the shaft to go up. A person leaving the surface for work and a load of ore leaving the mine were making opposite trips. At the shaft station those trips met. DNR places a miners' lunchroom there too, a room for people in the middle of a route built to move ore. [6]
 
-Then, drills and hoists supplied a railroad and shipping system. Commercial operation ended in 1962. U.S. Steel gave the mine and land to Minnesota in 1963 and DNR dates the first tours to 1965. Today staff use maintained equipment to take seasonal passengers 2,341 feet down, then an underground train approaches the Montana stope, the last working area according to DNR. The 2,500-foot maximum mine depth reported in the historic survey describes a different scope from the tour. [2,4–5]
+Walk back toward the former dry house. The landmark inventory counts 200 lockers there, and DNR describes the building as the place where miners got ready and cleaned up before going home. The drill shop served a different need. A bit worn down against ore had work waiting for it on the surface even after it had stopped being useful below. The engine room, compressor house and dry house tell you where the men and the equipment went at different times in a shift. The tower alone can't tell you any of that. [4,6–7]
 
-## 4 · Surviving features and access
+The people in the photograph were standing in a place where the danger was remembered long afterward. The landmark investigator repeated a retired miner's family account of wagons carrying the dead from the early pits. It is a recollection passed down, not an accident register or a count. Read it beside the inventories of machines and shipments. A family remembered something those inventories don't record. There is no evidence tying a person in the picture to the account. [4–5]
 
-| Historic location or fabric | Lawful physical anchor and boundary |
+Ore raised to the surface still had a long way to go. The railroad took it to Two Harbors on Lake Superior. The federal landmark file records peak shipments in 1892 of more than 568,000 tons and a workforce of about 1,800. Those are the file's figures, not a reconstruction from payrolls. The track visible in the photograph covers a little patch of mine ground. The much longer railroad explains how work done in that pit connected to a lakeshore that a visitor can still stand on. [4–5,7–8]
+
+## 3 · Then and now
+
+Commercial mining ended in 1962. U.S. Steel conveyed the mine and land to Minnesota in 1963, and DNR dates the first public tours to 1965. An ordinary tour now descends **2,341 feet to level 27** and continues by underground train to the Montana stope. That is not the same measure as the federal inventory's maximum mine depth of roughly 2,500 feet. Above ground, there's enough left to follow the two sides of a shift without taking the cage. From the headframe look toward the engine house for the hoist operator's part of the story, then toward the old dry house for where workers started and ended their day. [1–2,4,6–7]
+
+## 4 · What survives and where you can stand
+
+| Place | Visit boundary |
 |---|---|
-| Headframe and surface works over the mine. | **Public exterior.** Drive to the signed DNR Soudan Mine visitor area, 1379 Stuntz Bay Road, then take the short signed surface circuit as posted. View the structures from this circuit. [1–2,5] |
-| Engine and dry house, shop fabric and displays. | **Public interior where DNR has actually opened an exhibit.** Use exterior views by default in the off-season. A building shown on the audio tour is no assurance of an unlocked door. [1–2] |
-| Shaft, level 27 and Montana stope. | **Seasonal public interior with staff and ticket only.** Off-season educational or group arrangements are outside this trip progression. [2] |
-| Pits, inactive workings and operational service space. | **Not accessible in this draft.** The historic description establishes the fabric. The draft uses signed ordinary visitor areas only. [1–2,4] |
+| No. 8 headframe and mine yard | View from the signed public surface circuit where open. |
+| Engine house and dry house | Use exterior views unless the operator has opened an exhibit. A historic use isn't an access guarantee. |
+| Shaft, level 27 and stope | Seasonal access with the DNR tour only. |
+| Pits, service space and older workings | Stay outside fencing and posted closures. The 1890 image is an archival view, not a photo point. |
 
-## 5 · Trip progression
+## 5 · The short visit
 
-Enter at the signed Soudan visitor lot. Start from the surface tour orientation, then follow the open circuit to a headframe view. In the ordinary tour season, the ranger-led descent can follow if tickets and conditions permit. **Story landing — One shaft, two workplaces.** At the public surface headframe view, read the engine and cable description, then the dry-house inventory. When the grounds are unsafe or closed, read from home. [1–5]
+From the visitor area, start at the headframe, then look for the former dry house. At the headframe, compare the accounts of the operator at the dials and the miners who needed a ride back out. Pull up the 1890 picture afterward; it's a way to see how different work was out in the open pit, not a picture of the shaft in front of you. If winter footing or closures make the circuit a bad choice, the DNR virtual tour has the surface and underground views in one place. [1–3,5–6]
 
-## 6 · Gaps and conflicts
+## 6 · Where the dates and records disagree
 
-- **Opening year.** DNR’s tour text counts operation from 1882. The landmark file dates active mining to 1884 and separately records the company incorporation in 1882. The evidence reviewed leaves the precise first extraction date open. [2,4]
-- **First shipment.** MnDOT’s roadside inventory reproduces July 3, 1884 on the northern plaque and July 30, 1884 on the southern commemoration, while its narrative and the landmark file say July 31. The original dispatch log has not been located. Separate this railroad movement from the Lake Superior vessel-loading dates in Two Harbors. [4,6–7]
-- **Off-season interiors and personal records.** Individual exhibit doors still need on-site confirmation. No contemporary shift book, miner letter or accident register was available in this pass. The family recollection is a secondhand quotation in the designation file. [1–5]
+- **Opening:** DNR counts from 1882; federal landmark documentation distinguishes 1882 incorporation from active mining by 1884. No first-extraction day is asserted here. [2,4,7]
+- **First rail shipment:** the MnDOT inventory reproduces conflicting July dates from roadside records. DNR's virtual tour gives July 31, 1884. The year is supported; the first departure day remains unresolved here. [4,6,8]
+- **Photograph:** the holding institution's caption doesn't establish exact pit position or individual names. No camera location is implied. [5]
+- **Access:** the public entrances and ordinary tour season are sourced. Individual exhibit doors and the exact signed visitor-lot pin are not verified. [1–3]
 
-## 7 · Historical photos
+## 7 · First photograph
 
-**Held candidate.** Library of Congress Prints and Photographs Division, Soudan Iron Mine, HAER MN-30, digital lead 092125p. Repository rights advisory gives no known restrictions on U.S. government images and cautions that copied material may be restricted. The full-size image and caption PDF requests to the LOC/CDN returned HTTP 403. Exact photographer, date, item-specific rights, and what the pixels show remain unverified. No adopted image, verified then/now frame or Photo Point. [5]
+**Miners and a car in the pit, Soudan Mine, 1890.** Minnesota Historical Society, public domain; repository display file pf071965.jpg. This is an open-pit view, not a photograph of No. 8 shaft. [5]
 
-## 8 · Optional photo tags
+## 8 · Photo note
 
-Pending field check and QC. No contribution invitation on the ground in this draft. A future voluntary view of the exterior winding structure is eligible for review only from the signed visitor circuit, apart from the accident reading.
+There is no marked camera position for the archival frame. Use it to compare the work, not to match a view from inside the pit.
 
 ## 9 · Sources
 
 1. https://www.dnr.state.mn.us/state-parks/park.html?id=spk00285
 2. https://www.dnr.state.mn.us/state-parks/tours/lake-vermilion-soudan.html
-3. https://www.dnr.state.mn.us/state-parks/hunting.html
+3. https://files.dnr.state.mn.us/maps/state_parks/spk00285.pdf
 4. https://npgallery.nps.gov/NRHP/GetAsset/NHLS/66000905_text
-5. https://loc.gov/pictures/item/mn0139/
-6. https://drive.google.com/file/d/1HKmTB_5o7i8YS6MqQ8u1fhrhEPYQQbPv/view
-7. https://www.dot.state.mn.us/roadsides/historic/files/iforms/SL-SOC-001.pdf
-8. https://npgallery.nps.gov/AssetDetail/NRIS/66000905
+5. https://www.mnhs.org/mnopedia/search/index/place/soudan-mine-tower (Minnesota Historical Society caption, holding location and public-domain statement for “Miners and car in the pit, Tower-Soudan Mine.”)
+6. https://www.dnr.state.mn.us/state-parks/virtual-tours/lake-vermilion/dialup.html
+7. https://loc.gov/pictures/item/mn0139/
+8. https://www.dot.state.mn.us/roadsides/historic/files/iforms/SL-SOC-001.pdf
 
 ## 10 · Locator
 
 | Field | Value |
 |---|---|
 | Stable site name | Soudan Iron Mine |
-| Town | Soudan |
-| Public anchor | Soudan Iron Mine |
+| Town | Soudan, St. Louis County, Minnesota |
+| Public anchor | Signed Soudan Iron Mine visitor area; 1379 Stuntz Bay Road winter entrance; 1302 McKinley Park Road summer entrance |
 | Latitude | |
 | Longitude | |
 | Coordinate source | |
-| Coordinate scope | |
+| Coordinate scope | No verified visitor-lot pin. The archival pit is not the visitor anchor. |
 | National Register reference | 66000905 |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | HAER MN-30 |
+| Archive collection identifier | HAER MN-30; photograph MNHS pf071965.jpg |
 | Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/66000905 |
-| Governing CFR/agency specification | |
 | Official manager/operator | Minnesota Department of Natural Resources |

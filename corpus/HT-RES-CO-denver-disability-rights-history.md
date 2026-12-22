@@ -13,13 +13,11 @@ The library's 2026 winter calendar closes November 26, December 25 and January 1
 **Permanent rule: a historic road or district pin is not a public entrance.**
 
 ## 2. The story
-**Mark Johnson's Denver organizing recollections** appear in Chava Willig Levy's 1988 *A People's History of the Independent Living Movement*, published by the University of Kansas Research and Training Center on Independent Living. Levy explicitly thanks named contributors, including Johnson, for willingly offering their accounts. The Denver section connects Johnson's growing involvement to inaccessible transit and the Atlantis community. This is published participant evidence mediated by an author, not a newly obtained interview or a formal release inspected here. [7]
+Mark Johnson had a van when he moved to Denver in 1981. After an accident took it out of use, he had to depend on the bus. Chava Willig Levy’s 1988 account records what Johnson found: only a fraction of the city’s buses worked for him. A bus that could take him was not much help if he couldn’t count on the next one. [7]
 
-The important issue is not whether someone can overcome an obstacle through extraordinary effort. It is whether the ordinary city is available to them at all. A home without usable transportation does not deliver equal participation. That framing keeps agency with disabled people rather than treating them as beneficiaries of someone else's kindness.
+Denver’s fight over that question had started before Johnson arrived. In July 1978, disabled Denver residents from the Atlantis Community demonstrated at Broadway and Colfax for buses they could board. Johnson’s experience belongs to the organizing that followed, not to the 1978 group. He got to know Atlantis and joined a fight over whether an ordinary trip across town would be available to everyone. [7,9]
 
-A 2026 NPR/CPR report includes interviews with participants and organizers, including **Barry Rosenberg** and **Bobby Simpson**. Simpson describes the historical action as consequential in his own terms: **“It changed lives.”** The report also quotes Brian Macleod's earlier recollection of people recognizing their capacity to effect change. These are attributed public accounts; no private health history, care details, home address or operational protest method is carried into this dossier. [8]
-
-The selected sources distinguish organizing, independent living and public access as connected concerns. They do not support crediting one person or one demonstration with the whole national movement. No present-day legal rights advice or tactical instructions are offered.
+At Central Library, the names on two collections give you a way into the years around that fight. The library announced papers from Laura Hershey and from Wade and Molly Blank in 2014. The collection names tell you where to start; they don’t tell you what’s in every folder or what staff can retrieve on the day. Read them alongside Johnson’s account for a distinction the records make tangible: getting into a building and getting across a city are two different things. [4,7,9]
 
 ## 3. Then / now
 - **1978:** Denver's transit-access campaign is the historical focus documented by the local library and participant reporting. [8,9]
@@ -55,11 +53,9 @@ The strongest moment is recognizing that an accessible entrance is only one link
 - No legal causation claim that one Denver event alone produced the ADA; no current legal compliance audit.
 
 ## 7. Photo record
-Selected image: **none**. Archive image ID selected for reuse: . Photo Point (APPROXIMATE): . Coordinates: .
+**Denver Public Library Central Library, December 9, 2017:** Exterior from the southeast, photographed by McGhiever (own work, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); uncropped, resized to WebP). This is the public research anchor, not the 1978 demonstration, its participants, the archives interior, or an access audit. [2,11]
 
-The NPR/CPR photograph caption prints **WH2129-2022-280**, credited to Denver Public Library/Rocky Mountain News Photograph Collection. That is a provenance lead only; the original repository image and reuse terms were not independently verified. No image is reproduced. [8]
-
-The KU publication carries copyright, and Atlantis reserves rights. Neither an archive's possession nor a publicly displayed photograph grants this product permission to republish a person's image. No staged wheelchair scene, disability simulation, private-client image or documentary still is proposed. [5,7]
+The reported protest image WH2129-2022-280, credited to Denver Public Library/Rocky Mountain News Photograph Collection, remains a separate provenance lead; no eligible item-level reuse terms were verified. [8] No exact Photo Point or visitor entrance is assigned.
 
 ## 8. Candidate finds
 **None. Reflection only.** No timed access challenge, physical obstacle test, scoring, impairment simulation, protest reenactment or identity-based scavenger hunt.
@@ -79,6 +75,8 @@ Optional private reflection: What must work together before a public place is me
 [8] Joseph Shapiro/NPR and Stephanie Wolf/CPR, participant reporting published on CPR April 6, 2026: https://www.cpr.org/2026/04/06/1978-denver-buses-disability-rights-movement/
 [9] DPL, June 30, 2014, holdings announcement: https://history.denverlibrary.org/news/boldly-go-where-everyone-else-has-been
 [10] DPL catalog lead only; full retrieval failed, not substantive inspected evidence: https://catalog.denverlibrary.org/search/title.aspx?cn=1220420&ctx=1.1033.0.0.6&lp=1&pos=1
+
+[11] McGhiever, original photograph of Central Library at 10 W. Fourteenth Ave., item-level identity, date and CC BY 4.0 checked: https://commons.wikimedia.org/wiki/File:Denver_Central_Library_2017.jpg
 
 ## 10. Locator record
 - Stable name: Denver Public Library Central Library, Special Collections & Archives; Denver disability rights research dossier.

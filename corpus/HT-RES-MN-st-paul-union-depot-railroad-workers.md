@@ -1,16 +1,22 @@
-**Trip gate · checked November 20, 2026 Pacific:** Use Union Depot’s ordinary daytime public Main Hall and marked concourse at 214 Fourth Street East, subject to building and event controls. The operator prints building hours of 6 a.m.–10 p.m. daily; Waiting Room ticket language differs across operator pages. No after-hours visit, platform, rental room or yard access. [1–3]
+## 1 · Before you go
+
+Start at 214 Fourth Street East in Saint Paul’s Lowertown. The columned building facing the street is the headhouse, the front door for passengers. On an ordinary day you can read this story in the public Main Hall. When a private event or posted restriction changes circulation, stay on the public side of the signs. The Fourth Street sidewalk is an alternative if weather and conditions allow. No ticketed waiting area, platform or service space is part of this visit. [1–3,6]
 
 ## 2 · Story — The people who met the train
 
-A railroad station could be someone’s first place to ask where to spend the night. Melvin Whitfield Carter Sr. remembered that Black travelers who were unwelcome at most hotels asked redcaps “where they could find a room.” He also remembered luggage, parking cars, cleaning and polishing brass. These are the worker’s recollections as excerpted by Lisa Heinrich, rather than sentences verified against the unabridged oral history. Their range shows why the people in red caps did more than carry a bag from a train. [4–5]
+Melvin Whitfield Carter Sr. carried luggage at Saint Paul’s Union Depot. He also parked cars, cleaned and polished brass. But one of the things Black travelers asked him for was something he couldn’t fetch off a train: a place to sleep. Carter remembered that many hotels would not welcome them. A redcap working his own town could help a stranger make the next move. The encounter happened not because the station offered that service at a window, but because a traveler knew to ask a person who worked there. Carter’s recollection survives in Lisa Heinrich’s published account. [4]
 
-Gloria Ellen Gilbreath Wilson remembered becoming a depot matron. The published excerpt describes the job as cleaning restrooms and helping travelers. The archive’s independently cataloged interview summary says she started at 31, and that her father worked as a redcap here for 41 years. It also connects the family to a home taken for a freeway bridge. The separate Rondo dossier follows that displacement. Here the traveler can attend to the public work her family did inside the station. [4–5]
+The depot was designed to make the formal business of travel easy to find. In the 1920 photograph of the Main Hall, painted signs tell customers where to send a telegram, ask for information or make a telephone call. Long benches fill much of the floor. A traveler could sit while waiting for a connection, then cross to a counter without leaving the room. The photograph doesn’t tell us who got a room in Saint Paul. Carter’s account tells us where a passenger could turn when the answers behind the counters weren’t enough. [4,6–7]
 
-The Main Hall was where passengers bought tickets, looked for a telephone or telegraph and used businesses and services around the perimeter. The register expansion’s research describes three mail elevators in the former parcel-check room east of the Concourse Passage. In the 1920 interior photograph, benches channel people toward service windows and doorways. It makes clear how much waiting stood between reaching the depot and catching a train. Photograph and architectural plan document the room. The worker accounts tell us what happened when a traveler needed help. [6–7]
+Gloria Ellen Gilbreath Wilson knew this place from both sides of a work shift. Her father had been a redcap at the depot for forty-one years, according to the Minnesota Historical Society’s summary of her interview. She began working at the depot at thirty-one as a matron. Besides cleaning restrooms, she remembered helping travelers. Those are not interchangeable jobs, but both meant spending a working day close to people who were a long way from home or only passing through. Look at the scale of the hall, and then imagine keeping a place that size in order for the people who came through it. That’s the work the old architecture can help us see. [4–7]
+
+Wilson grew up in Rondo and spent most of her life within a few blocks there. In the archive’s account of her interview, she also tells how her family lost its home to make way for a bridge over the freeway. The building here and the neighborhood there tell different parts of one person’s story. Here she kept a room open and usable for travelers; at home she knew what it meant to lose the place a family had lived. The oral history doesn’t name an exact parcel for this entry, and the depot isn’t a stand-in for that home. [5]
+
+Down beyond the public rooms, the depot had another working life. The National Register documentation identifies three mail elevators in the space east of the concourse passage; its drawings and descriptions show the connections between the passenger spaces and the train deck. Sending a bag of mail to the right train took a different route from sending a passenger to it. You don’t need to look for the old mail rooms to follow that story. At the headhouse you can see where people entered; the old floor plans let you follow where other things went. [6]
 
 ## 3 · Then / now
 
-Work on the present complex began in 1917, but the railroad continued using parts of the site while construction proceeded. The 2014 boundary-increase documentation places the headhouse in use by 1920 and completion of the entire complex in 1926. The former public interior was restored in 2012 and the depot again serves surface transportation. The public hall is a lawful interpretive anchor; rail operations and booked spaces remain separate. [1,6,8–9]
+Work on the present complex began in 1917, but the railroad continued using parts of the site while construction proceeded. The 2014 boundary-increase documentation places the headhouse in use by 1920 and completion of the entire complex in 1926. When the depot reopened after restoration in 2012, the headhouse once again had a public job. The columns and tall bays in the modern photograph are worth comparing with the 1920 Main Hall photographs, but the photographer was standing outside. The photographs show different parts of the same building. Today, you can come in to wait for a ride or stop for a look on a public visit. Neither the present furnishings nor a restored room by itself can tell you what it was like to work a shift here. For that the station needs Carter’s and Wilson’s words. [1,4–9,13]
 
 ## 4 · Surviving features and access
 
@@ -31,7 +37,9 @@ Read the old Main Hall picture beside the descriptions of ticket and communicati
 - The operator Contact page prints 10 p.m.–6 a.m. for ticket-restricted access to the Waiting Room and seating. The Policies page literally displays 9 p.m.–6 p.m. under this rule, while both print 6 a.m.–10 p.m. as exterior-door building hours. This draft relies on ordinary daytime public Main Hall circulation and posted controls. [1–2]
 - Wilson’s legacy item link returned HTTP 404. The Wilson and Carter records are supported by the archive finding aid and published excerpts, respectively. Full interviews and contemporary personnel and wage records were not read. [4–5,11]
 
-## 7 · Historical photo records
+## 7 · Photographs
+
+**First photo, now.** August Schwerdfeger photographed the Fourth Street face of the restored headhouse on July 26, 2015. Look for the street number 214 on the right side of the main colonnade. It fixes which building you’re seeing; it’s not a record of where Carter stood or where a traveler should cross the street. Photographer’s own work, CC BY 4.0; full frame resized for display. [13]
 
 **Held photograph.** Minnesota Historical Society, Lowertown Redevelopment Corporation corporate records, digitized item 00673-00107, PDF page 2. Printed inscription “ST. PAUL UNION DEPOT. / APR. 3, 1920.” Photographer unprinted. The actual pixels show a row of glazed doorways and service lettering, multiple rows of long benches, two hanging lights and people at the right. It is the same Main Hall identification as the nomination’s historic c. 1920 figure. The archive scan carries a general copyright notice. Original publication history and a verified public-domain or open license basis for this frame were not established. The room has been restored and reconfigured. No exact modern stance or facing was verified and no Photo Point is assigned. [6–7]
 
@@ -53,6 +61,7 @@ No participant photo path pending field check, operator policy and Gene’s auth
 10. https://www.uniondepot.org/plan-your-event/red-cap-room/
 11. https://collections.mnhs.org/cms/display?irn=11119925
 12. https://npgallery.nps.gov/AssetDetail/NRIS/74001040
+13. https://commons.wikimedia.org/wiki/File:Saint_Paul_Union_Depot_-_headhouse_panorama_-_2015-07-26.jpg
 
 ## 10 · Locator
 
@@ -61,10 +70,10 @@ No participant photo path pending field check, operator policy and Gene’s auth
 | Stable site name | Saint Paul Union Depot railroad workers |
 | Town | Saint Paul |
 | Public anchor | Saint Paul Union Depot |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
+| Latitude | 44.94814 |
+| Longitude | -93.08675 |
+| Coordinate source | Photographer’s geotag, rounded [13]; property and address cross-checked with the operator [1] and nomination [6] |
+| Coordinate scope | Approximate Fourth Street frontage reference only. This is the photo vicinity, not a door, crossing, parking, platform or routing point. |
 | National Register reference | 74001040 (original listing) |
 | HMdb marker ID | |
 | Archives West ARK | |

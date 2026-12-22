@@ -11,17 +11,12 @@ An operator historic-sites leaflet printed **11-16** describes daily visitor-cen
 **Release gate:** confirm current operator notices, posted entrance hours and the actual public approach before a field visit. If the center or approach is closed, use the linked archival materials remotely. Do not substitute a riverside trail, nearby private museum, farm driveway or archaeological ground. No floodplain detours around barriers. This draft activates no route.
 
 ## 2. The story
-The strongest artifact here is not the reassuring number on a memorial. It is a handwritten record whose wording is less tidy than the story later built around it.
 
-OHS catalogs **George W. LeBreton's May 2, 1843 meeting record**, **PTD R76I12186**. Its introductory essay identifies the familiar **52–50** as a later historians' estimate. [2] The linked scan's first page was visually inspected: after an initial motion failed and confusion followed, participants divided for a count. The manuscript then says **“a great majority being found in favor of organization”**. It supplies no numerical tally in that passage. This is a transcription of the displayed handwriting, not an assertion about the physical manuscript's chain of custody. [3, p. 1]
+The monument is easy to find. A number in the record is harder to find. In George W. LeBreton's account of the May 2, 1843 meeting, an initial motion failed and the participants then divided to be counted. He wrote that a great majority favored organizing a government. He did not put a numerical tally in that passage. The familiar 52–50 is a later historical estimate. [2, 3]
 
-That difference is the interpretive hinge: evidence for agreement to organize a settler government is not proof of the later precise count, and neither establishes that this vote transferred Oregon to the United States.
+The settlers voted to organize a provisional government. That is not the same as voting Oregon into the United States. Oregon State Parks' historical study makes that distinction, even though the legislation behind the monument made a stronger claim. Read the stone as a record of what later people wanted to remember, and the handwritten page as a record of what a person at the meeting wrote. They are not the same kind of evidence. [3, 4]
 
-OPRD's own historical monograph explicitly corrects the national-origin claim in the legislation funding the monument: the provisional government had no legal connection to the United States. This correction deserves equal prominence with the monument, not a footnote hidden from visitors. [4, p. 6, note 1]
-
-The land's history also does not begin with the people taking that vote. In the Grand Ronde Tribe's newspaper, **Smoke Signals**, staff writer **Nicole Montesano** reports Tribal Elder and Cultural Policy Analyst **Greg Archuleta's** January 15, 2026 presentation. He explains Champoeg through **“place of yampah,”** and describes the Tribe ensuring yampah was included in landscape restoration. The article describes first-food practices continuing today. This is a named Tribal voice published by the Tribe's newspaper, not OPRD speaking for Tribal families. [6]
-
-**Interpretive position:** tell a significant settler-government event without calling the place previously ungoverned, treating Indigenous people as a vanished introduction, or presenting a memorial as a verbatim contemporary record. The restoration story belongs in the present tense. It is not an invitation to locate or harvest plants.
+The place was not waiting for that vote to have a history. In the Grand Ronde Tribe's newspaper, Elder Greg Archuleta explained Champoeg as a “place of yampah” and described the Tribe's work to include the plant in landscape restoration. That account belongs beside the monument story, in the present tense. Look, but don't take plants. [6]
 
 ## 3. Then / now
 - **1843:** the meeting record and later accounts concern provisional political organization. Read the actual wording before repeating the numerical legend. [2–3]

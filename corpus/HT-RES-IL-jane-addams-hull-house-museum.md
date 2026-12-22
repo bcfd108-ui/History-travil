@@ -1,80 +1,71 @@
-**1. Trip gate.** Use the staffed Jane Addams Hull-House Museum at 800 S. Halsted St., Chicago, IL 60607-7017, on the University of Illinois Chicago campus. The museum lists Tuesday–Friday 10 a.m.–4:50 p.m., Saturday–Sunday 10 a.m.–3 p.m., closed Monday, admission always free. Its home page checked this run also lists a Thanksgiving closure, Wednesday November 25 through Saturday November 28 — confirm holiday and seasonal closures before driving, especially in winter. Checked Nov. 21, 2026 Pacific. [1, 2]
+**1. Trip gate.** Start at the Jane Addams Hull-House Museum, 800 S. Halsted Street, Chicago. Admission is free. The museum posts regular hours of Tuesday through Friday, 10 a.m. to 4:50 p.m., and Saturday, 10 a.m. to 3 p.m.; it is closed Sunday and Monday. Its visit page lists a winter closure beginning December 20, 2026. The weekday and date on the listed February 2027 endpoint disagree, so confirm reopening before setting out. [1, 2]
 
-# Jane Addams Hull-House Museum — the Hull-House settlement
-HT-RES-IL-jane-addams-hull-house-museum · Illinois · Draft for independent Dash review
+# Hull-House: What a week's work paid
+HT-RES-IL-jane-addams-hull-house-museum · Illinois
 
 ## 2. Story
 
-The house came first. Charles J. Hull built his Italianate residence in 1856, when Halsted and Polk stood in a fashionable district. Hull died in 1889 and left the house to his cousin and assistant Helen Culver. By then the neighborhood around it had become one of the densest immigrant districts in the fastest-growing city in the world — Czech, German, Greek, Irish, Italian, Polish, and Russian families, and in later decades Mexican and African American communities as well. [2, 3]
+In 1895 Agnes Sinclair Holbrook explained how to read a map of the streets around Hull-House. The colors on one set of maps were for wages. Instead of marking a whole block as poor and moving on, the researchers broke it down into houses and households. On the printed map you can follow the lot lines and watch the colors change from one doorway to the next. Some of the households took in under five dollars a week. Other addresses fell into higher bands. What the colors could not tell you was whether somebody would have enough work the next week to earn the same amount. [3, 4]
 
-On September 18, 1889, Jane Addams and Ellen Gates Starr moved in, with Mary Keyser, who had handled domestic work for the Addams family and became an important liaison with the neighborhood. Culver was the settlement's first supporter. Addams and Starr, college friends who had visited Toynbee Hall in London, set out in Starr's phrase to pursue "the scheme" — to live *with*, not *for*, their neighbors, in solidarity with immigrant communities the museum's history describes as neglected by the city and exploited by capitalism. [2, 4]
+One of the people reading that neighborhood closely was Florence Kelley. In the same book she described a garment trade that sent work out of factories to contractors and to people sewing at home. Her account draws a distinction that matters: the cutting and making of a garment did not all happen under the same roof or at the same standard of wages and hours. A piece of clothing could pass through several hands before it went back to the business selling it. The last person who worked on it might have no direct dealings with that business at all. Kelley and Alzina P. Stevens also wrote about children earning wages. Those chapters sit alongside Holbrook's maps because the pay brought home was only one part of the story. The writers wanted the reader to see who had to work for it. [3]
 
-What they built outgrew the house. Hull-House became, in the museum's words, the country's most influential social settlement, expanding to thirteen buildings offering kindergarten and day care, an employment bureau, an art gallery, libraries, English and citizenship courses, and theater, music, and art classes. The residents around Addams — among them Florence Kelley, Alice Hamilton, and Julia Lathrop in the wider record — championed immigrant rights and public health, worked to end child labor, helped institute juvenile justice, supported unions, built playgrounds, and advocated for public housing. The Social Welfare History Project, drawing on Harvard's library record, credits the Hull-House circle with launching the Immigrants' Protective League and the Juvenile Protective Association work behind the first juvenile court in the United States, and with protective legislation for women and children, child-labor regulation, and compulsory-education laws. Addams, a founder in the national child-labor and peace movements, became in 1931 the first American woman to receive the Nobel Peace Prize. She died in 1935. [2, 4, 6, 8]
+That work began in a house built for a very different Chicago. Charles J. Hull's brick residence went up in 1856, when this part of the city was an attractive address for people with money. By 1889 the surrounding streets held densely settled immigrant neighborhoods. Helen Culver, Hull's cousin and heir, made the house available to Jane Addams and Ellen Gates Starr. Mary Keyser came with them. She had done domestic work for the Addams family; the museum credits her with helping connect the settlement to the people around it. The account of who opened the house makes more sense when Keyser stays in it. The work was not simply having ideas about what the neighborhood needed. Someone had to know the neighbors. [5, 6]
 
-The ending of the complex is part of the record, not an epilogue. In 1963, despite resistance from neighborhood residents and activists across the nation, the City of Chicago demolished most of the Hull-House settlement and the surrounding neighborhood for Mayor Richard J. Daley's urban-renewal project, including the construction of the University of Illinois Chicago. Two buildings survived. The Hull-House Association itself continued elsewhere and ceased operations in January 2012; the surviving house and dining hall are the museum. [2, 3]
+The settlement grew to thirteen buildings. Children could spend part of their day in kindergarten or day care. Adults came for classes, work referrals and activities of their own. There was theater and music as well as organizing about labor conditions and public health. The work did not follow one pattern. A child had a place to go while a parent worked. A resident could also spend time following a local problem beyond the front door, into workplaces, courts or city government. The maps show that second kind of work: people putting what they had learned down on paper where it could be read, argued with and used. They are not a census of every family who came to Hull-House. [3, 5, 7]
 
-**Lore, labeled as lore.** Hull-House carries two famous tellings, and both are documented as tellings. Addams herself recorded the first: earlier tenants held the house to be haunted by Mrs. Hull, and left a pitcher of water at the stairs in the belief a spirit could not cross it — a custom Addams reported in *Twenty Years at Hull-House* (1910). The second is the Devil Baby: in 1913 crowds came to the door demanding to see a deformed child they believed Addams had locked in the attic. No such child existed; Addams and her staff said so at the time, and in her October 1916 essay "The Devil Baby at Hull-House" she recorded the versions visitors brought and read the legend as a vehicle through which older women spoke about bereavement, abuse, and children they could not protect. The documented record is the crowd, the denial, and Addams's analysis — the child is lore. [7]
+A good place to think about the difference between the institution and the house is the Residents' Dining Hall. Built in 1907, it gave people who lived at the settlement somewhere to eat together. The museum describes those meals as occasions when residents could talk through ideas and decide what to do about them. The house and the hall were only two parts of the settlement. When most of the complex and the surrounding neighborhood were cleared for university construction in 1963, over local and national opposition, those were the two buildings that survived. The hall had to be moved and realigned. The rest of the settlement did not follow it. [2, 5, 6]
+
+Today you can still put the address on a map and walk up to a house that Addams, Starr and Keyser knew. The streets Holbrook mapped are harder to recover. The wage map and the surviving buildings tell different halves of the story: where people once made a living, and what Chicago decided to keep. [3–6]
 
 ## 3. Then and now
 
-**Historic location.** The Hull-House complex at its peak covered thirteen buildings on the Near West Side around Halsted and Polk. That neighborhood fabric was largely demolished in 1963 for the UIC campus. [2, 3]
+The settlement spread around Halsted and Polk. Its visitors worked, lived and met across a larger campus than the current museum parcel. Most of the complex is gone. Today's public anchor is the museum at 800 S. Halsted, not the entire former neighborhood. The restored Hull Home retains the house site, with the exterior read closer to the nineteenth-century residence than to the full settlement at its busiest. The surviving dining hall is real settlement fabric, but it no longer stands in exactly its earlier position. [2, 5, 6]
 
-**Lawful physical anchor.** Jane Addams Hull-House Museum, 800 S. Halsted St., Chicago — the surviving Hull Home (a National Historic Landmark) and the Residents' Dining Hall, joined on a small parcel at the eastern edge of the UIC campus. The nomination records that the dining hall, the only one of twelve additional settlement structures preserved, was moved from its original position and realigned to fit the parcel, and that the house exterior was restored toward its ca. 1856 appearance while the interior was restored toward its post-1890 settlement appearance. Read the survival itself — two buildings of thirteen, inside a university that replaced a neighborhood — as part of the exhibit ground. [1, 3]
+## 4. What you can see
 
-## 4. Surviving features and access
+- **Hull Home:** The operator opens the first floor to wheelchair users through the west entrance. The Halsted Street entrance has stairs. The house's second floor is not elevator-accessible. [2]
+- **Residents' Dining Hall:** The museum lists an accessible north entrance and an elevator in this building. It is not an elevator to the second floor of the Hull Home. [2]
+- **Streets and buildings no longer there:** Compare the old maps and photographs with the campus. Do not look for thirteen intact buildings or treat every building next to the museum as original settlement ground. [3, 5, 6]
 
-| Feature | Access class | Evidence |
-|---|---|---|
-| Hull Home (1856) | Staffed museum interior, free admission | Museum occupies the Hull Home, a National Historic Landmark, at 800 S. Halsted St.; hours and free admission per operator pages checked this run. [1, 2] |
-| Residents' Dining Hall | Staffed museum interior | Museum's second surviving building; nomination records it was moved and realigned when the campus was built. [2, 3] |
-| The other eleven settlement buildings and the surrounding immigrant neighborhood | Documentary ground — demolished 1963 | Museum history records the 1963 demolition for urban renewal and UIC construction despite organized resistance. [2] |
-| UIC campus setting | Public campus ground around the museum parcel | The museum is part of UIC's College of Architecture, Design, and the Arts. [2] |
+## 5. Where to look
 
-## 5. Public progression
+Start with the house and notice how much had to happen at a domestic address before it grew into a campus. Then take a minute in the courtyard or at the dining hall. Compare the scale of those two surviving buildings with the lot-by-lot detail on a wage map. The distance between one marked doorway and the next is part of what Holbrook's printed record preserves. A visitor doesn't have to locate the former doorway to make that comparison. [2–6]
 
-Enter through the Hull Home and take the rooms in order: the 1856 house first as a house, then as a workplace — kindergarten, employment bureau, classes, and campaigns all ran from domestic-scale rooms. Cross to the Dining Hall, the settlement's communal table, moved to survive. **Strongest story moment · Two buildings of thirteen.** The settlement that taught a city how to care for its newcomers could not save its own street; what stands is both the achievement and the loss, in the same small parcel. Keep the lore in its place at the end of the visit: the pitcher of water and the Devil Baby crowds are evidence about the neighborhood's fears and hopes, told and labeled as Addams herself told them. [1–3, 7]
+## 6. What the record cannot tell us
 
-## 6. Gaps and conflicts
+- Weekly wage bands are reported categories, not annual household income or a reliable description of employment through every season. A map color does not identify the people pictured in an unrelated photograph. [3, 4]
+- A house still standing and a hall moved to survive do not preserve the blocks as they looked before the 1963 demolition. The exact household locations are historical map evidence, not present-day visitor pins. [3, 5, 6]
+- The operator prints the end of its winter closure as Saturday, February 26, 2027; February 26 is a Friday. No corrected reopening day is confirmed. [2]
 
-- Hours variance in older and third-party listings: earlier UIC and directory listings gave Tue.–Fri. 10–4 and Sun. noon–4, closed Saturday. The museum's current home and history pages checked this run give Tue.–Fri. 10 a.m.–4:50 p.m., Sat.–Sun. 10 a.m.–3 p.m., closed Monday. This dossier follows the current operator pages; confirm before a weekend visit. [1, 2]
-- Closure dates print as the operator gives them: the banner checked this run reads "closed for Thanksgiving from Wednesday, November 25th through Saturday, November 28th" without a year on the banner itself. A longer winter closure has appeared in third-party listings but was not confirmed on an operator page this run, so no winter-closure dates are stated here — check the operator before winter travel. [1]
-- The nomination's physical description is candid that the restored house "bears no resemblance to the settlement house which Jane Addams built" as a complex — it is a rebuilt version of the 1856 Hull mansion with a settlement-period interior. Visitors should not read the exterior as the thirteen-building settlement. [3]
-- Founding-date precision: the settlement's move-in is given as September 18, 1889 in the National Archives Addams Papers record and the wider record; the museum's own history page gives the year only. The specific date is carried here on the Archives record. [2, 5]
-- Guided-tour times were not verified on an operator page this run and are not promised here; self-guided visiting within posted hours is the verified offer. [1]
+## 7. Photographs
 
-## 7. Historical photo records
+The proposed first photograph shows the surviving Hull Home behind its fence in September 2012. The sign identifies the house. Yvphotos uploaded the photo as their own work under CC BY-SA 3.0. It is a photograph of the museum building, not of the vanished settlement complex. The museum's 1910 collection image (0000_0001_0154_R) shows earlier street frontage; it remains a reference, not a reusable image in this packet. [5, 8]
 
-**Inspected anchor frame held, none adopted.** Museum Our History page, image captioned *Exterior of the Hull-House settlement from the corner of Halsted and Polk Street, 1910. Hull-House Photograph Collection, 0000_0001_0154_R* — a black-and-white view of two large brick settlement buildings with vintage cars at the curb, showing complex fabric that no longer survives. Inspected on the operator page this run. The collection identifier is printed with the image by the museum; no open rights statement was shown there, and no image is reproduced here. No present-day aligned view from the same Halsted-and-Polk stance was inspected this run. No Photo Point. [2]
+## 8. Optional observation
 
-## 8. Optional photo-tag observations
-
-Quiet witness only. Reading and planning are free and available without an account, location sharing or contribution.
+Look for the fence and the paired porch columns. They give you a point of comparison with the modern photograph without needing to recreate its camera angle.
 
 ## 9. Sources
 
-1. https://hullhouse.uic.edu/
-2. https://hullhouse.uic.edu/about/our-history/
-3. http://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000315.pdf
-4. https://www.nps.gov/places/hull-house.htm
-5. https://www.archives.gov/nhprc/projects/catalog/jane-addams
-6. https://socialwelfare.library.vcu.edu/settlement-houses/addams-jane/
-7. https://janeaddams.ramapo.edu/2015/10/
-8. https://postalmuseum.si.edu/exhibition/women-on-stamps-part-2-health-saving-lives-health-and-social-reform/jane-addams
+1. [Jane Addams Hull-House Museum: regular hours](https://hullhouse.uic.edu/)
+2. [Museum visit and accessibility information](https://hullhouse.uic.edu/visit/plan-your-visit/)
+3. [Hull-House Maps and Papers, 1895, Library of Congress](https://www.loc.gov/item/04003818/). Holbrook's Map Notes and Comments; Kelley's The Sweating-System; Kelley and Stevens's Wage-Earning Children.
+4. [Chicago History Museum and Newberry Library, Hull House Map (Wages)](https://www.encyclopedia.chicagohistory.org/pages/10871.html)
+5. [UIC museum history and historical photographs](https://hullhouse.uic.edu/about/our-history/)
+6. [National Register nomination, 66000315](https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000315.pdf) and [City of Chicago landmark record](https://webapps1.chicago.gov/landmarksweb/web/landmarkdetails.htm?lanId=1329)
+7. [National Park Service, Hull House](https://www.nps.gov/places/hull-house.htm)
+8. [Yvphotos, photograph and license](https://commons.wikimedia.org/wiki/File:Jane_Addams_Hull_House.JPG)
+9. [OpenStreetMap museum footprint 148902944](https://www.openstreetmap.org/way/148902944) and [mapped museum-area point](https://mapcarta.com/22141170)
 
 ## 10. Locator
 
 | Field | Value |
 |---|---|
-| Stable site name | Jane Addams Hull-House Museum (Hull-House) |
-| Town | Chicago |
-| Public anchor | Jane Addams Hull-House Museum, 800 S. Halsted St., Chicago, IL 60607-7017 |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source and scope |  |
-| National Register reference | 66000315, Jane Addams' Hull-House [3] |
-| HMdb marker ID |  |
-| Archives West ARK |  |
-| Archive collection identifier | Hull-House Photograph Collection (museum), image 0000_0001_0154_R inspected [2] |
-| Official register listing URL | http://npgallery.nps.gov/pdfhost/docs/NRHP/Text/66000315.pdf |
-| CFR or agency specification | National Historic Landmark designated June 23, 1965; listed in the National Register Oct. 15, 1966 [3, 4] |
-| Official manager or operator | University of Illinois Chicago, College of Architecture, Design, and the Arts [2] |
+| Public anchor | Jane Addams Hull-House Museum, 800 S. Halsted St., Chicago, Cook County, Illinois |
+| Latitude | 41.87165 approximate |
+| Longitude | -87.64740 approximate |
+| Coordinate basis | Mapped museum area, OpenStreetMap footprint 148902944, likely centered on the house. Not an entrance, historic settlement boundary or survey. Museum and City confirm the address. [2, 6, 9] |
+| Official operator | University of Illinois Chicago |
+| Register reference | 66000315 |
+| Historic museum image | 0000_0001_0154_R; rights not verified for reuse |
+| Directions or hunt changes | None |

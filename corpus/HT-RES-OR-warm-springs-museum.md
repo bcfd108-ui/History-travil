@@ -18,13 +18,11 @@ Use the signed public museum entrance in daylight and allow for the lunch closur
 
 ## 2. The story
 
-In a 2023 published interview, **Elizabeth Woody**, the museum's executive director, responds to a young visitor recognizing things from his own family experience in the exhibits. For her, that recognition demonstrated authenticity. Later she explains that Tribal members helped shape the building's design, rather than merely providing objects to fill someone else's museum. Her concise description of the collections is the strongest moment: **“These are living objects, they’re not things that are static.”** [4]
+A young visitor recognized things in the museum that he knew from his own family. In a 2023 interview, executive director Elizabeth Woody said that recognition mattered to her. “These are living objects, they’re not things that are static,” she explained. The published transcript is the source for her words. She was talking about how a community cares for what it has made and kept, not inviting visitors to handle the collection. [4]
 
-This is Woody's named first-person interview in OPB's published transcript, which OPB labels computer-generated and volunteer-edited. The transcript was read; the audio was not independently heard. The passage concerns community care and conservation. It does not authorize visitors to handle objects.
+Tribal members helped shape the building itself. This wasn't a case of bringing objects in to fill a room somebody else had designed. The museum came out of an effort to keep material culture in the community, after objects had gone to collectors and other institutions. [4, 7]
 
-The story continues in work being made now. The museum lists the **33rd Annual Warm Springs Tribal Member and Youth Exhibit**, November 18, 2026–February 20, 2027. This is the current published exhibition window, not independent confirmation of every installed work or of yesterday's reception having occurred. [1]
-
-A separate museum newsletter records a September 2026 poetry program. Woody describes inviting young Warm Springs people to reflect on heritage and becoming through **Joy Harjo's** work. Harjo is identified as **Muscogee Nation**, a visiting artist, not a member of one of the three Warm Springs Tribes. The event is past, not an invitation to enter the youth center now. [5]
+The work continues. The museum lists its 33rd Annual Warm Springs Tribal Member and Youth Exhibit through February 20, 2027. It also recorded a September program where Woody invited young people to reflect on their own heritage through the writing of Joy Harjo, a visiting Muscogee Nation artist. These are different ways the museum makes room for people to recognize themselves and make something of their own. [1, 5]
 
 ## 3. Then / now
 

@@ -16,15 +16,13 @@ The Friends' special-group guidance allows consideration outside the normal seas
 
 ## 2. The story
 
-The surviving shelves are impressive, but a short letter makes the place human. In a translated document posted by the Friends, **Liang Yu-shou** writes to **Lung On in John Day** about **Kwang-jin**, then under investigation at the port of Sumas. The typed heading gives a **May 1, 1906 postmark**. The writer asks Lung On to seek another examination and arrange legal help if needed: **“Do not let him be sent back to China.”** [4]
+A letter with a May 1, 1906, postmark asked Lung On for help. A man named Kwang-jin was under investigation at the port of Sumas. The writer hoped Lung On could seek another examination and find legal help if needed: “Do not let him be sent back to China.” The English translation gives the writer's name as Liang Yu-shou; the Friends' link says Liang Lu-shou. We don't know how Lung On answered or what happened to Kwang-jin. [4, 5]
 
-That is a named primary voice in a published translation, not an imagined scene. The scanned English page was rendered and visually read. The original Chinese manuscript and translator's identity were not available on that page. The Friends' link labels the writer **Liang Lu-shou**, whereas the translation reads **Liang Yu-shou**; preserve the discrepancy. No outcome for Kwang-jin was established. [4,5]
+Think about where that letter was going. In John Day, Ing “Doc” Hay and Lung On used this little stone building as a store, a place to seek care and a home. People slept, ate and did business here. A letter sent across the region to someone who might help shows another job the address could do. [1, 4]
 
-The letter suggests an interpretive question: what did it mean to have someone in a small Oregon town who could help navigate language, distance and threatened separation? It does not prove Lung On took the requested action. It does show a correspondent turning to him for help, beyond an ordinary purchase.
+People also went to Lung On when they needed a job or hadn't been paid for one. The [landmark nomination, page 26](https://npgallery.nps.gov/NRHP/GetAsset/NHLS/73001575_text#page=26) describes him finding work for Chinese laborers in mines, logging camps, ranches and restaurants. In some disputes over unpaid wages, he vouched for workers in court and backed them financially. The record doesn't say whether he charged for finding work. That is a different kind of help from what the 1906 letter asked for, and it shows why someone might know the store's address without ever having bought anything there.
 
-State Parks describes Kam Wah Chung as a clinic, store, residence and community center associated with **Ing “Doc” Hay and Lung On**. Sleeping, eating, trading and seeking care occupied the same small building. Those overlapping uses give this stop its character: Chinese Oregon as lived daily, not a decorative Chinatown backdrop. [1]
-
-Lung On was also engaged with contemporary technology. A 1927 Oregon Historical Society photograph shows him with a sedan offered for sale. The car interrupts any assumption that the residents were frozen in a timeless frontier past. [6]
+The shelves can make the building feel sealed in one moment, but a 1927 photograph from the Oregon Historical Society shows Lung On with a sedan he was offering for sale. He was doing business in the world changing around him. The store preserves the evidence of that life; the separate interpretive center helps explain it. They aren't the same building. [1, 6, 7]
 
 ## 3. Then / now
 

@@ -1,16 +1,14 @@
-**1. Trip gate — Drive up to city-listed Big Well Park, 315 S Sycamore, Greensburg, for the public park exterior only. Museum entry, shaft stairs and holiday hours require operator confirmation. Stay outside any closed area, and read remotely during ice or unsafe weather. City park and museum sources checked November 19, 2026. [1–3]**
+**1. Trip gate — Drive up to city-listed Big Well Park, 315 S Sycamore, Greensburg, for the public park exterior only. Museum entry, shaft stairs and holiday hours require operator confirmation. Stay outside any closed area, and read remotely during ice or unsafe weather. Use current city postings on arrival; no dated holiday opening is promised. [1–3]**
 
 # Greensburg Big Well — Who lined the shaft
 
 ## 2. The story
 
-**The town needed more than drinking water.** The original registration statement describes a waterworks to serve households, fire protection and the railroad. It records the first Santa Fe train arriving June 23, 1887 and a July 18 franchise to the Greensburg Water Supply and Hydraulic Company. The well opened a larger question in a fast-growing town: who could finance a reliable supply, and who would undertake the labor? The original ordinance was cited in the nomination’s narrative. Its signed text was not inspected here. [4,5]
+The carpenter came back to Greensburg in 1960. Harry F. Hall was in his nineties, and by then people had been telling the story of the well for decades. In one version, the men built a ring of stone at the surface and lowered it as they dug. Hall, who had supervised the carpentry, remembered it the other way round. In the National Register nomination’s account of his return, timber held back the earth while the men worked, and the stone lining rose from below. The nomination preserves Hall’s recollection, not his original interview. It is the recollection of someone who had a specific job on the ground, not proof that every detail of the work is known. [4]
 
-**A date for the shovel and a date for the system.** The nomination dates the first work to August 9, 1887 and official city acceptance to March 14, 1888. Its reading of contemporary newspapers reports 25 to 30 men at the site. Chief engineer J. H. Rhodes supervised the project. J. W. Wheeler directed digging and walling, and railroad foreman Harry F. Hall supervised carpentry. The period articles listed by the nomination were not read as scans. The credential belongs to the nomination’s attributed evidence. [4]
+The well began with a problem the young city could not pay to solve alone. Households needed water, so did the people responsible for putting out fires, and the railroad had just arrived. In July 1887 the council granted a franchise to a water company formed with railroad backing. Work started in August. The nomination, drawing on local newspapers, puts 25 to 30 men at the site. It names engineer J. H. Rhodes, J. W. Wheeler in charge of digging and stonework, and Hall overseeing carpentry. We do not have the payroll, the signed franchise or a list of the people who moved the earth. The records tell us enough to know this was not one person’s feat. The town accepted the waterworks the following March. [4,5]
 
-**The carpenter returned.** The nomination says Hall revisited Greensburg on August 22, 1960, when he was in his nineties. A local story said that workers constructed the casing at ground level and lowered it as a unit. In the nomination’s summary, Hall recalled temporary timber cribbing during excavation and the stone wall being laid “from the bottom up.” Those words are the nomination writer’s phrasing. Hall’s original interview or contemporaneous notes were not retrieved. The difference changes what the visible masonry can teach about the construction sequence. [4]
-
-**A shaft through two civic lives.** The shaft supplied public water. The city says it was used for that purpose until 1932 and opened as a visitor attraction in 1939. The shaft survived the 2007 tornado. Local visitor information dates opening of the present museum to May 26, 2012. The modern building frames both the well story and later rebuilding. The masonry and the museum envelope have different dates and evidentiary roles. [2,3,5,6]
+The building you see at the park came after the 2007 tornado. The shaft that survived is under that building; the photograph taken in 2013 shows the new museum from outside, not the stone lining or the digging crew. The city says the well stopped supplying public water in 1932 and opened as an attraction in 1939. From the park, think back to Hall. Before there was a place to look down into the well, there were people working at the bottom who needed the walls to stay where they were. [2–6,9]
 
 ## 3. Then / now
 
@@ -42,16 +40,9 @@
 
 ## 7. Photo record
 
-- **Greensburg Well registration photographs**, National Park Service asset 72000507. Use as historical documentation of an earlier visit structure only. The later museum changes the exterior reference points. No matched modern frame verified. [4,7]
-- **Modern Big Well photograph by David Sachs**, Society of Architectural Historians. Use as context for the replacement building. No authenticated work-period shot linking the named diggers, the stone placement and stable public vantage was located. No Photo Point. [6]
+**First photo proposed:** Michael Adams photographed the current museum building on June 7, 2013; the original shows the circular exterior and Greensburg water tower. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); resized and converted to WebP, no crop. This shows the replacement building, not the shaft, the earlier shelter, the 2007 destruction or the original construction. No Photo Point or camera stance offered. [9]
 
-### Photo-adoption record
-
-| Repository and exact item | Rights basis | Visual evidence | Public credit |
-|---|---|---|---|
-| NPS NPGallery, Greensburg Well NR 72000507, photo packet 9d7cf304-4b77-4e92-a677-e555ae0d3728, first image/form pair. [8] | Unverified. The state staff attribution supplies no open-use basis by itself. | Form attributes the 1971 photograph to Kansas State Historical Society Staff. Page rendering was requested, but the return did not expose inspectable pixels here. | Held. Proposed attribution only, Kansas State Historical Society Staff, 1971, NPS NPGallery, Greensburg Well NR 72000507, first photograph. |
-| NPS NPGallery, same photo packet, second image/form pair. [8] | Unverified. | Form attributes a 1962 view looking up the well to the Kansas Centennial Commission. Pixels were unavailable in the rendered return. | Held. Proposed attribution only, Kansas Centennial Commission, 1962, NPS NPGallery, Greensburg Well NR 72000507, second photograph. |
-| Society of Architectural Historians, KS-01-097-0031, David Sachs image. [6] | Unverified for reuse. | Publication caption only in this research record. No verified paired camera viewpoint. | Held. Date and open rights unverified. |
+The registration packet’s 1962 shaft photograph and 1971 exterior remain historical reference leads only. Neither is reused; their item rights and a valid paired viewpoint have not been established. [7,8]
 
 ## 8. Optional photo-tag observations
 
@@ -67,6 +58,8 @@ No photo tag offered. Any future exterior feature would need a human field check
 6. https://sah-archipedia.org/buildings/KS-01-097-0031
 7. https://npgallery.nps.gov/AssetDetail/NRIS/72000507
 8. https://npgallery.nps.gov/GetAsset/9d7cf304-4b77-4e92-a677-e555ae0d3728
+
+9. https://commons.wikimedia.org/wiki/File:New_Big_Well_Museum.jpg — Michael Adams, June 7, 2013, original exterior photograph and item-level license.
 
 ## 10. Locator record
 

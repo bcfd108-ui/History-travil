@@ -1,47 +1,60 @@
-**1. Trip gate.** Use the public Wings of Honor Museum, 70 Beacon Road, Mon–Sat 9 a.m.–5 p.m. Closed Sundays and the operator’s listed holidays, including Thanksgiving, Christmas Eve and Day and New Year’s Day. Use the signed landside entrance in passable weather, or read remotely if access closes. Checked Nov. 20, 2026 Pacific. [1]
+**1. Trip gate.** Start at the public Wings of Honor Museum, 70 Beacon Road, Walnut Ridge. The museum lists Monday–Saturday, 9 a.m.–5 p.m., and closes Sunday, New Year's Day, Easter, Thanksgiving, Christmas Eve and Christmas Day. Rechecked December 11, 2026 Pacific. Keep to the public museum entrance and visitor space; the operating airport is not part of the walk. [1]
 
 # Walnut Ridge Army Air Field and Wings of Honor Museum
-HT-RES-AR-walnut-ridge-rail-and-airfield-workers · Arkansas OP05 · Draft for independent Dash review
+HT-RES-AR-walnut-ridge-rail-and-airfield-workers · Arkansas
 
 ## 2. Story
 
-James T. Kenny had made a couple of night landings with his instructor before being sent out on his own. In his February 11, 1995, Rutgers oral history, he put the scene at Walnut Ridge. As he turned to line up, “right over top of me about ten feet was this airplane.” He remembered that the other aircraft had lost electrical power and could not contact the tower. After the near miss, a voice on the radio indicated someone was flying in a section he should not have been in. Kenny suspected it was him. His interview describes the work of an individual student and his own response to a demanding training system. It supplies no incident report or second account. [2, printed p. 16]
+James T. Kenny remembered stepping down from an Army truck at Walnut Ridge and going straight into the mud. He was sitting at the end of the truck and was the first to jump. The top of the ground looked dusty; what lay beneath caught him by surprise. More than fifty years later he told the Rutgers interviewers that he thought there had been a train before that truck ride, but he didn't remember where they had let him off. That is as far as his account will take us. It gets him onto the airfield, not onto a particular railroad platform. [2, printed p. 20]
 
-Kenny also recalled reaching the field in an Army truck and stepping down into mud. He thought the earlier part of that trip had been by train and could not remember where he was let off. Rail and road helped move him into a substantial new institution. The commercial district nomination documents the railroad’s role in shaping the town and separately describes the federal airfield as a second expansion. Its plans provided for barracks and services as well as runways. Its aerial illustration shows the field’s new layout within farmland. A traveler can follow that transformation in the documents while keeping the working transportation systems outside the visit. [2–4]
+The mud wasn't just Kenny's bad luck. The field's published history describes an institution that had started taking people before much of its infrastructure was ready. Construction began in June 1942. When key personnel arrived in August, headquarters was temporarily set up in a motor company's building in town. Some newly arrived troops went to a former Civilian Conservation Corps camp near Pocahontas because there wasn't room for them at the airfield. The camp's infirmary also served as the temporary station hospital. Headquarters and the hospital moved out to the field at different times as the necessary buildings became available. [4, 7]
 
-The museum describes Walnut Ridge as a basic flying school using the Vultee BT-13, with graduates proceeding to advanced schools. A student had to learn a sequence of procedures and take account of other aircraft, instructors, mechanics and controllers. The remembered clearance and the aircraft Kenny described without lights give a human scale to the organizational chart. No aircraft displayed today is identified as the one in his account. [1–3]
+The schedule kept moving whether the carpenters were done or not. Early buildings had wooden frames and little between their occupants and the weather. The field history describes dust and mud before sidewalks, and wooden walks that didn't always stay put in the rain. It describes open barracks with folding cots, coal heaters and no plumbing in the barracks themselves. These are details from the field record, not a reconstruction of Kenny's room. They tell you what it took to live at a new flying school while it was still a building site. [7]
+
+Walnut Ridge was not yet the place where a cadet got his wings. It was basic school, between the first lessons and advanced training. The museum identifies the Vultee BT-13 as a trainer used there. A cadet had to become competent enough on one kind of assignment to move on to the next. The base history records the work on the other side of the cockpit: as the apron, night lighting and auxiliary fields came into use, the school could do more with the time and equipment it had. By adding Link Trainers it also made more practice time available without relying on an aircraft for every lesson. [3, 7]
+
+Kenny's first night solo is the part of the interview where you feel the school at work. He had made a couple of landings with his instructor and been told to go ahead alone. Cleared for takeoff, he was turning to line up on the runway when another plane passed over him. In his account its electrical system had failed: no lights to make it visible and no way for the pilot to reach the tower. He estimated the separation years later. There is no incident report in this dossier to confirm the distance or identify the pilots and aircraft beyond Kenny himself. [2, printed p. 16]
+
+The next thing he remembered was being in the wrong section of their assigned night flying pattern. Someone called over the radio that a plane was in a section it shouldn't be in. Kenny understood afterward that it was him; he couldn't say which section he had flown into. He came in when he was told to. The order of those memories matters: the aircraft over the runway, then the lost place in the pattern. It wasn't another student flying over him during the radio call. Nor is the memory evidence that the tower had seen the incoming aircraft and simply ignored it. [2, printed p. 16]
+
+There are other signs of the work in the local chronology. In November 1942 it records a civilian aircraft mechanic, Boyce J. Durrett Jr., injured in a separate aircraft accident. There is no evidence connecting him with Kenny's night or with the electrical failure Kenny remembered. What the entry does give us is a name for a worker usually hidden in a broad account of a pilot school. The trainees and instructors weren't the only people working around those airplanes. The same chronology lists the opening of a post office and a hospital mess as separate milestones. The place had to be supplied, fed and staffed as well as flown. [6]
+
+Kenny remembered a different side of Arkansas, too. At Christmas, after going to church with other men, he remembered being invited to dinner by a couple. He did not name the couple or give an address. The scene belongs alongside the mud, not in place of it: a man could remember a miserable arrival at a military post and, in the same interview, remember people making room for him at Christmas. [2, printed p. 20]
 
 ## 3. Then and now
 
-**Historic location.** The wartime airfield was built outside the town. The modern museum provides a public approach on the landside of the present airport area. The commercial district is a distinct historic registration. Kenny’s arrival platform, exact runway and night training position are unresolved. [1–5]
+The commercial district nomination tells a railroad story downtown and a wartime expansion story outside town. Its airfield illustration shows the runways and surrounding ground during construction. These are two scales of the same area's history, not two stops within the museum grounds. The downtown nomination cannot put Kenny on the depot platform, and the airfield illustration doesn't tell a visitor where to stand today. [2, 4, 5]
 
-**Lawful physical anchor.** Wings of Honor Museum, 70 Beacon Road, Walnut Ridge. Drive to the signed public museum approach and take the short walk to the entrance during public hours. Keep airport fencing, equipment yards, ramps and runways outside the visit. The downtown rail corridor and platforms remain outside this dossier’s progression. [1, 4, 5]
+Today the Wings of Honor Museum is a way to see that aviation history without entering a working airfield. The museum says it began in 1999 as the Walnut Ridge Army Flying School Museum and now also interprets what the place was used for after the basic school. Read the airfield story as one use of the ground, not as the whole life of the airport. The public anchor for this entry is the museum, not an old runway, active ramp or modern departure gate. [1, 8]
 
 ## 4. Surviving features and access
 
-| Feature | Access class | Evidence |
+| Feature | Access class | What it can show |
 |---|---|---|
-| Wings of Honor Museum | Staffed public interior | Operator interpretation and aircraft exhibits. [1, 3] |
-| Museum door and approach | Signed landside exterior during visit | The end of the public approach is the visitor entrance. [1] |
-| Airfield layout and rail corridor | Operating transport and documentary ground | Surviving alignments and changed features can be read in the nomination. [4, 5] |
+| Wings of Honor Museum | Public museum during posted hours [1] | The local interpretation of training and later airfield uses. |
+| Museum exterior | Public visitor approach when open [1] | The museum's identity; a modern building photograph does not locate a wartime event. |
+| Wartime airfield layout | Documentary comparison [4, 7] | The scale of construction. The active airport remains outside the visit. |
+| Downtown railroad corridor | Separate historical context [4, 5] | The town's earlier transportation story. No platform stop or link to Kenny is proposed here. |
 
 ## 5. Public progression
 
-Arrive at the landside museum entrance. Begin with the training exhibits and read the distinctions between basic and advanced flying. Use the surviving 1942 aerial reproduction as document context when available, then read Kenny’s transcribed interview. **Strongest story moment · A voice on the radio.** From the gallery, consider how a student who had lost track of his assigned section heard the tower trying to put the pattern back in order. [1–4]
+Begin at the museum. The operator maintains exhibits about the basic flying school and identifies examples of the kind of Vultee trainer associated with it. Look at the trainer as a workplace: which things the people in and around the aircraft had to see, and which things they could only learn over the radio. Then read Kenny's night story. The museum airplane and the airplane in his memory are not identified as the same. If the museum is closed, the oral history and nomination make a complete desk visit. Nothing in this story calls for walking toward the airport fence or down a rail platform. [1–4]
 
 ## 6. Gaps and conflicts
 
-- The nomination, repeated by the museum chronology, places activation in August 1942 and the first arrival of trainees in October 1942. The museum’s Cadet Training page puts the basic school start in October 1943. A signed class-start or station record is needed to reconcile the year. [3, 4, 6]
-- The interview’s remembered clearance, approximate separation and darkness are retrospective. A corroborating incident report, class roll and named mechanics remain open. Kenny is not placed at a specific depot. [2]
-- The registration is for the Walnut Ridge Commercial Historic District. It contextualizes airport construction without supplying a verified airfield or exhibit identifier. [4, 5]
+- The field history and chronology put the 43-B start in October 1942; the museum's Cadet Training account gives October 1943 for the start of basic school. The disagreement stays visible. A signed start record or contemporary class book is the next check. [3, 6, 7]
+- The interview does not name the station where Kenny changed to an Army truck, the other pilot on his first solo night, or the exact runway he was using. No named aircraft here is tied to that near miss. [2]
+- The airfield illustration is in the downtown district nomination as historical context, not a locator for a surviving wartime installation or a reason to enter airport grounds. [4, 5]
 
 ## 7. Historical photo records
 
-**Inspected historical frame held.** Arkansas Historic Preservation Program, nomination LW0179, Photos sheet p. 6, top frame (PDF p. 37). The pixels show a broad aerial view of a triangular runway arrangement, cleared fields and construction grid. Printed caption and date are *Construction of Army Air Field, 1942*. Credit for a cleared use would be *Arkansas Historic Preservation Program, Walnut Ridge Commercial Historic District nomination LW0179, Photos p. 6 top, photographer unlisted, 1942*. The nomination gives no item-specific open rights or creator. No lawful repeat stance or Photo Point. [4]
+**Lead photograph: museum exterior, 2013.** The Wings of Honor Museum sign identifies the public anchor. Thomas R. Machnitzki's original image is licensed CC BY 3.0. It shows the museum, not a wartime building or Kenny's aircraft. [9]
+
+**Archival frames held.** The 1942 construction aerial reproduced in nomination LW0179, Photos p. 6 top, has no item-specific open license or named photographer in the consulted record. The circa-1942 instructor-and-cadets image credited to the Walnut Ridge Army Flying School Museum likewise does not have federal authorship established on the holding-credit record. The existing catalog aerial also lacks independently confirmed federal authorship at a holding collection; it is separate from the newly cleared museum image. [4, 10, 11]
 
 ## 8. Optional photo-tag observations
 
-A contribution is voluntary and awaits a human field check, Gene’s authorization and independent review. This dossier has no cleared contribution location. Reading and planning are free and available without an account, location sharing or contribution.
+No photo point or contribution site has been verified. The public museum is the visit, not permission to photograph exhibits or enter other airport grounds.
 
 ## 9. Sources
 
@@ -51,6 +64,11 @@ A contribution is voluntary and awaits a human field check, Gene’s authorizati
 4. https://www.arkansasheritage.com/docs/default-source/national-registry/lw0179-pdf.pdf
 5. https://npgallery.nps.gov/AssetDetail/NRIS/10000286
 6. https://www.walnutridgearmyairfield.com/air-field-chronology.html
+7. https://www.walnutridgearmyairfield.com/air-field-history.html
+8. https://www.wingsofhonor.org/about-us.html
+9. https://commons.wikimedia.org/wiki/File:Wings_of_Honor_Museum_Walnut_Ridge_AR_2013-04-27_001.jpg
+10. https://encyclopediaofarkansas.net/media/walnut-ridge-flying-school-instructor-cadets-6171/
+11. https://commons.wikimedia.org/wiki/File:Walnut_Ridge_Army_Airfield_-_Oblique_Airphoto.jpg
 
 ## 10. Locator
 

@@ -13,19 +13,12 @@ The Heritage Society's site mixes open headings with explicit seasonal-closure m
 **A historic road or district pin is not a public entrance.** Cape Blanco Road and the signed Hughes House visitor approach are the operator-described route, not an invitation into adjacent homes, maintenance facilities, pasture or old building sites. Live road/gate status and winter weather are unverified. If access is closed or conditions unsuitable, this dossier becomes archive-only; do not find another way in.
 
 ## 2. The story
-**Original interpretive angle:** a beautifully preserved house can accidentally make a ranch look like a household with a nice view. The surviving building is only one part of a vanished working arrangement. The story becomes stronger when a family correction restores the distinction between domestic comfort and the spaces where other people slept, washed and worked.
 
-Leland Roth's Oregon Historical Society encyclopedia account places the livestock and dairy enterprise in 1860 and the substantial house in 1898. Patrick Hughes died in 1901; Jane continued living there until 1923. Builder Pehr Johan Lindberg's patterned shingle work connects the residence to regional building craft. These are documented historical interpretations, not a reconstruction of Jane's private thoughts. [4]
+The house survived, but not all the buildings that made a ranch work. Look at the patterned shingles of the home built for Patrick and Jane Hughes in 1898. The Oregon Historical Society credits builder Pehr Johan Lindberg. The livestock and dairy operation was older than the house. It began in 1860, and Jane lived here long after Patrick died in 1901. [4]
 
-**Named family testimony:** the National Register nomination includes corrections explicitly based on a February 18, 1981 telephone statement to the State Historic Preservation Office by **Patrick Masterson, Patrick Hughes's great-grandson**. It revises the identification of a prominent building in an approximately 1905 view: not the dairy barn first described, but a relocated washhouse and bunkhouse. Other working structures were separately identified. This is a preserved administrative summary of family testimony, not an audio recording or verbatim interview transcript. [5]
+In an old photograph, one of the other buildings was first described as a dairy barn. Patrick Masterson, a great-grandson of Patrick Hughes, told the state preservation office in 1981 that it was a relocated washhouse and bunkhouse. The National Register nomination records his correction. You don't get a firsthand description of a shift out of that correction, but it puts the people who slept and washed there back in the picture. [5]
 
-That distinction matters. Calling a building a barn erases its role in human accommodation and domestic work. Calling it a washhouse and bunkhouse reintroduces people into an architectural picture. This is an interpretive inference from the correction, not proof of a particular worker's daily schedule.
-
-The same nomination says the ranch employed up to fourteen hands, many Irish immigrants. It does not supply a complete named workforce or payroll in the material inspected. Do not substitute the owner's family for every worker, and do not invent a ranch hand's voice. [5]
-
-**Original visitor narration:** Look first at the house, then ask what is missing from the picture. A residence survives because somebody chose to preserve it. Workplaces and sleeping quarters can disappear while the labor that supported the house becomes harder to see. Here, a descendant's correction to an old photograph is enough to change the story: the building we thought held animals also belongs in a history of people.
-
-No dramatized first-person speech is attributed to Jane, Patrick or a worker. The Society's living-history scenes are modern scripts, not automatically original family testimony. [2]
+The nomination says the ranch employed up to fourteen hands, many Irish immigrants. There isn't a full payroll or a record of each worker's day in the file. The house tells you what the owners built. The corrected photograph helps you ask what other people had to do to keep the place going. [4, 5]
 
 ## 3. Then / now
 - **Ranch enterprise and later residence are different milestones.** A house date is not the beginning of the family's entire business. [4]

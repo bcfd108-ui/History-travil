@@ -16,13 +16,13 @@ Research is a separate service: the operator asks researchers to contact the mus
 
 ## 2. The story
 
-**One-minute hook:** a mining town's history does not end at the shift whistle. What happened at home when a miner's earnings disappeared belongs in the same story as the ore.
+Catherine Banovich-Lydon remembered pulling a little wagon to two Tonopah restaurants. The Belmont and Montana cafés saved scraps for her family, and she and her siblings brought them home to feed their animals. The wagon is an easy detail to miss in a town remembered for its silver. It is also one way into the work that kept a mining family fed. [5, PDF page 28 counting the cover]
 
-**Catherine “Kayo” Banovich-Lydon**, interviewed by **Robert D. McCracken on October 17 and 24 and December 7, 1987**, remembered her mother **Miruna Banovich** supporting five children after her father Mike's death from silicosis in 1921. Her household account connects boarding, gardening and family work. The daughter says: **“But it was enough for us to live.”** This answers a question about boarders' payments, whose amount she explicitly could not remember. [5, PDF pages 10 and 32, counting cover as page 1]
+Her father, Mike Banovich, died of silicosis in 1921, she told interviewer Robert D. McCracken. Her mother, Miruna, had five children to support. She took in boarders, raised food and kept goats; as the children grew, they took on some of the herding. Catherine remembered what the milk tasted like and what it took to haul the animal feed. Those details tell us more about a day's work than a mine's payroll ever could. [5, PDF pages 10 and 27–28]
 
-The quote's power is its limit: enough to live is not evidence of a comfortable income. This entry interprets the household as part of the mining economy without pretending to reconstruct its accounts. It is distinct from Elko's hospitality story: here the organizing question is what a family had to absorb after occupational loss, not the persistence of a dining tradition.
+Asked decades later what the boarders had paid, Catherine could not say how much. She remembered what it meant: “But it was enough for us to live.” Her recollections and McCracken’s later account do not give precisely the same boarder count. Neither supplies a household ledger. What the interview does preserve is the mix of paid and unpaid work that made a living possible after the wage stopped. [5, PDF page 32; 6]
 
-The transcript was read, not the recording heard. No accent, tone, recording timestamp or staged voice performance is claimed.
+At the Central Nevada Museum, the displays about everyday camp life offer a setting for reading Catherine's account. No display dedicated to the Banovich family has been verified. There is no need to go looking for their house or garden to hear what she was telling us. [5,8]
 
 ## 3. Then / now
 

@@ -1,70 +1,65 @@
-**1. Trip gate.** Walker Park, 10 W. 15th Street, is a city outdoor reading stop. Use open public paths in passable daylight and observe posted closures and the city’s 11 p.m. park closing rule. No classroom interior or residential grounds are part of this trip. Checked Nov. 20, 2026 Pacific. [1, 2, 4]
+# From Henderson to Lincoln: going to school in Fayetteville
 
-# Fayetteville Lincoln School and Walker Park public reading stop
-HT-RES-AR-fayetteville-black-education-workers · Arkansas OP05 · Draft for independent Dash review
+## 1. Start at Walker Park
 
-## 2. Story
+Betty Hayes Davis remembered a mother bringing a pot of beans into the Henderson School and setting it on a wood stove. There was no cafeteria. A stove could heat the room and keep something warm for lunch. The city’s history of southeast Fayetteville preserves Davis’s memory alongside the records of a school district that did not offer Black children the same facilities or the same years of schooling it offered white children. The pot of beans belongs in that history, too. It shows what a parent could do about one missing thing, on one school day. [1]
 
-Preston Lackey Jr. remembered that “we went to school over here til the ninth grade at Lincoln School.” In the oral history published by Julianne Lewis Adams and Thomas A. DeBlack, he explains that he and his sisters had to continue their high school studies outside Fayetteville under the segregated system. Their earlier schooling in town and the arrangement for continued study were parts of one education, which he recalled in the language of a student and family who had to make it work. When they joined the first group of Black students at Fayetteville High in 1954, it changed where they could finish school. The source is an Arkansas education agency’s excerpt of a published interview. [3]
+Read this story at **Walker Park, 10 West 15th Street, Fayetteville, Arkansas**. It is a separate public place, not the site of either school. Use an open public path or seating area when conditions permit. The city lists a historical mural in the park; this stop does not depend on seeing a specific panel. Do not visit private homes, the former school site in occupied housing, or active school grounds to follow this story. [1–3]
 
-A previous generation had worked under different constraints. The city’s context statement identifies teachers Herman and Hazel Davis at the older Henderson School, with separate age groups sharing the same building. It follows the land exchange that made a new school possible at South Willow and East Center. The document reproduces a 1934 newspaper reference to donated labor and federal work on the building. The city’s account interprets that exchange within a shifting segregated housing pattern. Its maps and the property references take the reader from a broad story of segregation to the decisions about rooms, labor and land that affected where children learned. [4, 5]
+## 2. What people made a school out of
 
-Lackey remembered apprehension, confusion about timing, and the simple act of going to homeroom. His own experience and that of his sisters had differences. His story belongs with records of those students individually, including the accounts still sought. The old Lincoln building was later demolished for Willow Heights housing. The park reading stop asks visitors to consider the testimony at a public place without going to occupied homes or active schools. [1, 3–5]
+Davis recalled a swing at Henderson and clay that turned slippery when it rained. She also remembered how lessons worked inside. Older and younger children could be at different points in their work in the same room; some studied at the back while a lesson went on at the front. Herman Caldwell was principal and taught the older grades, and Hazel Caldwell taught the younger ones. They were not the only people responsible for keeping a school going. When there were no lunches to hand out, neighborhood mothers sometimes brought food from home. The memory of beans on the stove is Davis’s, not a district lunch record or a claim about every day. [1, pp. 34–35]
+
+Henderson’s old building was on North Olive Street. In the 1930s the district obtained land at East Center Street and South Willow Avenue in an exchange with Mayme Walker. Fayetteville’s historical study puts the exchange in the context of an increasingly segregated residential pattern. Davis remembered her family being the only Black family left on their part of Olive. The school’s move brought pupils to a larger building, and it also took their school out of a neighborhood that had become predominantly white. A better classroom and the circumstances that put it there can both be part of the story. [1, pp. 35–37]
+
+A 1934 newspaper report excerpted in the city study describes work starting with a stone foundation and basement, with more work dependent on materials and donated labor. The new building used brick and lumber salvaged from the old Jefferson school. The study records ten Black men dismantling and collecting that material under the Federal Emergency Relief Administration and completion of the new school in 1936 under the Works Progress Administration. It does not supply a full list of the workers. As readers we can follow some of the bricks from one building to another even where the names of the men who handled them are missing. The old Jefferson building that supplied material was not the new Lincoln School, nor should it be confused with the Jefferson Elementary school later being integrated. [1, pp. 36–37, 47]
+
+Davis remembered the children walking from the old school to the new one and singing. She had been used to secondhand books. This time the children were walking into a school no class had used before. Lincoln had an auditorium, a small library and a kitchen for teaching home economics. Mothers raised money for a jukebox. In Davis’s account, the basement had room to dance one Friday and roller-skate on another. It was a school building during the week and could give young people somewhere to go on Friday night. [1, p. 37]
+
+The move did not make a full high school education available in town. After ninth grade, Davis went to live with an uncle in St. Louis to continue school. She remembered being angered that her parents paid taxes for public schools but she could not attend the Fayetteville high school those taxes helped support. Getting more schooling in her case meant finding a household that could take her in, in another city. [1, pp. 44–45]
+
+Preston Lackey Jr. also remembered going through ninth grade at Lincoln and then needing to study outside Fayetteville. He and his sisters Roberta and Elnora were among the first Black students to enroll at Fayetteville High in fall 1954. The state’s published interview excerpt tells that part from a student’s point of view, including his uncertainty about the transition and the ordinary task of getting to homeroom. The change made it possible for him to finish school in his own city. It did not integrate all Fayetteville grades in 1954. The city’s account distinguishes that high school decision from the later changes at the elementary level. [1, pp. 44–47; 4]
 
 ## 3. Then and now
 
-**Historic location.** Lincoln School stood at South Willow Avenue and East Center Street. The city identifies it with the later of two schools that shared the Henderson name. Willow Heights housing replaced the demolished Lincoln School. The older Henderson building on Olive and Lafayette survives as a private residence. Walker Park is a separate public anchor and outlook for reading the community history. [1, 4, 5]
+Two locations appear under the Henderson name in records. The older building on North Olive and East Lafayette survives in altered form as a private residence. The later school at East Center and South Willow is the Lincoln School of Davis’s and Lackey’s accounts. Old maps may use Henderson there, too. Lincoln was demolished; Willow Heights housing occupies the former school area. Neither address is presented as a place to enter or photograph. [1, 5]
 
-**Lawful physical anchor.** Walker Park, 10 W. 15th Street, Fayetteville. Drive to designated public parking and take a short walk on an open municipal path near the entrance. The city lists a pavilion and an historical mural, but no Lincoln exhibit is claimed here. Keep residential grounds, former school footprint, private buildings and active campuses outside the visit. [1, 2, 4]
+Walker Park is where this reading stops. It is a municipal park with paths and places to sit. Its use here is simple: read about what happened in the surrounding community without making present-day households or classrooms part of the visit. [2, 3]
 
-## 4. Surviving features and access
+## 4. What you can see
 
-| Feature | Access class | Evidence |
-|---|---|---|
-| Walker Park paths and pavilion | Municipal public exterior when open | A short, independent reading stop. [1, 2] |
-| Lincoln School footprint | Demolished building, occupied replacement ground | The historic location is an evidentiary reference. [4, 5] |
-| Older Henderson School | Surviving private building | Same historical name in some records, different parcel and period. [4, 5] |
+Use the published municipal park location and posted public approaches. Choose an open ordinary path or seat away from any reserved activity. The park is not a preserved schoolyard. No school interior, classroom artifact, space inside Willow Heights, or exact mural view is included. If part of the park is temporarily closed, read from another lawful public area or off site. [2, 3]
 
-## 5. Public progression
+## 5. Read two school days
 
-Enter the public park and take a short walk to an available shared path or seating area. Read the city’s maps and Lackey’s testimony with the difference between the two Henderson buildings in mind. **Strongest story moment · Taking a seat in homeroom.** In the student’s account, entering Fayetteville High made an ordinary school routine possible in his own city. Give the account quiet attention. [1–5]
+Start with Davis at Henderson. There’s a lesson at the front, studying at the back, and on some days food on the stove. Then turn to Lackey going to homeroom in 1954. Children trying to learn and adults helping them make an ordinary day possible are present in both accounts. What changes is where those children are allowed to go to school. The city study and the state interview excerpt are both available to read away from the park. [1, 4]
 
-## 6. Gaps and conflicts
+## 6. What remains open
 
-- The city distinguishes the older Henderson building and the new school that also opened under the Henderson name. Its overview mentions Jefferson School’s integration, while Lackey’s 1954 testimony concerns Fayetteville High School. They are separate schools and the overview does not establish a common end date for segregation across grades. [3–5]
-- Lackey speaks of Lincoln’s grade limit from personal experience. Keep his recollection distinct from any district-wide grade limits in earlier or later years. Original district minutes, rolls, press pages and the complete oral history audio were not retrieved. The state-hosted excerpt was read in the indexed PDF. A direct PDF request returned HTTP 503. [3, 5]
-- The 1948 Sanborn excerpt is a map. Treat it as site evidence and withhold any location inside the housing grounds. [4]
+- The city study names the Henderson teachers **Herman and Hazel Caldwell**. **Betty Hayes Davis** is the former pupil who recalled them. Her surname is not theirs. [1, pp. 34–35]
+- Davis’s and Lackey’s descriptions of ninth grade are tied to their own schooling. They do not make ninth grade the cutoff for every cohort. The high school change in 1954 was separate from later elementary desegregation. [1, 4]
+- The school photo and family portrait have precise source leads but no confirmed open reuse license. The buildings and people should not be replaced with an image of a different school or a generic Fayetteville photograph. [1, 6]
 
-## 7. Historical photo records
+## 7. Photograph held
 
-**Inspected historical frame held.** Arkansas State Archives, reproduced in the City of Fayetteville’s Southeast Fayetteville Historic Context Statement, Figure 22, PDF p. 36, exact publication locator. The pixels show a gabled, masonry school with grouped windows, entrance steps and several people in the foreground. The publication credits Arkansas State Archives and labels it undated. Credit for a cleared use would be *Arkansas State Archives, via City of Fayetteville Historic Context Statement, Figure 22, photographer unlisted, undated*. The underlying archive item ID and open reuse basis are unresolved. The school was demolished. No verified modern frame or Photo Point. [5]
+Fig. 22 of the city’s historic context statement shows the later Lincoln School in an undated photograph credited to Arkansas State Archives. The archive’s item and reuse basis remain unverified. Separately, the [Shiloh Museum’s Betty Hayes Davis collection](https://shilohmuseum.org/spout-spring/) identifies a portrait of Davis with her mother Clara, **S-2015-71-50**. The city study describes the graduation occasion as probable, not certain. Neither image is cleared for display here. [1, 6]
 
-## 8. Optional photo-tag observations
+## 8. Optional observation
 
-Quiet witness only. Reading and planning are free and available without an account, location sharing or contribution.
+Notice what the two student accounts remember without a photograph: a lesson at one end of a room, a song on the walk to a new building, finding homeroom. There is no site hunt or request for visitor photographs.
 
 ## 9. Sources
 
-1. https://fayetteville-ar.gov/Facilities/Facility/Details/Walker-Park-60
-2. https://fayetteville-ar.gov/217/Park-Regulations
-3. https://dese.ade.arkansas.gov/Files/FayettevilleIntegration_Lackey_Interview_20211201110432.pdf
-4. https://www.fayetteville-ar.gov/4353/The-Historic-Black-Community-of-Southeas
-5. https://www.fayetteville-ar.gov/DocumentCenter/View/35870/Spout-Spring-Historic-Context-Statement-Final
+1. [City of Fayetteville, Historic Black Community of Southeast Fayetteville](https://www.fayetteville-ar.gov/DocumentCenter/View/35870/Spout-Spring-Historic-Context-Statement-Final), pp. 34–37 and 44–47, quoting Davis’s April 2014 interview and citing records of construction and schooling.
+2. [City of Fayetteville, Walker Park facility record](https://www.fayetteville-ar.gov/Facilities/Facility/Details/Walker-Park-60), public visit anchor.
+3. [City of Fayetteville, park regulations](https://www.fayetteville-ar.gov/217/Park-Regulations), general conditions of use.
+4. [Arkansas Division of Elementary and Secondary Education, Preston Lackey Jr. interview excerpt](https://dese.ade.arkansas.gov/Files/FayettevilleIntegration_Lackey_Interview_20211201110432.pdf), from Julianne Lewis Adams and Thomas A. DeBlack, *Civil Obedience*.
+5. [City of Fayetteville, project and site overview](https://www.fayetteville-ar.gov/4353/The-Historic-Black-Community-of-Southeas), map and distinction between school properties.
+6. [Shiloh Museum of Ozark History, Spout Spring](https://shilohmuseum.org/spout-spring/), Davis family portrait item credit.
 
 ## 10. Locator
 
-| Field | Value |
-|---|---|
-| Stable site name | Fayetteville Lincoln School and Walker Park public reading stop |
-| Town | Fayetteville |
-| Public anchor | Walker Park, 10 W. 15th Street, Fayetteville |
-| Latitude |  |
-| Longitude |  |
-| Coordinate source and scope |  |
-| National Register reference |  |
-| HMdb marker ID |  |
-| Archives West ARK |  |
-| Archive collection identifier |  |
-| Official register listing URL |  |
-| CFR or agency specification | City of Fayetteville General Park Regulations [2] |
-| Official manager or operator | City of Fayetteville Parks and Recreation, Walker Park [1, 2] |
+- Existing slug: `AR-fayetteville-black-education-workers`.
+- Public anchor: Walker Park, 10 West 15th Street, Fayetteville, Washington County, Arkansas.
+- Approximate park facility pin: **36.049233, −94.160509**, rounded from the city's facility record. Not a former school, private property, parking stall, door or precise route. [2]
+- Park manager: City of Fayetteville. [2, 3]

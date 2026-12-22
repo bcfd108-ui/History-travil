@@ -1,73 +1,75 @@
-**Trip gate · checked November 20, 2026 Pacific:** Pottery Museum of Red Wing, 240 Harrison Street, Suite 4, lists public interior Tuesday–Saturday 9 a.m.–5 p.m., Sunday 11 a.m.–4 p.m., Monday closed. Use its signed visitor approach in safe conditions and check holiday hours. The registered factory is a separate address. [1–3]
+## 1 · Before you go
 
-## 2 · Story — The last glaze
+Visit the Pottery Museum of Red Wing in the Pottery Annex, 240 Harrison Street, Suite 4. The museum lists 9 a.m.–5 p.m. Tuesday through Saturday and 11 a.m.–4 p.m. Sunday, with Monday closed. Check its own listing for holiday changes. The former Minnesota Stoneware factory is across the parking lot; it is not the museum entrance. [1–3]
 
-Start with a piece the workers made on their own time. The museum calls them lunch-hour pieces. On the factory clock a worker might shape, cast, glaze or finish the same form repeatedly. A piece made for a friend or family member offered room to change the shape and use the material for somebody known. The practice is recorded by the museum, which displays examples. [4]
+## 2 · The last glaze
 
-Early production used local clays. The trade grew from utilitarian wares such as crocks and jugs into factory lines that included art pottery and dinnerware. Minnesota Stoneware Company and the other Red Wing producers have separate names and histories in the record. The company files describe a 1936 name change from Red Wing Union Stoneware Company to Red Wing Potteries, Inc. Red Wing’s preserved plant, museum collection and ranges of marks should be read carefully for dates and company names. [2–5]
+In November 1967, a reporter walked through a Red Wing pottery plant that was closing down. The company had decided to liquidate in August. There was still work to do in November. It took people to finish the ware already in the building, see to the payments and close the accounts. Ron Freeberg of the *Daily Republican Eagle* talked with people who were still there instead of describing the factory as though everyone had already gone home. [4–5]
 
-On November 9, 1967, *Daily Republican Eagle* reporter Ron Freeberg described men and women in the plant finishing stock. Here are the worker voices as printed in the newspaper and reproduced by the Red Wing Collectors Society. Dave Anway, after 42 years on the job, said, “I could stand a couple more years.” Hazel Engle, after 20 years, said, “There's no other spraying job around.” The cooling factory still had a glazing kiln in use. Workers were chipping off small marks from the supports that had held pieces in it. The paper describes two office workers still closing accounts and paying the last employees. [6]
+Hazel Engle had spent twenty years at the plant. Her worry, as Freeberg reported it, was finding another spraying job. It was not enough to know how to work hard; she had spent years doing a particular kind of work, and there wasn't another local job she could point to that called for it. Dave Anway had worked at the pottery for forty-two years. He could have stood a couple more, he told the newspaper. In the same plant, someone still had to finish a piece after firing, including taking off the small marks left by the supports that held it in the kiln. That last bit of work is easy to miss if you only look at the painted side of a dish. [5]
 
-The manuscript finding aid identifies Local 6-430 and an August 24 shareholder vote to liquidate after the strike that began June 1. The workers quoted in November show why the vote and end of production need separate dates. Their short statements are direct views from the floor, carried by a newspaper. The detailed union record and employers’ agreements are located by the finding aid, pending reading. [5–6]
+The kind of ware the plant made had changed during lives as long as Anway's working life. The old Red Wing firms made useful vessels in volume. A crock had to hold something and stand up to handling. A business could put its own name on a Red Wing jug and send it out into the world. The museum keeps examples with merchants' lettering under the glaze. Later dinnerware gave customers another thing to look for: a familiar pattern across different pieces. That meant somebody had to put the same short series of painted marks in much the same place over and over. Look from a jug that carries a merchant's name to pieces of one later dinnerware pattern. Those are two different kinds of repetition, and the people who made them are part of what links the two sides of the gallery. [4, 6–7]
 
-## 3 · Then / now
+The name on the back matters, too. Minnesota Stoneware Company was one producer. The Red Wing Union Stoneware name survived a consolidation, and in 1936 shareholders chose the name Red Wing Potteries, Inc. The corporate records describe a long shift away from utilitarian stoneware; by 1947 that product line had ended at the company even though other pottery work continued. The brick factory and the museum collection carry several names because the shop was not making the same things under the same company name for ninety years. A mark can place an object in that changing business, but it doesn't tell you which person put the glaze on it. [2, 4, 6–7]
 
-Then, local factory yards held the shops, kilns, storage and rail access that allowed many workers to produce pottery in quantity. Today the museum interprets those workplaces from a different building. The operator describes a museum move from the former Minnesota Stoneware building to Harrison Street, where its present museum opened July 9, 2014. The registered Minnesota Stoneware structure stands on Old West Main Street. Its listing and factory photographs identify historic fabric. The public museum visit remains at Harrison Street. [1–4,7–8]
+The museum displays a group of pieces for which the usual factory demands didn't apply. Workers made them in free time or on a lunch break, sometimes for relatives or friends. There is a difference between knowing the shape the company wants from you that day and choosing a shape for somebody you know. A lunch-hour piece puts that choice next to the regular products. It doesn't turn the factory into a small studio; it lets you see that someone in a factory had a hand, an eye and an idea beyond the piece they were paid to repeat. [6]
 
-## 4 · Surviving features and access
+The company's papers fix June 1, 1967 as the strike's start and August 24 as the day the president announced the decision to liquidate. They identify the union as Local 6-430 of the Oil, Chemical and Atomic Workers International Union. The later newspaper visit puts people at work after the vote. These dates tell different parts of the same story. They don't put the responsibility for the closure on any one person, and they don't tell us where Hazel Engle or Dave Anway next earned a living. [4–5]
 
-| Historic location or fabric | Lawful physical anchor and boundary |
-|---|---|
-| Pottery, designs and examples of the makers’ lunch-hour work. | **Public interior.** Drive to the signed Pottery Museum visitor approach at 240 Harrison Street, Suite 4, then take the short entry walk. Read from open galleries during ordinary hours. [1,4] |
-| Minnesota Stoneware Company factory at 2000 Old West Main Street. | **Approach held in this draft.** The register establishes the factory and the county locator prints the address. Factory parcels, adjacent rails, service yards and tenant areas are outside this trip progression. No verified historic-factory vantage is required. [2–3,7] |
-| Former factory equipment and surviving interiors. | **Access unverified.** Nomination describes historic conditions, not today’s building access or operating equipment. See the museum’s public material instead. [1–2,8] |
+## 3 · Then and now
 
-## 5 · Trip progression
+The former Minnesota Stoneware Company's brick shop is a surviving piece of the manufacturing complex. The collection once opened in that old building, but it moved across the lot into the Annex. The city preservation commission dates the reopening there to July 9, 2014 and credits volunteer work in preparing the larger space. The building that made pottery and the building where people can now see it are neighbors, not the same stop. [2–3, 8]
 
-Enter at the museum. Compare an early utility vessel with a later dinnerware piece. From the public gallery, look for a displayed lunch-hour object described by the museum. **Story landing — The last glaze.** Read Anway and Engle beside a finished piece. Consider the hands that did the last few minutes of work, from spraying to taking off the stilt marks. The visit can stay indoors when weather makes exterior walking impracticable. [1,4,6]
+The factory's old loading and production spaces can explain why the industry needed more than a kiln. The museum gives you something different: a chance to compare a storage vessel, a table pattern and a worker's piece without imagining they all came from the same bench or the same year. Start there. No factory entry is needed to see the evidence. [1–3, 6–8]
 
-## 6 · Gaps and conflicts
+## 4 · What you can see
 
-- **1967 timeline.** The local heritage site says a strike and nine months of failed negotiations closed production. The MNHS finding aid and November newspaper place the start of the strike on June 1 and the liquidation vote on August 24. The November paper still found finish work in progress. Earlier bargaining may account for some interval, but no verified bargaining record establishes the nine months. [5–6,9]
-- **Claims of cause.** The finding aid’s editorial introduction treats import pressure as a factor. The contemporary news story traces the strike and liquidation and gives a reporter’s limited view of the factory near closure. No union minutes or full company accounts were read. Allocation of cause is held. [5–6]
-- **Photos and factory approach.** The assigned draft needs a cataloged photograph with reuse rights and a contemporary visual comparison from a lawful position. Factory interior access and present tenant boundaries are unverified. [2–3,7–8]
+- **Museum galleries:** Use the signed public approach at 240 Harrison Street. Look for stoneware, decorated dinnerware, workers' lunch-hour pieces and the museum's process displays. Stay in open galleries. Individual pieces may change. [1, 6]
+- **Historic factory:** The National Register listing is for the former Minnesota Stoneware Company, not the Annex. This entry does not send readers onto its grounds, into tenant spaces, or out along the tracks to match a photograph. [2–3, 8]
 
-## 7 · Historical photos
+## 5 · A short visit
 
-**Held candidate.** NPS National Register photo attachment for the Minnesota Stoneware Company, item 7bd62205-f240-413e-b396-25d787989274, first frame. The inspected first frame shows the gabled end of a long brick factory, an oblique view down the rows of windows, snow or pale ground, and a car at the far left. The scanned credit available here does not name the photographer or give the date. No item-specific photographer, date and open reuse basis have been established for this frame. Credit as sourced: National Park Service, Minnesota Stoneware Company photo attachment, item 7bd62205-f240-413e-b396-25d787989274, first frame, photographer and date unverified. No adopted image, verified modern pair or Photo Point. The museum’s photo holdings include Phil Revoir work; the public overview does not establish any particular frame’s rights, ID or date. [4,8]
+Start with a container plainly made to be used. Beside a group of dinnerware, look for a line or a patch of color that had to recur from dish to dish. Then find the work the museum calls lunch-hour pieces. After that, read what Engle told the reporter. Spraying and finishing are easier to picture when the result of the work is in front of you. The public gallery is enough for this stop. [1, 5–6]
 
-## 8 · Optional photo tags
+## 6 · What the record does not settle
 
-No photo-tag path pending field check, venue photography rules and Dash review. Visitor reading has no contribution requirement.
+- Factory workers were still finishing pieces when the reporter visited. That does not establish the precise date of the last firing or identify the last piece out of the kiln. [4–5]
+- The company archive identifies labor agreements and corporate records. The contemporary report and finding aid do not give a complete set of bargaining minutes or justify making the strike the only cause of the closure. [4–5]
+- The museum documents the lunch-hour practice but that does not identify every maker. Follow individual label evidence rather than attributing unmarked pieces to the workers named here. [6]
+
+## 7 · The photograph
+
+Myotus photographed the later Pottery Place Annex on July 17, 2020. The museum sign and current public stop are visible. It is not an image of the active pottery plant. The full frame is resized and encoded as WebP under CC BY-SA 4.0. A Library of Congress photograph of the former factory remains is a separate historical-site view, not an image of the public museum approach. No factory-period worker photograph is being asserted or used. [3, 9–11]
+
+## 8 · Keep the two buildings separate
+
+Read the factory history in the museum. If you recognize the larger old brick building nearby, that's context, not a second set of visitor directions. There is no photo challenge. [1–3]
 
 ## 9 · Sources
 
-1. https://potterymuseumredwing.org/
-2. https://npgallery.nps.gov/NRHP/GetAsset/2d962715-3a86-40d3-8e9d-ff904e0b9aa1/
-3. https://maps.co.goodhue.mn.us/PDFs/NRHPPY/MinnesotaStonewareCompany.pdf
-4. https://potterymuseumredwing.org/about
-5. https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/p0629.html
-6. https://redwingcollectors.org/wp-content/uploads/cfp-1990.pdf
-7. https://potterymuseumredwing.org/museum-complex
-8. https://npgallery.nps.gov/GetAsset/7bd62205-f240-413e-b396-25d787989274/
-9. https://www.redwingminnesota.org/pottery-s-end-in-red-wing
-10. https://npgallery.nps.gov/AssetDetail/NRIS/79001243
+1. [Pottery Museum of Red Wing: public address and hours](https://potterymuseumredwing.org/).
+2. [National Park Service: Minnesota Stoneware Company National Register record](https://npgallery.nps.gov/AssetDetail/NRIS/79001243).
+3. [Red Wing Heritage Preservation Commission: 2015 award for relocation to the Annex, p. 4](https://www.redwingmn.gov/DocumentCenter/View/707/2015-Heritage-Preservation-Award-Winners-PDF#page=4).
+4. [Minnesota Historical Society: Red Wing Potteries company papers, P0629](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/p0629.html).
+5. [Ron Freeberg, Daily Republican Eagle, November 9, 1967: contemporary clipping](https://redwingcollectors.org/wp-content/uploads/cfp-1990.pdf#page=9).
+6. [Pottery Museum: its collections and workers' lunch-hour work](https://potterymuseumredwing.org/about).
+7. [Red Wing Collectors Society: Red Wing Potteries, Inc. production and marks](https://redwingcollectors.org/articles/red-wing-pottery-history/red-wing-potteries-inc/).
+8. [Pottery Museum board: Annex location across from former factory](https://redwingcollectors.org/about/pottery-museum-red-wing-inc/).
+9. [Myotus: photograph and item-level rights](https://commons.wikimedia.org/wiki/File:Pottery_Museum_of_Red_Wing.jpg).
+10. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+11. [Library of Congress: the former factory's kiln remains](https://www.loc.gov/pictures/item/2020723643/).
 
 ## 10 · Locator
 
 | Field | Value |
 |---|---|
-| Stable site name | Red Wing pottery workers, interpreted at Pottery Museum of Red Wing |
-| Town | Red Wing |
-| Public anchor | Pottery Museum of Red Wing |
-| Latitude | |
-| Longitude | |
-| Coordinate source | |
-| Coordinate scope | |
-| National Register reference | 79001243 (former Minnesota Stoneware Company only) |
-| HMdb marker ID | |
-| Archives West ARK | |
-| Archive collection identifier | Minnesota Historical Society P629 |
-| Official register listing URL | https://npgallery.nps.gov/AssetDetail/NRIS/79001243 |
-| Governing CFR/agency specification | |
-| Official manager/operator | Pottery Museum of Red Wing (public museum) |
+| Stable site | Red Wing pottery workers, interpreted at Pottery Museum of Red Wing |
+| Town | Red Wing, Goodhue County, Minnesota |
+| Public anchor | Pottery Annex, 240 Harrison Street, Suite 4 |
+| Latitude | 44.563263 |
+| Longitude | -92.558819 |
+| Basis | Museum operator’s published location metadata for 240 Harrison Street [1] |
+| Scope | Approximate museum-building reference, not factory, camera or routing point |
+| Register | 79001243 refers only to the former Minnesota Stoneware Company |
+| Company archive | Minnesota Historical Society P0629 |
+| Operator | Pottery Museum of Red Wing |

@@ -14,15 +14,11 @@ This is a daylight, staffed-museum stop, not permission to seek out the old camp
 
 ## 2. The story
 
-**One-minute hook:** a woman arriving in California did not merely become material for somebody else's novel. She wrote about what happened to her household, and a camp newspaper printed it.
+Imogene Chapin used to write verses. When she put her family's arrival in California into a poem, someone at the Arvin camp asked if the camp paper, the *Tow-Sack Tattler*, could print it. She later read the poem for Charles L. Todd and Robert Sonkin, who recorded her at the camp on August 1, 1940. In the transcript she names Marshall, Arkansas, as the place she came from. [2][3]
 
-The State Historical Society of Iowa publishes a three-page transcription of **Imogene Chapin's August 1, 1940 Arvin FSA Camp recording**, collected by Charles L. Todd and Robert Sonkin. Chapin names Marshall, Arkansas, as her former home and identifies the camp newspaper as the *Tow-Sack Tattler*. She explains that she habitually wrote verses and was asked to let the paper print this one. [2][3]
+Her poem follows the family's search for work, one disappointment after another, and remembers the heat, the meals and how hard it was to rest. After reading it, she tells the interviewers she now wants to stay: “I've changed my mind a lot about California since I've been here.” She doesn't take back what was hard. The poem tells how the trip felt when she wrote it; the interview tells what she thought after living there awhile. [3]
 
-Her poem moves through repeated disappointments in the search for work, then turns to food, heat and uncomfortable rest in California. After the reading, she says she wants to remain: **“I've changed my mind a lot about California since I've been here.”** That is spoken interview testimony, not a lyric quotation. [3]
-
-**Original interpretation:** the important tension is not simply between a terrible past and a better future. It is between the way an arrival felt when she wrote about it and the way she understood staying afterward. Humor, disappointment and attachment can belong to one person without cancelling each other. The household voice deserves room alongside institutional accounts of migration.
-
-Read this as a recorded performance with interviewer prompts, not a verified itinerary or a representative biography of every migrant. The transcript was read; the audio was not heard. No accent, delivery or emotional tone has been invented.
+The camp paper gave Chapin a place to tell that story in her own words. What survives here is the published transcript, not a complete itinerary or an account of what every household went through.
 
 ## 3. Then / now
 

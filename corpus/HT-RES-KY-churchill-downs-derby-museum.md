@@ -1,34 +1,34 @@
-**Trip gate — Checked November 21, 2026. The Kentucky Derby Museum admits visitors at 704 Central Avenue, Louisville. Through November its guide posts Mon–Sat 8–5 and Sun 11–5, with Thanksgiving closed. Winter and Derby Week differ. Plan on the public museum interior and signed approach; track access is guided, date-dependent and affected by race schedules and weather. [1–2]**
+# Churchill Downs · Before the Twin Spires
+
+Kentucky · Private Dash review · December 15, 2026 UTC
+
+## 1. Trip gate
+Start at the signed Kentucky Derby Museum admissions entrance, **704 Central Avenue, Louisville**. Check the museum's date-specific hours. The galleries are ticketed; any view of the track belongs to an authorized guided visit. Race days, weather and special events can change that access. The photo shows the track frontage, not the museum check-in. [1–2, 11–12]
 
 ## 2. Story
-**Churchill Downs and the Kentucky Derby Museum · Research draft · Fred**
+Oliver Lewis won the first Kentucky Derby riding a horse named Aristides. That was May 17, 1875. The photographer whose view you see here stood at a later Churchill Downs: the Twin Spires, now a shorthand for the place, belonged to a grandstand that did not open until 1895. Lewis's crowd looked down from an earlier stand on the other side. If you read the architecture as a date, the missing spires put you closer to the day Lewis rode. [3–5, 8, 11]
 
-When the Louisville Jockey Club opened its meeting on May 17, 1875, the newspaper account emphasized the crowd. In the free Library of Congress transcription from the following day's Nashville Union and American, attendance was “upwards of 12,000.” The grandstand that journalist saw was an earlier stand, on the opposite side from today's historic grandstand. The landmark nomination describes how a local club, subscriptions and leased Churchill land brought the track into operation. It names Meriwether Lewis Clark Jr., landowners John and Henry Churchill, financier W. H. Thomas, and clubhouse architect John Andewartha. [3–5]
+The rider gets the finish. The trainer's work begins much earlier. The National Museum of Racing identifies Ansel Williamson as the trainer who brought Aristides to the race. His career crossed the Civil War and a change in how races were run, from longer heats to single races. The same museum counts thirteen Black jockeys in the field of fifteen in 1875, Lewis among them. That isn't a tally of everyone who worked at the track. It tells us who got into the saddle that day, while far fewer of the people who prepared the horses survive in the records at hand. [8–9]
 
-The workers and riders made the event. Black jockey Oliver Lewis rode Aristides to victory in the original mile and a half race. The race distance changed in 1896. Another Black rider, Isaac Murphy, became a three-time Derby winner. The Register account preserves both riders' names in a narrative that might otherwise be dominated by organizers and later construction. The 1895 grandstand's Twin Spires became the visual shorthand for the track. The museum gives today's visitors a controlled way to read that history without entering racing or stable operations. [2–5]
+A later Kentucky rider, Isaac Murphy, won the Derby three times. The Racing Hall of Fame distinguishes those documented wins from the career percentage attributed to him by some sources. That's a small but useful difference: a finish is easier to check than a whole working life, and neither Murphy's later wins nor the rebuilt grandstand belongs in a picture of the first Derby. The museum's Black Heritage interpretation provides a way to follow that history beyond a single victory. [3, 10, 13]
 
 ## 3. Then and now
-1875 founding site, 1895 grandstand era and modern exhibition are three layers. The Kentucky Historical Society marker gives the use of the Twin Spires grandstand as 1895 and the first Derby as 1875. The museum stands at the public Central Avenue entrance. The racecourse remains a working venue with staff-operated public visits. [1–4]
+The 1875 race, the 1895 grandstand and the present museum give you three different dates at one site. The Twin Spires in the 2023 photograph show the later architectural landmark, not the stand Lewis rode past. The modern museum is the public starting point. [1–4, 8, 11]
 
-## 4. Surviving features and access
-- **Public interior with ticket** — Museum galleries when open.
-- **Public approach** — Signed museum entrance on Central Avenue. Race days may affect parking.
-- **Controlled exterior** — Track or grandstand viewpoints only when the museum includes them on a staff-guided tour.
-- **Operations areas** — Racing surfaces, barns, stable and staff ground outside this itinerary. [1–2]
+## 4. What survives
+The track site and Twin Spires are identifiable features of the working venue. Read them from a permitted viewpoint or an authorized museum tour. General gallery admission is not permission to go on the racing surface, into stables, or into operating areas. Check museum arrangements for any accessible route or date-specific closure. [1–4, 12]
 
-## 5. Public trip progression
-Begin in the Kentucky Derby Museum galleries. If the operator's regular guided track viewpoint is available, take only its permitted route. End at **The first winner and the later grandstand**, connecting the accounts of Oliver Lewis's 1875 win and the date of the spires visible today. The indoor display can carry that comparison when the exterior tour is unavailable. [1–5]
+## 5. A short visit
+In the galleries, look for Oliver Lewis and Ansel Williamson together rather than stopping at the horse's name. If the guided track visit runs, compare the grandstand you can see with the earlier stand described in the landmark record. If it doesn't, the museum and online sources still give you that comparison. [1–4, 8–9, 12]
 
-## 6. Gaps and conflicts
-- The visitor guide's winter Sunday display reads “11 PM - 4 PM,” which cannot be an ordinary daytime schedule. The winter Sunday opening is held pending operator confirmation. The museum guide lists various year-end and spring closure dates, so use its date-specific calendar. [1–2]
-- The newspaper's crowd figure describes its estimate for the 1875 opening, not a measured admission tally. The first two readable LOC resource views returned an inaccessible URL in retrieval. The archive's one retrieved full page did not contain the cited story. The quoted line is identified as LOC's later newspaper transcription. [5–6]
-- Direct 1875 jockey papers, stable labor records and early race payroll remain unverified. The 1895 grandstand and 1875 venue refer to different building phases. [3–4]
+## 6. Honest gaps
+The period newspaper crowd figure is a reported estimate, not an admission count. No original payroll or full list of stable workers was recovered. Published sources give the riders and trainer more clearly than they do the people doing ordinary day-to-day work. A date shown on an older visitor guide is not evidence of current holiday, Sunday or event hours. [1, 3, 5–6, 8–9]
 
-## 7. Historical photo records
-No photo adopted. The cataloged LOC 1901 Derby day frame LC-DIG-det-4a06266 is a candidate for the actual venue. Its direct resource returned HTTP 403, and the CDN frame could not be inspected. No Photo Point and no substitute. [7]
+## 7. First photo
+Luke Toussaint, March 14, 2023, Twin Spires and Churchill Downs frontage. CC0 1.0; full frame converted to WebP without enlargement. The date stamp is in the source image. This shows the track, not the 1875 grandstand, a current museum entrance or a prescribed camera position. The separately cataloged early Derby frame remains unused. [7, 11]
 
-## 8. Optional observations
-Already at the independently operated museum? A dated text report for the public entrance can record a posted change to opening hours or general museum entry. Pending review, voluntary and limited to the museum. [1–2]
+## 8. Reading and visiting
+No account, photo or contribution is needed to read the story. Use only the museum's public approach and any route staff authorize.
 
 ## 9. Sources
 1. https://www.derbymuseum.org/visit-guide
@@ -38,6 +38,13 @@ Already at the independently operated museum? A dated text report for the public
 5. https://blogs.loc.gov/loc/2015/05/a-day-at-the-races/?loclr=blogadm
 6. https://tile.loc.gov/storage-services/service/ndnp/tu/batch_tu_furry_ver01/data/sn85033699/00200293514/1875051801/0479.pdf
 7. https://www.loc.gov/resource/det.4a06266/
+
+8. https://www.racingmuseum.org/hall-of-fame/horse/aristides-ky
+9. https://racingmuseum.org/node/139
+10. https://www.racingmuseum.org/hall-of-fame/jockey/isaac-b-murphy
+11. https://commons.wikimedia.org/wiki/File:Derby_Museum_Visit.jpg
+12. https://www.derbymuseum.org/visit/experiences/guided-track-visit
+13. https://www.derbymuseum.org/visit/experiences/black-heritage-in-racing
 
 ## 10. Structured locator
 - Stable site name: Churchill Downs and the Kentucky Derby Museum
