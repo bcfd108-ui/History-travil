@@ -7,7 +7,7 @@
     "convert": "node scripts/convert.mjs",
     "dev": "next dev",
     "postconvert": "node scripts/photo-coverage.mjs",
-    "build": "npm run convert && node scripts/build-navigation.mjs && node scripts/check-maps.mjs && node scripts/check-hunts.mjs && node scripts/check-machine-queue.mjs && next build",
+    "build": "npm run convert && node scripts/build-connections.mjs --check && node scripts/build-navigation.mjs && node scripts/check-maps.mjs && node scripts/check-hunts.mjs && node scripts/check-machine-queue.mjs && next build",
     "start": "next start",
     "check:maps": "node scripts/check-maps.mjs",
     "test:maps": "node --test scripts/maps-core.test.mjs",
@@ -15,6 +15,8 @@
     "test:hunts": "node --test scripts/hunts-core.test.mjs",
     "queue:build": "node scripts/build-machine-queue.mjs",
     "test:queue": "node --test scripts/machine-queue.test.mjs",
+    "connections:build": "node scripts/build-connections.mjs",
+    "connections:check": "node scripts/build-connections.mjs --check",
     "hubs:build": "node scripts/build-hubs.mjs"
   },
   "dependencies": {

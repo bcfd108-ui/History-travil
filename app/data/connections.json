@@ -1,0 +1,3388 @@
+{
+  "sourceCount": 66,
+  "catalogSlugs": [
+    "AK-anchorage-turnagain-heights-earthquake-park",
+    "AK-independence-mine",
+    "AK-portage-1964-ghost-townsite",
+    "AK-seward-zudys-cafe-depot",
+    "AK-skagway-1915",
+    "AL-athens-washington-street-diner",
+    "AL-ave-maria-grotto",
+    "AL-blue-springs-resort",
+    "AL-coffee-county-courthouse-elba",
+    "AL-eufaula-wildlife-refuge",
+    "AL-fort-gaines",
+    "AL-freedom-riders-anniston",
+    "AL-historic-blakeley-state-park",
+    "AL-landmark-park-wiregrass-farmstead",
+    "AL-legacy-museum-national-memorial-montgomery",
+    "AL-little-river-canyon-national-preserve",
+    "AL-noccalula-falls-pioneer-village",
+    "AR-arkadelphia-salt-and-river-workers",
+    "AR-arkansas-post-river-settlement",
+    "AR-calico-rock-river-and-rail-workers",
+    "AR-camden-missouri-pacific-depot",
+    "AR-camden-ouachita-river-workers",
+    "AR-crossett-experimental-forest-building-6",
+    "AR-crossett-mill-and-forest-workers",
+    "AR-dyess-colony-households",
+    "AR-el-dorado-oil-field-workers",
+    "AR-eureka-springs-crescent-crystal-dining-room",
+    "AR-eureka-springs-rail-and-hotel-workers",
+    "AR-fayetteville-black-education-workers",
+    "AR-fort-smith-court-and-river-workers",
+    "AR-helena-delta-freedom-and-river-workers",
+    "AR-hope-railroad-and-farm-market",
+    "AR-hot-springs-baileys-dairy-treat",
+    "AR-hot-springs-bathhouse-workers",
+    "AR-jacksonport-steamboat-workers",
+    "AR-lakeport-plantation-freed-workers",
+    "AR-lincoln-avenue-viaduct",
+    "AR-little-rock-central-high-students",
+    "AR-little-rock-union-station",
+    "AR-marianna-jones-bar-b-q-diner",
+    "AR-marianna-st-francis-levee-workers",
+    "AR-murfreesboro-diamond-field-workers",
+    "AR-piggott-hemingway-pfeiffer-print-and-farm-work",
+    "AR-powhatan-river-town-court-and-port",
+    "AR-scott-plantation-agriculture-workers",
+    "AR-tyronza-tenant-farmers-union",
+    "AR-walnut-ridge-rail-and-airfield-workers",
+    "AR-west-fork-winslow-railroad-tunnel",
+    "AZ-apache-public-history",
+    "AZ-bisbee-deportation-reflection",
+    "AZ-clifton-morenci-worker-households",
+    "AZ-dine-weavers-public-history",
+    "AZ-douglas-border-households",
+    "AZ-flagstaff-observatory-workers",
+    "AZ-grand-canyon-havasupai-public-history",
+    "AZ-holbrook-roadside-workers",
+    "AZ-hopi-public-history",
+    "AZ-jerome-worker-households",
+    "AZ-mesa-migrant-farm-households",
+    "AZ-painted-desert-inn",
+    "AZ-phoenix-black-community",
+    "AZ-phoenix-mexican-american-community",
+    "AZ-phoenix-womens-suffrage",
+    "AZ-poston-reflection",
+    "AZ-prescott-women-preservation",
+    "AZ-salt-river-pima-maricopa-public-history",
+    "AZ-seligman-delgadillos-snow-cap",
+    "AZ-sunset-crater-bonito-lava-flow",
+    "AZ-tohono-oodham-public-history",
+    "AZ-tombstone-crystal-palace-saloon",
+    "AZ-tubac-print-workers",
+    "AZ-tucson-barrio-preservation",
+    "AZ-tucson-chinese-grocers",
+    "AZ-tucson-civilian-aviation-workers",
+    "AZ-tucson-hotel-congress-cup-cafe",
+    "AZ-two-guns",
+    "AZ-winslow-rail-hospitality",
+    "AZ-winslow-turquoise-room",
+    "AZ-yuma-river-crossing-workers",
+    "CA-agua-caliente-cultural-museum",
+    "CA-alcatraz-island",
+    "CA-allensworth-community",
+    "CA-angel-island-immigration-reflection",
+    "CA-bodie",
+    "CA-coloma-gold-rush-public-history",
+    "CA-coronado-hotel-del-veranda",
+    "CA-delano-filipino-farmworker-history",
+    "CA-eureka-timber-labor",
+    "CA-fresno-hmong-community",
+    "CA-furnace-creek-inn-death-valley-dining-room",
+    "CA-grandma-prisbreys-bottle-village",
+    "CA-kern-dust-bowl-households",
+    "CA-knights-ferry-bridge",
+    "CA-long-beach-oil-workers",
+    "CA-los-angeles-chicano-student-walkouts",
+    "CA-los-angeles-garment-workers",
+    "CA-manzanar-reflection",
+    "CA-oakland-community-programs",
+    "CA-pinnacles-prewett-point",
+    "CA-richmond-wartime-workers",
+    "CA-riverside-mission-inn-restaurant",
+    "CA-sacramento-railroad-shop-workers",
+    "CA-salinas-farmworker-organizing",
+    "CA-san-diego-tuna-cannery-labor",
+    "CA-san-francisco-earthquake-households",
+    "CA-san-francisco-palace-hotel-garden-court",
+    "CA-san-francisco-queer-community-archives",
+    "CA-san-francisco-tadich-grill",
+    "CA-san-francisco-waterfront-labor",
+    "CA-san-juan-bautista-indigenous-history",
+    "CA-tule-lake-reflection",
+    "CA-watts-towers",
+    "CA-yosemite-indigenous-public-history",
+    "CA-yosemite-village-ahwahnee-dining-room",
+    "CA-yurok-redwood-public-history",
+    "CO-amache-reflection",
+    "CO-aspen-ski-workers",
+    "CO-bents-old-fort-public-history",
+    "CO-boulder-queer-community-history",
+    "CO-colorado-springs-broadmoor-lake-terrace",
+    "CO-colorado-springs-tuberculosis-care",
+    "CO-colorado-womens-suffrage",
+    "CO-denver-brown-palace-ellyngtons",
+    "CO-denver-buckhorn-exchange",
+    "CO-denver-chicano-education",
+    "CO-denver-disability-rights-history",
+    "CO-denver-five-points",
+    "CO-denver-japantown-community",
+    "CO-durango-railroad-workers",
+    "CO-durango-strater-hotel-diamond-belle",
+    "CO-estes-park-ccc-history",
+    "CO-estes-park-stanley-cascades",
+    "CO-florissant-big-stump",
+    "CO-fort-collins-sugar-beet-workers",
+    "CO-fort-garland-community-history",
+    "CO-grand-junction-orchard-workers",
+    "CO-great-sand-dunes-dunefield",
+    "CO-la-junta-harvey-house-workers",
+    "CO-leadville-irish-mining-households",
+    "CO-ludlow-worker-households",
+    "CO-mesa-verde-tribal-public-history",
+    "CO-pueblo-steel-workers",
+    "CO-san-luis-valley-hispano-households",
+    "CO-sand-creek-reflection",
+    "CO-telluride-immigrant-households",
+    "CO-ute-indian-museum-public-history",
+    "CO-yampa-antlers-cafe",
+    "CT-cheney-brothers-manchester",
+    "CT-coventry-nathan-hale-homestead",
+    "CT-essex-griswold-inn",
+    "CT-farmington-first-church",
+    "CT-hartford-mark-twain-house",
+    "CT-hartford-old-state-house",
+    "CT-new-london-custom-house",
+    "CT-woodstock-roseland-cottage",
+    "DE-eleutherian-mills",
+    "DE-newcastle-old-arsenal",
+    "FL-castillo-de-san-marcos",
+    "FL-fort-jefferson-dry-tortugas",
+    "FL-fort-matanzas",
+    "GA-andalusia-farm",
+    "GA-atlanta-the-varsity",
+    "GA-log-dogtrot-house",
+    "GA-mighty-eighth-air-force-museum",
+    "GA-museum-of-aviation-warner-robins",
+    "GA-national-infantry-museum",
+    "GA-savannah-habersham-house-olde-pink-house",
+    "GA-savannah-pirates-house",
+    "IA-amana-ox-yoke-inn",
+    "IA-amana-woolen-mill-workers",
+    "IA-belle-plaine-lincoln-highway-crossroads",
+    "IA-bentonsport-des-moines-river-trades",
+    "IA-boone-railroad-shop-workers",
+    "IA-burlington-railroad-depot-workers",
+    "IA-buxton-coal-mining-households",
+    "IA-cedar-rapids-czech-immigrant-households",
+    "IA-cherokee-rail-depot-workers",
+    "IA-council-bluffs-missouri-river-portage",
+    "IA-decorah-norwegian-immigrant-households",
+    "IA-des-moines-center-street-displacement",
+    "IA-dubuque-mississippi-harbor-workers",
+    "IA-effigy-mounds-public-visitor-center",
+    "IA-eldon-american-gothic-house",
+    "IA-elkader-keystone-bridge-builders",
+    "IA-fort-dodge-gypsum-workers",
+    "IA-keokuk-lock-and-dam-workers",
+    "IA-marshalltown-lennox-foundry-workers",
+    "IA-mason-city-stockman-house-and-drafting",
+    "IA-mount-pisgah-mormon-trail-reflection",
+    "IA-pella-dutch-immigrant-trades",
+    "IA-tabor-abolition-and-freedom-seekers",
+    "IA-west-bend-grotto-builders",
+    "IA-west-branch-hoover-childhood",
+    "ID-albion-state-normal-school",
+    "ID-almo-massacre-monument",
+    "ID-american-falls",
+    "ID-atlanta",
+    "ID-avery-depot",
+    "ID-bethany-deaconess-hospital-american-falls",
+    "ID-birch-creek-charcoal-kilns",
+    "ID-black-history-museum",
+    "ID-blackfoot-potato-industry",
+    "ID-boise-assay-office",
+    "ID-boise-old-penitentiary",
+    "ID-boise-uberuaga-boardinghouse",
+    "ID-bonners-ferry",
+    "ID-bovill",
+    "ID-burke",
+    "ID-camas-prairie-railroad",
+    "ID-camp-rupert-pow-camp",
+    "ID-challis",
+    "ID-childrens-home-boise",
+    "ID-city-of-rocks",
+    "ID-city-of-rocks-california-trail",
+    "ID-cottonwood-air-force-station",
+    "ID-craters-of-the-moon",
+    "ID-craters-of-the-moon-apollo-field-school",
+    "ID-custer-county-jail-challis",
+    "ID-de-lamar",
+    "ID-diamond-gulch-murphy",
+    "ID-ebr-i",
+    "ID-elk-city",
+    "ID-farragut",
+    "ID-florence",
+    "ID-fort-boise",
+    "ID-fort-boise-us-army-boise-barracks",
+    "ID-fort-hall-trading-post",
+    "ID-gowen-field-boise",
+    "ID-green-monarch-ridge",
+    "ID-hagerman-fossil-beds",
+    "ID-hailey",
+    "ID-idaho-city",
+    "ID-idaho-city-post-office-block",
+    "ID-idaho-state-capitol",
+    "ID-ketchum",
+    "ID-lemhi-pass-sacajawea-country",
+    "ID-lochsa-ranger-station",
+    "ID-mackay",
+    "ID-massacre-rocks",
+    "ID-minidoka",
+    "ID-montpelier",
+    "ID-mountain-home-titan-i",
+    "ID-nampa-depot",
+    "ID-new-meadows-depot",
+    "ID-nine-mile-cemetery",
+    "ID-old-kootenai-county-jail-rathdrum",
+    "ID-paris-tabernacle",
+    "ID-pocatello-historic-district",
+    "ID-pon-yam",
+    "ID-potlatch-commercial-historic-district",
+    "ID-priest-river",
+    "ID-pulaski-tunnel-trail",
+    "ID-ritter-island",
+    "ID-rock-creek-stricker-homesite",
+    "ID-rocky-bar",
+    "ID-roseberry",
+    "ID-sandpoint",
+    "ID-shoshone-falls",
+    "ID-silver-city",
+    "ID-soda-springs-hudspeth-cutoff",
+    "ID-spalding-mission",
+    "ID-st-alphonsus-nurses-home-and-heating-plant-boise",
+    "ID-stanley-valley-creek-ranger-station",
+    "ID-sunshine-miners-memorial",
+    "ID-teton-dam",
+    "ID-three-island-crossing",
+    "ID-troy-hospital",
+    "ID-wallace-brick-core",
+    "ID-wallace-center-of-the-universe-manhole",
+    "ID-weiser-depot",
+    "ID-white-bird",
+    "IL-apple-river-fort",
+    "IL-bishop-hill-state-historic-site",
+    "IL-black-hawk-state-historic-site",
+    "IL-black-metropolis-bronzeville",
+    "IL-cave-in-rock",
+    "IL-chicago-berghoff",
+    "IL-dusable-black-history-museum",
+    "IL-first-division-museum-cantigny",
+    "IL-galena-lead-mining-district-dowling-house",
+    "IL-graue-mill-and-museum",
+    "IL-haymarket-martyrs-monument",
+    "IL-illinois-michigan-canal-lockport",
+    "IL-jane-addams-hull-house-museum",
+    "IL-john-deere-historic-site",
+    "IL-john-hossack-house",
+    "IL-joliet-iron-works-historic-site",
+    "IL-lincoln-home-national-historic-site",
+    "IL-old-joliet-prison",
+    "IL-pullman-national-historical-park",
+    "IL-rock-island-arsenal-museum-confederate-cemetery",
+    "IL-ronald-reagan-boyhood-home",
+    "IL-springfield-maldaners",
+    "IL-starved-rock-fort-st-louis",
+    "IL-us-grant-home",
+    "IL-washburne-house",
+    "IN-madison-shrewsbury-house",
+    "IN-mansfield-covered-bridge",
+    "IN-story-story-inn",
+    "KS-abilene-independent-telephone-workers",
+    "KS-abilene-rock-island-depot",
+    "KS-alma-native-stone-masons",
+    "KS-atchison-earhart-family-house",
+    "KS-baxter-springs-route-66-service-station",
+    "KS-beaumont-beaumont-hotel-cafe",
+    "KS-cimarron-santa-fe-crossing-witness",
+    "KS-coffeyville-condon-bank-witness",
+    "KS-concordia-orphan-train-rider-voices",
+    "KS-council-grove-kaw-mission-witness",
+    "KS-dodge-city-cattle-and-rail-labor",
+    "KS-emporia-red-rocks-newspaper-work",
+    "KS-florence-harvey-house-work",
+    "KS-fort-larned-quartermaster-and-freight",
+    "KS-fort-scott-laundress-quarters",
+    "KS-franklin-coal-camp-households",
+    "KS-garden-city-finnup-high-plains-households",
+    "KS-goodland-purvis-wilson-helicopter",
+    "KS-greensburg-big-well-public-water",
+    "KS-hays-fort-hays-garrison-work",
+    "KS-hollenberg-station-household-work",
+    "KS-hoxie-courthouse-county-work",
+    "KS-kansas-city-quindaro-freedom-witness",
+    "KS-lawrence-1863-survivor-and-rebuilding",
+    "KS-lecompton-constitution-hall-land-and-ballots",
+    "KS-lindsborg-smoky-valley-mill-workers",
+    "KS-marysville-pony-express-barn-work",
+    "KS-newton-main-street-district",
+    "KS-newton-warkentin-wheat-household",
+    "KS-nicodemus-township-households",
+    "KS-norton-stagecoach-and-travel-work",
+    "KS-riverton-old-riverton-store",
+    "KS-rock-city-park",
+    "KS-strong-city-spring-hill-ranch-work",
+    "KS-topeka-monroe-school-family-records",
+    "KS-topeka-union-pacific-depot",
+    "KS-west-mineral-coal-workers",
+    "KS-wichita-cowtown-freight-and-trades",
+    "KS-wichita-east-douglas-avenue-district",
+    "KY-abraham-lincoln-birthplace",
+    "KY-bardstown-old-talbott-tavern",
+    "KY-buffalo-trace-distillery",
+    "KY-cedar-sink",
+    "KY-churchill-downs-derby-museum",
+    "KY-cumberland-gap-visitor-center",
+    "KY-hensley-settlement",
+    "KY-louisville-water-company-pumping-station",
+    "KY-mammoth-cave-stephen-bishop",
+    "KY-roebling-suspension-bridge",
+    "KY-slade-natural-bridge",
+    "KY-waverly-hills-sanatorium",
+    "LA-1850-house",
+    "LA-angola-state-penitentiary",
+    "LA-beauregard-keyes-house",
+    "LA-beauregard-parish-jail-deridder",
+    "LA-cabildo",
+    "LA-central-louisiana-state-hospital-pineville",
+    "LA-charity-hospital-new-orleans",
+    "LA-east-louisiana-state-hospital-jackson",
+    "LA-fort-jesup-state-historic-site",
+    "LA-fort-st-jean-baptiste",
+    "LA-french-quarter-vieux-carre",
+    "LA-gallier-house",
+    "LA-grand-ecore",
+    "LA-greenwell-springs-hospital-site",
+    "LA-hermann-grima-house",
+    "LA-hope-haven-marrero",
+    "LA-jackson-square-st-louis-cathedral",
+    "LA-los-adaes-public-interpretation",
+    "LA-madame-johns-legacy",
+    "LA-magnolia-plantation-public-unit",
+    "LA-melrose-plantation",
+    "LA-milne-home-gentilly-new-orleans",
+    "LA-natchitoches-front-street-mercantile",
+    "LA-natchitoches-texas-pacific-depot",
+    "LA-new-orleans-antoines",
+    "LA-new-orleans-cafe-du-monde-french-market",
+    "LA-new-orleans-jazz-museum-old-us-mint",
+    "LA-northwest-louisiana-history-museum",
+    "LA-oakland-plantation-public-unit",
+    "LA-old-louisiana-state-penitentiary-baton-rouge",
+    "LA-old-st-landry-parish-jail-opelousas",
+    "LA-old-ursuline-convent",
+    "LA-pinecrest-supports-services-center-pineville",
+    "LA-presbytere",
+    "LA-river-road-african-american-museum",
+    "LA-southeast-louisiana-hospital-mandeville",
+    "LA-st-augustine-isle-brevelle",
+    "LA-the-myrtles-st-francisville",
+    "LA-west-baton-rouge-museum",
+    "LA-whitney-plantation",
+    "MA-adams-peacefield",
+    "MA-boston-old-state-house",
+    "MA-boston-union-oyster-house",
+    "MA-holyoke-canal-system",
+    "MA-longfellow-house",
+    "MA-lowell-boott-mills",
+    "MA-new-bedford-whaling-district",
+    "MA-salem-derby-wharf",
+    "MA-saugus-iron-works",
+    "MA-sudbury-wayside-inn",
+    "MD-annapolis-chase-lloyd-house",
+    "MD-annapolis-maryland-state-house",
+    "MD-annapolis-middleton-tavern",
+    "MD-baltimore-fort-mchenry",
+    "MD-chesapeake-and-ohio-canal",
+    "ME-cadillac-mountain-granite-summit",
+    "ME-colonial-pemaquid",
+    "ME-fort-knox",
+    "ME-fort-popham",
+    "ME-fort-western",
+    "ME-pemaquid-point-light",
+    "ME-portland-head-light",
+    "ME-south-portland-breakwater-lighthouse",
+    "MI-fayette-historic-state-park",
+    "MI-fort-holmes",
+    "MI-fort-michilimackinac",
+    "MI-fort-wayne-detroit",
+    "MI-fort-wilkins",
+    "MI-hartwick-pines",
+    "MI-historic-mill-creek",
+    "MI-mackinac-island-fort-mackinac",
+    "MI-mackinac-island-grand-hotel-main-dining-room",
+    "MI-miners-castle",
+    "MI-port-oneida",
+    "MI-quincy-mine",
+    "MI-sleeping-bear-dune-overlook",
+    "MI-whitefish-point-light",
+    "MN-crookston-sugar-beet-workers",
+    "MN-duluth-ship-canal-harbor-work",
+    "MN-fort-snelling-dakota-witness",
+    "MN-gooseberry-middle-falls",
+    "MN-grand-marais-lighthouse-keepers",
+    "MN-grand-portage-public-visitor-center",
+    "MN-hibbing-hull-rust-mine-town",
+    "MN-international-falls-paper-mill-workers",
+    "MN-interstate-glacial-potholes",
+    "MN-jeffers-petroglyphs-public-interpretation",
+    "MN-little-falls-timber-paper-work",
+    "MN-lower-sioux-agency-public-interpretation",
+    "MN-luverne-rural-settlement",
+    "MN-minneapolis-als-breakfast",
+    "MN-minneapolis-mill-city-flour-work",
+    "MN-moorhead-hjemkomst-boatbuilders",
+    "MN-new-ulm-german-newspapers",
+    "MN-peavey-haglin-experimental-concrete-grain-elevator",
+    "MN-pipestone-visitor-center-witness",
+    "MN-reads-landing-warehouse-river-work",
+    "MN-red-wing-pottery-workers",
+    "MN-soudan-underground-mine-workers",
+    "MN-split-rock-lighthouse-keeper-work",
+    "MN-st-paul-rondo-displacement",
+    "MN-st-paul-union-depot-railroad-workers",
+    "MN-stillwater-st-croix-lumber-boom-workers",
+    "MN-taylors-falls-the-drive-in",
+    "MN-two-harbors-iron-ore-dock-work",
+    "MN-wadena-railroad-households",
+    "MN-winona-river-trade-workers",
+    "MO-arrow-rock-tavern-workers",
+    "MO-cape-girardeau-riverfront-floodwall-workers",
+    "MO-caruthersville-1937-flood-households",
+    "MO-elephant-rocks-graniteville",
+    "MO-fort-osage-trading-house",
+    "MO-hannibal-river-and-print-workers",
+    "MO-independence-trail-departures",
+    "MO-joplin-tri-state-mining-workers",
+    "MO-kansas-city-union-station-harveys",
+    "MO-kennett-bootheel-cotton-workers",
+    "MO-kirksville-osteopathy-students",
+    "MO-lexington-battlefield-civilian-witness",
+    "MO-maramec-spring-iron-workers",
+    "MO-marceline-railroad-workers",
+    "MO-mexico-firebrick-workers",
+    "MO-missouri-mines-mill-workers",
+    "MO-missouri-state-penitentiary",
+    "MO-new-madrid-earthquake-households",
+    "MO-sedalia-ragtime-working-musicians",
+    "MO-springfield-route-66-black-motoring",
+    "MO-st-joseph-pony-express-stables",
+    "MO-st-louis-garment-workers",
+    "MO-st-louis-old-courthouse-scott-family",
+    "MO-st-louis-union-station-station-grille",
+    "MO-ste-genevieve-french-creole-households",
+    "MO-van-buren-big-spring-ccc-workers",
+    "MO-watkins-woolen-mill-workers",
+    "MO-weston-tobacco-and-river-workers",
+    "MS-100-men-hall",
+    "MS-african-american-military-history-museum",
+    "MS-afro-american-hospital-yazoo-city",
+    "MS-amory-regional-museum",
+    "MS-amzie-moore-house-cleveland",
+    "MS-anchuca-victor-wilson-house",
+    "MS-anna-site",
+    "MS-arlington",
+    "MS-asylum-hill-jackson",
+    "MS-auburn-duncan-park",
+    "MS-bb-king-museum-indianola",
+    "MS-beauvoir-biloxi",
+    "MS-bethel-presbyterian-claiborne",
+    "MS-big-black-river-battlefield",
+    "MS-biloxi-lighthouse",
+    "MS-biloxi-old-brick-house",
+    "MS-bluff-park-natchez-under-the-hill",
+    "MS-boswell-regional-center-sanatorium",
+    "MS-brices-cross-roads",
+    "MS-bryants-grocery-money",
+    "MS-camp-shelby-armed-forces-museum",
+    "MS-champion-hill-battlefield",
+    "MS-clarksdale-abes-bar-b-q",
+    "MS-club-ebony-indianola",
+    "MS-columbia-training-school-site",
+    "MS-corinth-civil-war-interpretive-center",
+    "MS-davis-bayou-magnolia-state-park",
+    "MS-delta-blues-museum-clarksdale",
+    "MS-dentzel-carousel",
+    "MS-dockery-farms",
+    "MS-dunleith-john-roy-lynch",
+    "MS-east-mississippi-state-hospital-meridian",
+    "MS-ellisville-state-school",
+    "MS-elvis-presley-birthplace",
+    "MS-emerald-mound-research-reading",
+    "MS-eudora-welty-house-garden",
+    "MS-fannie-lou-hamer-ruleville",
+    "MS-farish-street-trumpet-records",
+    "MS-forks-of-the-road",
+    "MS-fort-massachusetts-ship-island",
+    "MS-fort-maurepas",
+    "MS-fort-rosalie-natchez",
+    "MS-french-camp-historic-village",
+    "MS-friendship-cemetery-columbus",
+    "MS-governors-mansion",
+    "MS-graball-landing-reflection",
+    "MS-grammy-museum-mississippi-cleveland",
+    "MS-grand-gulf-military-park",
+    "MS-grand-village-natchez",
+    "MS-greenville-history-museum",
+    "MS-gulfport-union-depot",
+    "MS-historic-jefferson-college-statehood",
+    "MS-house-on-ellicott-hill",
+    "MS-howlin-wolf-west-point",
+    "MS-ida-b-wells-barnett-holly-springs",
+    "MS-infinity-science-center",
+    "MS-international-museum-of-muslim-cultures",
+    "MS-jaketown-reflection",
+    "MS-jim-henson-delta-boyhood-exhibit",
+    "MS-jimmie-rodgers-museum",
+    "MS-kate-lobrano-house",
+    "MS-kings-tavern-natchez",
+    "MS-kramertown-railroad-historic-district",
+    "MS-lapointe-krebs-house",
+    "MS-longwood",
+    "MS-lower-mississippi-river-museum",
+    "MS-lyceum-circle",
+    "MS-magnolia-hall-natchez",
+    "MS-magnolias-aberdeen",
+    "MS-manship-house-ornamental-painter",
+    "MS-maritime-seafood-industry-museum",
+    "MS-mcraven-bobb-house",
+    "MS-medgar-myrlie-evers-home",
+    "MS-melrose-estate",
+    "MS-merrehope",
+    "MS-mississippi-agriculture-forestry-museum-bisland-gin",
+    "MS-mississippi-civil-rights-museum",
+    "MS-mississippi-petrified-forest",
+    "MS-mississippi-state-capitol",
+    "MS-monmouth-viola-vessels-brannick",
+    "MS-mound-bayou-museum",
+    "MS-mount-locust-paris-martin",
+    "MS-mt-nebo-freedom-summer",
+    "MS-museum-of-mississippi-history",
+    "MS-nanih-waiya",
+    "MS-natchez-city-cemetery-turning-angel",
+    "MS-natchez-mammys-cupboard",
+    "MS-natchez-trace-mounds-and-chickasaw-village",
+    "MS-oakland-memorial-chapel",
+    "MS-oakley-training-school-raymond",
+    "MS-ohr-okeefe-museum",
+    "MS-old-capitol-hiram-revels",
+    "MS-old-court-house-museum",
+    "MS-old-mississippi-state-penitentiary-jackson",
+    "MS-parchman-state-penitentiary",
+    "MS-pass-christian-scenic-drive",
+    "MS-raymond-courthouse-battlefield-hospital",
+    "MS-riverside-hotel-clarksdale",
+    "MS-robert-johnson-disputed-graves",
+    "MS-rodney-presbyterian-church",
+    "MS-rosalie-mansion",
+    "MS-rosemont",
+    "MS-rowan-oak",
+    "MS-smith-robertson-museum",
+    "MS-st-mary-basilica-natchez",
+    "MS-stanton-hall",
+    "MS-tallahatchie-county-courthouse-sumner",
+    "MS-tennessee-williams-home-columbus",
+    "MS-tishomingo-state-park-ccc",
+    "MS-tougaloo-college-woodworth-chapel",
+    "MS-tupelo-national-battlefield",
+    "MS-ulysses-s-grant-presidential-library",
+    "MS-vicksburg-uss-cairo",
+    "MS-walter-anderson-museum",
+    "MS-waveland-ground-zero-museum",
+    "MS-whitfield-state-hospital",
+    "MS-william-johnson-house",
+    "MS-windsor-ruins-plantation-workers",
+    "MS-winterville-mounds",
+    "MS-witch-of-yazoo-glenwood-cemetery",
+    "MT-anaconda-stack",
+    "MT-bear-paw-reflection",
+    "MT-billings-healthcare-history",
+    "MT-bozeman-agricultural-education",
+    "MT-browning-plains-indian-museum",
+    "MT-butte-anaconda-historic-district",
+    "MT-butte-mining-labor",
+    "MT-camas-prairie-ripples",
+    "MT-cskt-bison-range",
+    "MT-ekalaka-community-paleontology",
+    "MT-elkhorn-coolidge-historic-district",
+    "MT-first-peoples-buffalo-jump",
+    "MT-fort-benton-river-labor",
+    "MT-fort-missoula-incarceration",
+    "MT-fort-peck-dam-workers",
+    "MT-garnet-historic-district",
+    "MT-glacier-hospitality-labor",
+    "MT-glacier-lake-mcdonald-russells-fireside",
+    "MT-granite-ghost-town",
+    "MT-grant-kohrs-ranch-labor",
+    "MT-great-falls-milwaukee-depot",
+    "MT-great-falls-railroad-historic-district",
+    "MT-havre-hi-line-commerce",
+    "MT-hebgen-earthquake-reflection",
+    "MT-helena-black-community",
+    "MT-helena-railroad-depot-historic-district",
+    "MT-helena-veterans-pioneers-memorial-building",
+    "MT-little-bighorn-reflection",
+    "MT-livingston-commercial-district",
+    "MT-livingston-murray-hotel-second-street-bistro",
+    "MT-livingston-railroad-workers",
+    "MT-mai-wah-community",
+    "MT-miles-city-stockgrowers",
+    "MT-missoula-milwaukee-depot",
+    "MT-missoula-northern-pacific-depot",
+    "MT-missoula-smokejumper-history",
+    "MT-missoula-strandlines",
+    "MT-old-montana-prison",
+    "MT-rankin-suffrage",
+    "MT-travelers-rest-bitterroot",
+    "MT-virginia-city-household-labor",
+    "NC-biltmore-estate",
+    "NC-cape-hatteras-lighthouse-graveyard-of-the-atlantic-museum",
+    "NC-fort-raleigh-freedmens-colony",
+    "NC-greensboro-sit-ins-woolworth",
+    "NC-reed-gold-mine",
+    "NC-spencer-shops-nc-transportation-museum",
+    "NC-wright-brothers-national-memorial",
+    "ND-bismarck-black-community",
+    "ND-bismarck-rail-bridge-workers",
+    "ND-dakota-territory-print-workers",
+    "ND-devils-lake-rail-and-grain",
+    "ND-fargo-immigrant-labor",
+    "ND-fargo-meatpacking-workers",
+    "ND-fort-berthold-mha-public-history",
+    "ND-fort-totten-boarding-school",
+    "ND-fort-union-trade-labor",
+    "ND-garrison-dam-displaced-households",
+    "ND-germans-from-russia-households",
+    "ND-grand-forks-flood-households",
+    "ND-jamestown-state-hospital-public-history",
+    "ND-medora-ranch-households",
+    "ND-minot-rail-households",
+    "ND-nonpartisan-league-farm-households",
+    "ND-north-dakota-coal-households",
+    "ND-north-dakota-rural-electrification",
+    "ND-north-dakota-womens-suffrage",
+    "ND-pembina-border-households",
+    "ND-scandinavian-domestic-work",
+    "ND-standing-rock-public-history",
+    "ND-turtle-mountain-public-history",
+    "ND-williston-oil-boom-households",
+    "NE-ashfall-fossil-beds",
+    "NE-bassett-range-cafe",
+    "NE-beatrice-burlington-depot",
+    "NE-brownville-river-landings",
+    "NE-chimney-rock-emigrant-voices",
+    "NE-fort-kearny-overland-work",
+    "NE-fort-robinson-witness",
+    "NE-genoa-indian-school-witness",
+    "NE-gothenburg-pony-express-station",
+    "NE-grand-island-burlington-depot",
+    "NE-grand-island-railroad-workers",
+    "NE-homestead-claim-households",
+    "NE-lincoln-beatrice-creamery",
+    "NE-lincoln-capitol-craft",
+    "NE-nebraska-city-river-commerce",
+    "NE-neligh-mill-water-and-wages",
+    "NE-niobrara-town-relocations",
+    "NE-north-platte-canteen",
+    "NE-ogallala-cattle-and-rail",
+    "NE-omaha-rail-and-commerce-district",
+    "NE-omaha-union-station-workers",
+    "NE-oneill-settlement-press",
+    "NE-red-cloud-household-and-town-work",
+    "NE-rock-creek-station-division-of-work",
+    "NE-sandhills-arthur-ranch-households",
+    "NE-scotts-bluff-mitchell-pass",
+    "NE-toadstool-geologic-park",
+    "NH-bretton-woods-mount-washington-hotel-1902",
+    "NH-canterbury-shaker-village",
+    "NH-fort-at-no-4",
+    "NH-mount-washington-cog-railway",
+    "NH-portsmouth-wentworth-coolidge-mansion",
+    "NH-portsmouth-wheelwright-house-strawbery-banke",
+    "NH-saint-gaudens",
+    "NH-strawbery-banke",
+    "NJ-allaire-village",
+    "NJ-barnegat-lighthouse",
+    "NJ-batsto-village",
+    "NJ-delaware-and-raritan-canal",
+    "NJ-edison-nhp",
+    "NJ-lucy-the-margate-elephant",
+    "NJ-monmouth-battlefield",
+    "NJ-morris-canal",
+    "NJ-morristown-nhp",
+    "NJ-paterson-great-falls",
+    "NJ-princeton-battlefield",
+    "NJ-summit-summit-diner",
+    "NJ-twin-lights",
+    "NJ-waterloo-village",
+    "NM-acoma-public-history",
+    "NM-albuquerque-barelas-rail-workers",
+    "NM-albuquerque-black-community",
+    "NM-bosque-redondo-reflection",
+    "NM-capitan-ranch-households",
+    "NM-capulin-volcano",
+    "NM-carlsbad-ccc-workers",
+    "NM-chimayo-weaver-households",
+    "NM-cimarron-st-james-hotel-lamberts",
+    "NM-clovis-harvey-house-workers",
+    "NM-dona-ana-bracero-households",
+    "NM-el-malpais-sandstone-bluffs",
+    "NM-farmington-energy-households",
+    "NM-gallup-el-rancho-silver-screen-cafe",
+    "NM-gallup-roadside-artisan-labor",
+    "NM-jemez-pueblo-public-history",
+    "NM-las-vegas-new-deal-arts-workers",
+    "NM-mescalero-apache-public-history",
+    "NM-mesilla-hispano-trades",
+    "NM-mesilla-la-posta",
+    "NM-new-mexico-womens-suffrage",
+    "NM-northern-new-mexico-rural-health-workers",
+    "NM-roswell-wartime-civilian-households",
+    "NM-santa-fe-indian-school-reflection",
+    "NM-santa-fe-internment-reflection",
+    "NM-silver-city-mining-households",
+    "NM-taos-pueblo-public-history",
+    "NM-tucumcari-motel-workers",
+    "NM-valley-of-fires-carrizozo",
+    "NM-zuni-public-history",
+    "NV-boulder-city-dam-workers",
+    "NV-carson-city-mint-workers",
+    "NV-elko-basque-boardinghouses",
+    "NV-ely-railroad-workers",
+    "NV-fallon-farm-worker-history",
+    "NV-goldfield-newspaper-labor",
+    "NV-great-basin-park-stewardship",
+    "NV-henderson-wartime-households",
+    "NV-las-vegas-culinary-organizing",
+    "NV-las-vegas-hospitality-civil-rights",
+    "NV-las-vegas-neon-workers",
+    "NV-las-vegas-springs-workers",
+    "NV-mesquite-irrigation-households",
+    "NV-nevada-downwind-community-reflection",
+    "NV-nevada-womens-suffrage",
+    "NV-owyhee-shoshone-paiute-public-history",
+    "NV-pyramid-lake-paiute-public-history",
+    "NV-reno-black-community",
+    "NV-reno-divorce-economy",
+    "NV-stewart-indian-school-reflection",
+    "NV-tahoe-washoe-stewardship",
+    "NV-tonopah-mining-households",
+    "NV-virginia-city-nevada-chinese-community",
+    "NV-yerington-immigrant-agriculture",
+    "NY-camp-santanoni",
+    "NY-ellis-island",
+    "NY-erie-canal-lockport",
+    "NY-erie-canal-schoharie-crossing",
+    "NY-fdr-hyde-park",
+    "NY-fort-ticonderoga",
+    "NY-harmony-mills-cohoes",
+    "NY-kaaterskill-falls",
+    "NY-new-york-chelsea-market-lobster-place",
+    "NY-new-york-fraunces-tavern",
+    "NY-niagara-reservation",
+    "NY-old-croton-aqueduct",
+    "NY-saratoga-battlefield",
+    "NY-sleepy-hollow-sunnyside",
+    "NY-watkins-glen-cavern-cascade",
+    "NY-west-point",
+    "NY-womens-rights-seneca-falls",
+    "OH-dayton-aviation-heritage",
+    "OH-edison-birthplace",
+    "OH-fort-meigs",
+    "OH-hopewell-culture-mound-city",
+    "OH-john-rankin-house",
+    "OH-lebanon-golden-lamb",
+    "OH-marietta-campus-martius",
+    "OH-oberlin-abolition-ground",
+    "OH-ohio-state-reformatory",
+    "OH-old-mans-cave-gorge",
+    "OH-perrys-victory",
+    "OH-serpent-mound",
+    "OH-zoar-village",
+    "OK-aline-sod-house-household-work",
+    "OK-altus-lugert-irrigation-work",
+    "OK-bartlesville-oil-work",
+    "OK-boise-city-dust-bowl-households",
+    "OK-boley-black-town-business",
+    "OK-boston-avenue-methodist-church",
+    "OK-clinton-route-66-road-work",
+    "OK-duncan-chisholm-trail-cattle-work",
+    "OK-elk-city-route-66-road-work",
+    "OK-fort-gibson-removal-witness",
+    "OK-fort-towson-border-supply-witness",
+    "OK-gloss-mountains",
+    "OK-guthrie-territorial-printing",
+    "OK-guymon-railroad-town-work",
+    "OK-honey-springs-battlefield-witness",
+    "OK-hydro-provine-service-station",
+    "OK-langston-black-education-work",
+    "OK-mcalester-coal-work",
+    "OK-miami-coleman-theatre-work",
+    "OK-oklahoma-city-cattlemens-steakhouse",
+    "OK-oklahoma-city-memorial-rescue-witness",
+    "OK-perry-cherokee-outlet-land-office",
+    "OK-ponca-city-marland-estate-work",
+    "OK-shattuck-windmill-water-work",
+    "OK-spiro-caddo-wichita-interpretation",
+    "OK-tulsa-greenwood-households-witness",
+    "OK-washita-cheyenne-witness",
+    "OR-ashland-railroad-labor",
+    "OR-astoria-fort-george-public-house",
+    "OR-astoria-maritime-labor",
+    "OR-baker-city-geiser-palm-court",
+    "OR-baker-oregon-trail",
+    "OR-bellevue-erratic",
+    "OR-bend-mill-labor",
+    "OR-cape-blanco-ranching",
+    "OR-champoeg-government",
+    "OR-coos-bay-tribal-history",
+    "OR-crown-point-promontory",
+    "OR-eugene-civil-rights",
+    "OR-fort-clatsop-winter-accounts",
+    "OR-fort-rock-homesteading",
+    "OR-government-camp-timberline-lodge-cascade-dining-room",
+    "OR-jacksonville-black-pioneer",
+    "OR-kam-wah-chung",
+    "OR-klamath-basin-community",
+    "OR-malheur-conservation-history",
+    "OR-oregon-women-suffrage",
+    "OR-painted-hills-overlook",
+    "OR-portland-oregonian-labor",
+    "OR-salem-hospital-history",
+    "OR-silver-falls-ccc",
+    "OR-tamastslikt",
+    "OR-tillamook-dairy-cooperative",
+    "OR-vanport",
+    "OR-wallowa-homeland",
+    "OR-warm-springs-museum",
+    "OR-watchman-lookout-station",
+    "OR-yaquina-lightkeepers",
+    "PA-allegheny-portage-railroad",
+    "PA-bedford-jean-bonnet-tavern",
+    "PA-carrie-blast-furnaces",
+    "PA-centralia",
+    "PA-cornwall-iron-furnace",
+    "PA-drake-well-titusville",
+    "PA-eastern-state-penitentiary",
+    "PA-flight-93-national-memorial-reflection",
+    "PA-fort-necessity",
+    "PA-gettysburg-national-military-park",
+    "PA-horseshoe-curve",
+    "PA-independence-hall",
+    "PA-johnstown-flood-national-memorial",
+    "PA-pennhurst-state-school",
+    "PA-philadelphia-reading-terminal-dutch-eating-place",
+    "PA-valley-forge",
+    "RI-lippitt-mill",
+    "RI-new-fort-adams",
+    "RI-new-touro",
+    "RI-nki-gilbert-stuart",
+    "RI-paw-slater-mill",
+    "RI-pawtucket-modern-diner",
+    "SC-charleston-iaam-gadsdens-wharf",
+    "SC-fort-sumter-fort-moultrie",
+    "SC-holy-cross-episcopal-church-stateburg",
+    "SD-aberdeen-rail-households",
+    "SD-big-badlands-overlook",
+    "SD-brookings-extension-households",
+    "SD-chamberlain-bridge-reused-spans",
+    "SD-de-smet-surveyors-house",
+    "SD-deadwood-bullock-hotel-bullys",
+    "SD-deadwood-chinese-community",
+    "SD-hot-springs-veterans-public-history",
+    "SD-huron-suffrage-organizers",
+    "SD-lead-homestake-households",
+    "SD-lower-brule-dam-displacement",
+    "SD-minuteman-missile-workers",
+    "SD-mitchell-corn-palace-makers",
+    "SD-pierre-capitol-construction-workers",
+    "SD-rapid-city-flood-households",
+    "SD-rosebud-public-history",
+    "SD-sioux-falls-quarry-and-stonecutters",
+    "SD-sisseton-wahpeton-public-history",
+    "SD-spearfish-hatchery-workers",
+    "SD-western-south-dakota-ranch-households",
+    "SD-wounded-knee-public-history",
+    "SD-yankton-river-workers",
+    "SD-yellow-mounds-overlook",
+    "TN-big-south-fork-oscar-blevins-farm",
+    "TN-brushy-mountain-penitentiary",
+    "TN-cloyd-hotel",
+    "TN-counts-hotel",
+    "TN-cragfont",
+    "TN-davies-manor",
+    "TN-donoho-hotel",
+    "TN-downtown-presbyterian-church",
+    "TN-fairfax",
+    "TN-fort-pillow",
+    "TN-great-smoky-mountains-cades-cove",
+    "TN-long-island-of-the-holston",
+    "TN-ryman-auditorium",
+    "TN-samuel-cleage-house",
+    "TN-stony-point",
+    "TN-tennessee-school-for-the-deaf",
+    "TN-tennessee-state-capitol",
+    "TN-union-station",
+    "TX-amarillo-sixth-avenue-route-66-work",
+    "TX-austin-driskill-1886-cafe",
+    "TX-beaumont-spindletop-oil-work",
+    "TX-big-bend-chisos-ccc-work",
+    "TX-brownsville-palo-alto-border-witness",
+    "TX-corpus-christi-uss-lexington-shipboard-work",
+    "TX-dallas-fair-park-centennial-work",
+    "TX-denison-eisenhower-birthplace-rail-town",
+    "TX-el-paso-union-depot-rail-work",
+    "TX-fort-davis-frontier-army-witness",
+    "TX-fort-worth-stockyards-rail-market-work",
+    "TX-galveston-1900-storm-witness",
+    "TX-galveston-juneteenth-orders-witness",
+    "TX-goliad-presidio-la-bahia-witness",
+    "TX-houston-ship-channel-port-work",
+    "TX-huntsville-sam-houston-woodland-home",
+    "TX-johnson-city-lbj-boyhood-home",
+    "TX-marathon-gage-hotel-12-gage",
+    "TX-marfa-blackwell-school-witness",
+    "TX-nacogdoches-stone-fort-el-camino",
+    "TX-palo-duro-ccc-park-work",
+    "TX-port-isabel-lighthouse-maritime-work",
+    "TX-post-garza-company-town-work",
+    "TX-rusk-palestine-texas-state-railroad-work",
+    "TX-salado-stagecoach-inn",
+    "TX-san-antonio-mission-espada-water-work",
+    "TX-san-antonio-mission-san-jose-witness",
+    "TX-serbin-wendish-print-language",
+    "TX-texas-city-1947-disaster-witness",
+    "TX-thurber-coal-brick-work",
+    "TX-waco-suspension-bridge-cattle-work",
+    "UT-bluff-san-juan-households",
+    "UT-brigham-city-intermountain-school",
+    "UT-bryce-natural-bridge",
+    "UT-edge-of-cedars-public-history",
+    "UT-golden-spike-chinese-labor",
+    "UT-helper-coal-community",
+    "UT-kanab-film-workers",
+    "UT-logan-agricultural-education",
+    "UT-moab-river-workers",
+    "UT-mountain-meadows-reflection",
+    "UT-ogden-pullman-porters",
+    "UT-ogden-union-station",
+    "UT-park-city-ski-labor",
+    "UT-provo-geneva-steel-labor",
+    "UT-salt-lake-black-community",
+    "UT-salt-lake-japantown",
+    "UT-salt-lake-women-health-work",
+    "UT-saltair-amusement-workers",
+    "UT-southern-paiute-public-history",
+    "UT-spring-city-preservation",
+    "UT-topaz-reflection",
+    "UT-uintah-basin-ute-public-history",
+    "UT-utah-greek-community-labor",
+    "UT-utah-women-suffrage",
+    "UT-vernal-dinosaur-museum-workers",
+    "UT-wendover-wartime-workers",
+    "VA-alexandria-gadsbys-tavern",
+    "VA-appomattox-court-house",
+    "VA-arlington-house-reflection",
+    "VA-colonial-williamsburg",
+    "VA-jamestown",
+    "VA-manassas-national-battlefield",
+    "VA-middleburg-red-fox-inn",
+    "VA-monticello",
+    "VA-mount-vernon",
+    "VA-natural-bridge",
+    "VA-richmond-lemaire-jefferson-hotel",
+    "VA-shenandoah-ccc-big-meadows",
+    "VA-yorktown-battlefield",
+    "VT-billings-farm",
+    "VT-chester-country-girl-diner",
+    "VT-coolidge-homestead",
+    "VT-east-middlebury-waybury-inn",
+    "VT-hildene",
+    "VT-old-constitution-house",
+    "VT-robbins-and-lawrence-armory",
+    "VT-rokeby-museum",
+    "VT-vermont-state-house",
+    "WA-bainbridge-exclusion-memorial",
+    "WA-bellingham-1907",
+    "WA-clarkston-asotin-river",
+    "WA-columbia-cannery-labor",
+    "WA-dayton-depot",
+    "WA-drumheller-channels",
+    "WA-dry-falls",
+    "WA-everett-aviation-labor",
+    "WA-fort-spokane-boarding-school",
+    "WA-fort-vancouver",
+    "WA-fort-walla-walla",
+    "WA-grand-coulee",
+    "WA-grays-harbor-timber",
+    "WA-hanford-home-front",
+    "WA-longmire-park-labor",
+    "WA-makah-cultural-center",
+    "WA-medicine-creek-treaty",
+    "WA-mount-st-helens-hummocks",
+    "WA-palouse-rural-history",
+    "WA-port-townsend",
+    "WA-potholes-coulee",
+    "WA-roslyn",
+    "WA-seattle-central-district",
+    "WA-seattle-labor",
+    "WA-skagit-immigrant-farming",
+    "WA-spokane-davenport-palm-court-grill",
+    "WA-tacoma-chinese-reconciliation",
+    "WA-teapot-dome-service-station",
+    "WA-wallula-gap",
+    "WA-whitman-mission",
+    "WA-yakima-valley-food-labor",
+    "WI-aztalan",
+    "WI-cana-island-lighthouse",
+    "WI-circus-world-baraboo",
+    "WI-copper-falls-bad-river",
+    "WI-ephraim-wilsons-restaurant",
+    "WI-hh-bennett-studio",
+    "WI-kenosha-franks-diner",
+    "WI-madison-great-dane-fess-hotel",
+    "WI-man-mound",
+    "WI-octagon-house-watertown",
+    "WI-old-wade-house",
+    "WI-pendarvis",
+    "WI-swiss-historical-village",
+    "WI-taliesin",
+    "WI-villa-louis",
+    "WV-grandview-main-overlook",
+    "WV-hawks-nest-tunnel-disaster",
+    "WV-helvetia-the-hutte",
+    "WV-matewan-mine-wars-museum",
+    "WV-trans-allegheny-lunatic-asylum",
+    "WV-west-virginia-penitentiary",
+    "WY-buffalo-basque-shepherds",
+    "WY-casper-trails-households",
+    "WY-centennial-depot",
+    "WY-cheyenne-railroad-community",
+    "WY-cheyenne-union-pacific-depot",
+    "WY-cody-museum-community",
+    "WY-douglas-ranchwomen",
+    "WY-eastern-shoshone-public-history",
+    "WY-evanston-mental-health-archive",
+    "WY-fort-laramie-treaty-reflection",
+    "WY-fossil-butte-community-science",
+    "WY-fremont-elkhorn-missouri-valley-depot",
+    "WY-gillette-energy-workers",
+    "WY-green-river-expedition-community",
+    "WY-hanna-miners-reflection",
+    "WY-heart-mountain-reflection",
+    "WY-jackson-valley-tourism-labor",
+    "WY-laramie-black-fourteen",
+    "WY-laramie-railroad-depot",
+    "WY-laramie-territorial-prison",
+    "WY-medicine-lodge-public-interpretation",
+    "WY-northern-arapaho-public-history",
+    "WY-riverton-depot-restaurant",
+    "WY-rock-springs-chinese-massacre",
+    "WY-sheridan-trail-end-staff",
+    "WY-south-pass-city-labor",
+    "WY-thermopolis-hot-springs-history",
+    "WY-wyoming-frontier-prison",
+    "WY-wyoming-womens-suffrage",
+    "WY-yellowstone-old-faithful-inn-dining-room",
+    "WY-yellowstone-public-land-history",
+    "bayhorse",
+    "bunker-hill-kellogg",
+    "cataldo-mission",
+    "celilo-falls",
+    "custer-yankee-fork",
+    "fort-sherman",
+    "lewiston-confluence",
+    "lewiston-depot",
+    "lewiston-locomotive-park",
+    "lewiston-main-street",
+    "lewiston-normal-hill",
+    "murray",
+    "pierce",
+    "spokane-fire-1889",
+    "st-joe-st-maries"
+  ],
+  "bySlug": {
+    "bunker-hill-kellogg": [
+      {
+        "source": "CONN-EVENT-bunker-hill-superfund-box-basin-wallace-1973-2004.md",
+        "title": "The Box and the Basin — The Bunker Hill Superfund Cleanup at Kellogg, and Wallace's Answer at Bank & 6th, 1973–2004",
+        "line": "\"The complex this ground is named for became the Bunker Hill Mining & Metallurgical Complex Superfund Site in 1983, with Kellogg inside its 21-square-mile Box — and the basin-wide decision that followed in 2002 drew the answer cast into a street cover at Wallace, cataloged as its own entry.\"",
+        "others": [
+          "ID-wallace-center-of-the-universe-manhole"
+        ]
+      },
+      {
+        "source": "CONN-EVENT-fort-sherman-silver-valley-1892.md",
+        "title": "The Post That Marched Into the Valley — Fort Sherman and the Silver Valley Grounds in the Coeur d'Alene Labor Conflict of 1892",
+        "line": "\"The federal troops who arrived here under martial law in July 1892 came in part from Fort Sherman at Coeur d'Alene — four companies of the 4th Infantry, alongside Buffalo Soldiers of the 25th Infantry from Fort Missoula.\"",
+        "others": [
+          "fort-sherman",
+          "ID-burke"
+        ]
+      }
+    ],
+    "ID-wallace-center-of-the-universe-manhole": [
+      {
+        "source": "CONN-EVENT-bunker-hill-superfund-box-basin-wallace-1973-2004.md",
+        "title": "The Box and the Basin — The Bunker Hill Superfund Cleanup at Kellogg, and Wallace's Answer at Bank & 6th, 1973–2004",
+        "line": "\"This cover answers the 2002 basin-wide decision of the Bunker Hill Superfund cleanup — and one of the four mines its rim points to, the Bunker Hill at Kellogg, is the ground that cleanup is named for, cataloged as its own entry.\"",
+        "others": [
+          "bunker-hill-kellogg"
+        ]
+      }
+    ],
+    "NY-fort-ticonderoga": [
+      {
+        "source": "CONN-EVENT-burgoyne-campaign-ticonderoga-saratoga-1777.md",
+        "title": "One Campaign Down One Corridor — Fort Ticonderoga and Saratoga in Burgoyne's Campaign of 1777",
+        "line": "\"Ticonderoga was the first objective of Burgoyne's 1777 campaign down the Lake Champlain–Hudson corridor — taken that July by guns placed on Mount Defiance, and abandoned by its British garrison that autumn after Burgoyne's army surrendered entire at Saratoga.\"",
+        "others": [
+          "NY-saratoga-battlefield"
+        ]
+      }
+    ],
+    "NY-saratoga-battlefield": [
+      {
+        "source": "CONN-EVENT-burgoyne-campaign-ticonderoga-saratoga-1777.md",
+        "title": "One Campaign Down One Corridor — Fort Ticonderoga and Saratoga in Burgoyne's Campaign of 1777",
+        "line": "\"The army that surrendered here on October 17, 1777, had opened its campaign by taking Fort Ticonderoga on July 6 — and that surrender is what forced the British garrison at Ticonderoga to abandon the fort and withdraw to Canada.\"",
+        "others": [
+          "NY-fort-ticonderoga"
+        ]
+      }
+    ],
+    "MO-van-buren-big-spring-ccc-workers": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Big Spring's Company 1710, which arrived in June 1933, was one company of the single Civilian Conservation Corps created on March 31, 1933 — the same corps whose crews built Palo Duro Canyon and Big Bend in Texas, Tishomingo State Park in Mississippi, Rocky Mountain National Park in Colorado, Carlsbad Caverns in New Mexico, Silver Falls State Park in Oregon, Davis Bayou in Mississippi, and Shenandoah National Park in Virginia under the same $30-a-month terms.\"",
+        "others": [
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "TX-palo-duro-ccc-park-work": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"The crews who built Palo Duro Canyon's road, lodge, and cabins from 1933 belonged to the one Civilian Conservation Corps that also built Big Bend's Basin road in Texas, Big Spring in Missouri, Tishomingo State Park in Mississippi, and the park grounds at Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, all under the program Congress created on March 31, 1933.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "TX-big-bend-chisos-ccc-work": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"The 200 men who cut the Basin road in 1934, and the second camp that closed in March 1942, were Civilian Conservation Corps companies of the same federal program whose crews built Palo Duro Canyon in Texas, Big Spring in Missouri, Tishomingo State Park and Davis Bayou in Mississippi, Rocky Mountain National Park in Colorado, Carlsbad Caverns in New Mexico, Silver Falls State Park in Oregon, and Shenandoah National Park in Virginia between 1933 and 1942.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "MS-tishomingo-state-park-ccc": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Company 3497, which began building this park in April 1935 and was still building after it opened in May 1939, was one company of the single Civilian Conservation Corps created in 1933 — the corps whose crews also built Big Spring in Missouri, Palo Duro Canyon and Big Bend in Texas, Rocky Mountain National Park in Colorado, Carlsbad Caverns in New Mexico, Silver Falls State Park in Oregon, Shenandoah National Park in Virginia, and — in this company's own state, three years later — Company 1437's state park at Davis Bayou.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "CO-estes-park-ccc-history": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Camp NP-1-C, set up by the 48 men who arrived on May 17, 1933, belonged to the same Civilian Conservation Corps created on March 31, 1933 whose companies built Big Spring in Missouri, Palo Duro Canyon and Big Bend in Texas, Tishomingo State Park and Davis Bayou in Mississippi, Carlsbad Caverns in New Mexico, Silver Falls State Park in Oregon, and Shenandoah National Park in Virginia.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "NM-carlsbad-ccc-workers": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Camp NP-1-N, dated 1938–1942 by the Park Service's own panel, was a camp of the same Civilian Conservation Corps created in 1933 — at the same $30 monthly pay the panel prints — whose crews built Big Spring in Missouri, Palo Duro Canyon and Big Bend in Texas, Tishomingo State Park and Davis Bayou in Mississippi, Rocky Mountain National Park in Colorado, Silver Falls State Park in Oregon, and Shenandoah National Park in Virginia.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "OR-silver-falls-ccc": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Company 611, which the Friends' history says arrived on June 1, 1935, was one company of the single Civilian Conservation Corps created in 1933 — the corps whose crews also built Big Spring in Missouri, Palo Duro Canyon and Big Bend in Texas, Tishomingo State Park and Davis Bayou in Mississippi, Rocky Mountain National Park in Colorado, Carlsbad Caverns in New Mexico, and Shenandoah National Park in Virginia; the WPA and Federal Arts Project work at this park was a separate contribution, not CCC work.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "MS-davis-bayou-magnolia-state-park",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "MS-davis-bayou-magnolia-state-park": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Company 1437, which moved from Quitman to Ocean Springs on May 23, 1938 and built its own ten-building camp before building a state park on Stark and Davis bayous, was one company of the single Civilian Conservation Corps created on March 31, 1933 — the corps whose crews also built Big Spring in Missouri, Palo Duro Canyon and Big Bend in Texas, Tishomingo State Park in this company's own state, Rocky Mountain National Park in Colorado, Carlsbad Caverns in New Mexico, Silver Falls State Park in Oregon, and Shenandoah National Park in Virginia.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "VA-shenandoah-ccc-big-meadows"
+        ]
+      }
+    ],
+    "VA-shenandoah-ccc-big-meadows": [
+      {
+        "source": "CONN-EVENT-ccc-park-grounds-big-spring-palo-duro-big-bend-tishomingo-1933-1942.md",
+        "title": "One Corps, Nine Park Grounds — Big Spring, Palo Duro Canyon, Big Bend, Tishomingo, Rocky Mountain, Carlsbad Caverns, Silver Falls, Davis Bayou, and Shenandoah, 1933–1942",
+        "line": "\"Camp NP-2 at Big Meadows, in operation from May 11, 1933 and later named Camp Fechner, was — with Skyland's Camp NP-1 — one of the first two Civilian Conservation Corps camps in the national parks, and the camp where President Roosevelt lunched with Company 350 on August 12, 1933; its crews belonged to the same corps, created on March 31, 1933, whose companies built Big Spring in Missouri, Palo Duro Canyon and Big Bend in Texas, Tishomingo State Park and Davis Bayou in Mississippi, Rocky Mountain National Park in Colorado, Carlsbad Caverns in New Mexico, and Silver Falls State Park in Oregon before the Shenandoah run closed on March 31, 1942.\"",
+        "others": [
+          "MO-van-buren-big-spring-ccc-workers",
+          "TX-palo-duro-ccc-park-work",
+          "TX-big-bend-chisos-ccc-work",
+          "MS-tishomingo-state-park-ccc",
+          "CO-estes-park-ccc-history",
+          "NM-carlsbad-ccc-workers",
+          "OR-silver-falls-ccc",
+          "MS-davis-bayou-magnolia-state-park"
+        ]
+      }
+    ],
+    "WA-grand-coulee": [
+      {
+        "source": "CONN-EVENT-columbia-river-fisheries-kettle-falls-celilo-1940-1957.md",
+        "title": "One River, Two Falls Fisheries — Kettle Falls Under Grand Coulee's Reservoir, 1940, and Celilo Falls Under The Dalles Dam, 1957",
+        "line": "\"The reservoir that rose behind this dam covered Kettle Falls, the upper Columbia's great salmon fishery, in 1940 — seventeen years before The Dalles Dam silenced Celilo Falls, the river's other great falls fishery, downstream.\"",
+        "others": [
+          "celilo-falls"
+        ]
+      }
+    ],
+    "celilo-falls": [
+      {
+        "source": "CONN-EVENT-columbia-river-fisheries-kettle-falls-celilo-1940-1957.md",
+        "title": "One River, Two Falls Fisheries — Kettle Falls Under Grand Coulee's Reservoir, 1940, and Celilo Falls Under The Dalles Dam, 1957",
+        "line": "\"Seventeen years before the gates closed here, the Columbia's other great falls fishery went under: Kettle Falls, far upstream, was covered in 1940 by the reservoir behind Grand Coulee Dam, and the peoples of both fisheries remain on their river.\"",
+        "others": [
+          "WA-grand-coulee"
+        ]
+      }
+    ],
+    "ID-farragut": [
+      {
+        "source": "CONN-EVENT-farragut-gowen-field-idaho-wwii-training-1941-1945.md",
+        "title": "Two Training Grounds, One War — Farragut, Lake Pend Oreille, and Gowen Field, Boise, Idaho, 1941–1945",
+        "line": "\"Farragut was one of two great training grounds the Second World War built in Idaho in 1941–42; the other, the Army Air Forces' Gowen Field at Boise, trained B-17 and B-24 crews, and the Idaho Military History Museum at Gowen Field now holds a Farragut exhibit alongside its Gowen galleries.\"",
+        "others": [
+          "ID-gowen-field-boise"
+        ]
+      }
+    ],
+    "ID-gowen-field-boise": [
+      {
+        "source": "CONN-EVENT-farragut-gowen-field-idaho-wwii-training-1941-1945.md",
+        "title": "Two Training Grounds, One War — Farragut, Lake Pend Oreille, and Gowen Field, Boise, Idaho, 1941–1945",
+        "line": "\"The museum that anchors this entry also interprets Idaho's other wartime training ground: Farragut Naval Training Station on Lake Pend Oreille, built in eleven months in 1942, where 293,381 Navy recruits received their basic training before the last class graduated in March 1945.\"",
+        "others": [
+          "ID-farragut"
+        ]
+      }
+    ],
+    "ND-fort-totten-boarding-school": [
+      {
+        "source": "CONN-EVENT-federal-boarding-schools-fort-totten-genoa-intermountain.md",
+        "title": "One Federal System, Six Schools — Fort Totten, Genoa, Intermountain, Fort Spokane, Santa Fe, and Stewart, 1884–1984",
+        "line": "\"Fort Totten's school stands by name in the Interior Department's official list of Federal Indian Boarding Schools — the same list that carries Genoa, Nebraska (1884–1934) and Intermountain at Brigham City, Utah (1950–1984), three schools of one federal system whose students' and descendants' testimony is still being placed on the public record.\"",
+        "others": [
+          "NE-genoa-indian-school-witness",
+          "UT-brigham-city-intermountain-school",
+          "WA-fort-spokane-boarding-school",
+          "NM-santa-fe-indian-school-reflection",
+          "NV-stewart-indian-school-reflection"
+        ]
+      }
+    ],
+    "NE-genoa-indian-school-witness": [
+      {
+        "source": "CONN-EVENT-federal-boarding-schools-fort-totten-genoa-intermountain.md",
+        "title": "One Federal System, Six Schools — Fort Totten, Genoa, Intermountain, Fort Spokane, Santa Fe, and Stewart, 1884–1984",
+        "line": "\"Genoa's federal years, 1884–1934, are one span of a national system the Interior Department now lists school by school — Fort Totten in North Dakota, transferred to the Bureau of Indian Affairs in 1891, and Intermountain in Utah, which opened in 1950 and closed in 1984, are Genoa's fellow entries in that accounting.\"",
+        "others": [
+          "ND-fort-totten-boarding-school",
+          "UT-brigham-city-intermountain-school",
+          "WA-fort-spokane-boarding-school",
+          "NM-santa-fe-indian-school-reflection",
+          "NV-stewart-indian-school-reflection"
+        ]
+      }
+    ],
+    "UT-brigham-city-intermountain-school": [
+      {
+        "source": "CONN-EVENT-federal-boarding-schools-fort-totten-genoa-intermountain.md",
+        "title": "One Federal System, Six Schools — Fort Totten, Genoa, Intermountain, Fort Spokane, Santa Fe, and Stewart, 1884–1984",
+        "line": "\"Intermountain, open 1950–1984, was a late school of the same federal boarding system that ran Genoa, Nebraska, from 1884 to 1934 and took over Fort Totten, North Dakota, in 1891 — and a letter about an Intermountain student's family record was filed in the same May 12, 2022 congressional hearing where a Fort Totten survivor testified.\"",
+        "others": [
+          "ND-fort-totten-boarding-school",
+          "NE-genoa-indian-school-witness",
+          "WA-fort-spokane-boarding-school",
+          "NM-santa-fe-indian-school-reflection",
+          "NV-stewart-indian-school-reflection"
+        ]
+      }
+    ],
+    "WA-fort-spokane-boarding-school": [
+      {
+        "source": "CONN-EVENT-federal-boarding-schools-fort-totten-genoa-intermountain.md",
+        "title": "One Federal System, Six Schools — Fort Totten, Genoa, Intermountain, Fort Spokane, Santa Fe, and Stewart, 1884–1984",
+        "line": "\"Fort Spokane's boarding school stands in the Interior Department's official list of Federal Indian Boarding Schools alongside Genoa, Fort Totten, Intermountain, Santa Fe, and Stewart — one federal system whose Fort Spokane chapter is remembered publicly by Colville and Spokane families in their own accounts.\"",
+        "others": [
+          "ND-fort-totten-boarding-school",
+          "NE-genoa-indian-school-witness",
+          "UT-brigham-city-intermountain-school",
+          "NM-santa-fe-indian-school-reflection",
+          "NV-stewart-indian-school-reflection"
+        ]
+      }
+    ],
+    "NM-santa-fe-indian-school-reflection": [
+      {
+        "source": "CONN-EVENT-federal-boarding-schools-fort-totten-genoa-intermountain.md",
+        "title": "One Federal System, Six Schools — Fort Totten, Genoa, Intermountain, Fort Spokane, Santa Fe, and Stewart, 1884–1984",
+        "line": "\"Santa Fe Indian School's federal boarding-school era belongs to the same Interior-listed system as Genoa, Fort Totten, Intermountain, Fort Spokane, and Stewart — and its own history records what followed that era: a school reclaimed and now owned and operated by New Mexico's 19 Pueblos.\"",
+        "others": [
+          "ND-fort-totten-boarding-school",
+          "NE-genoa-indian-school-witness",
+          "UT-brigham-city-intermountain-school",
+          "WA-fort-spokane-boarding-school",
+          "NV-stewart-indian-school-reflection"
+        ]
+      }
+    ],
+    "NV-stewart-indian-school-reflection": [
+      {
+        "source": "CONN-EVENT-federal-boarding-schools-fort-totten-genoa-intermountain.md",
+        "title": "One Federal System, Six Schools — Fort Totten, Genoa, Intermountain, Fort Spokane, Santa Fe, and Stewart, 1884–1984",
+        "line": "\"Stewart's federal operation, 1890–1980, is the longest span among the Interior-listed boarding schools in this catalog's connection — Genoa, Fort Totten, Intermountain, Fort Spokane, and Santa Fe are its fellow entries in that federal accounting.\"",
+        "others": [
+          "ND-fort-totten-boarding-school",
+          "NE-genoa-indian-school-witness",
+          "UT-brigham-city-intermountain-school",
+          "WA-fort-spokane-boarding-school",
+          "NM-santa-fe-indian-school-reflection"
+        ]
+      }
+    ],
+    "OH-fort-meigs": [
+      {
+        "source": "CONN-EVENT-fort-meigs-perrys-victory-lake-erie-1813.md",
+        "title": "Hold the River, Win the Lake — Fort Meigs and Perry's Victory in the Lake Erie Campaign of 1813",
+        "line": "\"This fort's two successful defenses in May and July 1813 bought the time to build the fleet that won on Lake Erie that September — the battle Perry's Victory memorial at Put-in-Bay marks, won on September 10, 1813.\"",
+        "others": [
+          "OH-perrys-victory"
+        ]
+      }
+    ],
+    "OH-perrys-victory": [
+      {
+        "source": "CONN-EVENT-fort-meigs-perrys-victory-lake-erie-1813.md",
+        "title": "Hold the River, Win the Lake — Fort Meigs and Perry's Victory in the Lake Erie Campaign of 1813",
+        "line": "\"The fleet that won here on September 10, 1813 could be built because Fort Meigs, on the Maumee River at Perrysburg, held against two sieges that spring and summer — and Perry's dispatch reporting this victory went to that fort's builder, William Henry Harrison.\"",
+        "others": [
+          "OH-fort-meigs"
+        ]
+      }
+    ],
+    "fort-sherman": [
+      {
+        "source": "CONN-EVENT-fort-sherman-silver-valley-1892.md",
+        "title": "The Post That Marched Into the Valley — Fort Sherman and the Silver Valley Grounds in the Coeur d'Alene Labor Conflict of 1892",
+        "line": "\"On July 12, 1892, the day after the mill at Gem was blown up, this post's troops under Colonel William P. Carlin left by steamer and rail for Wardner, and that September the post kept subposts at Wallace, Burke, Gem, and Wardner until November.\"",
+        "others": [
+          "bunker-hill-kellogg",
+          "ID-burke"
+        ]
+      }
+    ],
+    "ID-burke": [
+      {
+        "source": "CONN-EVENT-fort-sherman-silver-valley-1892.md",
+        "title": "The Post That Marched Into the Valley — Fort Sherman and the Silver Valley Grounds in the Coeur d'Alene Labor Conflict of 1892",
+        "line": "\"The mill wrecked on July 11, 1892 stood at Gem in this canyon, and from September to November 1892 Burke held a subpost of the Fort Sherman troops sent into the valley under martial law.\"",
+        "others": [
+          "fort-sherman",
+          "bunker-hill-kellogg"
+        ]
+      }
+    ],
+    "AK-anchorage-turnagain-heights-earthquake-park": [
+      {
+        "source": "CONN-EVENT-good-friday-earthquake-anchorage-portage-1964.md",
+        "title": "One Quake, Two Failures — Anchorage's Turnagain Heights and Portage in the Good Friday Earthquake of March 27, 1964",
+        "line": "\"The same March 27, 1964 earthquake that slid this bluff sideways dropped the town of Portage, at the head of Turnagain Arm, by roughly two meters or more — one quake, two opposite failures, decided by the ground under each place.\"",
+        "others": [
+          "AK-portage-1964-ghost-townsite"
+        ]
+      }
+    ],
+    "AK-portage-1964-ghost-townsite": [
+      {
+        "source": "CONN-EVENT-good-friday-earthquake-anchorage-portage-1964.md",
+        "title": "One Quake, Two Failures — Anchorage's Turnagain Heights and Portage in the Good Friday Earthquake of March 27, 1964",
+        "line": "\"The shaking that lowered this town into the tide also tore the Turnagain Heights bluff apart in Anchorage the same evening, March 27, 1964 — at Portage the ground sank, at Anchorage it slid, and both records come from the one magnitude 9.2 event.\"",
+        "others": [
+          "AK-anchorage-turnagain-heights-earthquake-park"
+        ]
+      }
+    ],
+    "AZ-poston-reflection": [
+      {
+        "source": "CONN-EVENT-incarceration-camps-poston-amache-heart-mountain-tule-lake.md",
+        "title": "Five of the Ten — Poston, Amache, Heart Mountain, Tule Lake, and Topaz, 1942–1946",
+        "line": "\"Poston, built on Colorado River Indian Tribes land, was the largest of the ten War Relocation Authority camps, and Densho's accounting gives it 106 draft resisters, the most from any single camp.\"",
+        "others": [
+          "CO-amache-reflection",
+          "WY-heart-mountain-reflection",
+          "CA-tule-lake-reflection",
+          "UT-topaz-reflection"
+        ]
+      }
+    ],
+    "CO-amache-reflection": [
+      {
+        "source": "CONN-EVENT-incarceration-camps-poston-amache-heart-mountain-tule-lake.md",
+        "title": "Five of the Ten — Poston, Amache, Heart Mountain, Tule Lake, and Topaz, 1942–1946",
+        "line": "\"Amache, officially the Granada War Relocation Center, was one of the ten camps of the 1942 removal — the camp where ninth-grader Min Tonai was asked to teach his own algebra class during a teacher transition.\"",
+        "others": [
+          "AZ-poston-reflection",
+          "WY-heart-mountain-reflection",
+          "CA-tule-lake-reflection",
+          "UT-topaz-reflection"
+        ]
+      }
+    ],
+    "WY-heart-mountain-reflection": [
+      {
+        "source": "CONN-EVENT-incarceration-camps-poston-amache-heart-mountain-tule-lake.md",
+        "title": "Five of the Ten — Poston, Amache, Heart Mountain, Tule Lake, and Topaz, 1942–1946",
+        "line": "\"Heart Mountain was one of the ten War Relocation Authority camps, and in June 1944 sixty-three of its young men were convicted together in Cheyenne, in the largest mass trial in Wyoming history, after refusing the draft from inside confinement.\"",
+        "others": [
+          "AZ-poston-reflection",
+          "CO-amache-reflection",
+          "CA-tule-lake-reflection",
+          "UT-topaz-reflection"
+        ]
+      }
+    ],
+    "CA-tule-lake-reflection": [
+      {
+        "source": "CONN-EVENT-incarceration-camps-poston-amache-heart-mountain-tule-lake.md",
+        "title": "Five of the Ten — Poston, Amache, Heart Mountain, Tule Lake, and Topaz, 1942–1946",
+        "line": "\"Tule Lake, one of the ten camps of the 1942 removal, was converted in 1943 into the segregation center to which people labeled 'disloyal' at the other nine camps were sent, and it was the last of the ten to close, on March 20, 1946.\"",
+        "others": [
+          "AZ-poston-reflection",
+          "CO-amache-reflection",
+          "WY-heart-mountain-reflection",
+          "UT-topaz-reflection"
+        ]
+      }
+    ],
+    "UT-topaz-reflection": [
+      {
+        "source": "CONN-EVENT-incarceration-camps-poston-amache-heart-mountain-tule-lake.md",
+        "title": "Five of the Ten — Poston, Amache, Heart Mountain, Tule Lake, and Topaz, 1942–1946",
+        "line": "\"Topaz, the Central Utah camp that held a largely San Francisco Bay Area population from September 11, 1942 to October 31, 1945, sent 1,447 people to the Tule Lake Segregation Center in 1943 — and received Mitsuye Endo from Tule Lake, whose habeas case, decided in 1944, held that an admittedly loyal citizen could not be detained.\"",
+        "others": [
+          "AZ-poston-reflection",
+          "CO-amache-reflection",
+          "WY-heart-mountain-reflection",
+          "CA-tule-lake-reflection"
+        ]
+      }
+    ],
+    "MS-waveland-ground-zero-museum": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"The Waveland school Katrina flooded in 2005 stands on the same coast where the storm damaged Bay St. Louis's Kate Lobrano House, Pass Christian's Scenic Drive, Gulfport's Harbor Square district, and Biloxi's Old Brick House.\"",
+        "others": [
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-kate-lobrano-house": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"Katrina damaged the Lobrano House's roof and walls in 2005, the same storm that flooded the Waveland school a few miles west and left losses along Pass Christian's Scenic Drive to the east.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-pass-christian-scenic-drive": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"The National Hurricane Center recorded Katrina's maximum observed high-water mark, 27.8 feet, at Pass Christian, where the state inventory records the district's further losses in 2005 after its losses to Camille in 1969.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-gulfport-union-depot": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"Katrina damaged Gulfport's Harbor Square Commercial Historic District in 2005, and the district's later boundary and inventory were drawn around the buildings — the 1904 Union Depot among them — that survived.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-biloxi-old-brick-house": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"The Old Brick House was restored after major damage in Katrina, the second hurricane repair in its record; its front gallery had already been rebuilt after Camille in 1969.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-biloxi-lighthouse": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"Katrina wrecked this 1848 iron tower's glazing and electrical equipment and loosened its interior brick; restored by contractor J.O. Collins, it reopened for tours in March 2010, on the same coast where the storm flooded Waveland's school and destroyed Biloxi's seafood museum building.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-maritime-seafood-industry-museum": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"Katrina destroyed this museum's earlier building, which had operated in a former Coast Guard facility, in 2005; a 2014 city notice documents its public reopening at Point Cadet, nine years after the storm that also damaged Biloxi's lighthouse and Old Brick House.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-fort-massachusetts-ship-island",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-fort-massachusetts-ship-island": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"Katrina's surge overtopped this fort in 2005 without undermining it, stripped the sod from its southeast roof, dropped capstones around its walls, and left debris across its casemate floors — the same storm that flooded Waveland's school, damaged Gulfport's Harbor Square district, and destroyed Biloxi's seafood museum building on the mainland behind it.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-100-men-hall"
+        ]
+      }
+    ],
+    "MS-100-men-hall": [
+      {
+        "source": "CONN-EVENT-katrina-mississippi-coast-waveland-to-biloxi-2005.md",
+        "title": "One Storm, Nine Coast Grounds — Hurricane Katrina on the Mississippi Gulf Coast, August 29, 2005",
+        "line": "\"Katrina severely damaged this 1922 benevolent-association hall in 2005 and it was slated to be razed, until Jesse and Kerrie Loya purchased it in 2006 and restored it with state grant help, reopening it as a music venue in 2011 — the same storm that damaged Bay St. Louis's Kate Lobrano House and flooded the Waveland school a few miles west.\"",
+        "others": [
+          "MS-waveland-ground-zero-museum",
+          "MS-kate-lobrano-house",
+          "MS-pass-christian-scenic-drive",
+          "MS-gulfport-union-depot",
+          "MS-biloxi-old-brick-house",
+          "MS-biloxi-lighthouse",
+          "MS-maritime-seafood-industry-museum",
+          "MS-fort-massachusetts-ship-island"
+        ]
+      }
+    ],
+    "LA-charity-hospital-new-orleans": [
+      {
+        "source": "CONN-EVENT-katrina-new-orleans-charity-milne-mint-ursuline-quarter-2005.md",
+        "title": "One Storm, Five New Orleans Grounds — Hurricane Katrina in the City, August 29, 2005",
+        "line": "\"Floodwaters and infrastructure failure after Hurricane Katrina in August 2005 forced Charity Hospital's evacuation and permanent closure as a hospital — the same storm that closed Gentilly's Milne campus for nearly a decade and damaged the Old U.S. Mint and the Ursuline Convent.\"",
+        "others": [
+          "LA-milne-home-gentilly-new-orleans",
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "LA-old-ursuline-convent",
+          "LA-french-quarter-vieux-carre"
+        ]
+      }
+    ],
+    "LA-milne-home-gentilly-new-orleans": [
+      {
+        "source": "CONN-EVENT-katrina-new-orleans-charity-milne-mint-ursuline-quarter-2005.md",
+        "title": "One Storm, Five New Orleans Grounds — Hurricane Katrina in the City, August 29, 2005",
+        "line": "\"Katrina's flood damage closed the Milne campus in 2005 for nearly a decade, until its 2013–2014 reuse as the NORDC headquarters — the same storm that ended Charity Hospital's work as a hospital across the city.\"",
+        "others": [
+          "LA-charity-hospital-new-orleans",
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "LA-old-ursuline-convent",
+          "LA-french-quarter-vieux-carre"
+        ]
+      }
+    ],
+    "LA-new-orleans-jazz-museum-old-us-mint": [
+      {
+        "source": "CONN-EVENT-katrina-new-orleans-charity-milne-mint-ursuline-quarter-2005.md",
+        "title": "One Storm, Five New Orleans Grounds — Hurricane Katrina in the City, August 29, 2005",
+        "line": "\"Hurricane Katrina damaged both the Old U.S. Mint building and the jazz collection it held in 2005; the Mint reopened in October 2007 in one account, after more than two years of repairs.\"",
+        "others": [
+          "LA-charity-hospital-new-orleans",
+          "LA-milne-home-gentilly-new-orleans",
+          "LA-old-ursuline-convent",
+          "LA-french-quarter-vieux-carre"
+        ]
+      },
+      {
+        "source": "CONN-PERSON-strickland-independence-hall-nashville-1828-1859.md",
+        "title": "One Architect, Four Grounds — William Strickland at Independence Hall, Philadelphia, 1828, at the United States Mint, New Orleans, 1835–1838, and at the Tennessee State Capitol and Downtown Presbyterian Church, Nashville, 1845–1859",
+        "line": "\"This mint was designed in 1835 by Philadelphia architect William Strickland, who never visited the site — the same architect who had restored Independence Hall's steeple in 1828 and who later designed Nashville's Tennessee State Capitol and Downtown Presbyterian Church.\"",
+        "others": [
+          "PA-independence-hall",
+          "TN-tennessee-state-capitol",
+          "TN-downtown-presbyterian-church"
+        ]
+      }
+    ],
+    "LA-old-ursuline-convent": [
+      {
+        "source": "CONN-EVENT-katrina-new-orleans-charity-milne-mint-ursuline-quarter-2005.md",
+        "title": "One Storm, Five New Orleans Grounds — Hurricane Katrina in the City, August 29, 2005",
+        "line": "\"In Hurricane Katrina a Chartres Street chimney crashed through this convent's roof and severed its sprinkler system; the complex was closed sixteen months for repairs and reopened in January 2007.\"",
+        "others": [
+          "LA-charity-hospital-new-orleans",
+          "LA-milne-home-gentilly-new-orleans",
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "LA-french-quarter-vieux-carre"
+        ]
+      }
+    ],
+    "LA-french-quarter-vieux-carre": [
+      {
+        "source": "CONN-EVENT-katrina-new-orleans-charity-milne-mint-ursuline-quarter-2005.md",
+        "title": "One Storm, Five New Orleans Grounds — Hurricane Katrina in the City, August 29, 2005",
+        "line": "\"The Vieux Carré came through Hurricane Katrina in 2005 with relatively light flood damage compared with lower-lying parts of New Orleans — a matter of elevation and levee geography, not immunity, as the Ursuline Convent's storm damage on Chartres Street shows.\"",
+        "others": [
+          "LA-charity-hospital-new-orleans",
+          "LA-milne-home-gentilly-new-orleans",
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "LA-old-ursuline-convent"
+        ]
+      }
+    ],
+    "LA-old-louisiana-state-penitentiary-baton-rouge": [
+      {
+        "source": "CONN-EVENT-louisiana-penitentiary-baton-rouge-to-angola-1835-1925.md",
+        "title": "One Penitentiary, Two Grounds — Baton Rouge's \"Walls\" and Angola, 1835–1925",
+        "line": "\"This walled Baton Rouge prison was Louisiana's first penitentiary, and its prisoners were the same population the convict-lease system later worked at Angola — the state bought that plantation in 1900, took direct control in 1901, and in 1906 authorized selling this ground to finance building the farm that replaced it.\"",
+        "others": [
+          "LA-angola-state-penitentiary"
+        ]
+      }
+    ],
+    "LA-angola-state-penitentiary": [
+      {
+        "source": "CONN-EVENT-louisiana-penitentiary-baton-rouge-to-angola-1835-1925.md",
+        "title": "One Penitentiary, Two Grounds — Baton Rouge's \"Walls\" and Angola, 1835–1925",
+        "line": "\"Angola became the state penitentiary by succession, not by founding: the prisoners its leaseholder worked here had come through Louisiana's first penitentiary at Baton Rouge, and after the state bought Angola in 1900 and resumed control in 1901, it sold the old Baton Rouge grounds to finance construction on this farm.\"",
+        "others": [
+          "LA-old-louisiana-state-penitentiary-baton-rouge"
+        ]
+      }
+    ],
+    "LA-east-louisiana-state-hospital-jackson": [
+      {
+        "source": "CONN-EVENT-louisiana-state-hospitals-jackson-pineville-pinecrest-1847-2024.md",
+        "title": "One Asylum, a Whole System — Jackson's Flowery Hill, the Second Hospital at Pineville, and the State Colony That Became Pinecrest, 1847–2024",
+        "line": "\"This Jackson hospital, opened in 1848, is the ground Louisiana's whole state hospital system grew out of: its overcrowding brought the second state hospital at Pineville in 1906, and its superintendent's 1914 recommendation brought the separate State Colony, now Pinecrest, in 1918.\"",
+        "others": [
+          "LA-central-louisiana-state-hospital-pineville",
+          "LA-pinecrest-supports-services-center-pineville"
+        ]
+      }
+    ],
+    "LA-central-louisiana-state-hospital-pineville": [
+      {
+        "source": "CONN-EVENT-louisiana-state-hospitals-jackson-pineville-pinecrest-1847-2024.md",
+        "title": "One Asylum, a Whole System — Jackson's Flowery Hill, the Second Hospital at Pineville, and the State Colony That Became Pinecrest, 1847–2024",
+        "line": "\"This hospital was founded in 1906 because the state asylum at Jackson had outgrown its ground; in June 2024 it moved in a single day to Esler Field Road, into a new facility built partly inside three renovated buildings of Pinecrest, the colony Jackson's own history had called into being.\"",
+        "others": [
+          "LA-east-louisiana-state-hospital-jackson",
+          "LA-pinecrest-supports-services-center-pineville"
+        ]
+      }
+    ],
+    "LA-pinecrest-supports-services-center-pineville": [
+      {
+        "source": "CONN-EVENT-louisiana-state-hospitals-jackson-pineville-pinecrest-1847-2024.md",
+        "title": "One Asylum, a Whole System — Jackson's Flowery Hill, the Second Hospital at Pineville, and the State Colony That Became Pinecrest, 1847–2024",
+        "line": "\"This center began as the State Colony and Training School, authorized in 1918 after the superintendent at Jackson — where people with intellectual disabilities had been housed since an 1884 transfer — recommended a separate institution; in 2024 three of its former buildings were renovated to receive Central Louisiana State Hospital.\"",
+        "others": [
+          "LA-east-louisiana-state-hospital-jackson",
+          "LA-central-louisiana-state-hospital-pineville"
+        ]
+      }
+    ],
+    "SD-lower-brule-dam-displacement": [
+      {
+        "source": "CONN-EVENT-pick-sloan-missouri-dams-lower-brule-garrison-1944.md",
+        "title": "One Act, Two Nations' Bottomlands — The Pick–Sloan Missouri River Dams at Lower Brule and Fort Berthold, 1944–1966",
+        "line": "\"The Fort Randall and Big Bend dams that flooded Lower Brule bottomlands were two of the five Missouri River mainstem dams authorized under the Flood Control Act of 1944 — the same authorization behind Garrison Dam, which displaced the Mandan, Hidatsa and Arikara Nation at Fort Berthold, North Dakota.\"",
+        "others": [
+          "ND-garrison-dam-displaced-households"
+        ]
+      }
+    ],
+    "ND-garrison-dam-displaced-households": [
+      {
+        "source": "CONN-EVENT-pick-sloan-missouri-dams-lower-brule-garrison-1944.md",
+        "title": "One Act, Two Nations' Bottomlands — The Pick–Sloan Missouri River Dams at Lower Brule and Fort Berthold, 1944–1966",
+        "line": "\"Garrison Dam was one of the five Missouri River mainstem dams authorized under the Flood Control Act of 1944 — the same authorization behind the Fort Randall and Big Bend dams, which flooded the bottomlands of the Lower Brule Sioux Tribe in South Dakota.\"",
+        "others": [
+          "SD-lower-brule-dam-displacement"
+        ]
+      }
+    ],
+    "CA-san-francisco-earthquake-households": [
+      {
+        "source": "CONN-EVENT-san-francisco-earthquake-fire-april-1906.md",
+        "title": "One Morning, Three Records — San Francisco's Earthquake and Fire of April 18, 1906, in Household Letters, a Burned Hotel, and a Burned Restaurant",
+        "line": "\"The April 18, 1906 earthquake and fire these letters write home about also burned the Palace Hotel and Tadich Grill — the hotel rebuilt on its own ground by 1909, the restaurant reopened on Pine Street and reached its present California Street home in 1967.\"",
+        "others": [
+          "CA-san-francisco-palace-hotel-garden-court",
+          "CA-san-francisco-tadich-grill"
+        ]
+      }
+    ],
+    "CA-san-francisco-palace-hotel-garden-court": [
+      {
+        "source": "CONN-EVENT-san-francisco-earthquake-fire-april-1906.md",
+        "title": "One Morning, Three Records — San Francisco's Earthquake and Fire of April 18, 1906, in Household Letters, a Burned Hotel, and a Burned Restaurant",
+        "line": "\"This hotel stands because of April 18, 1906: the fire after that morning's earthquake consumed the 1875 Palace, and the 1909 replacement turned its carriage court into this Garden Court — the same disaster San Franciscans were describing in letters written on shirt collars and cooked-outdoors weeks.\"",
+        "others": [
+          "CA-san-francisco-earthquake-households",
+          "CA-san-francisco-tadich-grill"
+        ]
+      }
+    ],
+    "CA-san-francisco-tadich-grill": [
+      {
+        "source": "CONN-EVENT-san-francisco-earthquake-fire-april-1906.md",
+        "title": "One Morning, Three Records — San Francisco's Earthquake and Fire of April 18, 1906, in Household Letters, a Burned Hotel, and a Burned Restaurant",
+        "line": "\"The 1906 earthquake and fire that destroyed this restaurant's earlier home also burned the Palace Hotel across the downtown and left 225,000 San Franciscans homeless by the U.S. Geological Survey's count — Tadich reopened on Pine Street, took its name on Clay Street in 1912, and moved here in 1967.\"",
+        "others": [
+          "CA-san-francisco-earthquake-households",
+          "CA-san-francisco-palace-hotel-garden-court"
+        ]
+      }
+    ],
+    "spokane-fire-1889": [
+      {
+        "source": "CONN-EVENT-spokane-fire-davenport-hotel-1889-1914.md",
+        "title": "The Fire That Made the Hotel — Spokane's Great Fire of August 4, 1889, and the Davenport Hotel, 1889–1914",
+        "line": "\"The rebuilding this fire forced made two careers — restaurateur Louis Davenport started over with a waffle stand in the burned center, and architect Kirtland Cutter got his first great demand — and twenty-five years later their Davenport Hotel opened on the fire ground itself.\"",
+        "others": [
+          "WA-spokane-davenport-palm-court-grill"
+        ]
+      }
+    ],
+    "WA-spokane-davenport-palm-court-grill": [
+      {
+        "source": "CONN-EVENT-spokane-fire-davenport-hotel-1889-1914.md",
+        "title": "The Fire That Made the Hotel — Spokane's Great Fire of August 4, 1889, and the Davenport Hotel, 1889–1914",
+        "line": "\"This hotel exists because of a fire: Louis Davenport's first Spokane restaurant burned in the Great Fire of August 4, 1889, he rebuilt from a waffle stand into the city's leading restaurant, and in 1914 he and architect Kirtland Cutter opened this hotel on the ground the fire had cleared.\"",
+        "others": [
+          "spokane-fire-1889"
+        ]
+      }
+    ],
+    "MN-lower-sioux-agency-public-interpretation": [
+      {
+        "source": "CONN-EVENT-us-dakota-war-1862-lower-sioux-to-fort-snelling.md",
+        "title": "The U.S.–Dakota War of 1862 — Lower Sioux Agency to Fort Snelling",
+        "line": "\"The war that began at this agency on August 18, 1862, ended for many families not on a battlefield but on a November march: beginning November 7, 1862, about 1,700 Dakota people were removed from the Lower Agency to Fort Snelling, where they were held through the winter before being taken to Crow Creek.\"",
+        "others": [
+          "MN-fort-snelling-dakota-witness"
+        ]
+      }
+    ],
+    "MN-fort-snelling-dakota-witness": [
+      {
+        "source": "CONN-EVENT-us-dakota-war-1862-lower-sioux-to-fort-snelling.md",
+        "title": "The U.S.–Dakota War of 1862 — Lower Sioux Agency to Fort Snelling",
+        "line": "\"The families held below this bluff in the winter of 1862–1863 had been marched here from the Lower Sioux Agency, where the U.S.–Dakota War of 1862 began on August 18, 1862, after the treaty obligations administered through that agency went unfulfilled.\"",
+        "others": [
+          "MN-lower-sioux-agency-public-interpretation"
+        ]
+      }
+    ],
+    "MS-grand-gulf-military-park": [
+      {
+        "source": "CONN-EVENT-vicksburg-campaign-1863.md",
+        "title": "The Vicksburg Campaign — From Grand Gulf to the Surrender, 1863",
+        "line": "\"The April 29, 1863 bombardment here failed to open a landing, but the transports passed the batteries and put Grant's army ashore at Bruinsburg — the crossing that began the inland campaign fought next at Raymond, Champion Hill, and the Big Black River, and ended with Vicksburg's surrender on July 4, 1863.\"",
+        "others": [
+          "MS-raymond-courthouse-battlefield-hospital",
+          "MS-champion-hill-battlefield",
+          "MS-big-black-river-battlefield",
+          "MS-old-court-house-museum"
+        ]
+      }
+    ],
+    "MS-raymond-courthouse-battlefield-hospital": [
+      {
+        "source": "CONN-EVENT-vicksburg-campaign-1863.md",
+        "title": "The Vicksburg Campaign — From Grand Gulf to the Surrender, 1863",
+        "line": "\"The fighting near this town on May 12, 1863, during Grant's campaign for Vicksburg, changed the campaign's direction toward Jackson, and this courthouse — built by the Weldon brothers with enslaved craftspeople — became a hospital for the wounded of both armies.\"",
+        "others": [
+          "MS-grand-gulf-military-park",
+          "MS-champion-hill-battlefield",
+          "MS-big-black-river-battlefield",
+          "MS-old-court-house-museum"
+        ]
+      }
+    ],
+    "MS-champion-hill-battlefield": [
+      {
+        "source": "CONN-EVENT-vicksburg-campaign-1863.md",
+        "title": "The Vicksburg Campaign — From Grand Gulf to the Surrender, 1863",
+        "line": "\"The battle fought here on May 16, 1863, the most decisive engagement of the Vicksburg Campaign in the National Park Service's account, drove Pemberton's army west to the Big Black River crossing, where it was beaten again the next day and shut inside Vicksburg.\"",
+        "others": [
+          "MS-grand-gulf-military-park",
+          "MS-raymond-courthouse-battlefield-hospital",
+          "MS-big-black-river-battlefield",
+          "MS-old-court-house-museum"
+        ]
+      }
+    ],
+    "MS-big-black-river-battlefield": [
+      {
+        "source": "CONN-EVENT-vicksburg-campaign-1863.md",
+        "title": "The Vicksburg Campaign — From Grand Gulf to the Surrender, 1863",
+        "line": "\"The army that withdrew from Champion Hill on May 16, 1863 reached this crossing that night; its defeat here on May 17, and the burning of its two bridges, sealed it inside the Vicksburg defenses it surrendered on July 4, 1863.\"",
+        "others": [
+          "MS-grand-gulf-military-park",
+          "MS-raymond-courthouse-battlefield-hospital",
+          "MS-champion-hill-battlefield",
+          "MS-old-court-house-museum"
+        ]
+      }
+    ],
+    "MS-old-court-house-museum": [
+      {
+        "source": "CONN-EVENT-vicksburg-campaign-1863.md",
+        "title": "The Vicksburg Campaign — From Grand Gulf to the Surrender, 1863",
+        "line": "\"This courthouse, built by the Weldon brothers with enslaved workers, became the symbol of the siege of Vicksburg, and on July 4, 1863, after the surrender that ended the campaign fought at Grand Gulf, Raymond, Champion Hill, and the Big Black River, the Union flag replaced the Confederate flag on its cupola.\"",
+        "others": [
+          "MS-grand-gulf-military-park",
+          "MS-raymond-courthouse-battlefield-hospital",
+          "MS-champion-hill-battlefield",
+          "MS-big-black-river-battlefield"
+        ]
+      }
+    ],
+    "WY-wyoming-womens-suffrage": [
+      {
+        "source": "CONN-EVENT-western-womens-suffrage-wyoming-to-montana-1869-1920.md",
+        "title": "The West Went First — Wyoming, Utah, Colorado, Oregon, Arizona, and Montana in One Campaign, 1869–1920",
+        "line": "\"Council Bill 70, approved here on December 10, 1869, was the first full women's suffrage law in the nation; Utah followed two months later, and the state-by-state western campaign that began with this law ended at Montana in 1914 and in the Nineteenth Amendment in 1920.\"",
+        "others": [
+          "UT-utah-women-suffrage",
+          "CO-colorado-womens-suffrage",
+          "OR-oregon-women-suffrage",
+          "AZ-phoenix-womens-suffrage",
+          "MT-rankin-suffrage"
+        ]
+      }
+    ],
+    "UT-utah-women-suffrage": [
+      {
+        "source": "CONN-EVENT-western-womens-suffrage-wyoming-to-montana-1869-1920.md",
+        "title": "The West Went First — Wyoming, Utah, Colorado, Oregon, Arizona, and Montana in One Campaign, 1869–1920",
+        "line": "\"Utah women voted from February 12, 1870 until Congress revoked the right in 1887, then won it back in the constitution effective at statehood in 1896 — the only ground in this western sequence where the right was taken away and had to be rebuilt.\"",
+        "others": [
+          "WY-wyoming-womens-suffrage",
+          "CO-colorado-womens-suffrage",
+          "OR-oregon-women-suffrage",
+          "AZ-phoenix-womens-suffrage",
+          "MT-rankin-suffrage"
+        ]
+      }
+    ],
+    "CO-colorado-womens-suffrage": [
+      {
+        "source": "CONN-EVENT-western-womens-suffrage-wyoming-to-montana-1869-1920.md",
+        "title": "The West Went First — Wyoming, Utah, Colorado, Oregon, Arizona, and Montana in One Campaign, 1869–1920",
+        "line": "\"Colorado's referendum of November 7, 1893 was the first time a state's male electorate voted women's suffrage in; a national-association organizer, Carrie Chapman Catt, worked the state, and the win stood for two decades as the national campaign's proof that a popular vote could be carried.\"",
+        "others": [
+          "WY-wyoming-womens-suffrage",
+          "UT-utah-women-suffrage",
+          "OR-oregon-women-suffrage",
+          "AZ-phoenix-womens-suffrage",
+          "MT-rankin-suffrage"
+        ]
+      }
+    ],
+    "OR-oregon-women-suffrage": [
+      {
+        "source": "CONN-EVENT-western-womens-suffrage-wyoming-to-montana-1869-1920.md",
+        "title": "The West Went First — Wyoming, Utah, Colorado, Oregon, Arizona, and Montana in One Campaign, 1869–1920",
+        "line": "\"Oregon's November 1912 victory came after defeats at the ballot in 1900, 1904, 1906, 1908, and 1910; Abigail Scott Duniway, campaigning since 1871 and maker of a 1900 quilt for a national suffrage bazaar, signed the governor's proclamation on November 30, 1912, the same month Arizona's voters won the same right.\"",
+        "others": [
+          "WY-wyoming-womens-suffrage",
+          "UT-utah-women-suffrage",
+          "CO-colorado-womens-suffrage",
+          "AZ-phoenix-womens-suffrage",
+          "MT-rankin-suffrage"
+        ]
+      }
+    ],
+    "AZ-phoenix-womens-suffrage": [
+      {
+        "source": "CONN-EVENT-western-womens-suffrage-wyoming-to-montana-1869-1920.md",
+        "title": "The West Went First — Wyoming, Utah, Colorado, Oregon, Arizona, and Montana in One Campaign, 1869–1920",
+        "line": "\"Arizona women won the vote by popular initiative on November 5, 1912, in the state's first year of statehood and the same election season as Oregon's victory; organizer Pauline O'Neill had written that January toward a future 'until women vote in every state.'\"",
+        "others": [
+          "WY-wyoming-womens-suffrage",
+          "UT-utah-women-suffrage",
+          "CO-colorado-womens-suffrage",
+          "OR-oregon-women-suffrage",
+          "MT-rankin-suffrage"
+        ]
+      }
+    ],
+    "MT-rankin-suffrage": [
+      {
+        "source": "CONN-EVENT-western-womens-suffrage-wyoming-to-montana-1869-1920.md",
+        "title": "The West Went First — Wyoming, Utah, Colorado, Oregon, Arizona, and Montana in One Campaign, 1869–1920",
+        "line": "\"Montana's vote of November 3, 1914 completed the western sequence begun at Wyoming in 1869 and made Jeannette Rankin's 1916 election possible — the first woman seated in Congress — from where she pressed President Wilson in January 1918 for the federal amendment ratified in 1920.\"",
+        "others": [
+          "WY-wyoming-womens-suffrage",
+          "UT-utah-women-suffrage",
+          "CO-colorado-womens-suffrage",
+          "OR-oregon-women-suffrage",
+          "AZ-phoenix-womens-suffrage"
+        ]
+      }
+    ],
+    "WY-laramie-territorial-prison": [
+      {
+        "source": "CONN-EVENT-wyoming-penitentiary-laramie-to-rawlins-1873-1903.md",
+        "title": "One Penitentiary, Two Grounds — Laramie, 1873–1903, and Rawlins, 1888–1901",
+        "line": "\"This prison's population did not disperse when it closed: in December 1901 the people held here were moved by train to the new state penitentiary at Rawlins, in two groups of about forty, under the supervision of N. K. Boswell, who had received this prison's first prisoners as warden in 1873.\"",
+        "others": [
+          "WY-wyoming-frontier-prison"
+        ]
+      }
+    ],
+    "WY-wyoming-frontier-prison": [
+      {
+        "source": "CONN-EVENT-wyoming-penitentiary-laramie-to-rawlins-1873-1903.md",
+        "title": "One Penitentiary, Two Grounds — Laramie, 1873–1903, and Rawlins, 1888–1901",
+        "line": "\"This penitentiary's first population arrived by train in December 1901 from the older prison at Laramie, which it replaced; its first industry, a broom factory, continued the same prison work the Laramie ground had carried in the 1890s.\"",
+        "others": [
+          "WY-laramie-territorial-prison"
+        ]
+      }
+    ],
+    "AZ-winslow-turquoise-room": [
+      {
+        "source": "CONN-PERSON-colter-la-posada-painted-desert-inn-1930-1949.md",
+        "title": "One Designer, Two Harvey Houses — Mary Colter at La Posada, Winslow, 1930, and at the Painted Desert Inn, 1947–1949",
+        "line": "\"La Posada's designer, Mary Colter of the Fred Harvey Company, worked on one other Harvey house in this catalog: in December 1947 she arrived at the Painted Desert Inn to redo its interiors, seventeen years after the hotel she considered her best work opened here.\"",
+        "others": [
+          "AZ-painted-desert-inn"
+        ]
+      }
+    ],
+    "AZ-painted-desert-inn": [
+      {
+        "source": "CONN-PERSON-colter-la-posada-painted-desert-inn-1930-1949.md",
+        "title": "One Designer, Two Harvey Houses — Mary Colter at La Posada, Winslow, 1930, and at the Painted Desert Inn, 1947–1949",
+        "line": "\"The Fred Harvey Company's architect Mary Colter, who redesigned this inn's interiors in 1947–1948 and brought in Fred Kabotie for its murals, also designed La Posada at Winslow whole — the railroad hotel, opened in 1930, that she considered her best work.\"",
+        "others": [
+          "AZ-winslow-turquoise-room"
+        ]
+      }
+    ],
+    "OH-edison-birthplace": [
+      {
+        "source": "CONN-PERSON-edison-birthplace-west-orange-1847-1931.md",
+        "title": "One Life, Two Grounds — Thomas Edison at Milan, Ohio, 1847, and at West Orange, New Jersey, 1887–1931",
+        "line": "\"Edison left Milan at seven in 1854; the working ground of his last 44 years was the West Orange, New Jersey, laboratory he occupied from November 24, 1887, until his death there on October 18, 1931 — and he reacquired this birthplace house in 1906 and held it for the rest of his life.\"",
+        "others": [
+          "NJ-edison-nhp"
+        ]
+      }
+    ],
+    "NJ-edison-nhp": [
+      {
+        "source": "CONN-PERSON-edison-birthplace-west-orange-1847-1931.md",
+        "title": "One Life, Two Grounds — Thomas Edison at Milan, Ohio, 1847, and at West Orange, New Jersey, 1887–1931",
+        "line": "\"The man who ran this laboratory for 44 years was born on February 11, 1847, in a canal-port cottage in Milan, Ohio, that he later bought back and that opened as the Edison Birthplace Museum on the centennial of his birth.\"",
+        "others": [
+          "OH-edison-birthplace"
+        ]
+      }
+    ],
+    "IL-lincoln-home-national-historic-site": [
+      {
+        "source": "CONN-PERSON-lincoln-springfield-home-gettysburg-address-1844-1863.md",
+        "title": "The House He Left and the Ground He Addressed — Abraham Lincoln at the Springfield Home, 1844–1861, and at Gettysburg, November 19, 1863",
+        "line": "\"The president who left this house in February 1861, renting it against a return that never came, traveled to Gettysburg on November 19, 1863, to help dedicate the soldiers' cemetery there, and spoke for about two minutes.\"",
+        "others": [
+          "PA-gettysburg-national-military-park"
+        ]
+      },
+      {
+        "source": "CONN-PERSON-robert-todd-lincoln-springfield-pullman-hildene-1843-1926.md",
+        "title": "One Son, Three Grounds — Robert Todd Lincoln at the Springfield Home, the Pullman Works, and Hildene, 1843–1926",
+        "line": "\"This house is free to enter today because of the son who grew up in it: Robert Todd Lincoln, its last Lincoln owner, gave it to Illinois in 1887 on the condition that it stay well maintained and open to the public free of charge.\"",
+        "others": [
+          "IL-pullman-national-historical-park",
+          "VT-hildene"
+        ]
+      }
+    ],
+    "PA-gettysburg-national-military-park": [
+      {
+        "source": "CONN-PERSON-lincoln-springfield-home-gettysburg-address-1844-1863.md",
+        "title": "The House He Left and the Ground He Addressed — Abraham Lincoln at the Springfield Home, 1844–1861, and at Gettysburg, November 19, 1863",
+        "line": "\"The president who delivered the brief address at this cemetery's dedication on November 19, 1863, had come to the presidency from a house at Eighth and Jackson Streets in Springfield, Illinois — the only house he ever owned, and the home he left in February 1861.\"",
+        "others": [
+          "IL-lincoln-home-national-historic-site"
+        ]
+      }
+    ],
+    "MS-manship-house-ornamental-painter": [
+      {
+        "source": "CONN-PERSON-manship-jackson-old-capitol-governors-mansion-1836-1871.md",
+        "title": "One Painter, Three Jackson Buildings — Charles Henry Manship, the Old Capitol, and the Governor's Mansion, 1836–1871",
+        "line": "\"Before he built this cottage, Charles Henry Manship worked on the construction of Jackson's State House — today's Old Capitol — and in 1854 he painted and reglazed the windows of the Governor's Mansion.\"",
+        "others": [
+          "MS-old-capitol-hiram-revels",
+          "MS-governors-mansion"
+        ]
+      }
+    ],
+    "MS-old-capitol-hiram-revels": [
+      {
+        "source": "CONN-PERSON-manship-jackson-old-capitol-governors-mansion-1836-1871.md",
+        "title": "One Painter, Three Jackson Buildings — Charles Henry Manship, the Old Capitol, and the Governor's Mansion, 1836–1871",
+        "line": "\"The painter whose firm repainted this building's interior in 1870–1871, Charles Henry Manship, had first come to Jackson in the 1830s to work on its construction, and his own house survives across town as the Manship House Museum.\"",
+        "others": [
+          "MS-manship-house-ornamental-painter",
+          "MS-governors-mansion"
+        ]
+      }
+    ],
+    "MS-governors-mansion": [
+      {
+        "source": "CONN-PERSON-manship-jackson-old-capitol-governors-mansion-1836-1871.md",
+        "title": "One Painter, Three Jackson Buildings — Charles Henry Manship, the Old Capitol, and the Governor's Mansion, 1836–1871",
+        "line": "\"William Nichols designed this mansion and the Old Capitol as a pair, and in 1854 the Jackson ornamental painter Charles Henry Manship — whose Fortification Street cottage is now a museum — painted and reglazed its windows.\"",
+        "others": [
+          "MS-manship-house-ornamental-painter",
+          "MS-old-capitol-hiram-revels"
+        ]
+      }
+    ],
+    "VA-manassas-national-battlefield": [
+      {
+        "source": "CONN-PERSON-mclean-manassas-appomattox-1861-1865.md",
+        "title": "The Householder at Both Ends — Wilmer McLean at Manassas, 1861, and at Appomattox Court House, 1865",
+        "line": "\"One farm inside this battle's ground belonged to Wilmer McLean: Beauregard's headquarters shifted to his Yorkshire house near the Bull Run fords, his barn served as a hospital, and shells hit his kitchen in July 1861 — four years later, the same householder's new home at Appomattox Court House held Lee's surrender.\"",
+        "others": [
+          "VA-appomattox-court-house"
+        ]
+      }
+    ],
+    "VA-appomattox-court-house": [
+      {
+        "source": "CONN-PERSON-mclean-manassas-appomattox-1861-1865.md",
+        "title": "The Householder at Both Ends — Wilmer McLean at Manassas, 1861, and at Appomattox Court House, 1865",
+        "line": "\"The householder who reluctantly lent this parlor on April 9, 1865 had met the war before: Wilmer McLean's first home, Yorkshire by Bull Run, had served as a Confederate headquarters and hospital ground in the First Battle of Manassas in July 1861, before the family settled in this village by late 1863.\"",
+        "others": [
+          "VA-manassas-national-battlefield"
+        ]
+      }
+    ],
+    "LA-melrose-plantation": [
+      {
+        "source": "CONN-PERSON-metoyer-brothers-melrose-isle-brevelle-1742-1970.md",
+        "title": "Two Brothers, Two Grounds — Louis Metoyer at Melrose and Nicolas Augustin Metoyer at Isle Brevelle, Cane River, 1742–1970",
+        "line": "\"Melrose was Louis Metoyer's ground; his elder brother Augustin held the adjoining Isle Brevelle grant, and Louis aided the chapel Augustin built there, blessed on July 19, 1829.\"",
+        "others": [
+          "LA-st-augustine-isle-brevelle"
+        ]
+      }
+    ],
+    "LA-st-augustine-isle-brevelle": [
+      {
+        "source": "CONN-PERSON-metoyer-brothers-melrose-isle-brevelle-1742-1970.md",
+        "title": "Two Brothers, Two Grounds — Louis Metoyer at Melrose and Nicolas Augustin Metoyer at Isle Brevelle, Cane River, 1742–1970",
+        "line": "\"St. Augustine stands on Augustin Metoyer's Isle Brevelle grant; his brother Louis, of the adjoining Melrose grant, aided the 1829 chapel, and Augustin's 1836 portrait was rescued from the Melrose auction in 1970 and brought home to this church.\"",
+        "others": [
+          "LA-melrose-plantation"
+        ]
+      }
+    ],
+    "NY-niagara-reservation": [
+      {
+        "source": "CONN-PERSON-olmsted-niagara-biltmore-1879-1895.md",
+        "title": "One Hand at Both Ends of a Career — Frederick Law Olmsted at the Niagara Reservation, New York, 1879–1887, and at Biltmore, North Carolina, 1888–1895",
+        "line": "\"The 1879 report that argued New York into buying this shore, and the 1887 plan that cleared it, were Frederick Law Olmsted's — the same planner who, a decade later at Biltmore in North Carolina, advised George Vanderbilt to make the rest a forest, cataloged as its own entry.\"",
+        "others": [
+          "NC-biltmore-estate"
+        ]
+      },
+      {
+        "source": "CONN-PLACE-niagara-escarpment-lockport-falls-1825-1896.md",
+        "title": "One Escarpment, Two Answers — The Flight of Five at Lockport and the Free Falls at Niagara, 1825–1896",
+        "line": "\"The falls drop over the Niagara Escarpment, the same ridge that forced the Erie Canal up its five-lock staircase at Lockport — a flight enlarged under engineer Thomas Evershed, who in 1886 drew the first plan for harnessing this river's power.\"",
+        "others": [
+          "NY-erie-canal-lockport"
+        ]
+      }
+    ],
+    "NC-biltmore-estate": [
+      {
+        "source": "CONN-PERSON-olmsted-niagara-biltmore-1879-1895.md",
+        "title": "One Hand at Both Ends of a Career — Frederick Law Olmsted at the Niagara Reservation, New York, 1879–1887, and at Biltmore, North Carolina, 1888–1895",
+        "line": "\"Frederick Law Olmsted's advice shaped these grounds in his final project — a decade after his 1879 report and 1887 plan made New York's Niagara Reservation, the falls shore the state bought so it could be seen freely, cataloged as its own entry.\"",
+        "others": [
+          "NY-niagara-reservation"
+        ]
+      }
+    ],
+    "IL-pullman-national-historical-park": [
+      {
+        "source": "CONN-PERSON-robert-todd-lincoln-springfield-pullman-hildene-1843-1926.md",
+        "title": "One Son, Three Grounds — Robert Todd Lincoln at the Springfield Home, the Pullman Works, and Hildene, 1843–1926",
+        "line": "\"Three years after the strike that made this town's name, the company passed to a new president: Robert Todd Lincoln, Abraham Lincoln's son, who served as Pullman counsel, then president from 1897 to 1911, then chairman of the board.\"",
+        "others": [
+          "IL-lincoln-home-national-historic-site",
+          "VT-hildene"
+        ]
+      }
+    ],
+    "VT-hildene": [
+      {
+        "source": "CONN-PERSON-robert-todd-lincoln-springfield-pullman-hildene-1843-1926.md",
+        "title": "One Son, Three Grounds — Robert Todd Lincoln at the Springfield Home, the Pullman Works, and Hildene, 1843–1926",
+        "line": "\"The man who built this house ran the Pullman Company from it half the year — Robert Todd Lincoln, president of Pullman from 1897 to 1911, who had earlier given his father's Springfield home to Illinois on condition it stay free to the public forever.\"",
+        "others": [
+          "IL-lincoln-home-national-historic-site",
+          "IL-pullman-national-historical-park"
+        ]
+      }
+    ],
+    "PA-independence-hall": [
+      {
+        "source": "CONN-PERSON-strickland-independence-hall-nashville-1828-1859.md",
+        "title": "One Architect, Four Grounds — William Strickland at Independence Hall, Philadelphia, 1828, at the United States Mint, New Orleans, 1835–1838, and at the Tennessee State Capitol and Downtown Presbyterian Church, Nashville, 1845–1859",
+        "line": "\"The steeple over this hall is William Strickland's 1828 re-creation of the original lost in 1781 — the same Philadelphia architect who later designed the United States Mint in New Orleans and Nashville's Tennessee State Capitol and its Egyptian Revival Downtown Presbyterian Church.\"",
+        "others": [
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "TN-tennessee-state-capitol",
+          "TN-downtown-presbyterian-church"
+        ]
+      }
+    ],
+    "TN-tennessee-state-capitol": [
+      {
+        "source": "CONN-PERSON-strickland-independence-hall-nashville-1828-1859.md",
+        "title": "One Architect, Four Grounds — William Strickland at Independence Hall, Philadelphia, 1828, at the United States Mint, New Orleans, 1835–1838, and at the Tennessee State Capitol and Downtown Presbyterian Church, Nashville, 1845–1859",
+        "line": "\"William Strickland, who set this building's cornerstone on July 4, 1845 and is entombed in its wall, designed the Egyptian Revival Downtown Presbyterian Church a few blocks away while the capitol rose — and had restored Independence Hall's steeple in Philadelphia in 1828 and designed the United States Mint in New Orleans in 1835.\"",
+        "others": [
+          "PA-independence-hall",
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "TN-downtown-presbyterian-church"
+        ]
+      }
+    ],
+    "TN-downtown-presbyterian-church": [
+      {
+        "source": "CONN-PERSON-strickland-independence-hall-nashville-1828-1859.md",
+        "title": "One Architect, Four Grounds — William Strickland at Independence Hall, Philadelphia, 1828, at the United States Mint, New Orleans, 1835–1838, and at the Tennessee State Capitol and Downtown Presbyterian Church, Nashville, 1845–1859",
+        "line": "\"This Egyptian Revival church, built 1849–1851 to William Strickland's design after the 1848 fire, is the second of his two Nashville landmarks; the other, the Tennessee State Capitol up the hill, was under construction at the same time and holds his tomb.\"",
+        "others": [
+          "PA-independence-hall",
+          "LA-new-orleans-jazz-museum-old-us-mint",
+          "TN-tennessee-state-capitol"
+        ]
+      }
+    ],
+    "IL-starved-rock-fort-st-louis": [
+      {
+        "source": "CONN-PERSON-tonti-starved-rock-arkansas-post-1682-1686.md",
+        "title": "The Lieutenant Who Built at Both Ends — Henri de Tonti at Fort St. Louis, Illinois, 1682–1683, and at Arkansas Post, 1686",
+        "line": "\"The lieutenant who built this fort, Henri de Tonti, also founded Arkansas Post in 1686, establishing Poste de Arkansea beside the Quapaw village of Osotouy on a seigneury granted to him during La Salle's 1682 descent of the Mississippi.\"",
+        "others": [
+          "AR-arkansas-post-river-settlement"
+        ]
+      }
+    ],
+    "AR-arkansas-post-river-settlement": [
+      {
+        "source": "CONN-PERSON-tonti-starved-rock-arkansas-post-1682-1686.md",
+        "title": "The Lieutenant Who Built at Both Ends — Henri de Tonti at Fort St. Louis, Illinois, 1682–1683, and at Arkansas Post, 1686",
+        "line": "\"This post was founded in 1686 by Henri de Tonti, the same La Salle lieutenant who built Fort St. Louis on the Illinois River rock in the winter of 1682–83 and commanded it until its abandonment in 1691.\"",
+        "others": [
+          "IL-starved-rock-fort-st-louis"
+        ]
+      }
+    ],
+    "MS-monmouth-viola-vessels-brannick": [
+      {
+        "source": "CONN-PERSON-viola-vessels-brannick-monmouth-melrose-natchez-1856-1903.md",
+        "title": "A Bridesmaid Between Two Houses — Viola Vessels Brannick of Monmouth and Melrose, Natchez, Mississippi, 1856–1903",
+        "line": "\"In 1856 Viola Vessels walked from Monmouth to neighboring Melrose as bridesmaid at the wedding of Patrick and Mime, enslaved at Melrose, and the next year she married Marcellus Brannick, enslaved at Melrose — a family made across the line between two estates.\"",
+        "others": [
+          "MS-melrose-estate"
+        ]
+      }
+    ],
+    "MS-melrose-estate": [
+      {
+        "source": "CONN-PERSON-viola-vessels-brannick-monmouth-melrose-natchez-1856-1903.md",
+        "title": "A Bridesmaid Between Two Houses — Viola Vessels Brannick of Monmouth and Melrose, Natchez, Mississippi, 1856–1903",
+        "line": "\"The bridesmaid at Patrick and Mime's 1856 wedding here was Viola Vessels, enslaved at neighboring Monmouth; the following year she married Marcellus Brannick of this house, and her own Natchez entry follows her to a half-acre of Monmouth land bought in her widowhood in 1903.\"",
+        "others": [
+          "MS-monmouth-viola-vessels-brannick"
+        ]
+      },
+      {
+        "source": "CONN-PLACE-natchez-melrose-johnson-forks-antebellum.md",
+        "title": "One Town Held in Three Records — Melrose, the William Johnson House, and Forks of the Road, Natchez, Mississippi, 1833–1863",
+        "line": "\"Melrose, John McMurran's Natchez estate where 22 enslaved people lived by 1860, stood in a town whose 1833 ordinance had pushed the slave trade to the Forks of the Road market district and whose free Black community was led by barber-diarist William Johnson.\"",
+        "others": [
+          "MS-william-johnson-house",
+          "MS-forks-of-the-road"
+        ]
+      }
+    ],
+    "PA-fort-necessity": [
+      {
+        "source": "CONN-PERSON-washington-fort-necessity-valley-forge-1754-1778.md",
+        "title": "One Commander, Two Pennsylvania Grounds — George Washington at Fort Necessity, 1754, and at Valley Forge, 1777–1778",
+        "line": "\"The 22-year-old Virginia officer who signed the surrender here on July 3, 1754 — the only surrender of his military career — held Pennsylvania ground again twenty-three years later as commander-in-chief of the Continental Army at its Valley Forge winter encampment.\"",
+        "others": [
+          "PA-valley-forge"
+        ]
+      }
+    ],
+    "PA-valley-forge": [
+      {
+        "source": "CONN-PERSON-washington-fort-necessity-valley-forge-1754-1778.md",
+        "title": "One Commander, Two Pennsylvania Grounds — George Washington at Fort Necessity, 1754, and at Valley Forge, 1777–1778",
+        "line": "\"The commander who chose this winter ground in December 1777 had begun his military career in Pennsylvania in 1754, cutting a supply road toward the forks of the Ohio and surrendering his first fort, Fort Necessity, that July.\"",
+        "others": [
+          "PA-fort-necessity"
+        ]
+      }
+    ],
+    "NY-new-york-fraunces-tavern": [
+      {
+        "source": "CONN-PERSON-washington-fraunces-tavern-annapolis-december-1783.md",
+        "title": "Nineteen Days in December — George Washington at Fraunces Tavern, New York, December 4, 1783, and at the Maryland State House, Annapolis, December 23, 1783",
+        "line": "\"The farewell in this room was the first half of a resignation: Washington left the Long Room on December 4, 1783, crossed the Hudson, and rode to Annapolis, where on December 23 he handed his commission back to Congress in the Old Senate Chamber of the Maryland State House.\"",
+        "others": [
+          "MD-annapolis-maryland-state-house"
+        ]
+      }
+    ],
+    "MD-annapolis-maryland-state-house": [
+      {
+        "source": "CONN-PERSON-washington-fraunces-tavern-annapolis-december-1783.md",
+        "title": "Nineteen Days in December — George Washington at Fraunces Tavern, New York, December 4, 1783, and at the Maryland State House, Annapolis, December 23, 1783",
+        "line": "\"Washington arrived at this chamber by way of a tavern: on December 4, 1783, he had taken leave of his officers in the Long Room of Fraunces Tavern in New York, then traveled to Annapolis for the December 23 resignation this room holds.\"",
+        "others": [
+          "NY-new-york-fraunces-tavern"
+        ]
+      }
+    ],
+    "NH-fort-at-no-4": [
+      {
+        "source": "CONN-PERSON-wentworth-little-harbor-fort-no-4-1741-1753.md",
+        "title": "The Governor They Petitioned and the Governor Who Chartered Them — Benning Wentworth at Little Harbor, Portsmouth, and at No. 4 on the Connecticut River, 1741–1753",
+        "line": "\"This settlement's first appeals went to Portsmouth: in 1743 and 1744 John Spafford and Josiah Willard petitioned Governor Benning Wentworth for protection, and on July 2, 1753, Wentworth granted the charter, on Phineas Stevens's petition, that made No. 4 the town of Charlestown.\"",
+        "others": [
+          "NH-portsmouth-wentworth-coolidge-mansion"
+        ]
+      }
+    ],
+    "NH-portsmouth-wentworth-coolidge-mansion": [
+      {
+        "source": "CONN-PERSON-wentworth-little-harbor-fort-no-4-1741-1753.md",
+        "title": "The Governor They Petitioned and the Governor Who Chartered Them — Benning Wentworth at Little Harbor, Portsmouth, and at No. 4 on the Connecticut River, 1741–1753",
+        "line": "\"Government from this household reached ninety miles up the Connecticut River: the settlers of No. 4 petitioned Governor Wentworth here for protection in 1743 and 1744, and in 1753 his charter, granted on Captain Phineas Stevens's petition, confirmed them in their land as the town of Charlestown.\"",
+        "others": [
+          "NH-fort-at-no-4"
+        ]
+      }
+    ],
+    "OH-dayton-aviation-heritage": [
+      {
+        "source": "CONN-PERSON-wright-brothers-dayton-kill-devil-hills-1903-1905.md",
+        "title": "Two Brothers, Two Grounds — Wilbur and Orville Wright at Dayton, Ohio, and Kill Devil Hills, North Carolina, 1903–1905",
+        "line": "\"The machine this Dayton shop financed first flew at Kill Devil Hills, North Carolina, on December 17, 1903 — and the brothers then came home to Huffman Prairie, where in 1905 Wilbur flew over 24 miles and they finished the first practical airplane.\"",
+        "others": [
+          "NC-wright-brothers-national-memorial"
+        ]
+      }
+    ],
+    "NC-wright-brothers-national-memorial": [
+      {
+        "source": "CONN-PERSON-wright-brothers-dayton-kill-devil-hills-1903-1905.md",
+        "title": "Two Brothers, Two Grounds — Wilbur and Orville Wright at Dayton, Ohio, and Kill Devil Hills, North Carolina, 1903–1905",
+        "line": "\"The engine in the 1903 Flyer was built with Charles E. Taylor, mechanic at the Wrights' Dayton, Ohio, bicycle shop — the shop whose bicycle manufacture, the landmark record says, gave the brothers the experience and the money that made the experiments possible.\"",
+        "others": [
+          "OH-dayton-aviation-heritage"
+        ]
+      }
+    ],
+    "NH-bretton-woods-mount-washington-hotel-1902": [
+      {
+        "source": "CONN-PLACE-bretton-woods-mount-washington-hotel-cog-railway-1869-1902.md",
+        "title": "The Hotel in the Valley and the Railway Up the Mountain — The Mount Washington Hotel at Bretton Woods and the Mount Washington Cog Railway, 1869–1902",
+        "line": "\"This hotel's landmark parcel is bounded in its federal nomination by the Cog Railway Base Road — the road to the Mount Washington Cog Railway, cataloged as its own entry, which has climbed the mountain this hotel is named for since July 3, 1869.\"",
+        "others": [
+          "NH-mount-washington-cog-railway"
+        ]
+      }
+    ],
+    "NH-mount-washington-cog-railway": [
+      {
+        "source": "CONN-PLACE-bretton-woods-mount-washington-hotel-cog-railway-1869-1902.md",
+        "title": "The Hotel in the Valley and the Railway Up the Mountain — The Mount Washington Hotel at Bretton Woods and the Mount Washington Cog Railway, 1869–1902",
+        "line": "\"The road to this railway's Marshfield Base Station bounds the landmark ground of the Mount Washington Hotel at Bretton Woods, cataloged as its own entry — the surviving grand hotel the railway's own history names among the three left in northern New Hampshire.\"",
+        "others": [
+          "NH-bretton-woods-mount-washington-hotel-1902"
+        ]
+      }
+    ],
+    "ID-challis": [
+      {
+        "source": "CONN-PLACE-challis-bayhorse-custer-yankee-fork-supply-system.md",
+        "title": "The Supply Town and Its Mining Grounds — Challis, Bayhorse, and Custer on the Yankee Fork, 1876–1911",
+        "line": "\"Challis was founded as the supply center for the Yankee Fork, Bayhorse, and Clayton mining districts, and the toll road completed from here in 1879 was for ten years the only wagon and stage road into the Yankee Fork country.\"",
+        "others": [
+          "ID-custer-county-jail-challis",
+          "bayhorse",
+          "custer-yankee-fork"
+        ]
+      }
+    ],
+    "ID-custer-county-jail-challis": [
+      {
+        "source": "CONN-PLACE-challis-bayhorse-custer-yankee-fork-supply-system.md",
+        "title": "The Supply Town and Its Mining Grounds — Challis, Bayhorse, and Custer on the Yankee Fork, 1876–1911",
+        "line": "\"The stone jail behind the courthouse belongs to the town that grew up in the early 1880s as Custer County's seat and the supply center for the Yankee Fork mines.\"",
+        "others": [
+          "ID-challis",
+          "bayhorse",
+          "custer-yankee-fork"
+        ]
+      }
+    ],
+    "bayhorse": [
+      {
+        "source": "CONN-PLACE-challis-bayhorse-custer-yankee-fork-supply-system.md",
+        "title": "The Supply Town and Its Mining Grounds — Challis, Bayhorse, and Custer on the Yankee Fork, 1876–1911",
+        "line": "\"Bayhorse's ore was worked in a district town west of Challis that the supply town's stage lines named among their destinations — the Blackfoot service advertised Bay Horse alongside Challis, Bonanza, Clayton, and Custer in 1895.\"",
+        "others": [
+          "ID-challis",
+          "ID-custer-county-jail-challis",
+          "custer-yankee-fork"
+        ]
+      }
+    ],
+    "custer-yankee-fork": [
+      {
+        "source": "CONN-PLACE-challis-bayhorse-custer-yankee-fork-supply-system.md",
+        "title": "The Supply Town and Its Mining Grounds — Challis, Bayhorse, and Custer on the Yankee Fork, 1876–1911",
+        "line": "\"Custer stood at the far end of the 1879 toll road from Challis, the supply town whose stage and freight lines kept the Yankee Fork camps equipped, fed, and in touch.\"",
+        "others": [
+          "ID-challis",
+          "ID-custer-county-jail-challis",
+          "bayhorse"
+        ]
+      }
+    ],
+    "AR-crossett-mill-and-forest-workers": [
+      {
+        "source": "CONN-PLACE-crossett-experimental-forest-workers-building-6-1933-1940.md",
+        "title": "The Story and the Office on One Forest Ground — The Crossett Experimental Forest Workers and Building No. 6, Crossett, Arkansas, 1933–1940",
+        "line": "\"The headquarters the 1933 relief work began grew into a listed building: Building No. 6 of this same experimental forest, raised about 1940 by a CCC company sent across Arkansas from the Oden Camp, still stands on Highway 133 south of Crossett as a Forest Service office.\"",
+        "others": [
+          "AR-crossett-experimental-forest-building-6"
+        ]
+      }
+    ],
+    "AR-crossett-experimental-forest-building-6": [
+      {
+        "source": "CONN-PLACE-crossett-experimental-forest-workers-building-6-1933-1940.md",
+        "title": "The Story and the Office on One Forest Ground — The Crossett Experimental Forest Workers and Building No. 6, Crossett, Arkansas, 1933–1940",
+        "line": "\"This office administers a forest that began as hand work: in 1933 relief crews built its first roads by hand, and Jasper Burns walked eight miles each way from Stillion to reach the job — the labor story the catalog's Crossett workers entry carries.\"",
+        "others": [
+          "AR-crossett-mill-and-forest-workers"
+        ]
+      }
+    ],
+    "MT-great-falls-milwaukee-depot": [
+      {
+        "source": "CONN-PLACE-great-falls-railroad-district-milwaukee-depot-1883-1993.md",
+        "title": "The Depot Inside the District — The Milwaukee Road's Great Falls Passenger Depot and the Great Falls Railroad Historic District, Montana, 1883–1993",
+        "line": "\"This depot was listed in the National Register on its own in 1988, and in 1993 the Great Falls Railroad Historic District was listed around it — the district's nomination counts it among its two previously listed buildings and names the two passenger depots the district's most significant.\"",
+        "others": [
+          "MT-great-falls-railroad-historic-district"
+        ]
+      }
+    ],
+    "MT-great-falls-railroad-historic-district": [
+      {
+        "source": "CONN-PLACE-great-falls-railroad-district-milwaukee-depot-1883-1993.md",
+        "title": "The Depot Inside the District — The Milwaukee Road's Great Falls Passenger Depot and the Great Falls Railroad Historic District, Montana, 1883–1993",
+        "line": "\"One building in this district carries its own catalog entry and its own earlier Register listing: the Milwaukee Road's passenger depot on River Drive North, entered individually in 1988, five years before the district that gathered it in.\"",
+        "others": [
+          "MT-great-falls-milwaukee-depot"
+        ]
+      }
+    ],
+    "IL-joliet-iron-works-historic-site": [
+      {
+        "source": "CONN-PLACE-joliet-iron-works-old-joliet-prison-1857-1933.md",
+        "title": "Steel and Stone on One Street — The Joliet Iron Works and the Old Joliet Prison, Joliet, Illinois, 1857–1933",
+        "line": "\"A short distance north on the same Collins Street corridor stands the Old Joliet Prison, its walls raised from limestone quarried on its own site by prison labor — the stone half of the 'City of Steel and Stone' name this works' thousands of free, largely immigrant workers gave Joliet.\"",
+        "others": [
+          "IL-old-joliet-prison"
+        ]
+      }
+    ],
+    "IL-old-joliet-prison": [
+      {
+        "source": "CONN-PLACE-joliet-iron-works-old-joliet-prison-1857-1933.md",
+        "title": "Steel and Stone on One Street — The Joliet Iron Works and the Old Joliet Prison, Joliet, Illinois, 1857–1933",
+        "line": "\"South of these walls on the same canal, river, and rail corridor stood the Joliet Iron Works, where thousands of free immigrant workers made steel from the 1870s until U.S. Steel closed the plant in 1933 — close enough that a state official of the era described this prison's cell blocks as swathed in the smoke of the steel mills built up to its front gate.\"",
+        "others": [
+          "IL-joliet-iron-works-historic-site"
+        ]
+      }
+    ],
+    "lewiston-confluence": [
+      {
+        "source": "CONN-PLACE-lewiston-confluence-depot-main-normal-hill-1855-1917.md",
+        "title": "One Town at the Confluence — Lewiston's River Ground, Depot, Main Street, and Normal Hill, 1855–1917",
+        "line": "\"Lewiston's depot, Main Street district, and Normal School all stand on ground the Nez Perce Tribe's own history places inside the 1855 reservation story and the forced reduction of 1863.\"",
+        "others": [
+          "lewiston-depot",
+          "lewiston-main-street",
+          "lewiston-normal-hill"
+        ]
+      }
+    ],
+    "lewiston-depot": [
+      {
+        "source": "CONN-PLACE-lewiston-confluence-depot-main-normal-hill-1855-1917.md",
+        "title": "One Town at the Confluence — Lewiston's River Ground, Depot, Main Street, and Normal Hill, 1855–1917",
+        "line": "\"The depot completed in 1909 at 13th and Main organized arrival on the same Main Street whose historic district records Lewiston's commerce and community planning to 1966.\"",
+        "others": [
+          "lewiston-confluence",
+          "lewiston-main-street",
+          "lewiston-normal-hill"
+        ]
+      }
+    ],
+    "lewiston-main-street": [
+      {
+        "source": "CONN-PLACE-lewiston-confluence-depot-main-normal-hill-1855-1917.md",
+        "title": "One Town at the Confluence — Lewiston's River Ground, Depot, Main Street, and Normal Hill, 1855–1917",
+        "line": "\"At 13th and Main the street's commercial district met the 1909 depot, while uphill the Normal School the state established in 1893 trained the region's teachers.\"",
+        "others": [
+          "lewiston-confluence",
+          "lewiston-depot",
+          "lewiston-normal-hill"
+        ]
+      }
+    ],
+    "lewiston-normal-hill": [
+      {
+        "source": "CONN-PLACE-lewiston-confluence-depot-main-normal-hill-1855-1917.md",
+        "title": "One Town at the Confluence — Lewiston's River Ground, Depot, Main Street, and Normal Hill, 1855–1917",
+        "line": "\"The Normal School's first ten acres came from Lewiston's city-owned Plaza Park in the 1890s — the same town-building generation that produced the Main Street district and the 1909 depot below the hill.\"",
+        "others": [
+          "lewiston-confluence",
+          "lewiston-depot",
+          "lewiston-main-street"
+        ]
+      }
+    ],
+    "AR-little-rock-union-station": [
+      {
+        "source": "CONN-PLACE-little-rock-union-station-lincoln-avenue-viaduct-1872-1928.md",
+        "title": "One Rail Throat, Two Structures — Little Rock Union Station and the Lincoln Avenue Viaduct, 1872–1928",
+        "line": "\"A short distance east, the Lincoln Avenue Viaduct of 1928 carries Cantrell Road over this station's Missouri Pacific tracks — the federal engineering record locates the bridge as spanning the railroad between the Baring Cross Bridge and Union Station.\"",
+        "others": [
+          "AR-lincoln-avenue-viaduct"
+        ]
+      }
+    ],
+    "AR-lincoln-avenue-viaduct": [
+      {
+        "source": "CONN-PLACE-little-rock-union-station-lincoln-avenue-viaduct-1872-1928.md",
+        "title": "One Rail Throat, Two Structures — Little Rock Union Station and the Lincoln Avenue Viaduct, 1872–1928",
+        "line": "\"This viaduct crosses the Missouri Pacific tracks a short distance east of Little Rock Union Station, the fireproof station the same railroad opened in July 1921 after fire destroyed its predecessor.\"",
+        "others": [
+          "AR-little-rock-union-station"
+        ]
+      }
+    ],
+    "MT-livingston-commercial-district": [
+      {
+        "source": "CONN-PLACE-livingston-commercial-district-murray-hotel-1882-1979.md",
+        "title": "Across From the Depot, Inside the District — The Livingston Commercial District and the Murray Hotel, Livingston, Montana, 1882–1979",
+        "line": "\"One of this district's own 'Primary' resources in its 1979 nomination inventory is the Murray Hotel at 201–205 West Park Street — built across from the depot in 1904 to receive its passengers, and cataloged as its own entry.\"",
+        "others": [
+          "MT-livingston-murray-hotel-second-street-bistro"
+        ]
+      }
+    ],
+    "MT-livingston-murray-hotel-second-street-bistro": [
+      {
+        "source": "CONN-PLACE-livingston-commercial-district-murray-hotel-1882-1979.md",
+        "title": "Across From the Depot, Inside the District — The Livingston Commercial District and the Murray Hotel, Livingston, Montana, 1882–1979",
+        "line": "\"This hotel stands inside the Livingston Commercial District — the nomination inventory lists its 201–205 West Park Street address as a 'Primary' resource of the railroad-built downtown cataloged as its own entry.\"",
+        "others": [
+          "MT-livingston-commercial-district"
+        ]
+      }
+    ],
+    "MT-missoula-northern-pacific-depot": [
+      {
+        "source": "CONN-PLACE-missoula-two-depots-northern-pacific-milwaukee-1883-1910.md",
+        "title": "Two Railroads, Two Front Doors — The Northern Pacific Depot (1901) and the Milwaukee Depot (1910), Missoula, Montana",
+        "line": "\"This 1901 depot served the only transcontinental road Missoula had for twenty-five years; in 1910 the Milwaukee Road, the last transcontinental built, opened its own rival station a few blocks away at 250 Station Street.\"",
+        "others": [
+          "MT-missoula-milwaukee-depot"
+        ]
+      }
+    ],
+    "MT-missoula-milwaukee-depot": [
+      {
+        "source": "CONN-PLACE-missoula-two-depots-northern-pacific-milwaukee-1883-1910.md",
+        "title": "Two Railroads, Two Front Doors — The Northern Pacific Depot (1901) and the Milwaukee Depot (1910), Missoula, Montana",
+        "line": "\"The Milwaukee's 1910 station was built to compete: its road's arrival forced the Northern Pacific to rebuild parts of its line, and the older road's 1901 depot still stands across downtown at Circle Square.\"",
+        "others": [
+          "MT-missoula-northern-pacific-depot"
+        ]
+      }
+    ],
+    "MS-william-johnson-house": [
+      {
+        "source": "CONN-PLACE-natchez-melrose-johnson-forks-antebellum.md",
+        "title": "One Town Held in Three Records — Melrose, the William Johnson House, and Forks of the Road, Natchez, Mississippi, 1833–1863",
+        "line": "\"William Johnson, the free Black Natchez barber whose diary runs from 1835 to 1851, stood at the head of the largest community of free people of color in Mississippi — in the same town as the McMurran estate at Melrose and the Forks of the Road slave market.\"",
+        "others": [
+          "MS-melrose-estate",
+          "MS-forks-of-the-road"
+        ]
+      }
+    ],
+    "MS-forks-of-the-road": [
+      {
+        "source": "CONN-PLACE-natchez-melrose-johnson-forks-antebellum.md",
+        "title": "One Town Held in Three Records — Melrose, the William Johnson House, and Forks of the Road, Natchez, Mississippi, 1833–1863",
+        "line": "\"The Forks of the Road market district arose after Natchez's 1833 ordinance excluded slave trading from inside the city limits — in a cotton town whose wealth stood behind estates such as Melrose and whose sales ended with Union occupation in 1863.\"",
+        "others": [
+          "MS-melrose-estate",
+          "MS-william-johnson-house"
+        ]
+      }
+    ],
+    "NY-erie-canal-lockport": [
+      {
+        "source": "CONN-PLACE-niagara-escarpment-lockport-falls-1825-1896.md",
+        "title": "One Escarpment, Two Answers — The Flight of Five at Lockport and the Free Falls at Niagara, 1825–1896",
+        "line": "\"The 60 feet these locks climb is the Niagara Escarpment — the same rock step that pours the river over Niagara Falls, where New York bought the shore in 1885 so the falls could be seen freely.\"",
+        "others": [
+          "NY-niagara-reservation"
+        ]
+      },
+      {
+        "source": "CONN-ROUTE-erie-canal-schoharie-crossing-lockport-1817-1825.md",
+        "title": "One Canal, Two Survivals — Schoharie Crossing and the Lockport Flight of Five on the Erie Canal, 1817–1825",
+        "line": "\"The Flight of Five was the last piece of the original Erie Canal finished, in June 1825; the same canal's Mohawk Valley ground survives at Schoharie Crossing, where the enlarged line crossed the creek on the 1841 aqueduct.\"",
+        "others": [
+          "NY-erie-canal-schoharie-crossing"
+        ]
+      }
+    ],
+    "NE-omaha-rail-and-commerce-district": [
+      {
+        "source": "CONN-PLACE-omaha-rail-commerce-district-union-station-1887-1996.md",
+        "title": "The Station Inside the Warehouse District — Omaha Union Station and the Omaha Rail and Commerce Historic District, Omaha, Nebraska, 1887–1996",
+        "line": "\"One building on this district's southern edge carries its own earlier Register listing and its own catalog entry: Union Station at 10th and Marcy Streets, named first among the individually listed properties in the district nomination's description.\"",
+        "others": [
+          "NE-omaha-union-station-workers"
+        ]
+      }
+    ],
+    "NE-omaha-union-station-workers": [
+      {
+        "source": "CONN-PLACE-omaha-rail-commerce-district-union-station-1887-1996.md",
+        "title": "The Station Inside the Warehouse District — Omaha Union Station and the Omaha Rail and Commerce Historic District, Omaha, Nebraska, 1887–1996",
+        "line": "\"This station stands on ground the Omaha Rail and Commerce Historic District later gathered in — the district's 1996 nomination names Union Station among the individually listed properties in its warehouse quarter, a listing the station had already held since 1971.\"",
+        "others": [
+          "NE-omaha-rail-and-commerce-district"
+        ]
+      },
+      {
+        "source": "CONN-ROUTE-union-pacific-nebraska-omaha-grand-island-north-platte.md",
+        "title": "One Railroad Across Nebraska — Omaha Union Station, the Grand Island Shops, and the North Platte Canteen on the Union Pacific Main Line, 1862–1971 — and the Wyoming Coal Town That Fueled It: Hanna, 1889–1954",
+        "line": "\"Omaha was where the Union Pacific started west up the Platte valley in the 1860s, and the Union Station it opened here in 1931 stood at the eastern end of a line whose division shops at Grand Island and wartime canteen platform at North Platte served the same trains.\"",
+        "others": [
+          "NE-grand-island-railroad-workers",
+          "NE-north-platte-canteen",
+          "WY-hanna-miners-reflection"
+        ]
+      }
+    ],
+    "MS-rowan-oak": [
+      {
+        "source": "CONN-PLACE-oxford-rowan-oak-lyceum-circle-1848-1973.md",
+        "title": "One University, Two Landmark Grounds — Rowan Oak and the Lyceum–The Circle, Oxford, Mississippi, 1848–1973",
+        "line": "\"This house's writer had been the University of Mississippi's undergraduate and then its postmaster decades before the university leased his home in the year of his death, 1962 — the same university whose Lyceum, cataloged as its own entry, enrolled James Meredith on October 1, 1962.\"",
+        "others": [
+          "MS-lyceum-circle"
+        ]
+      }
+    ],
+    "MS-lyceum-circle": [
+      {
+        "source": "CONN-PLACE-oxford-rowan-oak-lyceum-circle-1848-1973.md",
+        "title": "One University, Two Landmark Grounds — Rowan Oak and the Lyceum–The Circle, Oxford, Mississippi, 1848–1973",
+        "line": "\"James Meredith enrolled in this building on October 1, 1962, at the university that had employed William Faulkner as its postmaster four decades earlier and leased his Oxford home, Rowan Oak — cataloged as its own entry — in the year of his death, 1962.\"",
+        "others": [
+          "MS-rowan-oak"
+        ]
+      }
+    ],
+    "TN-cloyd-hotel": [
+      {
+        "source": "CONN-PLACE-red-boiling-springs-three-hotels-1916-1986.md",
+        "title": "Three Hotels, One Springs Town — The Cloyd, the Counts, and the Donoho, Red Boiling Springs, Tennessee, 1916–1986",
+        "line": "\"This 1927 brick hotel, raised on the site of the 1890 Cloyd that burned in 1924, is one of the three Red Boiling Springs resort hotels listed together in the National Register on September 11, 1986 — the whole surviving stock of a springs town that held eight hotels at its c. 1936 peak.\"",
+        "others": [
+          "TN-counts-hotel",
+          "TN-donoho-hotel"
+        ]
+      }
+    ],
+    "TN-counts-hotel": [
+      {
+        "source": "CONN-PLACE-red-boiling-springs-three-hotels-1916-1986.md",
+        "title": "Three Hotels, One Springs Town — The Cloyd, the Counts, and the Donoho, Red Boiling Springs, Tennessee, 1916–1986",
+        "line": "\"First Smith's Brick Hotel, then the Counts, and since 1991 Armour's, this 1924 brick hotel was listed in the National Register on September 11, 1986 with its two surviving neighbors, the Cloyd and the Donoho, and was the only one of the three the 1986 nomination found open year-round and still offering sulphur-water baths.\"",
+        "others": [
+          "TN-cloyd-hotel",
+          "TN-donoho-hotel"
+        ]
+      }
+    ],
+    "TN-donoho-hotel": [
+      {
+        "source": "CONN-PLACE-red-boiling-springs-three-hotels-1916-1986.md",
+        "title": "Three Hotels, One Springs Town — The Cloyd, the Counts, and the Donoho, Red Boiling Springs, Tennessee, 1916–1986",
+        "line": "\"This 1916 frame hotel, the oldest of Red Boiling Springs' three surviving resort hotels when all three were listed together on September 11, 1986, was destroyed by fire on November 11, 2025, leaving the Cloyd and the Counts as the town's two remaining springs hotels.\"",
+        "others": [
+          "TN-cloyd-hotel",
+          "TN-counts-hotel"
+        ]
+      }
+    ],
+    "LA-whitney-plantation": [
+      {
+        "source": "CONN-PLACE-river-road-whitney-donaldsonville-river-parishes.md",
+        "title": "One River Road, Three Ways of Keeping the Record — Whitney Plantation at Wallace, the River Road African American Museum at Donaldsonville, and the West Baton Rouge Museum at Port Allen, Louisiana",
+        "line": "\"Whitney stands on the west-bank River Road in St. John the Baptist Parish, where a federal context study of this road documents enslaved laborers becoming wage laborers and landholders in the Reconstruction era — the passage this museum traces for Victor Haydel and his wife Celeste, and the same corridor the River Road African American Museum at Donaldsonville was opened in 1994 to interpret.\"",
+        "others": [
+          "LA-river-road-african-american-museum",
+          "LA-west-baton-rouge-museum"
+        ]
+      }
+    ],
+    "LA-river-road-african-american-museum": [
+      {
+        "source": "CONN-PLACE-river-road-whitney-donaldsonville-river-parishes.md",
+        "title": "One River Road, Three Ways of Keeping the Record — Whitney Plantation at Wallace, the River Road African American Museum at Donaldsonville, and the West Baton Rouge Museum at Port Allen, Louisiana",
+        "line": "\"This museum is named for the River Road it interprets: downriver at Wallace, the Whitney Plantation museum keeps an 1860 inventory that priced Anna and Victor Haydel and traces Victor's passage after emancipation into paid work and land ownership — the household-scale record of the transition Pierre Caliste Landry's Donaldsonville career shows at civic scale.\"",
+        "others": [
+          "LA-whitney-plantation",
+          "LA-west-baton-rouge-museum"
+        ]
+      }
+    ],
+    "LA-west-baton-rouge-museum": [
+      {
+        "source": "CONN-PLACE-river-road-whitney-donaldsonville-river-parishes.md",
+        "title": "One River Road, Three Ways of Keeping the Record — Whitney Plantation at Wallace, the River Road African American Museum at Donaldsonville, and the West Baton Rouge Museum at Port Allen, Louisiana",
+        "line": "\"These cabins come from Allendale, a sugar plantation on North River Road in this parish, where the quarters row grew larger one-family houses after emancipation as sugar labor became paid labor; downriver on the same west-bank road, the Whitney Plantation museum keeps an 1860 inventory that priced Anna and Victor Haydel, and the River Road African American Museum at Donaldsonville keeps the corridor's civic record — three museums keeping one road's passage from enslaved labor to paid work in paper, in print, and in houses.\"",
+        "others": [
+          "LA-whitney-plantation",
+          "LA-river-road-african-american-museum"
+        ]
+      }
+    ],
+    "NH-strawbery-banke": [
+      {
+        "source": "CONN-PLACE-strawbery-banke-wheelwright-house-1784-1975.md",
+        "title": "One House Inside the Neighborhood That Saved Itself — Strawbery Banke and Wheelwright House, Portsmouth, New Hampshire, 1630–1975",
+        "line": "\"One house inside this district is cataloged as its own entry: the Jefferson Street house the district nomination lists as building No. 7, the Capt. John Clark House — the house the Museum now interprets as Wheelwright House.\"",
+        "others": [
+          "NH-portsmouth-wheelwright-house-strawbery-banke"
+        ]
+      }
+    ],
+    "NH-portsmouth-wheelwright-house-strawbery-banke": [
+      {
+        "source": "CONN-PLACE-strawbery-banke-wheelwright-house-1784-1975.md",
+        "title": "One House Inside the Neighborhood That Saved Itself — Strawbery Banke and Wheelwright House, Portsmouth, New Hampshire, 1630–1975",
+        "line": "\"This house stands inside the Strawbery Banke Historic District — its federal survey record carries the district's Register number, and the district nomination records its 1966 restoration under its older name, Capt. John Clark House.\"",
+        "others": [
+          "NH-strawbery-banke"
+        ]
+      }
+    ],
+    "cataldo-mission": [
+      {
+        "source": "CONN-ROUTE-cataldo-mission-landing-murray-gold-rush-1877-1887.md",
+        "title": "The Landing and the Creek — Cataldo Mission, the Head of Navigation, and Murray on Prichard Creek in the Coeur d'Alene Gold Rush, 1877–1887",
+        "line": "\"This mission ground was also the head of navigation on the Coeur d'Alene River: from 1877 its landing, Mission Landing, transferred freight and passengers for the interior, and in 1884 commercial steamboating began here with the gold rush that built Murray on Prichard Creek, cataloged as its own entry.\"",
+        "others": [
+          "murray"
+        ]
+      }
+    ],
+    "murray": [
+      {
+        "source": "CONN-ROUTE-cataldo-mission-landing-murray-gold-rush-1877-1887.md",
+        "title": "The Landing and the Creek — Cataldo Mission, the Head of Navigation, and Murray on Prichard Creek in the Coeur d'Alene Gold Rush, 1877–1887",
+        "line": "\"This camp was reached through the Cataldo Mission landing: rush travelers came by steamboat to the head of navigation at the Old Mission and finished the journey to Prichard Creek on foot, on horseback, and by pack train — the mission ground is cataloged as its own entry.\"",
+        "others": [
+          "cataldo-mission"
+        ]
+      }
+    ],
+    "VA-jamestown": [
+      {
+        "source": "CONN-ROUTE-colonial-parkway-jamestown-williamsburg-yorktown-1607-1957.md",
+        "title": "One Road, Three Grounds — Jamestown, Williamsburg, and Yorktown on the Colonial Parkway, 1607–1957",
+        "line": "\"Jamestown was Virginia's capital from 1607 until the government moved to Williamsburg in 1699 — the first move along the ground the Colonial Parkway now connects, from this island to Williamsburg and on to the surrender field at Yorktown.\"",
+        "others": [
+          "VA-colonial-williamsburg",
+          "VA-yorktown-battlefield"
+        ]
+      }
+    ],
+    "VA-colonial-williamsburg": [
+      {
+        "source": "CONN-ROUTE-colonial-parkway-jamestown-williamsburg-yorktown-1607-1957.md",
+        "title": "One Road, Three Grounds — Jamestown, Williamsburg, and Yorktown on the Colonial Parkway, 1607–1957",
+        "line": "\"Williamsburg became the capital in 1699 when Jamestown's statehouse burned, and in September 1781 some 17,600 allied soldiers gathered here before marching thirteen miles to the siege of Yorktown — the middle ground of the three the Colonial Parkway joins.\"",
+        "others": [
+          "VA-jamestown",
+          "VA-yorktown-battlefield"
+        ]
+      }
+    ],
+    "VA-yorktown-battlefield": [
+      {
+        "source": "CONN-ROUTE-colonial-parkway-jamestown-williamsburg-yorktown-1607-1957.md",
+        "title": "One Road, Three Grounds — Jamestown, Williamsburg, and Yorktown on the Colonial Parkway, 1607–1957",
+        "line": "\"The army that surrendered here on October 19, 1781, was cornered by the allied force that had gathered at Williamsburg, the capital Jamestown's burning had created — the last station on the Colonial Parkway's line from the colony's first ground.\"",
+        "others": [
+          "VA-jamestown",
+          "VA-colonial-williamsburg"
+        ]
+      }
+    ],
+    "NY-erie-canal-schoharie-crossing": [
+      {
+        "source": "CONN-ROUTE-erie-canal-schoharie-crossing-lockport-1817-1825.md",
+        "title": "One Canal, Two Survivals — Schoharie Crossing and the Lockport Flight of Five on the Erie Canal, 1817–1825",
+        "line": "\"This Mohawk Valley segment and the Flight of Five at Lockport are two survivals of the same canal, opened October 26, 1825 — here the line crossed Schoharie Creek, rebuilt in stone by the aqueduct of 1841; at Lockport it climbed the Niagara Escarpment.\"",
+        "others": [
+          "NY-erie-canal-lockport"
+        ]
+      }
+    ],
+    "WA-fort-vancouver": [
+      {
+        "source": "CONN-ROUTE-hudsons-bay-columbia-snake-posts-1825-1856.md",
+        "title": "One Company System, Three River Posts — Fort Vancouver, Fort Hall, and Fort Boise, 1825–1856",
+        "line": "\"This post was the head of a river system: the Park Service records Fort Vancouver as headquarters and supply depot for the Hudson's Bay Company's Columbia Department, the department that took in the Snake River posts at Fort Hall in 1837 and Fort Boise in 1836.\"",
+        "others": [
+          "ID-fort-hall-trading-post",
+          "ID-fort-boise"
+        ]
+      }
+    ],
+    "ID-fort-hall-trading-post": [
+      {
+        "source": "CONN-ROUTE-hudsons-bay-columbia-snake-posts-1825-1856.md",
+        "title": "One Company System, Three River Posts — Fort Vancouver, Fort Hall, and Fort Boise, 1825–1856",
+        "line": "\"This American post became a company post: built by Nathaniel Wyeth in 1834, it was sold to the Hudson's Bay Company in 1837 — the same company whose rival Snake Fort, built by Thomas McKay in 1834 to compete with Fort Hall, became Fort Boise — and McKay himself was placed in charge here that winter.\"",
+        "others": [
+          "WA-fort-vancouver",
+          "ID-fort-boise"
+        ]
+      },
+      {
+        "source": "CONN-ROUTE-snake-river-emigrant-corridor-idaho.md",
+        "title": "The Snake River Emigrant Corridor in Idaho — Oregon and California Trails",
+        "line": "\"Fort Hall was the resupply stop on the Snake River main stem between the Hudspeth Cutoff junction at Soda Springs to the east and Massacre Rocks and Three Island Crossing to the west.\"",
+        "others": [
+          "ID-soda-springs-hudspeth-cutoff",
+          "ID-massacre-rocks",
+          "ID-three-island-crossing",
+          "ID-city-of-rocks-california-trail"
+        ]
+      }
+    ],
+    "ID-fort-boise": [
+      {
+        "source": "CONN-ROUTE-hudsons-bay-columbia-snake-posts-1825-1856.md",
+        "title": "One Company System, Three River Posts — Fort Vancouver, Fort Hall, and Fort Boise, 1825–1856",
+        "line": "\"This fort began as an argument with another fort: Thomas McKay built Snake Fort in 1834 to compete with Wyeth's Fort Hall up the Snake, the Hudson's Bay Company took control in 1836 and moved it here as Fort Boise in 1837, and within a year the company owned both posts in a department run from Fort Vancouver on the Columbia.\"",
+        "others": [
+          "WA-fort-vancouver",
+          "ID-fort-hall-trading-post"
+        ]
+      }
+    ],
+    "AR-camden-ouachita-river-workers": [
+      {
+        "source": "CONN-ROUTE-hunter-dunbar-ouachita-camden-arkadelphia-hot-springs-1804-1805.md",
+        "title": "One River Up — Camden, Arkadelphia, and Hot Springs on the Hunter–Dunbar Expedition, 1804–1805",
+        "line": "\"Near this ground, then the French post of Ecore a Fabri, the Hunter–Dunbar Expedition passed up the Ouachita in November 1804, and on November 22 George Hunter was badly wounded when his pistol discharged aboard the flatboat.\"",
+        "others": [
+          "AR-arkadelphia-salt-and-river-workers",
+          "AR-hot-springs-bathhouse-workers"
+        ]
+      }
+    ],
+    "AR-arkadelphia-salt-and-river-workers": [
+      {
+        "source": "CONN-ROUTE-hunter-dunbar-ouachita-camden-arkadelphia-hot-springs-1804-1805.md",
+        "title": "One River Up — Camden, Arkadelphia, and Hot Springs on the Hunter–Dunbar Expedition, 1804–1805",
+        "line": "\"The salt tested here on November 28–29, 1804 was one dated stop on the Hunter–Dunbar Expedition's ascent of the Ouachita, between the post at modern Camden and the hot springs the party reached in December.\"",
+        "others": [
+          "AR-camden-ouachita-river-workers",
+          "AR-hot-springs-bathhouse-workers"
+        ]
+      }
+    ],
+    "AR-hot-springs-bathhouse-workers": [
+      {
+        "source": "CONN-ROUTE-hunter-dunbar-ouachita-camden-arkadelphia-hot-springs-1804-1805.md",
+        "title": "One River Up — Camden, Arkadelphia, and Hot Springs on the Hunter–Dunbar Expedition, 1804–1805",
+        "line": "\"These springs were the destination of the Hunter–Dunbar Expedition of 1804–1805, which studied the water here for almost four weeks — the ground whose later bathhouses this entry's attendants worked.\"",
+        "others": [
+          "AR-camden-ouachita-river-workers",
+          "AR-arkadelphia-salt-and-river-workers"
+        ]
+      }
+    ],
+    "PA-allegheny-portage-railroad": [
+      {
+        "source": "CONN-ROUTE-main-line-allegheny-crossing-pa.md",
+        "title": "One Line Across the Alleghenies — The Main Line of Public Works, Its Railroad Replacement, and Its Reservoir Dam, 1826–1889",
+        "line": "\"The Portage Railroad was the mountain crossing of Pennsylvania's Main Line of Public Works — the same state system built the South Fork Dam above Johnstown as a reservoir for its Western Division canal under this railroad's principal engineer, Sylvester Welch, and the line the Portage served was replaced on February 15, 1854, when the Pennsylvania Railroad completed Horseshoe Curve west of Altoona.\"",
+        "others": [
+          "PA-horseshoe-curve",
+          "PA-johnstown-flood-national-memorial"
+        ]
+      }
+    ],
+    "PA-horseshoe-curve": [
+      {
+        "source": "CONN-ROUTE-main-line-allegheny-crossing-pa.md",
+        "title": "One Line Across the Alleghenies — The Main Line of Public Works, Its Railroad Replacement, and Its Reservoir Dam, 1826–1889",
+        "line": "\"Horseshoe Curve, completed February 15, 1854, gave the Pennsylvania Railroad the all-rail line that replaced the Main Line of Public Works and its Allegheny Portage Railroad twelve miles west — within three years the railroad had bought the state canal system outright, on June 25, 1857, and the Portage's inclined planes were finished.\"",
+        "others": [
+          "PA-allegheny-portage-railroad",
+          "PA-johnstown-flood-national-memorial"
+        ]
+      }
+    ],
+    "PA-johnstown-flood-national-memorial": [
+      {
+        "source": "CONN-ROUTE-main-line-allegheny-crossing-pa.md",
+        "title": "One Line Across the Alleghenies — The Main Line of Public Works, Its Railroad Replacement, and Its Reservoir Dam, 1826–1889",
+        "line": "\"The South Fork Dam was built for the canal age it outlived — a reservoir for the Western Division of Pennsylvania's Main Line Canal, engineered by Sylvester Welch of the Allegheny Portage Railroad and finished in 1852 — and after the Commonwealth sold the Main Line system it passed to the Pennsylvania Railroad before reaching the South Fork Fishing and Hunting Club, whose lake it held until May 31, 1889.\"",
+        "others": [
+          "PA-allegheny-portage-railroad",
+          "PA-horseshoe-curve"
+        ]
+      }
+    ],
+    "CA-manzanar-reflection": [
+      {
+        "source": "CONN-ROUTE-manzanar-camp-rupert-farm-labor-1942-1943.md",
+        "title": "Out on Furlough — Manzanar to the Rupert Farm Labor Camp, Idaho, 1942–1943",
+        "line": "\"Some of the people held here left on seasonal farm labor furloughs: named Manzanar residents — George Naohara, Fred Nagai, and Pete and Ayako Mitsui among them — worked the sugar beet country from the former CCC camp near Rupert, Idaho, ground that later became Prisoner of War Camp Rupert.\"",
+        "others": [
+          "ID-camp-rupert-pow-camp"
+        ]
+      }
+    ],
+    "ID-camp-rupert-pow-camp": [
+      {
+        "source": "CONN-ROUTE-manzanar-camp-rupert-farm-labor-1942-1943.md",
+        "title": "Out on Furlough — Manzanar to the Rupert Farm Labor Camp, Idaho, 1942–1943",
+        "line": "\"Before the prisoner of war camp, this ground held Japanese American farm laborers on seasonal leave from the incarceration camps — many of them from Manzanar, in California, whose residents' own accounts describe the bus and train journeys to Rupert and the mess hall and beet work that waited there.\"",
+        "others": [
+          "CA-manzanar-reflection"
+        ]
+      }
+    ],
+    "NJ-morris-canal": [
+      {
+        "source": "CONN-ROUTE-morris-canal-waterloo-village-1831-1924.md",
+        "title": "The Line and Its Village — The Morris Canal and Waterloo Village, New Jersey, 1831–1924",
+        "line": "\"At Waterloo, where this canal crossed the Musconetcong River in 1831, Guard Lock 3 West and Inclined Plane 4 West still stand inside a surviving canal village — the line's best-preserved plane, cataloged as its own entry.\"",
+        "others": [
+          "NJ-waterloo-village"
+        ]
+      }
+    ],
+    "NJ-waterloo-village": [
+      {
+        "source": "CONN-ROUTE-morris-canal-waterloo-village-1831-1924.md",
+        "title": "The Line and Its Village — The Morris Canal and Waterloo Village, New Jersey, 1831–1924",
+        "line": "\"This village's lock and plane were one crossing on the Morris Canal, the 102-mile waterway that climbed 1,674 feet across New Jersey by hauling its boats over the hills — the line itself is cataloged as its own entry.\"",
+        "others": [
+          "NJ-morris-canal"
+        ]
+      }
+    ],
+    "OR-wallowa-homeland": [
+      {
+        "source": "CONN-ROUTE-nez-perce-flight-1877.md",
+        "title": "The Flight of 1877 — Wallowa Homeland, White Bird, and Bear Paw",
+        "line": "\"In the spring of 1877 the Wallowa Band was ordered to leave this homeland within thirty days; the journey that followed reached its first battle at White Bird Canyon on June 17, 1877, and its end at Bear Paw on October 5, 1877 — and this ground's present work is the return that journey was meant to prevent.\"",
+        "others": [
+          "ID-white-bird",
+          "MT-bear-paw-reflection"
+        ]
+      }
+    ],
+    "ID-white-bird": [
+      {
+        "source": "CONN-ROUTE-nez-perce-flight-1877.md",
+        "title": "The Flight of 1877 — Wallowa Homeland, White Bird, and Bear Paw",
+        "line": "\"This canyon, Lahmotta, was a home of the White Bird Band before it was a battlefield; on June 17, 1877, the first battle of the flight of 1877 began here when a peace party was fired on, four months before the same journey ended at Bear Paw.\"",
+        "others": [
+          "OR-wallowa-homeland",
+          "MT-bear-paw-reflection"
+        ]
+      }
+    ],
+    "MT-bear-paw-reflection": [
+      {
+        "source": "CONN-ROUTE-nez-perce-flight-1877.md",
+        "title": "The Flight of 1877 — Wallowa Homeland, White Bird, and Bear Paw",
+        "line": "\"Fighting ceased here on October 5, 1877, at the end of a 126-day flight that began with a thirty-day removal order in the Wallowa homeland and a first battle at White Bird Canyon — forty miles short of the Canadian border the families were trying to reach.\"",
+        "others": [
+          "OR-wallowa-homeland",
+          "ID-white-bird"
+        ]
+      }
+    ],
+    "NE-fort-kearny-overland-work": [
+      {
+        "source": "CONN-ROUTE-platte-river-road-fort-kearny-chimney-rock-scotts-bluff.md",
+        "title": "The Platte River Road in Nebraska — Fort Kearny, Chimney Rock, and Scotts Bluff, 1848–1851",
+        "line": "\"Fort Kearny, established on the Platte in 1848, was the working stop on the westbound Platte River road before Chimney Rock and Scotts Bluff — the road the wheelwright James Mason Hutchings chose to keep traveling on June 28, 1849, rather than stay and work here.\"",
+        "others": [
+          "NE-chimney-rock-emigrant-voices",
+          "NE-scotts-bluff-mitchell-pass"
+        ]
+      }
+    ],
+    "NE-chimney-rock-emigrant-voices": [
+      {
+        "source": "CONN-ROUTE-platte-river-road-fort-kearny-chimney-rock-scotts-bluff.md",
+        "title": "The Platte River Road in Nebraska — Fort Kearny, Chimney Rock, and Scotts Bluff, 1848–1851",
+        "line": "\"Chimney Rock stood on the Platte River road west of Fort Kearny and east of Scotts Bluff; James Mason Hutchings, who had declined work at Fort Kearny on June 28, 1849, recorded his party coming opposite this formation on July 16, 1849.\"",
+        "others": [
+          "NE-fort-kearny-overland-work",
+          "NE-scotts-bluff-mitchell-pass"
+        ]
+      }
+    ],
+    "NE-scotts-bluff-mitchell-pass": [
+      {
+        "source": "CONN-ROUTE-platte-river-road-fort-kearny-chimney-rock-scotts-bluff.md",
+        "title": "The Platte River Road in Nebraska — Fort Kearny, Chimney Rock, and Scotts Bluff, 1848–1851",
+        "line": "\"Scotts Bluff was the passage problem on the Platte River road west of Fort Kearny and Chimney Rock, where wagon parties first detoured through Robidoux Pass and, after a road was made through Mitchell Pass in 1850–1851, saved about eight miles.\"",
+        "others": [
+          "NE-fort-kearny-overland-work",
+          "NE-chimney-rock-emigrant-voices"
+        ]
+      }
+    ],
+    "AZ-holbrook-roadside-workers": [
+      {
+        "source": "CONN-ROUTE-route-66-arizona-holbrook-two-guns-1915-1988.md",
+        "title": "One Highway, Three Survivals — Seligman's Snow Cap, Two Guns, and Holbrook's Wigwam Village on Arizona Route 66, 1915–1988",
+        "line": "\"This motel stood on U.S. Route 66 where the highway ran through Holbrook as West Hopi Drive; west down the same line, the road crossed Canyon Diablo at Two Guns on a 1915 bridge, and in 1988 — the year the Lewis family reopened this motel — that abandoned bridge was placed on the National Register.\"",
+        "others": [
+          "AZ-two-guns",
+          "AZ-seligman-delgadillos-snow-cap"
+        ]
+      }
+    ],
+    "AZ-two-guns": [
+      {
+        "source": "CONN-ROUTE-route-66-arizona-holbrook-two-guns-1915-1988.md",
+        "title": "One Highway, Three Survivals — Seligman's Snow Cap, Two Guns, and Holbrook's Wigwam Village on Arizona Route 66, 1915–1988",
+        "line": "\"The highway that made this settlement was U.S. Route 66, carried over Canyon Diablo by the 1915 bridge here from 1926; east down the same line at Holbrook, Chester Lewis built Wigwam Village #6 on the highway in 1950, and his family reopened it in 1988, the year this bridge joined the National Register.\"",
+        "others": [
+          "AZ-holbrook-roadside-workers",
+          "AZ-seligman-delgadillos-snow-cap"
+        ]
+      }
+    ],
+    "AZ-seligman-delgadillos-snow-cap": [
+      {
+        "source": "CONN-ROUTE-route-66-arizona-holbrook-two-guns-1915-1988.md",
+        "title": "One Highway, Three Survivals — Seligman's Snow Cap, Two Guns, and Holbrook's Wigwam Village on Arizona Route 66, 1915–1988",
+        "line": "\"This drive-in stood on U.S. Route 66 where the highway ran through Seligman as Chino Street; after Interstate 40 bypassed the town in 1978, the builder's brother Angel Delgadillo led the campaign that won the road its Historic Route 66 designation from Arizona in 1987 — the designation under which the same highway's grounds at Two Guns and Holbrook were then preserved.\"",
+        "others": [
+          "AZ-holbrook-roadside-workers",
+          "AZ-two-guns"
+        ]
+      }
+    ],
+    "MO-springfield-route-66-black-motoring": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"Springfield is where the Route 66 name was proposed by telegram on April 30, 1926, and Alberta's Hotel, listed in the 1955 Green Book, was this Route 66 city's documented room for Black travelers on that road.\"",
+        "others": [
+          "KS-baxter-springs-route-66-service-station",
+          "OK-hydro-provine-service-station",
+          "OK-clinton-route-66-road-work",
+          "OK-elk-city-route-66-road-work",
+          "TX-amarillo-sixth-avenue-route-66-work",
+          "NM-tucumcari-motel-workers"
+        ]
+      }
+    ],
+    "KS-baxter-springs-route-66-service-station": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"This 1930 cottage-style station stood on the short Kansas stretch of Route 66 — 12.8 miles by the National Park Service account — between Springfield, Missouri, and the Oklahoma line.\"",
+        "others": [
+          "MO-springfield-route-66-black-motoring",
+          "OK-hydro-provine-service-station",
+          "OK-clinton-route-66-road-work",
+          "OK-elk-city-route-66-road-work",
+          "TX-amarillo-sixth-avenue-route-66-work",
+          "NM-tucumcari-motel-workers"
+        ]
+      }
+    ],
+    "OK-hydro-provine-service-station": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"The Provine station at Hydro was one stop in the Oklahoma Route 66 sequence that ran west through Weatherford and Clinton to Elk City, and the 1971 interstate rerouting cut it off from the traffic it was built to serve.\"",
+        "others": [
+          "MO-springfield-route-66-black-motoring",
+          "KS-baxter-springs-route-66-service-station",
+          "OK-clinton-route-66-road-work",
+          "OK-elk-city-route-66-road-work",
+          "TX-amarillo-sixth-avenue-route-66-work",
+          "NM-tucumcari-motel-workers"
+        ]
+      }
+    ],
+    "OK-clinton-route-66-road-work": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"Kobel's fuel, repair, café, and lodging cluster at Clinton stood on Route 66 between Hydro to the east and Elk City to the west, and lost its through traffic in the staged relocations of the 1950s.\"",
+        "others": [
+          "MO-springfield-route-66-black-motoring",
+          "KS-baxter-springs-route-66-service-station",
+          "OK-hydro-provine-service-station",
+          "OK-elk-city-route-66-road-work",
+          "TX-amarillo-sixth-avenue-route-66-work",
+          "NM-tucumcari-motel-workers"
+        ]
+      }
+    ],
+    "OK-elk-city-route-66-road-work": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"The September 1958 paving reported at Elk City was rebuilding work on Route 66 itself, west of Clinton and east of the Texas Panhandle ground at Amarillo.\"",
+        "others": [
+          "MO-springfield-route-66-black-motoring",
+          "KS-baxter-springs-route-66-service-station",
+          "OK-hydro-provine-service-station",
+          "OK-clinton-route-66-road-work",
+          "TX-amarillo-sixth-avenue-route-66-work",
+          "NM-tucumcari-motel-workers"
+        ]
+      }
+    ],
+    "TX-amarillo-sixth-avenue-route-66-work": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"The Nat stands in Amarillo's Route 66 Sixth Street Historic District, on the same highway that ran west from Elk City, Oklahoma, and east onward to Tucumcari, New Mexico.\"",
+        "others": [
+          "MO-springfield-route-66-black-motoring",
+          "KS-baxter-springs-route-66-service-station",
+          "OK-hydro-provine-service-station",
+          "OK-clinton-route-66-road-work",
+          "OK-elk-city-route-66-road-work",
+          "NM-tucumcari-motel-workers"
+        ]
+      }
+    ],
+    "NM-tucumcari-motel-workers": [
+      {
+        "source": "CONN-ROUTE-route-66-springfield-to-tucumcari.md",
+        "title": "Route 66 Westbound — Springfield to Tucumcari: The Work That Kept the Road",
+        "line": "\"Lillian Redman's Blue Swallow Motel at Tucumcari was a working stop on Route 66 west of Amarillo, and its later bypass followed the same pattern that had already overtaken the road's Oklahoma stops.\"",
+        "others": [
+          "MO-springfield-route-66-black-motoring",
+          "KS-baxter-springs-route-66-service-station",
+          "OK-hydro-provine-service-station",
+          "OK-clinton-route-66-road-work",
+          "OK-elk-city-route-66-road-work",
+          "TX-amarillo-sixth-avenue-route-66-work"
+        ]
+      }
+    ],
+    "ID-soda-springs-hudspeth-cutoff": [
+      {
+        "source": "CONN-ROUTE-snake-river-emigrant-corridor-idaho.md",
+        "title": "The Snake River Emigrant Corridor in Idaho — Oregon and California Trails",
+        "line": "\"The cutoff that left Sheep Rock in 1849 drew California-bound traffic away from Fort Hall and rejoined the California Trail country near City of Rocks, on the same southern Idaho wagon-road system as Massacre Rocks and Three Island Crossing.\"",
+        "others": [
+          "ID-fort-hall-trading-post",
+          "ID-massacre-rocks",
+          "ID-three-island-crossing",
+          "ID-city-of-rocks-california-trail"
+        ]
+      }
+    ],
+    "ID-massacre-rocks": [
+      {
+        "source": "CONN-ROUTE-snake-river-emigrant-corridor-idaho.md",
+        "title": "The Snake River Emigrant Corridor in Idaho — Oregon and California Trails",
+        "line": "\"The wagon road that passed this ground was the Oregon and California trail corridor across Shoshone-Bannock homeland, running from Fort Hall in the east to Three Island Crossing in the west.\"",
+        "others": [
+          "ID-soda-springs-hudspeth-cutoff",
+          "ID-fort-hall-trading-post",
+          "ID-three-island-crossing",
+          "ID-city-of-rocks-california-trail"
+        ]
+      }
+    ],
+    "ID-three-island-crossing": [
+      {
+        "source": "CONN-ROUTE-snake-river-emigrant-corridor-idaho.md",
+        "title": "The Snake River Emigrant Corridor in Idaho — Oregon and California Trails",
+        "line": "\"This ford was the Snake River decision point on the main stem west of Fort Hall and Massacre Rocks; the northern route gained here rejoined the South Alternate west of Fort Boise.\"",
+        "others": [
+          "ID-soda-springs-hudspeth-cutoff",
+          "ID-fort-hall-trading-post",
+          "ID-massacre-rocks",
+          "ID-city-of-rocks-california-trail"
+        ]
+      }
+    ],
+    "ID-city-of-rocks-california-trail": [
+      {
+        "source": "CONN-ROUTE-snake-river-emigrant-corridor-idaho.md",
+        "title": "The Snake River Emigrant Corridor in Idaho — Oregon and California Trails",
+        "line": "\"These signatures were left on the California branch of the southern Idaho trail system, the branch the Hudspeth Cutoff from Soda Springs was cut to reach.\"",
+        "others": [
+          "ID-soda-springs-hudspeth-cutoff",
+          "ID-fort-hall-trading-post",
+          "ID-massacre-rocks",
+          "ID-three-island-crossing"
+        ]
+      }
+    ],
+    "NE-grand-island-railroad-workers": [
+      {
+        "source": "CONN-ROUTE-union-pacific-nebraska-omaha-grand-island-north-platte.md",
+        "title": "One Railroad Across Nebraska — Omaha Union Station, the Grand Island Shops, and the North Platte Canteen on the Union Pacific Main Line, 1862–1971 — and the Wyoming Coal Town That Fueled It: Hanna, 1889–1954",
+        "line": "\"Grand Island was a named division point on the Union Pacific's Platte valley main line — west of the road's Omaha passenger terminal and east of its North Platte servicing stop, where the wartime canteen worked inside the railroad's own ten-minute steam stop.\"",
+        "others": [
+          "NE-omaha-union-station-workers",
+          "NE-north-platte-canteen",
+          "WY-hanna-miners-reflection"
+        ]
+      }
+    ],
+    "NE-north-platte-canteen": [
+      {
+        "source": "CONN-ROUTE-union-pacific-nebraska-omaha-grand-island-north-platte.md",
+        "title": "One Railroad Across Nebraska — Omaha Union Station, the Grand Island Shops, and the North Platte Canteen on the Union Pacific Main Line, 1862–1971 — and the Wyoming Coal Town That Fueled It: Hanna, 1889–1954",
+        "line": "\"The canteen worked because North Platte was a Union Pacific servicing stop on the Platte valley main line west from Omaha — the same line whose passengers had checked their bags at Omaha's Union Station and whose locomotives were kept by division shops like Grand Island's.\"",
+        "others": [
+          "NE-omaha-union-station-workers",
+          "NE-grand-island-railroad-workers",
+          "WY-hanna-miners-reflection"
+        ]
+      }
+    ],
+    "WY-hanna-miners-reflection": [
+      {
+        "source": "CONN-ROUTE-union-pacific-nebraska-omaha-grand-island-north-platte.md",
+        "title": "One Railroad Across Nebraska — Omaha Union Station, the Grand Island Shops, and the North Platte Canteen on the Union Pacific Main Line, 1862–1971 — and the Wyoming Coal Town That Fueled It: Hanna, 1889–1954",
+        "line": "\"Hanna existed to fuel a railroad: the Union Pacific opened mines here in 1889 and its coal company worked them until February 1954, when diesel replaced coal as the railroad's primary fuel — the coal these households mined fed the steam locomotives that ran the Union Pacific main line east through North Platte, Grand Island, and Omaha.\"",
+        "others": [
+          "NE-omaha-union-station-workers",
+          "NE-grand-island-railroad-workers",
+          "NE-north-platte-canteen"
+        ]
+      }
+    ]
+  }
+}
