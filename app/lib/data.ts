@@ -641,7 +641,7 @@ export function getHistoricMap(key: string): HistoricMap | undefined {
 export { hasPoint as mapTieHasPoint, isPending as mapSheetPending, eraOf as mapSheetEra, libraryCounts as mapLibraryCounts };
 
 // ---------------------------------------------------------------------------
-// CONNECTED GROUND (owner's direction, Nov 20, 2026): entries link to each
+// Fallback only for entries without a researched thread. Entries link to each
 // other only on connections the record itself supports — never on a
 // resemblance invented by the code. Three kinds, in this order:
 //   1. ROUTE — the two entries are stops on the same tour in tours.json.
@@ -668,6 +668,33 @@ const CORRIDORS: { phrase: string; label: string }[] = [
   { phrase: "snake river", label: "The Snake River" },
   { phrase: "clearwater river", label: "The Clearwater River" },
 ];
+
+interface ConnectionThread {
+  source: string;
+  title: string;
+  line: string;
+  others: string[];
+}
+
+let researchCache: Record<string, ConnectionThread[]> | undefined;
+
+/** Choose one source for the entire panel, before deriving even the tours. */
+export function getConnectionPanel(site: Site) {
+  researchCache ??= load<{ bySlug: Record<string, ConnectionThread[]> }>("connections.json").bySlug;
+  const rows = Object.hasOwn(researchCache, site.slug) ? researchCache[site.slug] : undefined;
+  if (rows?.length) {
+    const threads = rows.map(({ source, title, line, others }) => ({
+      source, title, line,
+      sites: others.map(slug => {
+        const other = getSite(slug);
+        if (!other) throw new Error("Missing connection endpoint " + slug + " in " + source);
+        return other;
+      }),
+    }));
+    return { kind: "researched" as const, threads };
+  }
+  return { kind: "derived" as const, tours: getToursForSite(site.slug), connected: getConnectedSites(site) };
+}
 
 export interface ConnectedSite {
   site: Site;

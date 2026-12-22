@@ -2,13 +2,12 @@ import { EntryNavigation, MoreGround } from "./EntryNavigation";
 import { catalog, pathName, themeUrl, type Query } from "@/lib/browse";
 import Link from "next/link";
 import {
-  getConnectedSites,
+  getConnectionPanel,
   type HistoricPhoto,
   getHuntFindsForSite,
   getPlainTop,
   getPublicLocator,
   getPublicTitle,
-  getToursForSite,
   getVisitableAnchor,
   historicLocationFields,
   thenNowInvitation,
@@ -78,17 +77,39 @@ function LocatorCard({ site }: { site: Site }) {
   );
 }
 
-// Connected ground (owner's direction, Nov 20, 2026): the routes this entry
-// is a stop on, and the other entries the record itself ties to this one —
-// same route, a corridor or river named in both records, or the same town.
-// Connections are derived in lib/data.ts from the records only; where none
-// exist, the panel does not render.
+// The cross-reference for this entry appears once with all of its thread's
+// other grounds. The four-link cap only applies to the derived fallback.
 function ConnectionsPanel({ site }: { site: Site }) {
-  const tours = getToursForSite(site.slug);
-  const connected = getConnectedSites(site);
+  const panel = getConnectionPanel(site);
+  if (panel.kind === "researched") {
+    return (
+      <section className="panel" aria-label="Connected ground" data-connections="researched">
+        <h2>Connected ground</h2>
+        {panel.threads.map(thread => (
+          <div key={thread.source}>
+            <h3>{thread.title}</h3>
+            <p>{thread.line}</p>
+            <div className="rows">
+              {thread.sites.map(other => (
+                <Link key={other.slug} className="row" href={`/sites/${other.slug}`}>
+                  <span className="t">{getPublicTitle(other.slug).name}</span>
+                  <span className="small">
+                    {other.town ? `${other.town}, ` : ""}
+                    {other.state}
+                    {other.stopType === "reflection" ? " · Reflection stop" : ""}
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </div>
+        ))}
+      </section>
+    );
+  }
+  const { tours, connected } = panel;
   if (tours.length === 0 && connected.length === 0) return null;
   return (
-    <section className="panel" aria-label="Connected ground">
+    <section className="panel" aria-label="Connected ground" data-connections="derived">
       <h2>Connected ground</h2>
       {tours.length > 0 && (
         <>
