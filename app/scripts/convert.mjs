@@ -413,7 +413,9 @@ function convert(filePath, origin) {
   const cand = extractCandidates(S.candSec, isReflection);
 
   const hay = (title + " " + (S.story?.body || "")).toLowerCase();
-  const themes = Object.entries(THEME_KEYWORDS)
+  // Desk-reviewed exact exception: the Union Army and substrings such as
+  // before are not Labor or Mining evidence at Fort Gaines.
+  const themes = slug === "AL-fort-gaines" ? ["Military", "Battlefields"] : Object.entries(THEME_KEYWORDS)
     .map(([name, kws]) => [name, kws.reduce((n, kw) => n + (hay.split(kw).length - 1), 0)])
     .filter(([, n]) => n > 0)
     .sort((a, b) => b[1] - a[1])
