@@ -168,7 +168,7 @@
   {
    "id": "lq_8a12c315d2d3c8e3",
    "projectedSlug": "al-first-white-house-of-the-confederacy",
-   "targetSlug": null,
+   "targetSlug": "AL-first-white-house-of-the-confederacy",
    "name": "First White House of the Confederacy",
    "town": "Montgomery",
    "county": "Montgomery",
@@ -184,8 +184,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -13800,7 +13800,7 @@
   {
    "id": "lq_d520e9bdc52b5a4f",
    "projectedSlug": "al-dexter-avenue-king-memorial-baptist-church",
-   "targetSlug": null,
+   "targetSlug": "AL-dexter-avenue-king-memorial-baptist-church",
    "name": "Dexter Avenue King Memorial Baptist Church",
    "town": "Montgomery",
    "county": "Montgomery",
@@ -13822,8 +13822,8 @@
      "role": "have"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 66,
-   "queued": 6914
+   "published": 68,
+   "queued": 6912
   },
   "byState": {
    "AK": 121,
