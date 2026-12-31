@@ -1697,6 +1697,42 @@
    "attempts": []
   },
   {
+   "id": "vq_GA-atlanta-1906-race-massacre-reflection",
+   "slug": "GA-atlanta-1906-race-massacre-reflection",
+   "name": "Atlanta Race Massacre — Five Points Reflection",
+   "town": "Atlanta",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-atlanta-1906-race-massacre-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-etowah-indian-mounds-cartersville",
+   "slug": "GA-etowah-indian-mounds-cartersville",
+   "name": "Etowah Indian Mounds State Historic Site",
+   "town": "Cartersville",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-etowah-indian-mounds-cartersville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-first-african-baptist-church-savannah",
+   "slug": "GA-first-african-baptist-church-savannah",
+   "name": "First African Baptist Church (Savannah)",
+   "town": "Savannah",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-first-african-baptist-church-savannah.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_GA-log-dogtrot-house",
    "slug": "GA-log-dogtrot-house",
    "name": "Log Dogtrot House, a hand-hewn dogtrot that never took electricity or plumbing",
@@ -1705,6 +1741,90 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-GA-log-dogtrot-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-mlk-nhp-sweet-auburn-atlanta",
+   "slug": "GA-mlk-nhp-sweet-auburn-atlanta",
+   "name": "Martin Luther King, Jr. National Historical Park & Sweet Auburn",
+   "town": "Atlanta",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-mlk-nhp-sweet-auburn-atlanta.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-new-echota-cherokee-capital-reflection",
+   "slug": "GA-new-echota-cherokee-capital-reflection",
+   "name": "New Echota State Historic Site (Cherokee Nation Capital & Trail of Tears Ground)",
+   "town": "Calhoun",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-new-echota-cherokee-capital-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-oakland-cemetery-atlanta",
+   "slug": "GA-oakland-cemetery-atlanta",
+   "name": "Historic Oakland Cemetery (Atlanta)",
+   "town": "Atlanta",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-oakland-cemetery-atlanta.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-ocmulgee-mounds-national-park-macon",
+   "slug": "GA-ocmulgee-mounds-national-park-macon",
+   "name": "Ocmulgee Mounds National Park (Macon)",
+   "town": "Macon",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-ocmulgee-mounds-national-park-macon.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-roswell-mill-1864-deportation-reflection",
+   "slug": "GA-roswell-mill-1864-deportation-reflection",
+   "name": "Roswell Mill & Deportation of the Roswell Mill Women (Vickery Creek)",
+   "town": "Roswell",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-roswell-mill-1864-deportation-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-sapelo-island-hog-hammock-gullah-geechee",
+   "slug": "GA-sapelo-island-hog-hammock-gullah-geechee",
+   "name": "Sapelo Island — Hog Hammock Historic District (Gullah Geechee Community)",
+   "town": "Hog Hammock (Sapelo Island)",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-sapelo-island-hog-hammock-gullah-geechee.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_GA-stone-mountain-geology-carving",
+   "slug": "GA-stone-mountain-geology-carving",
+   "name": "Stone Mountain (Granite Monadnock Geology & Contested Confederate Carving)",
+   "town": "Stone Mountain",
+   "state": "GA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-GA-stone-mountain-geology-carving.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14898,8 +15018,8 @@
   }
  ],
  "counts": {
-  "items": 1241,
+  "items": 1251,
   "dated": 775,
-  "unrecorded": 466
+  "unrecorded": 476
  }
 }
