@@ -1,0 +1,696 @@
+{
+  "UT-mountain-meadows-reflection": {
+    "sourcePath": "corpus/HT-RES-UT-mountain-meadows-reflection.md",
+    "sourceSha256": "2f399481e24d05afba5dba270a81cfa308fb68244ed95f6f8baf08c235d38031",
+    "dates": [
+      "1958",
+      "September 11, 2007",
+      "2011"
+    ],
+    "glance": [
+      {
+        "field": "thenNow",
+        "text": "published family accounts, institutional statements and documentary collections can be read without entering sensitive ground.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "thenNow",
+        "date": "1958",
+        "text": "Wright's own account dates the family conversation that introduced him to this history.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "September 11, 2007",
+        "text": "the Church's statement and differing descendant responses show remembrance as a continuing public relationship, not a closed story.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "2011",
+        "text": "the Foundation's mission page identifies National Historic Landmark designation.",
+        "sourceIndex": 0
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "my dad told my sister and me.",
+      "attribution": "Ron Wright — Mountain Meadows Monument Foundation board page [4]",
+      "anchor": "Ron Wright's own published recollection",
+      "context": "descendant-family recollection published by the organization, not an 1857 eyewitness statement or independently verified genealogy.",
+      "sourceIndex": 0
+    }
+  },
+  "NV-yerington-immigrant-agriculture": {
+    "sourcePath": "corpus/HT-RES-NV-yerington-immigrant-agriculture.md",
+    "sourceSha256": "5e899ffdaa282f1e330db7ed41e210dca12508e486144917d5940a2c0cc513ff",
+    "dates": [
+      "1978",
+      "August 15, 2003",
+      "February 6, 2012"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "The immediate experience is documentary: read the sources below remotely.",
+        "sourceIndex": 3
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "August 15, 2003",
+        "text": "A public family-history contribution submitted by Pat Fabri on August 15, 2003 describes Louis Fabri and the Yerington family.",
+        "sourceIndex": 1
+      },
+      {
+        "field": "story",
+        "date": "February 6, 2012",
+        "text": "In his February 6, 2012 interview with Alicia Barber, Dave Aiazzi recalls the different paths taken by three immigrant brothers",
+        "sourceIndex": 2
+      },
+      {
+        "field": "thenNow",
+        "date": "1978",
+        "text": "The state tourism account describes today's museum building as a former church moved from Mason to Yerington, later purchased by the museum society in 1978.",
+        "sourceIndex": 1
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "set out to buy land.",
+      "attribution": "Dave Aiazzi — February 6, 2012 interview with Alicia Barber [5, printed p.1]",
+      "anchor": "In his February 6, 2012 interview with Alicia Barber, Dave Aiazzi",
+      "context": "His family recollection does not establish a parcel, purchase date or agricultural work routine there.",
+      "sourceIndex": 2
+    }
+  },
+  "PA-allegheny-portage-railroad": {
+    "sourcePath": "corpus/HT-RES-PA-allegheny-portage-railroad.md",
+    "sourceSha256": "15137a7d5be63fab2a7bbc3592ef823c9261fcbac2aa14627859369e8ed0600e",
+    "dates": [
+      "March 18, 1834",
+      "June 25, 1857",
+      "May 10, 1997"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "the visitor center, the Lemon House, the Engine House No. 6 Exhibit Shelter",
+        "sourceIndex": 0
+      },
+      {
+        "field": "access",
+        "text": "the Skew Arch Bridge at its foot",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "February 1826",
+        "text": "The legislature authorized the Main Line in February 1826",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "March 18, 1834",
+        "text": "The Portage officially opened on March 18, 1834.",
+        "sourceIndex": 3
+      },
+      {
+        "field": "story",
+        "date": "July 15, 1832",
+        "text": "On July 15, 1832, J. Fenlon, A. and J. Darlin, and R. Kininmouth won the contract",
+        "sourceIndex": 5
+      },
+      {
+        "field": "story",
+        "date": "1833",
+        "text": "In 1833 the design was changed to accommodate a bend in the Huntington, Cambria and Indiana Turnpike",
+        "sourceIndex": 5
+      },
+      {
+        "field": "story",
+        "date": "February 15, 1854",
+        "text": "On February 15, 1854, the Pennsylvania Railroad completed Horseshoe Curve",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "June 25, 1857",
+        "text": "the Pennsylvania Railroad purchased the canal system for $7,500,000 on June 25, 1857",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "1966",
+        "text": "The National Park Service acquired the Lemon House in 1966",
+        "sourceIndex": 7
+      },
+      {
+        "field": "story",
+        "date": "May 10, 1997",
+        "text": "after a major restoration it reopened on May 10, 1997, restored to its 1840s appearance.",
+        "sourceIndex": 7
+      },
+      {
+        "field": "story",
+        "date": "1979",
+        "text": "The Skew Arch Bridge was stabilized and repaired in 1979.",
+        "sourceIndex": 7
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "A Stone Bridge which will be require for the passage of the Turnpike road over the Rail Way on Section No. 36 of the Portage.",
+      "attribution": "July 15, 1832 bridge contract — J. Fenlon, A. and J. Darlin, and R. Kininmouth",
+      "anchor": "On July 15, 1832, J. Fenlon, A. and J. Darlin, and R. Kininmouth won the contract",
+      "context": "",
+      "sourceIndex": 5
+    }
+  },
+  "PA-gettysburg-national-military-park": {
+    "sourcePath": "corpus/HT-RES-PA-gettysburg-national-military-park.md",
+    "sourceSha256": "427d5b119125b2921a2cbda8b7f546b934cd7beb79a41975b3fef7b99e084315",
+    "dates": [
+      "July 1–3, 1863",
+      "November 19, 1863",
+      "February 12, 1895"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Gettysburg National Cemetery on Cemetery Hill",
+        "sourceIndex": 0
+      },
+      {
+        "field": "stillThere",
+        "text": "The Museum and Visitor Center at 1195 Baltimore Pike",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "access",
+        "date": "July 1–3, 1863",
+        "text": "the ground of the Battle of Gettysburg, fought July 1–3, 1863",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "October 27, 1863",
+        "text": "reburial began October 27, 1863.",
+        "sourceIndex": 4
+      },
+      {
+        "field": "story",
+        "date": "November 19, 1863",
+        "text": "Lincoln then spoke for about two minutes.",
+        "sourceIndex": 4
+      },
+      {
+        "field": "story",
+        "date": "February 12, 1895",
+        "text": "the act approved February 12, 1895, established Gettysburg National Military Park",
+        "sourceIndex": 5
+      },
+      {
+        "field": "story",
+        "date": "October 15, 1966",
+        "text": "The National Register followed on October 15, 1966.",
+        "sourceIndex": 5
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "new birth of freedom",
+      "attribution": "Abraham Lincoln — Gettysburg Address, as quoted in the NPS overview",
+      "anchor": "His brief speech — the Gettysburg Address — gave meaning, in the NPS overview's words",
+      "context": "",
+      "sourceIndex": 4
+    }
+  },
+  "TN-lorraine-motel-national-civil-rights-museum": {
+    "sourcePath": "corpus/HT-RES-TN-lorraine-motel-national-civil-rights-museum.md",
+    "sourceSha256": "c803680b97d73ae9417c8998e3114445bf9a28802473e563b2fbe6207a3d6518",
+    "dates": [
+      "1925",
+      "1991"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "lawful public viewing of the preserved Lorraine Motel exterior and balcony from the museum courtyard and public city sidewalks along Mulberry Street",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "1925",
+        "text": "Built in 1925 as a white-only hotel in downtown Memphis",
+        "sourceIndex": 1
+      },
+      {
+        "field": "story",
+        "date": "late 1980s",
+        "text": "preservationists converted it in the late 1980s into the National Civil Rights Museum",
+        "sourceIndex": 3
+      },
+      {
+        "field": "story",
+        "date": "1991",
+        "text": "which opened to the public in 1991",
+        "sourceIndex": 3
+      }
+    ]
+  },
+  "ID-craters-of-the-moon": {
+    "sourcePath": "corpus/HT-RES-ID-craters-of-the-moon.md",
+    "sourceSha256": "88539deced5b51c8c8df677c9428c03ee57c43be53f2827641045a122435f75a",
+    "dates": [
+      "1920",
+      "2 May 1924",
+      "1969",
+      "2024"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "Robert Limbert Visitor Center",
+        "sourceIndex": 2
+      },
+      {
+        "field": "access",
+        "text": "caves unavailable",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "2024",
+        "text": "the nine waysides developed jointly by NPS and the Shoshone-Bannock Tribes at Devils Orchard.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "1920",
+        "text": "NPS's biography records his 1920 traverse with W. L. Cole",
+        "sourceIndex": 1
+      },
+      {
+        "field": "story",
+        "date": "March 1924",
+        "text": "The original article is catalogued as Among the “Craters of the Moon”, March 1924, National Geographic 45:303–328",
+        "sourceIndex": 2
+      },
+      {
+        "field": "story",
+        "date": "2 May 1924",
+        "text": "The public monument dates to 2 May 1924",
+        "sourceIndex": 3
+      },
+      {
+        "field": "story",
+        "date": "2000",
+        "text": "the 2000 proclamation and 2002 legislation.",
+        "sourceIndex": 3
+      },
+      {
+        "field": "story",
+        "date": "2002",
+        "text": "the 2000 proclamation and 2002 legislation.",
+        "sourceIndex": 3
+      },
+      {
+        "field": "story",
+        "date": "1969",
+        "text": "NPS distinguishes a 1969 astronaut geology visit",
+        "sourceIndex": 5
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "who we are and where they are.",
+      "attribution": "Nolan Brown — Tribes’ Language and Cultural Preservation Department, 2024 NPS dedication release [5]",
+      "anchor": "In the 2024 dedication release, Nolan Brown of the Tribes' Language and Cultural Preservation Department",
+      "context": "That is an attributed Tribal voice published by NPS, not a new interview or permission to reproduce ceremonial accounts.",
+      "sourceIndex": 0
+    }
+  },
+  "spokane-fire-1889": {
+    "sourcePath": "corpus/HT-RES-spokane-fire-1889.md",
+    "sourceSha256": "570080c7f297b0dca0a5ddd68ffc0cd28adce004d4fa028d0bab24579a3323d8",
+    "dates": [
+      "August 4, 1889",
+      "1890",
+      "March 1891"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "All stops are exterior, public-sidewalk viewing unless noted.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "August 4, 1889",
+        "text": "Spokane Falls — the city's name until 1891 — was a three-year-old boomtown's downtown stacked in wood when the fire came.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "March 1891",
+        "text": "in March 1891 the voters adopted a charter that dropped \"Falls\" from the city's name.",
+        "sourceIndex": 2
+      },
+      {
+        "field": "access",
+        "date": "1890",
+        "text": "Bennett Block, 206 N. Howard Street (1890): erected the year after the fire",
+        "sourceIndex": 1
+      }
+    ]
+  },
+  "NY-saratoga-battlefield": {
+    "sourcePath": "corpus/HT-RES-NY-saratoga-battlefield.md",
+    "sourceSha256": "c1a210188e2d9c8bb1b953bb0e8a96122dd713ba21dac43d85f05bb5978f6abb",
+    "dates": [
+      "September 19 and October 7, 1777",
+      "1927",
+      "1938"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The Neilson House at Tour Stop 2",
+        "sourceIndex": 0
+      },
+      {
+        "field": "stillThere",
+        "text": "The Visitor Center at 648 Route 32",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "access",
+        "date": "September 19 and October 7, 1777",
+        "text": "the ground of the Battles of Saratoga, fought September 19 and October 7, 1777",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "October 17, 1777",
+        "text": "Burgoyne surrendered his entire army to Gates on October 17, 1777",
+        "sourceIndex": 5
+      },
+      {
+        "field": "story",
+        "date": "1927",
+        "text": "The battlefield was first authorized as a New York state park in 1927",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "1938",
+        "text": "Saratoga National Historical Park was authorized in 1938",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "1980",
+        "text": "became part of the park in 1980.",
+        "sourceIndex": 6
+      }
+    ]
+  },
+  "lewiston-main-street": {
+    "sourcePath": "corpus/HT-RES-lewiston-main-street.md",
+    "sourceSha256": "37dcab9191c3db54f92048f08088ce08aac95d9f1aa473c44d57a567d35f0982",
+    "dates": [
+      "1902",
+      "1920–21",
+      "1905"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Liberty Theater exterior, 611 Main Street",
+        "sourceIndex": 0
+      },
+      {
+        "field": "stillThere",
+        "text": "Morgan's Alley (Vollmer and Scott building), 301/311 Main Street, listed as 305",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "1902",
+        "text": "The building at 611 Main Street was built in 1902 for the Western Hardware and Implement Company",
+        "sourceIndex": 1
+      },
+      {
+        "field": "story",
+        "date": "1920–21",
+        "text": "converted to the Liberty Theater in 1920–21",
+        "sourceIndex": 1
+      },
+      {
+        "field": "story",
+        "date": "1905",
+        "text": "the Vollmer and Scott building of 1905 — today's Morgan's Alley",
+        "sourceIndex": 1
+      }
+    ]
+  },
+  "TX-port-isabel-lighthouse-maritime-work": {
+    "sourcePath": "corpus/HT-RES-TX-port-isabel-lighthouse-maritime-work.md",
+    "sourceSha256": "d7baeb15195b76e8123cb161541326efe6e9c595564cac310c6478ed4c71b87e",
+    "dates": [
+      "February 1852",
+      "1879",
+      "1905"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Historic brick tower, viewed from signed public lower paths.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "1879",
+        "text": "The U.S. Coast Guard history carries these words from the 1879 condition account.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "1881",
+        "text": "By 1881 a new iron lantern was on the tower.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "February 1852",
+        "text": "The National Register nomination gives the start of work as February 1852",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "October 1853",
+        "text": "names Stephen Powers as keeper in October 1853.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "1854",
+        "text": "an 1854 arrangement of 15 lamps and 21 reflectors",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "1857",
+        "text": "a third-order Fresnel lens in 1857.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "May 1888",
+        "text": "The Coast Guard puts the interruption of service in May 1888",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "1895",
+        "text": "a return to service in 1895",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "1905",
+        "text": "final discontinuance in 1905.",
+        "sourceIndex": 0
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "in every direction.",
+      "attribution": "1879 condition account — U.S. Coast Guard history [2]",
+      "anchor": "The U.S. Coast Guard history carries these words from the 1879 condition account.",
+      "context": "",
+      "sourceIndex": 0
+    }
+  },
+  "LA-cabildo": {
+    "sourcePath": "corpus/HT-RES-LA-cabildo.md",
+    "sourceSha256": "1ea4433aaf2a4017828b64aa4af0bac59a4219e473cabc9e0adf0a344cfa59b3",
+    "dates": [
+      "1721",
+      "December 4, 1795",
+      "December 20, 1803",
+      "1853",
+      "May 7, 2012"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "Enter by the Chartres Street front; the building is three floors of museum exhibitions with a restored Sala Capitular on the second floor.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "date": "1721",
+        "text": "the site flanking the public square was reserved for government use",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "1729",
+        "text": "a corps de garde — police station and guardhouse — was begun there in 1729",
+        "sourceIndex": 0
+      },
+      {
+        "field": "story",
+        "date": "August 18, 1769",
+        "text": "On August 18, 1769, Don Alejandro O'Reilly took formal possession of Louisiana for Spain",
+        "sourceIndex": 1
+      },
+      {
+        "field": "story",
+        "date": "December 4, 1795",
+        "text": "Work began on December 4, 1795, under Guillemard's supervision",
+        "sourceIndex": 2
+      },
+      {
+        "field": "story",
+        "date": "May 10, 1799",
+        "text": "the building was sufficiently completed for the Cabildo to occupy it on May 10, 1799.",
+        "sourceIndex": 2
+      },
+      {
+        "field": "story",
+        "date": "November 30, 1803",
+        "text": "formally returned it to France in the Sala Capitular on November 30, 1803",
+        "sourceIndex": 4
+      },
+      {
+        "field": "story",
+        "date": "December 20, 1803",
+        "text": "On December 20, 1803, Laussat transferred Louisiana to the United States in the same room",
+        "sourceIndex": 4
+      },
+      {
+        "field": "story",
+        "date": "1853",
+        "text": "In 1853 the Louisiana Supreme Court moved into the Cabildo",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "1892",
+        "text": "the Plessy decision originated in the Cabildo in 1892 — the Louisiana phase",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "1910",
+        "text": "The court remained in the Cabildo until 1910.",
+        "sourceIndex": 6
+      },
+      {
+        "field": "story",
+        "date": "May 7, 2012",
+        "text": "On May 7, 2012, the justices of the Louisiana Supreme Court returned to the Sala Capitular for a day to hear oral arguments",
+        "sourceIndex": 6
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "of your liberty, your property, and the religion of your choice,",
+      "attribution": "William C. C. Claiborne — September proclamation before transfer [1, 3, 6]",
+      "anchor": "Claiborne's September proclamation, issued before the transfer",
+      "context": "",
+      "sourceIndex": 4
+    }
+  },
+  "IN-madison-shrewsbury-house": {
+    "sourcePath": "corpus/HT-RES-IN-madison-shrewsbury-house.md",
+    "sourceSha256": "ba75c535d32a66a787c1a74eeff2081ad19265df000aae8344bc7fe9cbe2d4d5",
+    "dates": [
+      "1846–1849",
+      "1849–1872",
+      "1990s"
+    ],
+    "glance": [
+      {
+        "field": "access",
+        "text": "Exterior views are available from public streets.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "stillThere",
+        "text": "The brick house with its garden portico, corn-stalk capitals, hip roof, and classical detailing remains on West First Street.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "thenNow",
+        "date": "1846–1849",
+        "text": "designed by Francis Costigan and built for Captain Shrewsbury.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "1849–1872",
+        "text": "Shrewsbury family residence; Shrewsbury serves as mayor late in the period.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "early 20th century",
+        "text": "Walker family renovations and public openings.",
+        "sourceIndex": 0
+      },
+      {
+        "field": "thenNow",
+        "date": "1990s",
+        "text": "acquired by Historic Madison, Inc.",
+        "sourceIndex": 0
+      }
+    ]
+  }
+}
