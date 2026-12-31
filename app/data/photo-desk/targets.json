@@ -1,6 +1,6 @@
 {
- "commit": "fd519b539bf443ecb3b44595fe434d6b5e4c2298",
- "catalogCount": 1223,
+ "commit": "f41354a1df8212130dfe7e696cbc33b87ebeb05e",
+ "catalogCount": 1233,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -12792,6 +12792,55 @@
    }
   },
   {
+   "id": "HT-CT-battle-of-ridgefield-keeler-tavern-1777",
+   "slug": "CT-battle-of-ridgefield-keeler-tavern-1777",
+   "title": "Battle of Ridgefield & Keeler Tavern (April 27, 1777)",
+   "town": "Ridgefield",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Battle of Ridgefield & Keeler Tavern (April 27, 1777)",
+   "stableName": "Battle of Ridgefield & Keeler Tavern (April 27, 1777)",
+   "address": "",
+   "locator": {
+    "stableName": "Battle of Ridgefield & Keeler Tavern (April 27, 1777)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Ridgefield"
+     },
+     {
+      "key": "Historic location",
+      "value": "Ridgefield, Fairfield County, Connecticut"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Main Street sidewalks and Keeler Tavern Museum & History Center grounds, Ridgefield; museum visitor hours and admission govern, no interior or event access assumed"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CT-cheney-brothers-manchester",
    "slug": "CT-cheney-brothers-manchester",
    "title": "Cheney Brothers Historic District, the silk-mill village of South Manchester",
@@ -12844,6 +12893,251 @@
      {
       "key": "Search lead",
       "value": "Desk source pack, Northeast, December 1, 2026; NPGallery NRIS 78002885"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-coltsville-colt-armory-hartford",
+   "slug": "CT-coltsville-colt-armory-hartford",
+   "title": "Coltsville National Historical Park (Colt Armory)",
+   "town": "Hartford",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Coltsville National Historical Park (Colt Armory)",
+   "stableName": "Coltsville National Historical Park (Colt Armory)",
+   "address": "",
+   "locator": {
+    "stableName": "Coltsville National Historical Park (Colt Armory)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hartford"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hartford, Hartford County, Connecticut"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Colt Park and the public streetscape at Huyshope Avenue and Van Dyke Avenue, Hartford; view the East Armory exterior from authorized public ground. Do not assume factory or armory interiors are open"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-fort-griswold-groton-heights",
+   "slug": "CT-fort-griswold-groton-heights",
+   "title": "Fort Griswold Battlefield State Park (Battle of Groton Heights)",
+   "town": "Groton",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Fort Griswold Battlefield State Park (Battle of Groton Heights)",
+   "stableName": "Fort Griswold Battlefield State Park (Battle of Groton Heights)",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Griswold Battlefield State Park (Battle of Groton Heights)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Groton"
+     },
+     {
+      "key": "Historic location",
+      "value": "Groton, New London County, Connecticut (Thames River Coast)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort Griswold Battlefield State Park, Park Avenue and Monument Street, Groton; designated public grounds only. Monument and museum opening is seasonal and subject to actual access conditions"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-gillette-castle-east-haddam",
+   "slug": "CT-gillette-castle-east-haddam",
+   "title": "Gillette Castle State Park (Seven Sisters Bluffs)",
+   "town": "East Haddam",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Gillette Castle State Park (Seven Sisters Bluffs)",
+   "stableName": "Gillette Castle State Park (Seven Sisters Bluffs)",
+   "address": "",
+   "locator": {
+    "stableName": "Gillette Castle State Park (Seven Sisters Bluffs)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "East Haddam"
+     },
+     {
+      "key": "Historic location",
+      "value": "East Haddam, Middlesex County, Connecticut (Connecticut River Valley)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Gillette Castle State Park, 67 River Road, East Haddam; designated grounds and trails. Castle interior admission and operating hours govern"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-grove-street-cemetery-new-haven",
+   "slug": "CT-grove-street-cemetery-new-haven",
+   "title": "Grove Street Cemetery (New Haven)",
+   "town": "New Haven",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Grove Street Cemetery (New Haven)",
+   "stableName": "Grove Street Cemetery (New Haven)",
+   "address": "",
+   "locator": {
+    "stableName": "Grove Street Cemetery (New Haven)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New Haven"
+     },
+     {
+      "key": "Historic location",
+      "value": "New Haven, New Haven County, Connecticut"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Grove Street Cemetery, 227 Grove Street, New Haven; public sidewalk at gateway and lawful grounds during published visitor hours. Observe all cemetery rules"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-harriet-beecher-stowe-house-hartford",
+   "slug": "CT-harriet-beecher-stowe-house-hartford",
+   "title": "Harriet Beecher Stowe House (Nook Farm)",
+   "town": "Hartford",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Harriet Beecher Stowe House (Nook Farm)",
+   "stableName": "Harriet Beecher Stowe House (Nook Farm)",
+   "address": "",
+   "locator": {
+    "stableName": "Harriet Beecher Stowe House (Nook Farm)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hartford"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hartford (Nook Farm / Forest Street), Hartford County, Connecticut"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Harriet Beecher Stowe Center, 77 Forest Street, Hartford; public visitor access subject to museum hours and admission"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -13106,6 +13400,202 @@
      {
       "key": "Town",
       "value": "Woodstock"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-mystic-seaport-charles-w-morgan",
+   "slug": "CT-mystic-seaport-charles-w-morgan",
+   "title": "Mystic Seaport Museum and Whaleship Charles W. Morgan",
+   "town": "Mystic (Town of Stonington)",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mystic Seaport Museum and Whaleship Charles W. Morgan",
+   "stableName": "Mystic Seaport Museum and Whaleship Charles W. Morgan",
+   "address": "",
+   "locator": {
+    "stableName": "Mystic Seaport Museum and Whaleship Charles W. Morgan",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mystic (Town of Stonington)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Mystic (Town of Stonington), New London County, Connecticut (Coast)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Mystic Seaport Museum, 75 Greenmanville Avenue, Mystic; waterfront museum grounds and ship access are subject to admission, operating hours and current visitor rules"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-prudence-crandall-museum-canterbury",
+   "slug": "CT-prudence-crandall-museum-canterbury",
+   "title": "Prudence Crandall Museum (Canterbury Female Boarding School)",
+   "town": "Canterbury",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Prudence Crandall Museum (Canterbury Female Boarding School)",
+   "stableName": "Prudence Crandall Museum (Canterbury Female Boarding School)",
+   "address": "",
+   "locator": {
+    "stableName": "Prudence Crandall Museum (Canterbury Female Boarding School)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Canterbury"
+     },
+     {
+      "key": "Historic location",
+      "value": "Canterbury, Windham County, Connecticut (Eastern CT)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Prudence Crandall Museum, 1 South Canterbury Road at Routes 14 and 169, Canterbury; public streetscape and museum grounds by current visiting hours. Do not infer interior access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-west-rock-ridge-judges-cave",
+   "slug": "CT-west-rock-ridge-judges-cave",
+   "title": "West Rock Ridge & Judges Cave",
+   "town": "New Haven / Hamden",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "West Rock Ridge & Judges Cave",
+   "stableName": "West Rock Ridge & Judges Cave",
+   "address": "",
+   "locator": {
+    "stableName": "West Rock Ridge & Judges Cave",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New Haven / Hamden"
+     },
+     {
+      "key": "Historic location",
+      "value": "New Haven / Hamden, New Haven County, Connecticut"
+     },
+     {
+      "key": "Public anchor",
+      "value": "West Rock Ridge State Park, 29 Main Street, Hamden/New Haven; designated public grounds and seasonal Regicide Drive subject to current access and park closures"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CT-willimantic-thread-mills-windham",
+   "slug": "CT-willimantic-thread-mills-windham",
+   "title": "Willimantic Thread Mills (Willimantic Linen Company / American Thread)",
+   "town": "Willimantic (Town of Windham)",
+   "state": "Connecticut",
+   "stateCode": "CT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Willimantic Thread Mills (Willimantic Linen Company / American Thread)",
+   "stableName": "Willimantic Thread Mills (Willimantic Linen Company / American Thread)",
+   "address": "",
+   "locator": {
+    "stableName": "Willimantic Thread Mills (Willimantic Linen Company / American Thread)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Willimantic (Town of Windham)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Willimantic (Town of Windham), Windham County, Connecticut (Eastern CT)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Windham Textile and History Museum, 411 Main Street, Willimantic, and authorized public streets in the mill corridor. Do not assume industrial interiors are accessible"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }

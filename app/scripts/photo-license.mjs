@@ -3,6 +3,30 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["CT-west-rock-ridge-judges-cave", [
+    "https://www.loc.gov/item/2025663574/", noKnown,
+  ]],
+  ["CT-battle-of-ridgefield-keeler-tavern-1777", [
+    "https://www.loc.gov/item/2012631662/", noKnown,
+  ]],
+  ["CT-grove-street-cemetery-new-haven", [
+    "https://www.loc.gov/item/ct0065/", federal,
+  ]],
+  ["CT-mystic-seaport-charles-w-morgan", [
+    "https://www.loc.gov/pictures/item/2011630234/", noKnown,
+  ]],
+  ["CT-prudence-crandall-museum-canterbury", [
+    "https://www.loc.gov/pictures/item/ct0227/", federal,
+  ]],
+  ["CT-willimantic-thread-mills-windham", [
+    "https://www.loc.gov/pictures/item/ct0586/", federal,
+  ]],
+  ["CT-gillette-castle-east-haddam", [
+    "https://www.loc.gov/pictures/item/2012631702/", noKnown,
+  ]],
+  ["CT-harriet-beecher-stowe-house-hartford", [
+    "https://www.loc.gov/pictures/item/2016796291/", noKnown,
+  ]],
   ["AL-tannehill-ironworks-state-park", [
     "https://www.loc.gov/item/al1170/", federal,
   ]],
