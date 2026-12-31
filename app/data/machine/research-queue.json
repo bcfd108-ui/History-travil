@@ -12982,7 +12982,7 @@
   {
    "id": "lq_54ada7e0f3ba885e",
    "projectedSlug": "al-vulcan-park-and-museum",
-   "targetSlug": null,
+   "targetSlug": "AL-vulcan-park-and-museum",
    "name": "Vulcan Park & Museum",
    "town": "Birmingham",
    "county": "",
@@ -13004,8 +13004,8 @@
      "role": "have"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -13466,7 +13466,7 @@
   {
    "id": "lq_a1068a5fbc890d5e",
    "projectedSlug": "al-sloss-furnaces",
-   "targetSlug": null,
+   "targetSlug": "AL-sloss-furnaces",
    "name": "Sloss Furnaces",
    "town": "Birmingham",
    "county": "Jefferson",
@@ -13482,8 +13482,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -13898,7 +13898,7 @@
   {
    "id": "lq_dbbc1b502c6a67b9",
    "projectedSlug": "al-rickwood-field",
-   "targetSlug": null,
+   "targetSlug": "AL-rickwood-field",
    "name": "Rickwood Field",
    "town": "Birmingham",
    "county": "",
@@ -13920,8 +13920,8 @@
      "role": "have"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -13996,7 +13996,7 @@
   {
    "id": "lq_f4c2d34bdd219dcb",
    "projectedSlug": "al-arlington-antebellum-home-and-gardens",
-   "targetSlug": null,
+   "targetSlug": "AL-arlington-antebellum-home",
    "name": "Arlington Antebellum Home & Gardens",
    "town": "Birmingham",
    "county": "",
@@ -14012,8 +14012,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 62,
-   "queued": 6918
+   "published": 66,
+   "queued": 6914
   },
   "byState": {
    "AK": 121,
