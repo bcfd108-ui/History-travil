@@ -29,6 +29,30 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-alabama-department-of-archives-and-history",
+   "slug": "AL-alabama-department-of-archives-and-history",
+   "name": "Alabama Department of Archives and History",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-alabama-department-of-archives-and-history.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-alabama-state-capitol",
+   "slug": "AL-alabama-state-capitol",
+   "name": "Alabama State Capitol",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-alabama-state-capitol.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-alabama-theatre",
    "slug": "AL-alabama-theatre",
    "name": "Alabama Theatre for the Performing Arts",
@@ -77,6 +101,66 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-city-of-st-jude-montgomery",
+   "slug": "AL-city-of-st-jude-montgomery",
+   "name": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-city-of-st-jude-montgomery.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-civil-rights-memorial-montgomery",
+   "slug": "AL-civil-rights-memorial-montgomery",
+   "name": "Civil Rights Memorial and Memorial Center",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-civil-rights-memorial-montgomery.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-court-square-fountain-montgomery",
+   "slug": "AL-court-square-fountain-montgomery",
+   "name": "Court Square and Court Square Fountain",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-court-square-fountain-montgomery.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-dexter-avenue-king-memorial-baptist-church",
+   "slug": "AL-dexter-avenue-king-memorial-baptist-church",
+   "name": "Dexter Avenue King Memorial Baptist Church",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-dexter-avenue-king-memorial-baptist-church.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-dexter-parsonage-museum",
+   "slug": "AL-dexter-parsonage-museum",
+   "name": "Dexter Parsonage Museum (Dexter Avenue Baptist Church Pastorium)",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-dexter-parsonage-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-dynamite-hill-smithfield",
    "slug": "AL-dynamite-hill-smithfield",
    "name": "Dynamite Hill",
@@ -85,6 +169,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AL-dynamite-hill-smithfield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-first-white-house-of-the-confederacy",
+   "slug": "AL-first-white-house-of-the-confederacy",
+   "name": "First White House of the Confederacy",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-first-white-house-of-the-confederacy.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-fitzgerald-museum-montgomery",
+   "slug": "AL-fitzgerald-museum-montgomery",
+   "name": "Scott and Zelda Fitzgerald Museum",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-fitzgerald-museum-montgomery.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -113,6 +221,30 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-freedom-rides-museum-montgomery",
+   "slug": "AL-freedom-rides-museum-montgomery",
+   "name": "Freedom Rides Museum (Historic Montgomery Greyhound Bus Station)",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-freedom-rides-museum-montgomery.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-hank-williams-museum-and-grave",
+   "slug": "AL-hank-williams-museum-and-grave",
+   "name": "Hank Williams Museum and Oakwood Cemetery Annex Gravesite",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-hank-williams-museum-and-grave.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-heaviest-corner-on-earth",
    "slug": "AL-heaviest-corner-on-earth",
    "name": "The Heaviest Corner on Earth",
@@ -137,6 +269,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-montgomery-union-station",
+   "slug": "AL-montgomery-union-station",
+   "name": "Montgomery Union Station and Trainshed",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-montgomery-union-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-morris-avenue-historic-district",
    "slug": "AL-morris-avenue-historic-district",
    "name": "Morris Avenue Historic District",
@@ -145,6 +289,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AL-morris-avenue-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-oakwood-cemetery-montgomery",
+   "slug": "AL-oakwood-cemetery-montgomery",
+   "name": "Oakwood Cemetery (Montgomery)",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-oakwood-cemetery-montgomery.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-old-alabama-town",
+   "slug": "AL-old-alabama-town",
+   "name": "Old Alabama Town",
+   "town": "Montgomery",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-old-alabama-town.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13518,8 +13686,8 @@
   }
  ],
  "counts": {
-  "items": 1126,
+  "items": 1140,
   "dated": 775,
-  "unrecorded": 351
+  "unrecorded": 365
  }
 }
