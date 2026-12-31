@@ -3,6 +3,15 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["AR-old-state-house-little-rock", [
+    "https://www.loc.gov/item/2020741772/", noKnown,
+  ]],
+  ["AR-little-rock-arsenal-macarthur-park", [
+    "https://www.loc.gov/item/ar0004/", federal,
+  ]],
+  ["AR-historic-washington-state-park", [
+    "https://www.loc.gov/item/2020741688/", noKnown,
+  ]],
   ["AZ-sedav-vaaki-museum-phoenix", [
     "https://www.loc.gov/pictures/item/2018663465/", noKnown,
   ]],

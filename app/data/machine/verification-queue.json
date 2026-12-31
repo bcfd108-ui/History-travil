@@ -365,6 +365,42 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-arkansas-state-capitol-little-rock",
+   "slug": "AR-arkansas-state-capitol-little-rock",
+   "name": "Arkansas State Capitol",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-arkansas-state-capitol-little-rock.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-blanchard-springs-caverns",
+   "slug": "AR-blanchard-springs-caverns",
+   "name": "Blanchard Springs Caverns (Ozark-St. Francis National Forest)",
+   "town": "Fifty Six / Mountain View",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-blanchard-springs-caverns.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-buffalo-national-river",
+   "slug": "AR-buffalo-national-river",
+   "name": "Buffalo National River (Ozark Karst Bluffs & Free-Flowing River)",
+   "town": "Harrison / Jasper / St. Joe",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-buffalo-national-river.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-camden-missouri-pacific-depot",
    "slug": "AR-camden-missouri-pacific-depot",
    "name": "Camden Missouri Pacific Depot, the Mediterranean station at Main and First",
@@ -377,6 +413,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-clinton-birthplace-home-hope",
+   "slug": "AR-clinton-birthplace-home-hope",
+   "name": "President William Jefferson Clinton Birthplace Home National Historic Site",
+   "town": "Hope",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-clinton-birthplace-home-hope.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-crossett-experimental-forest-building-6",
    "slug": "AR-crossett-experimental-forest-building-6",
    "name": "Crossett Experimental Forest Building No. 6, the CCC office in the pines",
@@ -385,6 +433,42 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-crossett-experimental-forest-building-6.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-crowleys-ridge-geology",
+   "slug": "AR-crowleys-ridge-geology",
+   "name": "Crowley's Ridge and Crowley's Ridge State Park",
+   "town": "Paragould",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-crowleys-ridge-geology.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-daisy-bates-house-little-rock",
+   "slug": "AR-daisy-bates-house-little-rock",
+   "name": "Daisy and L. C. Bates House",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-daisy-bates-house-little-rock.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-devils-den-state-park",
+   "slug": "AR-devils-den-state-park",
+   "name": "Devil's Den State Park (CCC Historic District & Sandstone Crevice Caves)",
+   "town": "West Fork",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-devils-den-state-park.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -425,6 +509,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-fort-smith-trail-of-tears-overlook",
+   "slug": "AR-fort-smith-trail-of-tears-overlook",
+   "name": "Fort Smith Trail of Tears Riverfront Overlook (Fort Smith National Historic Site)",
+   "town": "Fort Smith",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-fort-smith-trail-of-tears-overlook.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-helena-delta-freedom-and-river-workers",
    "slug": "AR-helena-delta-freedom-and-river-workers",
    "name": "Helena — A wage promised at the river",
@@ -433,6 +529,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-helena-delta-freedom-and-river-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-historic-washington-state-park",
+   "slug": "AR-historic-washington-state-park",
+   "name": "Historic Washington State Park",
+   "town": "Washington",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-historic-washington-state-park.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -461,6 +569,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-hot-springs-thermal-geology",
+   "slug": "AR-hot-springs-thermal-geology",
+   "name": "Hot Springs National Park — Thermal Springs & Arkansas Novaculite Geology",
+   "town": "Hot Springs",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-hot-springs-thermal-geology.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-lakeport-plantation-freed-workers",
    "slug": "AR-lakeport-plantation-freed-workers",
    "name": "Lakeport Plantation Museum",
@@ -485,6 +605,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-little-rock-arsenal-macarthur-park",
+   "slug": "AR-little-rock-arsenal-macarthur-park",
+   "name": "Little Rock Arsenal (MacArthur Museum of Arkansas Military History)",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-little-rock-arsenal-macarthur-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-little-rock-central-high-students",
    "slug": "AR-little-rock-central-high-students",
    "name": "Little Rock Central High School National Historic Site",
@@ -505,6 +637,126 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-little-rock-union-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-mosaic-templars-cultural-center",
+   "slug": "AR-mosaic-templars-cultural-center",
+   "name": "Mosaic Templars Cultural Center",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-mosaic-templars-cultural-center.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-mount-magazine-state-park",
+   "slug": "AR-mount-magazine-state-park",
+   "name": "Mount Magazine State Park (Signal Hill & Magazine Mountain Plateau)",
+   "town": "Paris",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-mount-magazine-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-old-state-house-little-rock",
+   "slug": "AR-old-state-house-little-rock",
+   "name": "Old State House Museum",
+   "town": "Little Rock",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-old-state-house-little-rock.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-ozark-folk-center-state-park",
+   "slug": "AR-ozark-folk-center-state-park",
+   "name": "Ozark Folk Center State Park (Mountain View)",
+   "town": "Mountain View",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-ozark-folk-center-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-petit-jean-state-park",
+   "slug": "AR-petit-jean-state-park",
+   "name": "Petit Jean State Park (CCC Mather Lodge, Cedar Falls & Sandstone Formations)",
+   "town": "Morrilton",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-petit-jean-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-pinnacle-mountain-geology",
+   "slug": "AR-pinnacle-mountain-geology",
+   "name": "Pinnacle Mountain State Park (Pinnacle Mountain)",
+   "town": "Roland / Little Rock vicinity",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-pinnacle-mountain-geology.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-plum-bayou-mounds-scott",
+   "slug": "AR-plum-bayou-mounds-scott",
+   "name": "Plum Bayou Mounds Archeological State Park (Toltec Mounds)",
+   "town": "Scott",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-plum-bayou-mounds-scott.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-thorncrown-chapel",
+   "slug": "AR-thorncrown-chapel",
+   "name": "Thorncrown Chapel (Eureka Springs)",
+   "town": "Eureka Springs",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-thorncrown-chapel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-war-eagle-mill",
+   "slug": "AR-war-eagle-mill",
+   "name": "War Eagle Mill & Blackburn Mill Site (Benton County)",
+   "town": "Rogers",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-war-eagle-mill.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-whitaker-point-hawksbill-crag",
+   "slug": "AR-whitaker-point-hawksbill-crag",
+   "name": "Whitaker Point / Hawksbill Crag (Upper Buffalo Wilderness)",
+   "town": "Kingston / Ponca",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-whitaker-point-hawksbill-crag.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14130,8 +14382,8 @@
   }
  ],
  "counts": {
-  "items": 1177,
+  "items": 1198,
   "dated": 775,
-  "unrecorded": 402
+  "unrecorded": 423
  }
 }
