@@ -3197,6 +3197,54 @@
    "attempts": []
   },
   {
+   "id": "vq_KY-ashland-henry-clay-estate-lexington",
+   "slug": "KY-ashland-henry-clay-estate-lexington",
+   "name": "Ashland, The Henry Clay Estate",
+   "town": "Lexington",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-ashland-henry-clay-estate-lexington.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-berea-college",
+   "slug": "KY-berea-college",
+   "name": "Berea College",
+   "town": "Berea",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-berea-college.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-blue-licks-battlefield",
+   "slug": "KY-blue-licks-battlefield",
+   "name": "Blue Licks Battlefield",
+   "town": "Robertson County",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-blue-licks-battlefield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-cumberland-falls",
+   "slug": "KY-cumberland-falls",
+   "name": "Cumberland Falls",
+   "town": "McCreary and Whitley counties",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-cumberland-falls.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KY-louisville-water-company-pumping-station",
    "slug": "KY-louisville-water-company-pumping-station",
    "name": "Louisville Water Company Pumping Station, a temple and a triumphal column built to pump river water",
@@ -3205,6 +3253,42 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KY-louisville-water-company-pumping-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-mill-springs-battlefield",
+   "slug": "KY-mill-springs-battlefield",
+   "name": "Mill Springs Battlefield National Monument",
+   "town": "Nancy vicinity",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-mill-springs-battlefield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-old-state-capitol-frankfort",
+   "slug": "KY-old-state-capitol-frankfort",
+   "name": "Old State Capitol, Frankfort",
+   "town": "Frankfort",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-old-state-capitol-frankfort.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-shaker-village-pleasant-hill",
+   "slug": "KY-shaker-village-pleasant-hill",
+   "name": "Shaker Village of Pleasant Hill",
+   "town": "Pleasant Hill",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-shaker-village-pleasant-hill.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15618,8 +15702,8 @@
   }
  ],
  "counts": {
-  "items": 1301,
+  "items": 1308,
   "dated": 775,
-  "unrecorded": 526
+  "unrecorded": 533
  }
 }

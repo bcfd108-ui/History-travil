@@ -3,6 +3,21 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["KY-old-state-capitol-frankfort", [
+    "https://www.loc.gov/pictures/item/ky0124/", federal,
+  ]],
+  ["KY-shaker-village-pleasant-hill", [
+    "https://www.loc.gov/pictures/item/ky0034/", federal,
+  ]],
+  ["KY-ashland-henry-clay-estate-lexington", [
+    "https://www.loc.gov/pictures/item/2020722138/", noKnown,
+  ]],
+  ["KY-berea-college", [
+    "https://www.loc.gov/pictures/item/ky0189/", federal,
+  ]],
+  ["KY-cumberland-falls", [
+    "https://www.loc.gov/pictures/item/2020722326/", noKnown,
+  ]],
   ["KS-monument-rocks-gove-county", [
     "https://www.loc.gov/pictures/item/2020742067/", noKnown,
   ]],

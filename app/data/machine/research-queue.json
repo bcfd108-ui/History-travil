@@ -17869,7 +17869,7 @@
   {
    "id": "lq_3a6b64b5bdb42ab0",
    "projectedSlug": "ky-ashland-the-henry-clay-estate",
-   "targetSlug": null,
+   "targetSlug": "KY-ashland-henry-clay-estate-lexington",
    "name": "Ashland — The Henry Clay Estate",
    "town": "Lexington",
    "county": "Fayette",
@@ -17885,8 +17885,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 79,
-   "queued": 6901
+   "published": 80,
+   "queued": 6900
   },
   "byState": {
    "AK": 121,

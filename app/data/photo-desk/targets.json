@@ -1,6 +1,6 @@
 {
- "commit": "80abc7e4aa6d06dd71c1f2b89264ec5b46f9ad81",
- "catalogCount": 1301,
+ "commit": "24c3c1f568b80919532e41d59113c8b3b5a1e359",
+ "catalogCount": 1308,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -67430,6 +67430,349 @@
      {
       "key": "Public anchor",
       "value": "Cheyenne Bottoms Wildlife Area, northeast of Great Bend, Barton County, Kansas, managed by the Kansas Department of Wildlife and Parks"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-old-state-capitol-frankfort",
+   "slug": "KY-old-state-capitol-frankfort",
+   "title": "Old State Capitol, Frankfort",
+   "town": "Frankfort",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old State Capitol, Frankfort",
+   "stableName": "Old State Capitol, Frankfort",
+   "address": "",
+   "locator": {
+    "stableName": "Old State Capitol, Frankfort",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Frankfort"
+     },
+     {
+      "key": "Historic location",
+      "value": "Frankfort, Franklin County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old State Capitol, Frankfort, Franklin County, Kentucky, interpreted by the Kentucky Historical Society"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-shaker-village-pleasant-hill",
+   "slug": "KY-shaker-village-pleasant-hill",
+   "title": "Shaker Village of Pleasant Hill",
+   "town": "Pleasant Hill",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Shaker Village of Pleasant Hill",
+   "stableName": "Shaker Village of Pleasant Hill",
+   "address": "",
+   "locator": {
+    "stableName": "Shaker Village of Pleasant Hill",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Pleasant Hill"
+     },
+     {
+      "key": "Historic location",
+      "value": "Pleasant Hill, Mercer County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Shaker Village of Pleasant Hill, Mercer County, Kentucky. Historic village open to visitors"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-blue-licks-battlefield",
+   "slug": "KY-blue-licks-battlefield",
+   "title": "Blue Licks Battlefield",
+   "town": "Robertson County",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Blue Licks Battlefield",
+   "stableName": "Blue Licks Battlefield",
+   "address": "",
+   "locator": {
+    "stableName": "Blue Licks Battlefield",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Robertson County"
+     },
+     {
+      "key": "Historic location",
+      "value": "Robertson County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Blue Licks Battlefield State Resort Park, Robertson County, Kentucky"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-mill-springs-battlefield",
+   "slug": "KY-mill-springs-battlefield",
+   "title": "Mill Springs Battlefield National Monument",
+   "town": "Nancy vicinity",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mill Springs Battlefield National Monument",
+   "stableName": "Mill Springs Battlefield National Monument",
+   "address": "",
+   "locator": {
+    "stableName": "Mill Springs Battlefield National Monument",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Nancy vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Nancy vicinity, Pulaski County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Mill Springs Battlefield National Monument, use official visitor center in Nancy and designated NPS/Corps public stops only. The photograph is the exact related river view, not a public access guarantee"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-ashland-henry-clay-estate-lexington",
+   "slug": "KY-ashland-henry-clay-estate-lexington",
+   "title": "Ashland, The Henry Clay Estate",
+   "town": "Lexington",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Ashland, The Henry Clay Estate",
+   "stableName": "Ashland, The Henry Clay Estate",
+   "address": "",
+   "locator": {
+    "stableName": "Ashland, The Henry Clay Estate",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Lexington"
+     },
+     {
+      "key": "Historic location",
+      "value": "Lexington, Fayette County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Ashland, The Henry Clay Estate, 120 Sycamore Road, Lexington, Kentucky. Museum estate open to visitors"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-berea-college",
+   "slug": "KY-berea-college",
+   "title": "Berea College",
+   "town": "Berea",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Berea College",
+   "stableName": "Berea College",
+   "address": "",
+   "locator": {
+    "stableName": "Berea College",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Berea"
+     },
+     {
+      "key": "Historic location",
+      "value": "Berea, Madison County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Berea College campus, Berea, Madison County, Kentucky. Visitors should respect that it is an operating college"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-cumberland-falls",
+   "slug": "KY-cumberland-falls",
+   "title": "Cumberland Falls",
+   "town": "McCreary and Whitley counties",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cumberland Falls",
+   "stableName": "Cumberland Falls",
+   "address": "",
+   "locator": {
+    "stableName": "Cumberland Falls",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "McCreary and Whitley counties"
+     },
+     {
+      "key": "Historic location",
+      "value": "McCreary and Whitley counties, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cumberland Falls State Resort Park, McCreary and Whitley counties, Kentucky"
      },
      {
       "key": "Visitor boundary",
