@@ -1,6 +1,6 @@
 {
- "commit": "06402795f570037e9af207bb90c2e20a765951a5",
- "catalogCount": 1293,
+ "commit": "80abc7e4aa6d06dd71c1f2b89264ec5b46f9ad81",
+ "catalogCount": 1301,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -67038,6 +67038,398 @@
      {
       "key": "Public anchor",
       "value": "Grinter Place, 1420 S. 78th St., Kansas City, KS. State historic site with guided and self-guided tours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-monument-rocks-gove-county",
+   "slug": "KS-monument-rocks-gove-county",
+   "title": "Monument Rocks",
+   "town": "Gove County",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Monument Rocks",
+   "stableName": "Monument Rocks",
+   "address": "",
+   "locator": {
+    "stableName": "Monument Rocks",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Gove County"
+     },
+     {
+      "key": "Historic location",
+      "value": "Gove County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Monument Rocks National Natural Landmark, Gove County, Kansas. The Kansas Geological Survey states that the landmark is on private property and that the landowners allow visitors. Access depends on that permission. Do not present the site as a public park"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-castle-rock-gove-county",
+   "slug": "KS-castle-rock-gove-county",
+   "title": "Castle Rock",
+   "town": "Gove County",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Castle Rock",
+   "stableName": "Castle Rock",
+   "address": "",
+   "locator": {
+    "stableName": "Castle Rock",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Gove County"
+     },
+     {
+      "key": "Historic location",
+      "value": "Gove County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Castle Rock, Gove County, Kansas. The Kansas Geological Survey states that the landowner allows access to Castle Rock and the badlands, and that visitors are on private property. The roads are unpaved and may be impassable in wet weather"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-little-jerusalem-badlands-logan-county",
+   "slug": "KS-little-jerusalem-badlands-logan-county",
+   "title": "Little Jerusalem Badlands State Park",
+   "town": "Logan County",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Little Jerusalem Badlands State Park",
+   "stableName": "Little Jerusalem Badlands State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Little Jerusalem Badlands State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Logan County"
+     },
+     {
+      "key": "Historic location",
+      "value": "Logan County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Little Jerusalem Badlands State Park, Logan County, Kansas. Owned by The Nature Conservancy and opened in partnership with the Kansas Department of Wildlife and Parks"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-strataca-hutchinson-salt-museum",
+   "slug": "KS-strataca-hutchinson-salt-museum",
+   "title": "Strataca, Kansas Underground Salt Museum",
+   "town": "Hutchinson",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Strataca, Kansas Underground Salt Museum",
+   "stableName": "Strataca, Kansas Underground Salt Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Strataca, Kansas Underground Salt Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hutchinson"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hutchinson, Reno County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Strataca, Kansas Underground Salt Museum, Hutchinson, Reno County, Kansas. Public museum with ticketed underground tours. The mine remains active; visitor access is through the museum"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-big-basin-clark-county",
+   "slug": "KS-big-basin-clark-county",
+   "title": "Big Basin and Little Basin",
+   "town": "Clark County",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Big Basin and Little Basin",
+   "stableName": "Big Basin and Little Basin",
+   "address": "",
+   "locator": {
+    "stableName": "Big Basin and Little Basin",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Clark County"
+     },
+     {
+      "key": "Historic location",
+      "value": "Clark County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Big Basin Prairie Preserve, Clark County, Kansas, managed by the Kansas Department of Wildlife and Parks"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-sternberg-museum-hays",
+   "slug": "KS-sternberg-museum-hays",
+   "title": "Sternberg Museum of Natural History",
+   "town": "Hays",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Sternberg Museum of Natural History",
+   "stableName": "Sternberg Museum of Natural History",
+   "address": "",
+   "locator": {
+    "stableName": "Sternberg Museum of Natural History",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hays"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hays, Ellis County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Sternberg Museum of Natural History, 3000 Sternberg Drive, Hays, Kansas, Fort Hays State University"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-carry-nation-house-medicine-lodge",
+   "slug": "KS-carry-nation-house-medicine-lodge",
+   "title": "Carry Nation House",
+   "town": "Medicine Lodge",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Carry Nation House",
+   "stableName": "Carry Nation House",
+   "address": "",
+   "locator": {
+    "stableName": "Carry Nation House",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Medicine Lodge"
+     },
+     {
+      "key": "Historic location",
+      "value": "Medicine Lodge, Barber County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Carry Nation House, 211 W Fowler, Medicine Lodge, Barber County, Kansas"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-cheyenne-bottoms-barton-county",
+   "slug": "KS-cheyenne-bottoms-barton-county",
+   "title": "Cheyenne Bottoms",
+   "town": "Great Bend vicinity",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cheyenne Bottoms",
+   "stableName": "Cheyenne Bottoms",
+   "address": "",
+   "locator": {
+    "stableName": "Cheyenne Bottoms",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Great Bend vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Great Bend vicinity, Barton County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cheyenne Bottoms Wildlife Area, northeast of Great Bend, Barton County, Kansas, managed by the Kansas Department of Wildlife and Parks"
      },
      {
       "key": "Visitor boundary",

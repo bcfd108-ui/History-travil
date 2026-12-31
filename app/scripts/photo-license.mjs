@@ -3,6 +3,12 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["KS-monument-rocks-gove-county", [
+    "https://www.loc.gov/pictures/item/2020742067/", noKnown,
+  ]],
+  ["KS-strataca-hutchinson-salt-museum", [
+    "https://www.loc.gov/pictures/item/2020741957/", noKnown,
+  ]],
   ["KS-shawnee-indian-mission-fairway", [
     "https://www.loc.gov/pictures/item/ks0018/", federal,
   ]],
