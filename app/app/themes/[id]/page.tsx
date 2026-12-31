@@ -14,17 +14,22 @@ import {
   url,
   type RawQuery,
 } from "@/lib/browse";
+import { sectionDescription, SITE_NAME } from "@/lib/seo";
 type Props = {
   params: Promise<{ id: string }>;
   searchParams: Promise<RawQuery>;
 };
-export async function generateMetadata({ params }: Props) {
+export async function generateMetadata({ params, searchParams }: Props) {
   const { id } = await params;
-  const label = themeList().find((t) => themeId(t) === id);
-  return {
-    title: (label ? pathName(label) : "Theme") + " — On Old Ground",
-    alternates: { canonical: "/themes/" + id },
-  };
+  const theme = themeList().find(t => themeId(t) === id);
+  if (!theme) return {title: "Theme — " + SITE_NAME};
+  const rows = selection({from: "theme", group: theme});
+  const n = pageNumber(query(await searchParams).page, rows.length);
+  const label = pathName(theme) + (n > 1 ? " — Page " + n : "");
+  const title = label + " — " + SITE_NAME;
+  const description = sectionDescription(label, rows);
+  const canonical = url(themeUrl(theme), {page: n > 1 ? String(n) : ""});
+  return {title, description, alternates: {canonical}, openGraph: {title, description, url: canonical}, twitter: {card: "summary", title, description}};
 }
 export default async function Theme({ params, searchParams }: Props) {
   const { id } = await params;
@@ -67,7 +72,7 @@ export default async function Theme({ params, searchParams }: Props) {
       <Pager
         n={n}
         total={rows.length}
-        link={(i) => url(themeUrl(theme), { page: String(i) })}
+        link={(i) => url(themeUrl(theme), { page: i > 1 ? String(i) : "" })}
       />
     </>
   );

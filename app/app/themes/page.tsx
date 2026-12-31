@@ -1,5 +1,6 @@
 import { Crumbs, ThemeLinks } from "@/components/Browse";
 export const metadata = {
+  description: "Browse On Old Ground research by historical theme, from military ground and battlefields to the weird and curious.",
   title: "Themes — On Old Ground",
   alternates: { canonical: "/themes" },
 };
