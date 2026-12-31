@@ -14082,5 +14082,29 @@
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
    "sha256": "6eafeba1b9769004c1038d583e51e738406eacc79dfa7d2074ff5a8dc4eacf60"
   }
+ ],
+ "TN-burkle-estate-slave-haven": [
+  {
+   "targetSlug": "TN-burkle-estate-slave-haven",
+   "targetId": "HT-TN-burkle-estate-slave-haven",
+   "rowId": "7f28b5b5b5",
+   "src": "/photos/tn-burkle-estate-slave-haven-359a259cd9.webp",
+   "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Burkle_estate_memphis_slavehaven_sign.jpg",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burkle_estate_memphis_slavehaven_sign.jpg",
+   "sourceName": "Source record as cited in the entry package",
+   "license": "`CC BY-SA 3.0` (Creative Commons Attribution-ShareAlike 3.0 Unported)",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:Burkle_estate_memphis_slavehaven_sign.jpg",
+   "credit": "Wikimedia Commons",
+   "eraRole": "now",
+   "caption": "Slave Haven Underground Railroad Museum (Burkle Estate), Memphis, Tennessee.",
+   "alt": "Slave Haven Underground Railroad Museum (Burkle Estate), Memphis, Tennessee.",
+   "groundReview": "Site-page review: the source record names this site and place, and the photograph shows the entry's public anchor ground.",
+   "rightsReview": "Rights review: license as stated at the source record: `CC BY-SA 3.0` (Creative Commons Attribution-ShareAlike 3.0 Unported)",
+   "width": 1024,
+   "height": 773,
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
+   "sha256": "359a259cd9501339bd54f861fdcb05708a4912eec47392aeae42eba42491238b"
+  }
  ]
 }
