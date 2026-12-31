@@ -16,7 +16,7 @@ import {
 } from "@/lib/data";
 import { Md } from "@/lib/md";
 import { getHubsForSite, HUB_TIERS } from "@/lib/hubs";
-import { entryJsonLd } from "@/lib/seo";
+import { entryJsonLd, entryBreadcrumbJsonLd } from "@/lib/seo";
 import VisitorUpdate from "@/components/VisitorUpdate";
 import SiteActions from "@/components/SiteActions";
 import ClaimFind from "@/components/ClaimFind";
@@ -246,6 +246,7 @@ export default function SiteArticle({ site, context }: { site: Site; context?: Q
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(entryJsonLd(site)) }}
       />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(entryBreadcrumbJsonLd(site)).replace(/</g, "\\u003c") }} />
       <EntryNavigation slug={slug} context={context}/>
       <h1>{publicTitle.name}</h1>
       {publicTitle.dek && <p className="lede entry-dek">{publicTitle.dek}</p>}

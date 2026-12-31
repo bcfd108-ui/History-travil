@@ -1,4 +1,5 @@
 import {ClusterIndex} from "@/components/Browse";
+import {sectionDescription, trimForMeta} from "@/lib/seo";
 import {inState} from "@/lib/browse";
 import { notFound } from "next/navigation";
 import Link from "next/link";
@@ -19,8 +20,11 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
   const guide = DESK_GUIDES.find((d) => d.slug === slug);
+  const state = getStates().find(s => slug === "state-" + s.code.toLowerCase());
+  const label = guide?.title || (state ? state.name + " research file" : "National research file");
+  const description = guide ? trimForMeta(guide.blurb) : sectionDescription(label, state ? inState(state.code) : inState());
   return {
-    title: `${guide ? guide.title : "Research Desk"} — On Old Ground`,
+    title: `${label} — On Old Ground`, description,
     alternates: { canonical: `/desk/${encodeURIComponent(slug)}` },
   };
 }

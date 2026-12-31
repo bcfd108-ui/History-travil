@@ -1,7 +1,8 @@
 import { getSites, getVisitableAnchor } from "@/lib/data";
 import NearHere, { type NearRow } from "@/components/NearHere";
 
-export const metadata = { title: "Near Here — On Old Ground", alternates: { canonical: "/near" } };
+export const metadata = {
+  description: "Find researched places near you with recorded coordinates and a documented lawful visitable anchor.", title: "Near Here — On Old Ground", alternates: { canonical: "/near" } };
 
 export default function NearPage() {
   // Only entries with recorded coordinates AND a derivable visitable anchor

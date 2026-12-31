@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import SiteArticle from "@/components/SiteArticle";
-import { getPublicTitle, getSite, getSites } from "@/lib/data";
-import { entryDescription, entryUrl, SITE_NAME } from "@/lib/seo";
+import { getSite, getSites } from "@/lib/data";
+import { entryDescription, entryTitle, entryImage, entryUrl, SITE_NAME } from "@/lib/seo";
 
 export const dynamicParams = false;
 
@@ -13,7 +13,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const site = getSite(slug);
   if (!site) return { title: SITE_NAME };
-  const title = `${getPublicTitle(site.slug).name} — ${SITE_NAME}`;
+  const title = entryTitle(site);
+  const image = entryImage(site);
   const description = entryDescription(site);
   return {
     title,
@@ -25,8 +26,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       title,
       description,
       url: entryUrl(site),
+      ...(image ? { images: [image] } : {}),
     },
-    twitter: { card: "summary", title, description },
+    twitter: { card: image ? "summary_large_image" : "summary", title, description, ...(image ? { images: [image.url] } : {}) },
   };
 }
 

@@ -2,6 +2,7 @@ import { Crumbs } from "@/components/Browse";
 import { getTours } from "@/lib/data";
 import { routeRegion } from "@/lib/browse";
 export const metadata = {
+  description: "Explore free self-guided history routes, their documented stops and the places linked to them.",
   title: "Routes — On Old Ground",
   alternates: { canonical: "/tours" },
 };

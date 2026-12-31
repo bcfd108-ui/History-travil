@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const s = getMapSheet(id);
   return {
     title: s ? `${s.title}, ${s.date} — On Old Ground` : "Historic map — On Old Ground",
-    ...(s ? { alternates: { canonical: `/maps/${encodeURIComponent(id)}` } } : {}),
+    ...(s ? { description: `${s.title}, ${s.date}. Explore the historic map sheet and its documented catalog ties.`, alternates: { canonical: `/maps/${encodeURIComponent(id)}` } } : {}),
   };
 }
 

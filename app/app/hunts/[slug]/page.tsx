@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const hunt = getResolvedHunt(slug);
   return {
     title: hunt ? `${hunt.name} — On Old Ground` : "Hunt — On Old Ground",
-    ...(hunt ? { alternates: { canonical: `/hunts/${encodeURIComponent(slug)}` } } : {}),
+    ...(hunt ? { description: `${hunt.name} — ${hunt.counts.tied} tied finds of ${hunt.counts.total} in ${hunt.region}. Explore the source-linked historical record.`, alternates: { canonical: `/hunts/${encodeURIComponent(slug)}` } } : {}),
   };
 }
 

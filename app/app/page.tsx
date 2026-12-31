@@ -1,9 +1,10 @@
 import Link from "next/link";
 import Image from "next/image";
-import { getStates, getSites, getHistoricPhoto, getPublicTitle, getTours } from "@/lib/data";
+import { getStates, getPublicTitle, getTours } from "@/lib/data";
 import { IndexLink, SearchBox, ThemeLinks } from "@/components/Browse";
 import SponsorBlock from "@/components/SponsorBlock";
 import { catalog, stateUrl } from "@/lib/browse";
+import { homepagePhotoCards } from "@/lib/seo";
 
 export const metadata = { alternates: { canonical: "/" } };
 
@@ -11,10 +12,7 @@ export default function Home() {
   const rows = catalog(),
     states = getStates();
   const topStates = [...states].sort((a, b) => b.count - a.count).slice(0, 8);
-  const featured = getSites()
-    .map((site) => ({ site, photo: getHistoricPhoto(site.slug) }))
-    .filter((x) => x.photo)
-    .slice(0, 6);
+  const featured = homepagePhotoCards();
   return (
     <>
       <h1>Stand in the footsteps of history.</h1>
@@ -95,15 +93,15 @@ export default function Home() {
         <section>
           <h2>With their photographs</h2>
           <div className="photo-cards">
-            {featured.map(({ site, photo }) => (
+            {featured.map(({ site, photo, href }) => (
               <Link
                 key={site.slug}
                 className="photo-card"
-                href={"/sites/" + site.slug}
+                href={href}
               >
-                <Image src={photo!.src} alt={photo!.alt} width={photo!.width} height={photo!.height} sizes="(max-width: 520px) 90vw, 320px" />
+                <Image src={photo.src} alt={photo.alt} width={photo.width} height={photo.height} sizes="(max-width: 520px) 90vw, 320px" />
                 <span className="photo-card-t">{getPublicTitle(site.slug).name}</span>
-                <span className="photo-card-c">{photo!.caption}</span>
+                <span className="photo-card-c">{photo.caption}</span>
                 <span className="photo-card-m">
                   {[site.town, site.state].filter(Boolean).join(" · ")}
                 </span>

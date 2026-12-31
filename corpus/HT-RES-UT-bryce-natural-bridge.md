@@ -1,5 +1,5 @@
 # Natural Bridge Overlook: The Hole Above the Creek
-Bryce Canyon National Park | Bryce Canyon City vicinity, Garfield County, Utah | Private Part 2 draft
+Bryce Canyon National Park | Bryce Canyon City vicinity, Garfield County, Utah
 
 ## 1. Place and identification
 
