@@ -26,6 +26,20 @@ const stateCounts = new Map();
 for(const row of rows) stateCounts.set(row.stateCode,(stateCounts.get(row.stateCode)||0)+1);
 let states=0, statePages=0; const reached=new Set();
 const home = await get("/");
+const homePlaces = placeLinks(home);
+assert.deepEqual(homePlaces, seo.homepagePhotoCards().map(c => c.site.slug), "home links match six exact source cards");
+assert.ok(!homePlaces.includes("PA-gettysburg-visitor-center"), "no fabricated visitor-center route");
+for (const slug of homePlaces) {
+  const record = data.getSite(slug);
+  assert.ok(record, "home card resolves actual catalog record: " + slug);
+  const page = await get(seo.entryPath(record));
+  assert.equal(canonical(page), seo.entryUrl(record), "home card canonical " + slug);
+}
+const gettysburg = data.getSite("PA-gettysburg-national-military-park");
+assert.ok(gettysburg);
+assert.equal(canonical(await get(seo.entryPath(gettysburg))), seo.entryUrl(gettysburg));
+assert.equal((await fetch(base + "/sites/PA-gettysburg-visitor-center")).status, 404, "invalid slug must remain absent");
+
 for(const [code,count] of stateCounts) {
   const prefix="/states/"+code.toLowerCase();
   assert.ok(links(home).includes(prefix),"home state link "+code);
@@ -83,4 +97,4 @@ for(const path of ["/desk","/tours","/hunts","/map","/maps","/near","/themes"]) 
   const html=await get(path);
   assert.ok(tags(html,"description").some(d=>d!==seo.SITE_DESCRIPTION), "unique section description "+path);
 }
-console.log(JSON.stringify({entries:places.length,states,statePages,reached:reached.size,themes:themePaths.length,themePages,sampledPlaces:samples.length,photos,geos},null,2));
+console.log(JSON.stringify({entries:places.length,homeCards:homePlaces.length,gettysburgCanonical:seo.entryPath(gettysburg),states,statePages,reached:reached.size,themes:themePaths.length,themePages,sampledPlaces:samples.length,photos,geos},null,2));

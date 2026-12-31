@@ -1,4 +1,4 @@
-import { getPlainTop, getPublicTitle, getVisitableAnchor, getHistoricPhoto, type Site } from "@/lib/data";
+import { getPlainTop, getPublicTitle, getVisitableAnchor, getHistoricPhoto, getSites, type Site } from "@/lib/data";
 
 // ---------------------------------------------------------------------------
 // SEO foundation (Nov 20, 2026): the catalog is found through search, one
@@ -132,8 +132,23 @@ export function sectionDescription(label: string, rows: {slug: string}[]) {
   return trimForMeta(`${label}: ${rows.length} researched ${rows.length === 1 ? "place" : "places"}${names.length ? ", including " + names.join(", ") : ""}.`);
 }
 
+/** A relative public path comes only from a published Site record. */
+export function entryPath(site: Site): string {
+  return "/sites/" + encodeURIComponent(site.slug);
+}
+
 export function entryUrl(site: Site): string {
-  return `${SITE_URL}/sites/${site.slug}`;
+  return SITE_URL + entryPath(site);
+}
+
+/** Keep the homepage's existing six-card order. Its link, title and photo
+ * always derive from the same actual catalog record, never a free-text slug
+ * or a distinct visitor-center/locator field. */
+export function homepagePhotoCards() {
+  return getSites().flatMap(site => {
+    const photo = getHistoricPhoto(site.slug);
+    return photo ? [{site, photo, href: entryPath(site)}] : [];
+  }).slice(0, 6);
 }
 
 /**

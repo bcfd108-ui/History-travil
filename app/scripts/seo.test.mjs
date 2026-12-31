@@ -85,3 +85,20 @@ test("abbreviated check-date and check-run apparatus never become descriptions",
   const violations = data.getSites().map(s => [s.slug,seo.entryDescription(s)]).filter(([,d]) => /\bchecked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))\b|\b(?:source check|independently checked|not approved for publication|upload or contact|route activation|this (?:assignment|run|pass|draft)|publication approval|this dossier|uploads?\s+or|uploads?,\s*contact|no physical visitor anchor activated)\b/i.test(d));
   assert.deepEqual(violations, []);
 });
+
+test("homepage cards retain six real catalog entries and use the same canonical path builder", () => {
+  const cards = seo.homepagePhotoCards();
+  assert.equal(cards.length, 6);
+  assert.deepEqual(cards.map(c => c.site.slug),
+    data.getSites().filter(site => data.getHistoricPhoto(site.slug)).slice(0, 6).map(site => site.slug));
+  for (const card of cards) {
+    assert.equal(data.getSite(card.site.slug), card.site);
+    assert.equal(card.href, new URL(seo.entryUrl(card.site)).pathname);
+    assert.equal(data.getHistoricPhoto(card.site.slug), card.photo);
+  }
+  const gettysburg = data.getSite("PA-gettysburg-national-military-park");
+  assert.ok(gettysburg);
+  assert.equal(seo.entryPath(gettysburg), "/sites/PA-gettysburg-national-military-park");
+  assert.equal(data.getSite("PA-gettysburg-visitor-center"), undefined);
+  assert.ok(!cards.some(card => card.href === "/sites/PA-gettysburg-visitor-center"));
+});
