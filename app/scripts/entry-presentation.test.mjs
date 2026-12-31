@@ -13,7 +13,9 @@ const manifest={...original,...arizona};
 const ids=[...sampleIds,...Object.keys(arizona)];
 test("presentation is gated exactly to the 12 reference samples and 55 Arizona entries",()=>{
  assert.deepEqual(Object.keys(original).sort(), sampleIds.slice().sort());
- assert.deepEqual(Object.keys(arizona).sort(),data.getSites().filter(s=>s.stateCode==="AZ").map(s=>s.slug).sort());
+ // Freeze the exact released AZ cohort. A later catalog addition is not an implicit
+ // entry-presentation release; every existing cohort member must still resolve.
+ assert.ok(Object.keys(arizona).every(slug=>data.getSite(slug)?.stateCode==="AZ"));
  assert.equal(Object.keys(arizona).length,55);
  assert.deepEqual(data.getSites().filter(s=>!!p.getEntryPresentation(s)).map(s=>s.slug).sort(),ids.slice().sort());
  assert.equal(p.getEntryPresentation(data.getSite("AL-ag-gaston-motel")),null);

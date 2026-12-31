@@ -77,6 +77,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-battle-of-selma-1865",
+   "slug": "AL-battle-of-selma-1865",
+   "name": "Battle of Selma (1865)",
+   "town": "Selma",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-battle-of-selma-1865.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-bethel-baptist-church-collegeville",
    "slug": "AL-bethel-baptist-church-collegeville",
    "name": "Historic Bethel Baptist Church",
@@ -581,6 +593,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AR-jenkins-ferry-battleground",
+   "slug": "AR-jenkins-ferry-battleground",
+   "name": "Jenkins' Ferry Battleground State Park",
+   "town": "Leola vicinity",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-jenkins-ferry-battleground.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AR-lakeport-plantation-freed-workers",
    "slug": "AR-lakeport-plantation-freed-workers",
    "name": "Lakeport Plantation Museum",
@@ -685,6 +709,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-ozark-folk-center-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-pea-ridge-national-military-park",
+   "slug": "AR-pea-ridge-national-military-park",
+   "name": "Pea Ridge National Military Park",
+   "town": "Garfield",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-pea-ridge-national-military-park.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -961,6 +997,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AZ-phoenix-indian-school-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AZ-picacho-pass-battlefield",
+   "slug": "AZ-picacho-pass-battlefield",
+   "name": "Picacho Peak State Park (Battle of Picacho Pass)",
+   "town": "Picacho",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-picacho-pass-battlefield.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14382,8 +14430,8 @@
   }
  ],
  "counts": {
-  "items": 1198,
+  "items": 1202,
   "dated": 775,
-  "unrecorded": 423
+  "unrecorded": 427
  }
 }

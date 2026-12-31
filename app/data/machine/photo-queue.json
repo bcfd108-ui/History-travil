@@ -157,6 +157,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AL-battle-of-selma-1865",
+   "Slug": "AL-battle-of-selma-1865",
+   "Entry": "Battle of Selma (1865)",
+   "Town": "Selma",
+   "State": "Alabama",
+   "Entry URL": "https://onoldground.com/sites/AL-battle-of-selma-1865",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AL-birmingham-civil-rights-institute",
    "Slug": "AL-birmingham-civil-rights-institute",
    "Entry": "Birmingham Civil Rights Institute",
@@ -1282,6 +1297,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AZ-picacho-pass-battlefield",
+   "Slug": "AZ-picacho-pass-battlefield",
+   "Entry": "Picacho Peak State Park (Battle of Picacho Pass)",
+   "Town": "Picacho",
+   "State": "Arizona",
+   "Entry URL": "https://onoldground.com/sites/AZ-picacho-pass-battlefield",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AZ-prescott-women-preservation",
    "Slug": "AZ-prescott-women-preservation",
    "Entry": "Prescott women preserving more than buildings",
@@ -1957,6 +1987,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AR-jenkins-ferry-battleground",
+   "Slug": "AR-jenkins-ferry-battleground",
+   "Entry": "Jenkins' Ferry Battleground State Park",
+   "Town": "Leola vicinity",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-jenkins-ferry-battleground",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AR-lakeport-plantation-freed-workers",
    "Slug": "AR-lakeport-plantation-freed-workers",
    "Entry": "Lakeport Plantation Museum",
@@ -2098,6 +2143,21 @@
    "Town": "Mountain View",
    "State": "Arkansas",
    "Entry URL": "https://onoldground.com/sites/AR-ozark-folk-center-state-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-AR-pea-ridge-national-military-park",
+   "Slug": "AR-pea-ridge-national-military-park",
+   "Entry": "Pea Ridge National Military Park",
+   "Town": "Garfield",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-pea-ridge-national-military-park",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -17918,6 +17978,6 @@
   }
  ],
  "counts": {
-  "items": 1194
+  "items": 1198
  }
 }
