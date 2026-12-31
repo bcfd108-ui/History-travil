@@ -1,6 +1,6 @@
 {
- "commit": "8dd284a5f1a110bc1c9929e25023138bd4ce04c3",
- "catalogCount": 1202,
+ "commit": "1b35f3b6b9a2c2b7062e642dc3882c0afbd95036",
+ "catalogCount": 1207,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -775,6 +775,55 @@
      {
       "key": "Hunts",
       "value": "DISABLED"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-brierfield-ironworks-state-park",
+   "slug": "AL-brierfield-ironworks-state-park",
+   "title": "Brierfield Ironworks Historical State Park",
+   "town": "Brierfield",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Brierfield Ironworks Historical State Park",
+   "stableName": "Brierfield Ironworks Historical State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Brierfield Ironworks Historical State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Brierfield"
+     },
+     {
+      "key": "Historic location",
+      "value": "Brierfield, Bibb County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Brierfield Ironworks Historical State Park, off Alabama State Highway 25, Brierfield, AL 35035 — public historical park with furnace ruins, trails, and interpretive markers"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -2124,6 +2173,55 @@
    }
   },
   {
+   "id": "HT-AL-phoenix-fire-museum-mobile",
+   "slug": "AL-phoenix-fire-museum-mobile",
+   "title": "Phoenix Fire Museum (Phoenix Volunteer Fire Company No. 6)",
+   "town": "Mobile",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Phoenix Fire Museum (Phoenix Volunteer Fire Company No. 6)",
+   "stableName": "Phoenix Fire Museum (Phoenix Volunteer Fire Company No. 6)",
+   "address": "",
+   "locator": {
+    "stableName": "Phoenix Fire Museum (Phoenix Volunteer Fire Company No. 6)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mobile"
+     },
+     {
+      "key": "Historic location",
+      "value": "Mobile, Mobile County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Phoenix Fire Museum, 203 South Claiborne Street, Mobile, AL 36602 — free public museum operated by the History Museum of Mobile (Tue–Fri 10:00 a.m.–5:00 p.m., closed 11:30 a.m.–12:30 p.m.; 251-301-0270)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-red-mountain-park-ore-mines",
    "slug": "AL-red-mountain-park-ore-mines",
    "title": "Red Mountain Park",
@@ -2424,6 +2522,55 @@
      {
       "key": "Official manager/operator",
       "value": "City of Birmingham"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-tannehill-ironworks-state-park",
+   "slug": "AL-tannehill-ironworks-state-park",
+   "title": "Tannehill Ironworks Historical State Park",
+   "town": "McCalla / Bucksville (Roupes Valley)",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Tannehill Ironworks Historical State Park",
+   "stableName": "Tannehill Ironworks Historical State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Tannehill Ironworks Historical State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "McCalla / Bucksville (Roupes Valley)"
+     },
+     {
+      "key": "Historic location",
+      "value": "McCalla / Bucksville (Roupes Valley), Tuscaloosa County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Tannehill Ironworks Historical State Park, 12632 Confederate Parkway, McCalla (Bucksville), AL 35111 — public state park featuring the preserved blast furnaces, Iron and Steel Museum of Alabama, and walking trails"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -3334,6 +3481,55 @@
      {
       "key": "Public anchor",
       "value": "Yavapai Geology Museum, Yavapai Point, South Rim, Grand Canyon National Park, AZ 86023 — open daily 8:00 a.m.–6:00 p.m., accessible by public parking, Kaibab Rim (Orange) Route shuttle, or the paved Rim Trail from Mather Point"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-grandview-fire-lookout-tower",
+   "slug": "AZ-grandview-fire-lookout-tower",
+   "title": "Grandview Lookout Tower (Kaibab National Forest)",
+   "town": "Tusayan / Grand Canyon South Rim vicinity",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Grandview Lookout Tower (Kaibab National Forest)",
+   "stableName": "Grandview Lookout Tower (Kaibab National Forest)",
+   "address": "",
+   "locator": {
+    "stableName": "Grandview Lookout Tower (Kaibab National Forest)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tusayan / Grand Canyon South Rim vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tusayan / Grand Canyon South Rim vicinity, Coconino County, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Grandview Lookout Tower & Arizona Trail Trailhead, Tusayan Ranger District, Kaibab National Forest, Coconino County, AZ — open U.S. Forest Service recreation site"
      },
      {
       "key": "Visitor boundary",
@@ -5686,6 +5882,55 @@
      {
       "key": "Public anchor",
       "value": "Arkansas State Capitol, 500 Woodlane Street, Little Rock, AR 72201 — public statehouse grounds, rotunda, and Secretary of State exhibits"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-bauxite-aluminum-mining-district",
+   "slug": "AR-bauxite-aluminum-mining-district",
+   "title": "Bauxite Mining District and Company Town (Saline County)",
+   "town": "Bauxite",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Bauxite Mining District and Company Town (Saline County)",
+   "stableName": "Bauxite Mining District and Company Town (Saline County)",
+   "address": "",
+   "locator": {
+    "stableName": "Bauxite Mining District and Company Town (Saline County)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bauxite"
+     },
+     {
+      "key": "Historic location",
+      "value": "Bauxite, Saline County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Bauxite Historical Association Museum & Bauxite Town Hall / Pine Haven Park historic mining markers, Bauxite, Saline County, AR 72011 — public municipal museum and community heritage grounds (no entry into active or closed mine pits)"
      },
      {
       "key": "Visitor boundary",
