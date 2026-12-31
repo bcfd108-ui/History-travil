@@ -1277,6 +1277,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CA-amboy-crater-mojave",
+   "slug": "CA-amboy-crater-mojave",
+   "name": "Amboy Crater National Natural Landmark",
+   "town": "Amboy",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-amboy-crater-mojave.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CA-bodie",
    "slug": "CA-bodie",
    "name": "Bodie, the town the mines emptied and the state chose not to restore",
@@ -1285,6 +1297,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CA-bodie.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-cabrillo-national-monument-point-loma",
+   "slug": "CA-cabrillo-national-monument-point-loma",
+   "name": "Cabrillo National Monument and Old Point Loma Lighthouse",
+   "town": "San Diego",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-cabrillo-national-monument-point-loma.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-devils-postpile-columnar-basalt",
+   "slug": "CA-devils-postpile-columnar-basalt",
+   "name": "Devils Postpile National Monument",
+   "town": "Mammoth Lakes",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-devils-postpile-columnar-basalt.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -1309,6 +1345,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CA-knights-ferry-bridge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-racetrack-playa-death-valley",
+   "slug": "CA-racetrack-playa-death-valley",
+   "name": "Racetrack Playa (The Sailing Stones)",
+   "town": "",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-racetrack-playa-death-valley.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CA-wallace-creek-san-andreas-fault",
+   "slug": "CA-wallace-creek-san-andreas-fault",
+   "name": "San Andreas Fault at Wallace Creek (Carrizo Plain)",
+   "town": "",
+   "state": "CA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CA-wallace-creek-san-andreas-fault.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14574,8 +14634,8 @@
   }
  ],
  "counts": {
-  "items": 1214,
+  "items": 1219,
   "dated": 775,
-  "unrecorded": 439
+  "unrecorded": 444
  }
 }

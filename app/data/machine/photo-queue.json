@@ -2572,12 +2572,42 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-CA-amboy-crater-mojave",
+   "Slug": "CA-amboy-crater-mojave",
+   "Entry": "Amboy Crater National Natural Landmark",
+   "Town": "Amboy",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-amboy-crater-mojave",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-CA-bodie",
    "Slug": "CA-bodie",
    "Entry": "Bodie, the town the mines emptied and the state chose not to restore",
    "Town": "Bodie",
    "State": "California",
    "Entry URL": "https://onoldground.com/sites/CA-bodie",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CA-cabrillo-national-monument-point-loma",
+   "Slug": "CA-cabrillo-national-monument-point-loma",
+   "Entry": "Cabrillo National Monument and Old Point Loma Lighthouse",
+   "Town": "San Diego",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-cabrillo-national-monument-point-loma",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -2599,6 +2629,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CA-devils-postpile-columnar-basalt",
+   "Slug": "CA-devils-postpile-columnar-basalt",
+   "Entry": "Devils Postpile National Monument",
+   "Town": "Mammoth Lakes",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-devils-postpile-columnar-basalt",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -2947,6 +2992,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-CA-racetrack-playa-death-valley",
+   "Slug": "CA-racetrack-playa-death-valley",
+   "Entry": "Racetrack Playa (The Sailing Stones)",
+   "Town": "",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-racetrack-playa-death-valley",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-CA-richmond-wartime-workers",
    "Slug": "CA-richmond-wartime-workers",
    "Entry": "Richmond wartime workers: the clerk outside the familiar picture",
@@ -2989,6 +3049,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CA-wallace-creek-san-andreas-fault",
+   "Slug": "CA-wallace-creek-san-andreas-fault",
+   "Entry": "San Andreas Fault at Wallace Creek (Carrizo Plain)",
+   "Town": "",
+   "State": "California",
+   "Entry URL": "https://onoldground.com/sites/CA-wallace-creek-san-andreas-fault",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -18158,6 +18233,6 @@
   }
  ],
  "counts": {
-  "items": 1210
+  "items": 1215
  }
 }
