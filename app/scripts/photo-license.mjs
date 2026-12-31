@@ -3,6 +3,15 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["IL-old-state-capitol-springfield", [
+    "https://www.loc.gov/pictures/item/2011633468/", noKnown,
+  ]],
+  ["IL-north-alton-confederate-cemetery-prison", [
+    "https://www.loc.gov/pictures/item/il0916/", federal,
+  ]],
+  ["IL-fort-de-chartres-french-colonial-illinois", [
+    "https://www.loc.gov/pictures/item/il0210/", federal,
+  ]],
   ["IN-columbus-first-christian-church-saarinen", [
     "https://www.loc.gov/item/2016631800/", noKnown,
   ]],

@@ -6007,6 +6007,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-IL-fort-de-chartres-french-colonial-illinois",
+   "Slug": "IL-fort-de-chartres-french-colonial-illinois",
+   "Entry": "Fort de Chartres State Historic Site",
+   "Town": "Prairie du Rocher",
+   "State": "Illinois",
+   "Entry URL": "https://onoldground.com/sites/IL-fort-de-chartres-french-colonial-illinois",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-IL-galena-lead-mining-district-dowling-house",
    "Slug": "IL-galena-lead-mining-district-dowling-house",
    "Entry": "Galena lead-mining district and the Dowling House — the 1826 stone trading post in the town lead built",
@@ -6172,12 +6187,42 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-IL-north-alton-confederate-cemetery-prison",
+   "Slug": "IL-north-alton-confederate-cemetery-prison",
+   "Entry": "North Alton Confederate Cemetery and Alton Military Prison Ground",
+   "Town": "Alton",
+   "State": "Illinois",
+   "Entry URL": "https://onoldground.com/sites/IL-north-alton-confederate-cemetery-prison",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-IL-old-joliet-prison",
    "Slug": "IL-old-joliet-prison",
    "Entry": "Old Joliet Prison — the Illinois State Penitentiary at Joliet, 1858–2002",
    "Town": "Joliet",
    "State": "Illinois",
    "Entry URL": "https://onoldground.com/sites/IL-old-joliet-prison",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-IL-old-state-capitol-springfield",
+   "Slug": "IL-old-state-capitol-springfield",
+   "Entry": "Old State Capitol State Historic Site",
+   "Town": "Springfield",
+   "State": "Illinois",
+   "Entry URL": "https://onoldground.com/sites/IL-old-state-capitol-springfield",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -6244,6 +6289,21 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-IL-trail-of-tears-state-forest-hamburg-hill",
+   "Slug": "IL-trail-of-tears-state-forest-hamburg-hill",
+   "Entry": "Trail of Tears State Forest and Hamburg Hill",
+   "Town": "Jonesboro",
+   "State": "Illinois",
+   "Entry URL": "https://onoldground.com/sites/IL-trail-of-tears-state-forest-hamburg-hill",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -19118,6 +19178,6 @@
   }
  ],
  "counts": {
-  "items": 1274
+  "items": 1278
  }
 }
