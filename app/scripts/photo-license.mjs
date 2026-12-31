@@ -3,6 +3,9 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["ID-palouse-loess-and-moscow-university-of-idaho", [
+    "https://www.loc.gov/pictures/item/2023698438/", noKnown,
+  ]],
   ["KY-old-state-capitol-frankfort", [
     "https://www.loc.gov/pictures/item/ky0124/", federal,
   ]],

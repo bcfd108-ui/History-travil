@@ -1,6 +1,6 @@
 {
- "commit": "24c3c1f568b80919532e41d59113c8b3b5a1e359",
- "catalogCount": 1308,
+ "commit": "2a64024de5d04c44d2e9495725bd75b91327d337",
+ "catalogCount": 1311,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -67773,6 +67773,153 @@
      {
       "key": "Public anchor",
       "value": "Cumberland Falls State Resort Park, McCreary and Whitley counties, Kentucky"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "slug": "ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "title": "Clearwater Battlefield — Nez Perce National Historical Park",
+   "town": "Stites",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Clearwater Battlefield — Nez Perce National Historical Park",
+   "stableName": "Clearwater Battlefield — Nez Perce National Historical Park",
+   "address": "",
+   "locator": {
+    "stableName": "Clearwater Battlefield — Nez Perce National Historical Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Stites"
+     },
+     {
+      "key": "Historic location",
+      "value": "Stites, Idaho County, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Clearwater Battlefield NPS interpretive turnout on State Highway 13 south of Stites; view only from the lawful public pullout, battlefield land across the river is private"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-dworshak-dam-and-fish-hatchery-orofino",
+   "slug": "ID-dworshak-dam-and-fish-hatchery-orofino",
+   "title": "Dworshak Dam and National Fish Hatchery Complex",
+   "town": "Orofino",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Dworshak Dam and National Fish Hatchery Complex",
+   "stableName": "Dworshak Dam and National Fish Hatchery Complex",
+   "address": "",
+   "locator": {
+    "stableName": "Dworshak Dam and National Fish Hatchery Complex",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Orofino"
+     },
+     {
+      "key": "Historic location",
+      "value": "Ahsahka and Orofino, Clearwater County, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Authorized Dworshak Dam visitor-center and National Fish Hatchery visitor areas only; confirm current operator hours and closures, no unrestricted dam access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-palouse-loess-and-moscow-university-of-idaho",
+   "slug": "ID-palouse-loess-and-moscow-university-of-idaho",
+   "title": "Palouse Loess Hills and University of Idaho Administration Building",
+   "town": "Moscow",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Palouse Loess Hills and University of Idaho Administration Building",
+   "stableName": "Palouse Loess Hills and University of Idaho Administration Building",
+   "address": "",
+   "locator": {
+    "stableName": "Palouse Loess Hills and University of Idaho Administration Building",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Moscow"
+     },
+     {
+      "key": "Historic location",
+      "value": "Moscow, Latah County, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "University of Idaho Administration Building exterior and authorized public campus grounds, Moscow, and lawful public scenic pullouts only; respect private farmland, students and active classes"
      },
      {
       "key": "Visitor boundary",

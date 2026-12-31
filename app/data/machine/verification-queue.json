@@ -2357,6 +2357,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "slug": "ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "name": "Clearwater Battlefield — Nez Perce National Historical Park",
+   "town": "Stites",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-clearwater-battlefield-1877-nez-perce-nhp.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-cottonwood-air-force-station",
    "slug": "ID-cottonwood-air-force-station",
    "name": "Cottonwood Air Force Station and the people who watched the sky",
@@ -2413,6 +2425,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-ID-diamond-gulch-murphy.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-dworshak-dam-and-fish-hatchery-orofino",
+   "slug": "ID-dworshak-dam-and-fish-hatchery-orofino",
+   "name": "Dworshak Dam and National Fish Hatchery Complex",
+   "town": "Orofino",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-dworshak-dam-and-fish-hatchery-orofino.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2509,6 +2533,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-ID-new-meadows-depot.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-palouse-loess-and-moscow-university-of-idaho",
+   "slug": "ID-palouse-loess-and-moscow-university-of-idaho",
+   "name": "Palouse Loess Hills and University of Idaho Administration Building",
+   "town": "Moscow",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-palouse-loess-and-moscow-university-of-idaho.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15702,8 +15738,8 @@
   }
  ],
  "counts": {
-  "items": 1308,
+  "items": 1311,
   "dated": 775,
-  "unrecorded": 533
+  "unrecorded": 536
  }
 }

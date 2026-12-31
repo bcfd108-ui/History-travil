@@ -4822,6 +4822,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "Slug": "ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "Entry": "Clearwater Battlefield — Nez Perce National Historical Park",
+   "Town": "Stites",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-ID-cottonwood-air-force-station",
    "Slug": "ID-cottonwood-air-force-station",
    "Entry": "Cottonwood Air Force Station and the people who watched the sky",
@@ -4924,6 +4939,21 @@
    "Coverage": "none",
    "Eligibility": "PUBLIC GROUND",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ID-dworshak-dam-and-fish-hatchery-orofino",
+   "Slug": "ID-dworshak-dam-and-fish-hatchery-orofino",
+   "Entry": "Dworshak Dam and National Fish Hatchery Complex",
+   "Town": "Orofino",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-dworshak-dam-and-fish-hatchery-orofino",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -5689,6 +5719,21 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ID-palouse-loess-and-moscow-university-of-idaho",
+   "Slug": "ID-palouse-loess-and-moscow-university-of-idaho",
+   "Entry": "Palouse Loess Hills and University of Idaho Administration Building",
+   "Town": "Moscow",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-palouse-loess-and-moscow-university-of-idaho",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -19568,6 +19613,6 @@
   }
  ],
  "counts": {
-  "items": 1304
+  "items": 1307
  }
 }
