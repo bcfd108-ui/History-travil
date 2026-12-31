@@ -1,5 +1,5 @@
 # Florissant Big Stump: The Tree That Stayed in Colorado
-Florissant Fossil Beds National Monument | Florissant, Teller County, Colorado | Private Part 2 draft
+Florissant Fossil Beds National Monument | Florissant, Teller County, Colorado
 
 ## 1. Place and identification
 

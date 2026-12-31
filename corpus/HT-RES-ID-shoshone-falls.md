@@ -1,5 +1,5 @@
 # Shoshone Falls: A Waterfall With More Than One Waterline
-Twin Falls County, Idaho | Snake River geology and public park | Private rebuilt draft
+Twin Falls County, Idaho | Snake River geology and public park
 
 ## 1. Place and identification
 

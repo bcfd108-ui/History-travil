@@ -1,5 +1,5 @@
 # Miners Castle: The Turret That Fell
-Alger County, Michigan | Pictured Rocks National Lakeshore | Private rebuilt draft
+Alger County, Michigan | Pictured Rocks National Lakeshore
 
 ## 1. Place and identification
 

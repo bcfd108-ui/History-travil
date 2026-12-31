@@ -1,5 +1,5 @@
 # Painted Hills Overlook: A Hillside Made of Old Ground
-John Day Fossil Beds National Monument | Mitchell vicinity, Wheeler County, Oregon | Private rebuilt draft
+John Day Fossil Beds National Monument | Mitchell vicinity, Wheeler County, Oregon
 
 ## 1. Place and identification
 

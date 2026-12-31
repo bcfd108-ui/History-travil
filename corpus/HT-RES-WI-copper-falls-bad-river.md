@@ -1,5 +1,5 @@
 # Copper Falls: Where the Bad River Cuts Through Lava
-Copper Falls State Park | Mellen vicinity, Ashland County, Wisconsin | Private geology dossier
+Copper Falls State Park | Mellen vicinity, Ashland County, Wisconsin
 
 ## 1. Place and identification
 

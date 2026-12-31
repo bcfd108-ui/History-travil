@@ -1,5 +1,5 @@
 # Rock City: Kansas Boulders That Formed in Place
-Rock City Park | Minneapolis vicinity, Ottawa County, Kansas | Private geology dossier
+Rock City Park | Minneapolis vicinity, Ottawa County, Kansas
 
 ## 1. Place and identification
 
@@ -48,7 +48,7 @@ Earlier view: *City of Rocks. Minneapolis, Kansas*, postcard cataloged 1922, FHS
 
 ## 8. Evidence and limits
 
-The 1939 statement gives an account of an unsuccessful state proposal, not a deed abstract. Exact ownership transfers and the date the current visitor building opened were not established. The geologic age describes the sandstone setting, not a date for when every individual concretion was cemented or exposed. Visitor surfaces, staffing and posted instructions can change. None of the historical photographs or the draft’s coordinate establishes such current conditions. [1–8]
+The 1939 statement gives an account of an unsuccessful state proposal, not a deed abstract. Exact ownership transfers and the date the current visitor building opened were not established. The geologic age describes the sandstone setting, not a date for when every individual concretion was cemented or exposed. Visitor surfaces, staffing and posted instructions can change. None of the historical photographs or the coordinate recorded here establishes such current conditions. [1–8]
 
 ## 9. Sources
 
