@@ -14646,7 +14646,7 @@
   {
    "id": "lq_1bf239de2fe5a2c6",
    "projectedSlug": "tn-graceland",
-   "targetSlug": null,
+   "targetSlug": "TN-graceland-memphis",
    "name": "Graceland",
    "town": "Memphis",
    "county": "",
@@ -14662,8 +14662,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -14871,7 +14871,7 @@
   {
    "id": "lq_3df791cda5a1d556",
    "projectedSlug": "tn-national-civil-rights-museum-at-the-lorraine-motel",
-   "targetSlug": null,
+   "targetSlug": "TN-lorraine-motel-national-civil-rights-museum",
    "name": "National Civil Rights Museum at the Lorraine Motel",
    "town": "Memphis",
    "county": "",
@@ -14887,14 +14887,14 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
    "id": "lq_4c87d51b77c75266",
    "projectedSlug": "tn-slave-haven-underground-railroad-museum-burkle-estate",
-   "targetSlug": null,
+   "targetSlug": "TN-burkle-estate-slave-haven",
    "name": "Slave Haven Underground Railroad Museum (Burkle Estate)",
    "town": "Memphis",
    "county": "",
@@ -14910,8 +14910,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -15487,7 +15487,7 @@
   {
    "id": "lq_adc7ff5cbe5e628f",
    "projectedSlug": "tn-sun-studio-memphis-recording-service",
-   "targetSlug": null,
+   "targetSlug": "TN-sun-studio-memphis",
    "name": "Sun Studio (Memphis Recording Service)",
    "town": "Memphis",
    "county": "",
@@ -15503,8 +15503,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -15602,7 +15602,7 @@
   {
    "id": "lq_c7fb663407384b86",
    "projectedSlug": "tn-beale-street-historic-district",
-   "targetSlug": null,
+   "targetSlug": "TN-beale-street-historic-district",
    "name": "Beale Street Historic District",
    "town": "Memphis",
    "county": "Shelby",
@@ -15618,8 +15618,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 68,
-   "queued": 6912
+   "published": 73,
+   "queued": 6907
   },
   "byState": {
    "AK": 121,
