@@ -1,6 +1,6 @@
 {
- "commit": "553034072bf6d45f0fca6cb3c4e17efc563763f5",
- "catalogCount": 1214,
+ "commit": "12dd83accd51ef036f0711e961022c5b1043ec86",
+ "catalogCount": 1219,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -9026,6 +9026,55 @@
    }
   },
   {
+   "id": "HT-CA-amboy-crater-mojave",
+   "slug": "CA-amboy-crater-mojave",
+   "title": "Amboy Crater National Natural Landmark",
+   "town": "Amboy",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Amboy Crater National Natural Landmark",
+   "stableName": "Amboy Crater National Natural Landmark",
+   "address": "",
+   "locator": {
+    "stableName": "Amboy Crater National Natural Landmark",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Amboy"
+     },
+     {
+      "key": "Historic location",
+      "value": "Near Amboy (Historic Route 66), San Bernardino County, California"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Amboy Crater National Natural Landmark, off Historic Route 66 west of Amboy: Bureau of Land Management public trailhead, marked trail and accessible ramada overlook. Follow extreme-heat advisories, carry adequate water and respect closures"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-bodie",
    "slug": "CA-bodie",
    "title": "Bodie, the town the mines emptied and the state chose not to restore",
@@ -9091,6 +9140,55 @@
    }
   },
   {
+   "id": "HT-CA-cabrillo-national-monument-point-loma",
+   "slug": "CA-cabrillo-national-monument-point-loma",
+   "title": "Cabrillo National Monument and Old Point Loma Lighthouse",
+   "town": "San Diego",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cabrillo National Monument and Old Point Loma Lighthouse",
+   "stableName": "Cabrillo National Monument and Old Point Loma Lighthouse",
+   "address": "",
+   "locator": {
+    "stableName": "Cabrillo National Monument and Old Point Loma Lighthouse",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "San Diego"
+     },
+     {
+      "key": "Historic location",
+      "value": "San Diego (Point Loma), San Diego County, California"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cabrillo National Monument, southern Point Loma peninsula, San Diego: National Park Service public grounds, visitor center, designated coastal overlooks and Old Point Loma Lighthouse where open. Do not assume visitor access to the lower active light station"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-coloma-gold-rush-public-history",
    "slug": "CA-coloma-gold-rush-public-history",
    "title": "Coloma: a discovery record is not the whole history",
@@ -9119,6 +9217,55 @@
      {
       "key": "Governing CFR/spec",
       "value": "Order 690-040-2023; printed authority California Public Resources Code §§5003, 5008 and California Code of Regulations Title 14 §§4326, 4358. No federal CFR claimed."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-devils-postpile-columnar-basalt",
+   "slug": "CA-devils-postpile-columnar-basalt",
+   "title": "Devils Postpile National Monument",
+   "town": "Mammoth Lakes",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Devils Postpile National Monument",
+   "stableName": "Devils Postpile National Monument",
+   "address": "",
+   "locator": {
+    "stableName": "Devils Postpile National Monument",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mammoth Lakes"
+     },
+     {
+      "key": "Historic location",
+      "value": "Mammoth Lakes vicinity, Madera County, California (Sierra Nevada)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Devils Postpile National Monument Ranger Station and Postpile Trailhead via seasonal Reds Meadow Road or shuttle from Mammoth Mountain Main Lodge. Public summer-season National Park Service trails only; check current seasonal road and shuttle availability"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -10265,6 +10412,55 @@
    }
   },
   {
+   "id": "HT-CA-racetrack-playa-death-valley",
+   "slug": "CA-racetrack-playa-death-valley",
+   "title": "Racetrack Playa (The Sailing Stones)",
+   "town": "",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Racetrack Playa (The Sailing Stones)",
+   "stableName": "Racetrack Playa (The Sailing Stones)",
+   "address": "",
+   "locator": {
+    "stableName": "Racetrack Playa (The Sailing Stones)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": ""
+     },
+     {
+      "key": "Historic location",
+      "value": "Death Valley National Park, Inyo County, California"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Racetrack Playa shoreline and Grandstand overlook, Racetrack Valley Road, Death Valley National Park: public National Park Service backcountry site when accessible. Follow current road restrictions; high clearance recommended, no off-road driving and no walking on wet playa mud"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CA-richmond-wartime-workers",
    "slug": "CA-richmond-wartime-workers",
    "title": "Richmond wartime workers: the clerk outside the familiar picture",
@@ -10427,6 +10623,55 @@
      {
       "key": "Archive repository",
       "value": "Archives & Special Collections of California State University, Monterey Bay The museum locator is independent of historical workplace and household evidence. No private addresses, farm access, camp routes or operational-road instructions are supplied. Local draft only."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CA-wallace-creek-san-andreas-fault",
+   "slug": "CA-wallace-creek-san-andreas-fault",
+   "title": "San Andreas Fault at Wallace Creek (Carrizo Plain)",
+   "town": "",
+   "state": "California",
+   "stateCode": "CA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "San Andreas Fault at Wallace Creek (Carrizo Plain)",
+   "stableName": "San Andreas Fault at Wallace Creek (Carrizo Plain)",
+   "address": "",
+   "locator": {
+    "stableName": "San Andreas Fault at Wallace Creek (Carrizo Plain)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": ""
+     },
+     {
+      "key": "Historic location",
+      "value": "Carrizo Plain National Monument, San Luis Obispo County, California"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Wallace Creek Interpretive Trail, Carrizo Plain National Monument off Elkhorn Road, San Luis Obispo County: designated public Bureau of Land Management interpretive trail and trailhead. Follow posted conditions"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
