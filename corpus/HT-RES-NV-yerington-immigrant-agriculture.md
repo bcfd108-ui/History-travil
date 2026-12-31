@@ -1,8 +1,8 @@
 # Yerington immigrant agriculture: family work across more than one livelihood
 
-Division NV • OP06 • Local research draft • Checked 19 November 2026
+Division NV • OP06 • Checked 19 November 2026
 
-**Archive-only draft pending current local visitor access verification.** Public museum candidate identified, but its operator's current winter gate was not recovered. No farms, workplaces, utility infrastructure, private homes or community facilities are visitor destinations in this dossier.
+An immigrant agricultural story need not be a straight line from arrival to a successful farm. A public museum candidate is identified, but its operator's current winter access could not be verified. No farms, workplaces, utility infrastructure, private homes or community facilities are visitor destinations in this dossier.
 
 ## 1. Trip gate
 
@@ -42,7 +42,7 @@ This bounded dossier also does not equate immigrant settlement with empty land. 
 - **Unverified:** a current immigrant-agriculture exhibit, a Fabri/Aiazzi object in the collection, original household survival, or publicly retrievable farm ledgers.
 - **Excluded:** active or former farm grounds, barns, worker housing, private community halls, waterworks, ditches and utility rights-of-way.
 
-The surviving evidence in this draft is documentary. It supports interpretation, not a claim that every historical setting survives or can be visited.
+The surviving evidence is documentary. It supports interpretation, not a claim that every historical setting survives or can be visited.
 
 ## 5. Trip-shaped stop progression
 
@@ -84,7 +84,7 @@ Potential institutional question, not asked: “Does the public collection hold 
 
 **Answer:**
 
-Do not turn the uncertain dates into find keys. If the museum cannot provide relevant public evidence, retain the remote version and the explicit gap. No family member or working farmer needs to be approached to complete this draft.
+Do not turn the uncertain dates into find keys. If the museum cannot provide relevant public evidence, retain the remote version and the explicit gap. No family member or working farmer needs to be approached.
 
 ## 9. Source list
 

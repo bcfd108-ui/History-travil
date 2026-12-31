@@ -1,5 +1,5 @@
 # Cedar Sink: A Stream with the Roof Taken Off
-Mammoth Cave National Park | Brownsville vicinity, Edmonson County, Kentucky | Private Part 2 draft
+Mammoth Cave National Park | Brownsville vicinity, Edmonson County, Kentucky
 
 ## 1. Place and identification
 

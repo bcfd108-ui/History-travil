@@ -1,11 +1,12 @@
-**1. Trip gate — Archive-only reflection. The operator describes a memorial but establishes neither a staffed winter interior nor a separate, verified public approach away from burial ground. Read remotely in all weather. [1]**
+**1. Trip gate — Reflection ground, read remotely. The operator describes a memorial but establishes neither a staffed winter interior nor a separate, verified public approach away from burial ground. Read remotely in all weather. [1]**
 
 # HT-RES-UT-mountain-meadows-reflection — Who carries the names?
-Division UT OP03 • Local research draft • Checked November 19, 2026 UTC • ARCHIVE-ONLY / REFLECTION ONLY
 
-**Archive-only in this draft. No physical stop, public entrance or winter itinerary is activated.** The Church's inspected regional visitor page describes public memorial interpretation at Mountain Meadows, including self-guided signs. It does not establish a separate cultural interpretation entrance away from burial ground, a current winter opening calendar, maintained winter approaches or a staffed indoor interpretation venue. Its accessibility description is qualified rather than an assurance of an accessible winter visit. [1]
+Division UT OP03 • Checked November 19, 2026 UTC • ARCHIVE-ONLY / REFLECTION ONLY
 
-This is not a claim that the historical site is closed. It is a narrower finding: the safe distinction required for this assignment has not been established. General public visitation language is insufficient to turn sensitive ground into a travel stop. The Foundation's goal of public access and the Church's 2007 maintenance commitment are not present-day door or road checks. [2–3]
+Begin with **Ron Wright's own published recollection**, not with a diagram of the violence. **No physical stop, public entrance or winter itinerary is offered.** The Church's inspected regional visitor page describes public memorial interpretation at Mountain Meadows, including self-guided signs. It does not establish a separate cultural interpretation entrance away from burial ground, a current winter opening calendar, maintained winter approaches or a staffed indoor interpretation venue. Its accessibility description is qualified rather than an assurance of an accessible winter visit. [1]
+
+This is not a claim that the historical site is closed. It is a narrower finding: a separate, verified public approach away from burial ground has not been established. General public visitation language is insufficient to turn sensitive ground into a travel stop. The Foundation's goal of public access and the Church's 2007 maintenance commitment are not present-day door or road checks. [2–3]
 
 Read the linked public material remotely or in an already independently lawful reading space. No new venue is implied. No directions, map pins, burial coordinates, road sequence, memorial station sequence or live-camera view is supplied. A current website is not current snow, ice, accessibility or gate evidence.
 
@@ -56,7 +57,7 @@ That last moment is the landing. No quiz, score, scavenger key, reenactment, pho
 - **A concrete transcription/display problem:** the Foundation's newer victims page labels Alexander Fancher's entry “Lives Lost: 11,” but lists nine names and two survivors. Its earlier losses compilation explicitly distinguishes 11 family members, nine killed, two survivors. This is flagged, not silently corrected in the source. No total is recalculated from the inconsistent page. [7–8]
 - **Apology terminology:** Eyring's text says regret; Ravitz reports that Church historian Richard Turley understood it as an apology and that some descendants did not hear the direct apology they wanted. No blanket claim of reconciliation or unanimous satisfaction is made. [3,6]
 - **Paiute voice:** institutional acknowledgment of misassigned blame is not a Paiute-authored account. Ravitz also quotes **Lora Tom**, identified as a Paiute representative, describing the harm of inherited blame and the failure to seek Paiute accounts. That is a named published voice mediated by a reporter, not an inspected Tribal-authored statement; that gap stays explicit. Do not convert the Church's characterization into a consensus on participation.
-- **Present access:** no winter calendar or separate non-burial public cultural entrance verified. Archive-only remains the release gate.
+- **Present access:** no winter calendar or separate non-burial public cultural entrance verified. This entry remains archive-only.
 - No current board appointment, full genealogy, deposition authenticity, current signage wording or exhibit installation is independently certified by this dossier.
 
 Age thresholds also differ. The Church’s published account says the seventeen surviving children were six and younger. The Foundation says seven and younger. The state archive describes those killed as over seven and identifies seventeen young survivors. These summaries do not establish each child’s age. [10,12,13]
