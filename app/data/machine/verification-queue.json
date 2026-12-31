@@ -1589,6 +1589,54 @@
    "attempts": []
   },
   {
+   "id": "vq_DE-barratts-chapel-frederica",
+   "slug": "DE-barratts-chapel-frederica",
+   "name": "Barratt's Chapel (Frederica)",
+   "town": "Frederica (vicinity)",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-barratts-chapel-frederica.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-brandywine-valley-woodlawn-first-state-nhp",
+   "slug": "DE-brandywine-valley-woodlawn-first-state-nhp",
+   "name": "Brandywine Valley / Woodlawn Tract (First State National Historical Park)",
+   "town": "Wilmington / Beaver Valley",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-brandywine-valley-woodlawn-first-state-nhp.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-coochs-bridge-1777-battlefield-newark",
+   "slug": "DE-coochs-bridge-1777-battlefield-newark",
+   "name": "Cooch's Bridge Historic Site (1777 Battle of Cooch's Bridge)",
+   "town": "Newark (vicinity)",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-coochs-bridge-1777-battlefield-newark.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-dover-green-old-state-house",
+   "slug": "DE-dover-green-old-state-house",
+   "name": "The Dover Green & Old State House (First State NHP)",
+   "town": "Dover",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-dover-green-old-state-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_DE-eleutherian-mills",
    "slug": "DE-eleutherian-mills",
    "name": "Eleutherian Mills, the du Pont black powder works on Brandywine Creek",
@@ -1597,6 +1645,90 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-DE-eleutherian-mills.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-fort-christina-new-sweden-wilmington",
+   "slug": "DE-fort-christina-new-sweden-wilmington",
+   "name": "Fort Christina National Historic Landmark (New Sweden, 1638)",
+   "town": "Wilmington",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-fort-christina-new-sweden-wilmington.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-fort-delaware-pea-patch-island-reflection",
+   "slug": "DE-fort-delaware-pea-patch-island-reflection",
+   "name": "Fort Delaware State Park (Pea Patch Island Civil War POW Camp)",
+   "town": "Delaware City",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-fort-delaware-pea-patch-island-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-historic-odessa-corbit-sharp-house",
+   "slug": "DE-historic-odessa-corbit-sharp-house",
+   "name": "Historic Odessa (Corbit-Sharp House & Cantwell's Bridge)",
+   "town": "Odessa",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-historic-odessa-corbit-sharp-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-john-dickinson-plantation-dover",
+   "slug": "DE-john-dickinson-plantation-dover",
+   "name": "John Dickinson Plantation (Poplar Hall)",
+   "town": "Dover",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-john-dickinson-plantation-dover.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-old-swedes-church-wilmington",
+   "slug": "DE-old-swedes-church-wilmington",
+   "name": "Old Swedes Historic Site (Holy Trinity Church, 1698)",
+   "town": "Wilmington",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-old-swedes-church-wilmington.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-thomas-garrett-underground-railroad-wilmington",
+   "slug": "DE-thomas-garrett-underground-railroad-wilmington",
+   "name": "Thomas Garrett & Harriet Tubman Underground Railroad Ground (Wilmington)",
+   "town": "Wilmington",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-thomas-garrett-underground-railroad-wilmington.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_DE-wilmington-1968-occupation-civil-rights",
+   "slug": "DE-wilmington-1968-occupation-civil-rights",
+   "name": "1968 Wilmington National Guard Occupation Ground (West Center City, Eastside & Rodney Square)",
+   "town": "Wilmington",
+   "state": "DE",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-DE-wilmington-1968-occupation-civil-rights.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15018,8 +15150,8 @@
   }
  ],
  "counts": {
-  "items": 1251,
+  "items": 1262,
   "dated": 775,
-  "unrecorded": 476
+  "unrecorded": 487
  }
 }

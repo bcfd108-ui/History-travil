@@ -3,6 +3,27 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["DE-barratts-chapel-frederica", [
+    "https://www.loc.gov/resource/hhh.de0018.photos/?sp=1", federal,
+  ]],
+  ["DE-dover-green-old-state-house", [
+    "https://www.loc.gov/item/de0223/", federal,
+  ]],
+  ["DE-historic-odessa-corbit-sharp-house", [
+    "https://www.loc.gov/pictures/item/de0123.photos.031827p/", federal,
+  ]],
+  ["DE-wilmington-1968-occupation-civil-rights", [
+    "https://www.loc.gov/pictures/item/de0237.photos.215237p/", federal,
+  ]],
+  ["DE-thomas-garrett-underground-railroad-wilmington", [
+    "https://www.loc.gov/pictures/item/de0251/", federal,
+  ]],
+  ["DE-coochs-bridge-1777-battlefield-newark", [
+    "https://www.loc.gov/pictures/item/de0050.photos.031381p/", federal,
+  ]],
+  ["DE-fort-delaware-pea-patch-island-reflection", [
+    "https://www.loc.gov/pictures/item/de0497.photos.384065p/", federal,
+  ]],
   ["GA-atlanta-1906-race-massacre-reflection", [
     "https://www.loc.gov/pictures/item/93504999/", "No known restrictions on publication. No renewal in Copyright office.",
   ]],
