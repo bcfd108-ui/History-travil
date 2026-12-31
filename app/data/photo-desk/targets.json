@@ -1,6 +1,6 @@
 {
- "commit": "88f1fb649f64f283ec1d58f38b75883b306638db",
- "catalogCount": 1153,
+ "commit": "0f01f02d3f2d7acef4a8b945a9950618cfa1d26f",
+ "catalogCount": 1177,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -2722,6 +2722,153 @@
    }
   },
   {
+   "id": "HT-AZ-arizona-biltmore-phoenix",
+   "slug": "AZ-arizona-biltmore-phoenix",
+   "title": "Arizona Biltmore",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Arizona Biltmore",
+   "stableName": "Arizona Biltmore",
+   "address": "",
+   "locator": {
+    "stableName": "Arizona Biltmore",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "2400 East Missouri Avenue, Phoenix, AZ 85016 — Arizona Biltmore main resort lobby, historic gardens, and scheduled history tours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-arizona-state-capitol-museum",
+   "slug": "AZ-arizona-state-capitol-museum",
+   "title": "Arizona State Capitol Museum",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Arizona State Capitol Museum",
+   "stableName": "Arizona State Capitol Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Arizona State Capitol Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1700 West Washington Street, Phoenix, AZ 85007 — Arizona Capitol Museum (open Monday–Friday 9 a.m.–4 p.m., Saturday 10 a.m.–2 p.m.) and public capitol grounds"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-bisbee-historic-district-lavender-pit",
+   "slug": "AZ-bisbee-historic-district-lavender-pit",
+   "title": "Bisbee Historic District, Copper Queen Mine & Lavender Pit",
+   "town": "Bisbee",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Bisbee Historic District, Copper Queen Mine & Lavender Pit",
+   "stableName": "Bisbee Historic District, Copper Queen Mine & Lavender Pit",
+   "address": "",
+   "locator": {
+    "stableName": "Bisbee Historic District, Copper Queen Mine & Lavender Pit",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bisbee"
+     },
+     {
+      "key": "Historic location",
+      "value": "Bisbee, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old Bisbee Historic District (Main Street & Brewery Gulch), Queen Mine Tour (478 North Dart Road), and the public Lavender Pit Overlook pullout along U.S. Route 80, Bisbee, AZ 85603 — All lawful public streets, city-operated underground mine tour, and highway overlook. Never cross perimeter fencing around the Lavender Pit rim"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-bisbee-deportation-reflection",
    "slug": "AZ-bisbee-deportation-reflection",
    "title": "Bisbee: expulsion, a suitcase, and the right to belong",
@@ -2767,6 +2914,153 @@
    }
   },
   {
+   "id": "HT-AZ-boothill-graveyard-tombstone",
+   "slug": "AZ-boothill-graveyard-tombstone",
+   "title": "Boothill Graveyard (Tombstone)",
+   "town": "Tombstone",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Boothill Graveyard (Tombstone)",
+   "stableName": "Boothill Graveyard (Tombstone)",
+   "address": "",
+   "locator": {
+    "stableName": "Boothill Graveyard (Tombstone)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tombstone"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tombstone, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "408 Arizona State Route 80 (North Highway 80), Tombstone, AZ 85638 — Historic municipal cemetery open daily for respectful self-guided walking along marked gravel paths"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-cathedral-rock-sedona",
+   "slug": "AZ-cathedral-rock-sedona",
+   "title": "Cathedral Rock Spires (Sedona Red Rocks)",
+   "town": "Sedona",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cathedral Rock Spires (Sedona Red Rocks)",
+   "stableName": "Cathedral Rock Spires (Sedona Red Rocks)",
+   "address": "",
+   "locator": {
+    "stableName": "Cathedral Rock Spires (Sedona Red Rocks)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Sedona"
+     },
+     {
+      "key": "Historic location",
+      "value": "Sedona, Arizona (Coconino National Forest — Central/Northern Arizona Geology)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cathedral Rock Trailhead (Trail No. 170) and Crescent Moon Picnic Site, Coconino National Forest, Sedona, AZ 86336 — U.S. Forest Service public trail and scenic viewing grounds (check Coconino National Forest shuttle/parking advisories before visiting)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-chiricahua-wonderland-of-rocks",
+   "slug": "AZ-chiricahua-wonderland-of-rocks",
+   "title": "Chiricahua National Park (\"Wonderland of Rocks\" — Rhyolite Pinnacles & Balanced Rocks)",
+   "town": "Willcox",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Chiricahua National Park (\"Wonderland of Rocks\" — Rhyolite Pinnacles & Balanced Rocks)",
+   "stableName": "Chiricahua National Park (\"Wonderland of Rocks\" — Rhyolite Pinnacles & Balanced Rocks)",
+   "address": "",
+   "locator": {
+    "stableName": "Chiricahua National Park (\"Wonderland of Rocks\" — Rhyolite Pinnacles & Balanced Rocks)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Willcox (Chiricahua Mountains)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Willcox (Chiricahua Mountains), Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "12856 East Rhyolite Creek Road, Willcox, AZ 85643 — Chiricahua National Park Visitor Center, Bonita Canyon Scenic Drive, Massai Point overlook, and public hiking trails including the Ed Riggs Trail and Heart of Rocks loop"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-clifton-morenci-worker-households",
    "slug": "AZ-clifton-morenci-worker-households",
    "title": "Clifton–Morenci: the household was part of the story",
@@ -2794,6 +3088,55 @@
     "extra": [
      {
       "key": "CFR/spec",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-tumamoc-hill-desert-laboratory",
+   "slug": "AZ-tumamoc-hill-desert-laboratory",
+   "title": "Desert Laboratory on Tumamoc Hill (Chemamagi Du'ag)",
+   "town": "Tucson",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Desert Laboratory on Tumamoc Hill (Chemamagi Du'ag)",
+   "stableName": "Desert Laboratory on Tumamoc Hill (Chemamagi Du'ag)",
+   "address": "",
+   "locator": {
+    "stableName": "Desert Laboratory on Tumamoc Hill (Chemamagi Du'ag)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tucson"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tucson, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1675 West Anklam Road, Tucson, AZ 85745 — Public paved walking road up Tumamoc Hill (stay strictly on the paved road; off-trail hiking, pets, and collecting are prohibited to protect active scientific plots and sacred archaeological resources)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
       "value": ""
      }
     ]
@@ -2906,6 +3249,55 @@
    }
   },
   {
+   "id": "HT-AZ-grand-canyon-yavapai-geology-museum",
+   "slug": "AZ-grand-canyon-yavapai-geology-museum",
+   "title": "Grand Canyon South Rim — Yavapai Geology Museum",
+   "town": "Grand Canyon National Park",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Grand Canyon South Rim — Yavapai Geology Museum",
+   "stableName": "Grand Canyon South Rim — Yavapai Geology Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Grand Canyon South Rim — Yavapai Geology Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Grand Canyon Village"
+     },
+     {
+      "key": "Historic location",
+      "value": "Grand Canyon Village, Coconino County, Arizona (Northern Arizona Geology)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Yavapai Geology Museum, Yavapai Point, South Rim, Grand Canyon National Park, AZ 86023 — open daily 8:00 a.m.–6:00 p.m., accessible by public parking, Kaibab Rim (Orange) Route shuttle, or the paved Rim Trail from Mather Point"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-grand-canyon-havasupai-public-history",
    "slug": "AZ-grand-canyon-havasupai-public-history",
    "title": "Havasupai public history: a homeland, not only a view",
@@ -2933,6 +3325,104 @@
     "extra": [
      {
       "key": "Governing CFR/spec",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-heard-museum-phoenix",
+   "slug": "AZ-heard-museum-phoenix",
+   "title": "Heard Museum",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Heard Museum",
+   "stableName": "Heard Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Heard Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "2301 North Central Avenue, Phoenix, AZ 85004 — Heard Museum public campus, courtyards, and galleries"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-heritage-square-rosson-house",
+   "slug": "AZ-heritage-square-rosson-house",
+   "title": "Heritage Square and Rosson House Museum",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Heritage Square and Rosson House Museum",
+   "stableName": "Heritage Square and Rosson House Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Heritage Square and Rosson House Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Heritage Square / Rosson House Museum, 113 North Sixth Street (historic HABS address 139 North Sixth Street, Block 14), Phoenix, AZ 85004 — public heritage plaza, gardens, and guided house museum"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
       "value": ""
      }
     ]
@@ -2999,6 +3489,55 @@
      {
       "key": "Release state",
       "value": "LOCAL RESEARCH DRAFT; worker voice and museum gate supported with stated limitations; chronology, photo, holiday and object gates open. No upload, outreach, publication or route activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-hole-in-the-rock-papago-park",
+   "slug": "AZ-hole-in-the-rock-papago-park",
+   "title": "Hole-in-the-Rock and Papago Park Red Beds",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Hole-in-the-Rock and Papago Park Red Beds",
+   "stableName": "Hole-in-the-Rock and Papago Park Red Beds",
+   "address": "",
+   "locator": {
+    "stableName": "Hole-in-the-Rock and Papago Park Red Beds",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Papago Park / Hole-in-the-Rock Trailhead, 625 North Galvin Parkway, Phoenix, AZ 85008 — public City of Phoenix desert park (east of Galvin Pkwy open 5:00 a.m.–7:00 p.m.; west of Galvin Pkwy sunrise to sunset)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -3596,6 +4135,251 @@
    }
   },
   {
+   "id": "HT-AZ-kartchner-caverns-state-park",
+   "slug": "AZ-kartchner-caverns-state-park",
+   "title": "Kartchner Caverns State Park",
+   "town": "Benson",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Kartchner Caverns State Park",
+   "stableName": "Kartchner Caverns State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Kartchner Caverns State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Benson (Whetstone Mountains)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Benson (Whetstone Mountains), Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "2980 South Highway 90, Benson, AZ 85602 — Kartchner Caverns State Park Discovery Center, surface hiking trails, and reservation-only ranger-guided cave tours (strict no-touch, no-photography-inside-cave conservation rules)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-meteor-crater-barringer",
+   "slug": "AZ-meteor-crater-barringer",
+   "title": "Meteor Crater (Barringer Meteorite Crater)",
+   "town": "Winslow",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Meteor Crater (Barringer Meteorite Crater)",
+   "stableName": "Meteor Crater (Barringer Meteorite Crater)",
+   "address": "",
+   "locator": {
+    "stableName": "Meteor Crater (Barringer Meteorite Crater)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Winslow vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Winslow vicinity, Coconino County, Arizona (Northern Arizona Geology)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Meteor Crater Visitor Center & Rim Overlooks, Meteor Crater Road (off I-40 Exit 233), Winslow, AZ 86047 — ticketed public visitor center and rim observation decks (crater floor is closed to unescorted public access; stay on designated rim decks and guided paths)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-mission-garden-tucson",
+   "slug": "AZ-mission-garden-tucson",
+   "title": "Mission Garden (Tucson's Birthplace)",
+   "town": "Tucson",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mission Garden (Tucson's Birthplace)",
+   "stableName": "Mission Garden (Tucson's Birthplace)",
+   "address": "",
+   "locator": {
+    "stableName": "Mission Garden (Tucson's Birthplace)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tucson"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tucson, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "946 West Mission Lane, Tucson, AZ 85745 — Free public living agricultural museum open Wednesday–Sunday (April–September: 8:00 a.m.–12:00 p.m.; October–March: 8:00 a.m.–2:00 p.m.; closed Mondays, Tuesdays, and major holidays)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-mission-san-xavier-del-bac",
+   "slug": "AZ-mission-san-xavier-del-bac",
+   "title": "Mission San Xavier del Bac",
+   "town": "Tucson",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mission San Xavier del Bac",
+   "stableName": "Mission San Xavier del Bac",
+   "address": "",
+   "locator": {
+    "stableName": "Mission San Xavier del Bac",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tucson (San Xavier District"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tucson (San Xavier District, Tohono O'odham Nation), Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1950 West San Xavier Road, Tucson, AZ 85746 — Active Catholic parish on Tohono O'odham Nation tribal land; church, museum, and mausoleum are open daily 9:00 a.m.–4:00 p.m., gift shop 8:00 a.m.–5:00 p.m.. Visitors must strictly follow Tohono O'odham Nation tribal regulations and active-parish etiquette; never enter closed tribal residential areas or interrupt liturgical services"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-montezuma-well-national-monument",
+   "slug": "AZ-montezuma-well-national-monument",
+   "title": "Montezuma Well (Montezuma Castle National Monument)",
+   "town": "Rimrock / Verde Valley",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Montezuma Well (Montezuma Castle National Monument)",
+   "stableName": "Montezuma Well (Montezuma Castle National Monument)",
+   "address": "",
+   "locator": {
+    "stableName": "Montezuma Well (Montezuma Castle National Monument)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Rimrock / Verde Valley"
+     },
+     {
+      "key": "Historic location",
+      "value": "Rimrock / Verde Valley, Yavapai County, Arizona (Central Arizona Geology & Human History)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Montezuma Well Unit, Montezuma Castle National Monument, 5525 Beaver Creek Road, Rimrock, AZ 86335 (off I-17 Exit 293) — free National Park Service public trail around the rim, outlet, and historic Back Ranch grounds. **Tribal & Sacred Site Notice:** Respect NPS rules and the sacred significance of the Well to local Indigenous peoples; stay strictly on paved trails; no swimming, wading, or disturbing archaeological walls"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-painted-desert-inn",
    "slug": "AZ-painted-desert-inn",
    "title": "Painted Desert Inn, a CCC-built pueblo on the rim of the Painted Desert",
@@ -3697,6 +4481,55 @@
    }
   },
   {
+   "id": "HT-AZ-phoenix-indian-school-reflection",
+   "slug": "AZ-phoenix-indian-school-reflection",
+   "title": "Phoenix Indian School (Steele Indian School Park & Visitor Center)",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Phoenix Indian School (Steele Indian School Park & Visitor Center)",
+   "stableName": "Phoenix Indian School (Steele Indian School Park & Visitor Center)",
+   "address": "",
+   "locator": {
+    "stableName": "Phoenix Indian School (Steele Indian School Park & Visitor Center)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Steele Indian School Park and Phoenix Indian School Visitor Center, 300 East Indian School Road, Phoenix, AZ 85012 — public City of Phoenix park (open 6:00 a.m.–10:00 p.m.) and historic visitor center"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-phoenix-mexican-american-community",
    "slug": "AZ-phoenix-mexican-american-community",
    "title": "Phoenix Mexican American community: a family keeps the city's memory",
@@ -3762,6 +4595,55 @@
    }
   },
   {
+   "id": "HT-AZ-picacho-peak-volcanic-landform",
+   "slug": "AZ-picacho-peak-volcanic-landform",
+   "title": "Picacho Peak (Volcanic Landform & State Park)",
+   "town": "Picacho",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Picacho Peak (Volcanic Landform & State Park)",
+   "stableName": "Picacho Peak (Volcanic Landform & State Park)",
+   "address": "",
+   "locator": {
+    "stableName": "Picacho Peak (Volcanic Landform & State Park)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Picacho (between Tucson and Casa Grande)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Picacho (between Tucson and Casa Grande), Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "15520 Picacho Peak Road, Picacho, AZ 85141 (I-10 Exit 219) — Picacho Peak State Park visitor center, picnic areas, campgrounds, and marked public hiking trails up the volcanic slopes"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-prescott-women-preservation",
    "slug": "AZ-prescott-women-preservation",
    "title": "Prescott women preserving more than buildings",
@@ -3798,6 +4680,104 @@
      {
       "key": "Permanent rule",
       "value": "**a historic road or district pin is not a public entrance.** No historic residence, commercial workspace or cemetery route supplied."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-presidio-san-agustin-del-tucson",
+   "slug": "AZ-presidio-san-agustin-del-tucson",
+   "title": "Presidio San Agustín del Tucsón Museum",
+   "town": "Tucson",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Presidio San Agustín del Tucsón Museum",
+   "stableName": "Presidio San Agustín del Tucsón Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Presidio San Agustín del Tucsón Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tucson"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tucson, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "196 North Court Avenue, Tucson, AZ 85701 — Presidio San Agustín del Tucsón Museum (public museum in the Presidio Historic District) and public city sidewalks along North Court Avenue"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-sedav-vaaki-museum-phoenix",
+   "slug": "AZ-sedav-vaaki-museum-phoenix",
+   "title": "S'edav Va'aki Museum (formerly Pueblo Grande Archaeological Park)",
+   "town": "Phoenix",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "S'edav Va'aki Museum (formerly Pueblo Grande Archaeological Park)",
+   "stableName": "S'edav Va'aki Museum (formerly Pueblo Grande Archaeological Park)",
+   "address": "",
+   "locator": {
+    "stableName": "S'edav Va'aki Museum (formerly Pueblo Grande Archaeological Park)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Phoenix"
+     },
+     {
+      "key": "Historic location",
+      "value": "Phoenix, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "S'edav Va'aki Museum, 4619 East Washington Street, Phoenix, AZ 85034 — City of Phoenix municipal museum and marked outdoor interpretive trail. **Tribal & Archaeological Stewardship Notice:** Follow all published museum and O'odham stewardship rules; stay strictly on designated walkways; never climb on archaeological features or touch/remove artifacts"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -3904,6 +4884,104 @@
    }
   },
   {
+   "id": "HT-AZ-taliesin-west-scottsdale",
+   "slug": "AZ-taliesin-west-scottsdale",
+   "title": "Taliesin West",
+   "town": "Scottsdale",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Taliesin West",
+   "stableName": "Taliesin West",
+   "address": "",
+   "locator": {
+    "stableName": "Taliesin West",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Scottsdale"
+     },
+     {
+      "key": "Historic location",
+      "value": "Scottsdale, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "12621 North Frank Lloyd Wright Boulevard, Scottsdale, AZ 85259 — Taliesin West campus operated by the Frank Lloyd Wright Foundation for scheduled public tours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-titan-missile-museum",
+   "slug": "AZ-titan-missile-museum",
+   "title": "Titan Missile Museum (Air Force Facility Missile Site 8)",
+   "town": "Green Valley",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Titan Missile Museum (Air Force Facility Missile Site 8)",
+   "stableName": "Titan Missile Museum (Air Force Facility Missile Site 8)",
+   "address": "",
+   "locator": {
+    "stableName": "Titan Missile Museum (Air Force Facility Missile Site 8)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Sahuarita / Green Valley"
+     },
+     {
+      "key": "Historic location",
+      "value": "Sahuarita / Green Valley, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1580 West Duval Mine Road, Green Valley, AZ 85614 (Sahuarita, AZ 85629) — Titan Missile Museum (guided public tours of the underground launch control center and silo, plus surface grounds)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-tohono-oodham-public-history",
    "slug": "AZ-tohono-oodham-public-history",
    "title": "Tohono O’odham public history: learning without claiming access",
@@ -3944,6 +5022,55 @@
      {
       "key": "Status",
       "value": "archive-only; winter gate and media permissions unresolved. No routes, community destinations or sensitive coordinates supplied."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-tombstone-courthouse-state-historic-park",
+   "slug": "AZ-tombstone-courthouse-state-historic-park",
+   "title": "Tombstone Courthouse State Historic Park",
+   "town": "Tombstone",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Tombstone Courthouse State Historic Park",
+   "stableName": "Tombstone Courthouse State Historic Park",
+   "address": "",
+   "locator": {
+    "stableName": "Tombstone Courthouse State Historic Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tombstone"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tombstone, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "223 East Toughnut Street, Tombstone, AZ 85638 — Tombstone Courthouse State Historic Park, open daily (June–September: 9:00 a.m.–3:00 p.m.; October–May: 9:00 a.m.–4:30 p.m.; closed Christmas Day)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -4107,6 +5234,55 @@
      {
       "key": "Permanent rule",
       "value": "**a historic road or district pin is not a public entrance.** No historic store, private home, workplace or neighborhood-footprint pin is authorized by this dossier."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AZ-tumacacori-national-historical-park",
+   "slug": "AZ-tumacacori-national-historical-park",
+   "title": "Tumacácori National Historical Park",
+   "town": "Tumacácori",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Tumacácori National Historical Park",
+   "stableName": "Tumacácori National Historical Park",
+   "address": "",
+   "locator": {
+    "stableName": "Tumacácori National Historical Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tumacácori"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tumacácori, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1891 East Frontage Road, Tumacácori, AZ 85640 (I-19 Exit 29) — Tumacácori National Historical Park visitor center, mission church ruins, and Santa Cruz River trailhead"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }

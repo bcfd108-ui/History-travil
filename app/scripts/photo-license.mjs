@@ -3,6 +3,24 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["AZ-sedav-vaaki-museum-phoenix", [
+    "https://www.loc.gov/pictures/item/2018663465/", noKnown,
+  ]],
+  ["AZ-phoenix-indian-school-reflection", [
+    "https://www.loc.gov/pictures/item/az0417/", federal,
+  ]],
+  ["AZ-heritage-square-rosson-house", [
+    "https://www.loc.gov/pictures/item/az0041/", federal,
+  ]],
+  ["AZ-taliesin-west-scottsdale", [
+    "https://www.loc.gov/pictures/item/2018703244/", noKnown,
+  ]],
+  ["AZ-arizona-biltmore-phoenix", [
+    "https://www.loc.gov/pictures/item/2018663548/", noKnown,
+  ]],
+  ["AZ-mission-san-xavier-del-bac", [
+    "https://www.loc.gov/pictures/item/2018703832/", noKnown,
+  ]],
   ["TN-lorraine-motel-national-civil-rights-museum", [
     "https://www.loc.gov/pictures/item/2010630679/", noKnown,
   ]],
