@@ -1,6 +1,6 @@
 {
- "commit": "05f33ebc942f24a70f411b8969a2b5b01292bea3",
- "catalogCount": 1111,
+ "commit": "88f1fb649f64f283ec1d58f38b75883b306638db",
+ "catalogCount": 1126,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -63,6 +63,67 @@
      {
       "key": "Hunts",
       "value": "DISABLED"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-ag-gaston-motel",
+   "slug": "AL-ag-gaston-motel",
+   "title": "A. G. Gaston Motel",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "A. G. Gaston Motel",
+   "stableName": "A. G. Gaston Motel",
+   "address": "",
+   "locator": {
+    "stableName": "A. G. Gaston Motel",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636968",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "1510 Fifth Avenue North, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1510 Fifth Avenue North, Birmingham, AL 35203 — jointly managed City of Birmingham / National Park Service monument site with public streetscape and courtyard frontage [2]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": "Presidential Proclamation 9565, January 12, 2017"
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "City of Birmingham and National Park Service (jointly managed)"
      }
     ]
    }
@@ -300,6 +361,189 @@
    }
   },
   {
+   "id": "HT-AL-alabama-theatre",
+   "slug": "AL-alabama-theatre",
+   "title": "Alabama Theatre for the Performing Arts",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Alabama Theatre for the Performing Arts",
+   "stableName": "Alabama Theatre for the Performing Arts",
+   "address": "",
+   "locator": {
+    "stableName": "Alabama Theatre for the Performing Arts",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636996",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "1817 Third Avenue North, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1817 Third Avenue North, Birmingham, AL 35203 — active public performing arts venue on public Third Avenue North sidewalk [1]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-arlington-antebellum-home",
+   "slug": "AL-arlington-antebellum-home",
+   "title": "Arlington Antebellum Home and Gardens",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Arlington Antebellum Home and Gardens",
+   "stableName": "Arlington Antebellum Home and Gardens",
+   "address": "",
+   "locator": {
+    "stableName": "Arlington Antebellum Home and Gardens",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010639399 (HABS al0245)",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "331 Cotton Avenue Southwest, Elyton, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "331 Cotton Avenue Southwest, Birmingham, AL 35211 — Arlington Antebellum Home and Gardens, City of Birmingham historic house museum and public grounds [1, 3]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "City of Birmingham"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-birmingham-civil-rights-institute",
+   "slug": "AL-birmingham-civil-rights-institute",
+   "title": "Birmingham Civil Rights Institute",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Birmingham Civil Rights Institute",
+   "stableName": "Birmingham Civil Rights Institute",
+   "address": "",
+   "locator": {
+    "stableName": "Birmingham Civil Rights Institute",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636946",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "520 Sixteenth Street North, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "520 16th Street North, Birmingham, AL 35203 — public museum, archive, and plaza facing Kelly Ingram Park and 16th Street Baptist Church [1]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": "Presidential Proclamation 9565, January 12, 2017"
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-blue-springs-resort",
    "slug": "AL-blue-springs-resort",
    "title": "Blue Springs and the people who made a resort around the water",
@@ -360,6 +604,67 @@
      {
       "key": "Hunts",
       "value": "DISABLED"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-dynamite-hill-smithfield",
+   "slug": "AL-dynamite-hill-smithfield",
+   "title": "Dynamite Hill",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Dynamite Hill",
+   "stableName": "Dynamite Hill (Center Street / Smithfield Historic District)",
+   "address": "",
+   "locator": {
+    "stableName": "Dynamite Hill (Center Street / Smithfield Historic District)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636967",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Center Street, Smithfield, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public streetscape and sidewalks along the 1000–1100 blocks of Center Street North (Smithfield), Birmingham, AL 35204 [1]. **Private Residence Notice:** Homes along Center Street—including 1021 Center Street North—are private residences; view strictly from the public right-of-way and never enter private property."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Public right-of-way only; the homes are private residences"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -555,6 +860,128 @@
    }
   },
   {
+   "id": "HT-AL-fourth-avenue-historic-district",
+   "slug": "AL-fourth-avenue-historic-district",
+   "title": "Fourth Avenue Historic District",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fourth Avenue Historic District",
+   "stableName": "Fourth Avenue Historic District (Colored Masonic Temple & Carver Theatre)",
+   "address": "",
+   "locator": {
+    "stableName": "Fourth Avenue Historic District (Colored Masonic Temple & Carver Theatre)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010637006 (HABS al0969)",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fourth Avenue North between Fifteenth and Eighteenth Streets, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1600 block of Fourth Avenue North (1630 4th Ave N, Colored Masonic Temple; 1631 4th Ave N, Carver Theatre), Birmingham, AL 35203 — public downtown streetscape and sidewalks [1, 6]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": "Presidential Proclamation 9565, January 12, 2017"
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-bethel-baptist-church-collegeville",
+   "slug": "AL-bethel-baptist-church-collegeville",
+   "title": "Historic Bethel Baptist Church",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Historic Bethel Baptist Church",
+   "stableName": "Historic Bethel Baptist Church (Collegeville)",
+   "address": "",
+   "locator": {
+    "stableName": "Historic Bethel Baptist Church (Collegeville)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "05000455 (National Historic Landmark, designated April 5, 2005)",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HABS AL-973, item al1126",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "3233 Twenty-Ninth Avenue North, Collegeville, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "3233 29th Avenue North, Birmingham, AL 35207 — Historic Bethel Baptist Church sanctuary and public streetscape in Collegeville [1, 4]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-athens-washington-street-diner",
    "slug": "AL-athens-washington-street-diner",
    "title": "HT-RES-AL-athens-washington-street-diner — One storefront, two kinds of work",
@@ -598,6 +1025,67 @@
      {
       "key": "Status",
       "value": "Desk-checked December 3, 2026 (Historic Restaurants Wave 06); photo gate cleared on evidence (§7)."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-kelly-ingram-park",
+   "slug": "AL-kelly-ingram-park",
+   "title": "Kelly Ingram Park",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Kelly Ingram Park",
+   "stableName": "Kelly Ingram Park",
+   "address": "",
+   "locator": {
+    "stableName": "Kelly Ingram Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636933",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Block bounded by 16th and 17th Streets North and 5th and 6th Avenues North, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public municipal park bounded by 16th and 17th Streets North and 5th and 6th Avenues North, Birmingham, AL 35203 — open public park with paved walkways and interpretive markers [2]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": "Presidential Proclamation 9565, January 12, 2017"
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "City of Birmingham"
      }
     ]
    }
@@ -728,6 +1216,433 @@
      {
       "key": "Hunts",
       "value": "DISABLED"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-morris-avenue-historic-district",
+   "slug": "AL-morris-avenue-historic-district",
+   "title": "Morris Avenue Historic District",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Morris Avenue Historic District",
+   "stableName": "Morris Avenue Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Morris Avenue Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "73000349 (listed 1973)",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HABS, items al1076 and al1075",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "2000–2400 blocks of Morris Avenue, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "2000–2400 blocks of Morris Avenue (including 2014 Morris Avenue), Birmingham, AL 35203 — public cobblestone street and sidewalks [3, 2]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": "https://npgallery.nps.gov/AssetDetail/NRIS/73000349"
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-red-mountain-park-ore-mines",
+   "slug": "AL-red-mountain-park-ore-mines",
+   "title": "Red Mountain Park",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Red Mountain Park",
+   "stableName": "Red Mountain Park (Historic Red Iron Ore Mines)",
+   "address": "",
+   "locator": {
+    "stableName": "Red Mountain Park (Historic Red Iron Ore Mines)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HAER, items al0960 and al0961",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Red Mountain ridge, southwest Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Red Mountain Park main entrance, 2011 Frankfurt Drive, Birmingham, AL 35211 — public park with marked trails passing historic Ishkooda Mine No. 13 and mine-site overlooks [4]. Stay strictly on marked park trails and behind safety fencing around sealed mine portals."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": "Marked park trails only; behind safety fencing around sealed mine portals"
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "Jefferson County Greenways / Red Mountain Park"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-rickwood-field",
+   "slug": "AL-rickwood-field",
+   "title": "Rickwood Field",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Rickwood Field",
+   "stableName": "Rickwood Field",
+   "address": "",
+   "locator": {
+    "stableName": "Rickwood Field",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010637010",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "1137 Second Avenue West, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1137 Second Avenue West, Birmingham, AL 35204 — historic municipal ballpark open for scheduled public visitation, tours, and baseball games [1, 2]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-16th-street-baptist-church",
+   "slug": "AL-16th-street-baptist-church",
+   "title": "Sixteenth Street Baptist Church",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Sixteenth Street Baptist Church",
+   "stableName": "Sixteenth Street Baptist Church",
+   "address": "",
+   "locator": {
+    "stableName": "Sixteenth Street Baptist Church",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636936 (HABS AL-898: item al0966)",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Corner of Sixteenth Street and Sixth Avenue North, Birmingham, Jefferson County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1530 Sixth Avenue North (corner of 16th Street North and 6th Avenue North), Birmingham, AL 35203 — active church with scheduled public visitation and public city sidewalks facing Kelly Ingram Park and the Birmingham Civil Rights Institute [2, 6]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": "Presidential Proclamation 9565, January 12, 2017"
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-sloss-furnaces",
+   "slug": "AL-sloss-furnaces",
+   "title": "Sloss Furnaces",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Sloss Furnaces",
+   "stableName": "Sloss Furnaces",
+   "address": "",
+   "locator": {
+    "stableName": "Sloss Furnaces",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HAER AL-3, item al0249; Carol M. Highsmith Archive, item 2010636902",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "20 32nd Street North, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "20 32nd Street North, Birmingham, AL 35222 — Sloss Furnaces National Historic Landmark, City of Birmingham public museum with self-guided walking grounds [2]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": "City of Birmingham"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-heaviest-corner-on-earth",
+   "slug": "AL-heaviest-corner-on-earth",
+   "title": "The Heaviest Corner on Earth",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "The Heaviest Corner on Earth",
+   "stableName": "The Heaviest Corner on Earth",
+   "address": "",
+   "locator": {
+    "stableName": "The Heaviest Corner on Earth",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress HABS, item al0996",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Intersection of Twentieth Street North and First Avenue North, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public sidewalks at the intersection of 20th Street North and 1st Avenue North, Birmingham, AL 35203 [1]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-vulcan-park-and-museum",
+   "slug": "AL-vulcan-park-and-museum",
+   "title": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Vulcan Park and Museum",
+   "stableName": "Vulcan Park and Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Vulcan Park and Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress, item 2010636958",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Birmingham"
+     },
+     {
+      "key": "Historic location",
+      "value": "Red Mountain, Birmingham, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1701 Valley View Drive, Birmingham, AL 35209 — Vulcan Park and Museum, public park, observation tower, and museum atop Red Mountain [2, 1]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
