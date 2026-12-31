@@ -3,6 +3,27 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["TN-lorraine-motel-national-civil-rights-museum", [
+    "https://www.loc.gov/pictures/item/2010630679/", noKnown,
+  ]],
+  ["TN-beale-street-historic-district", [
+    "https://www.loc.gov/pictures/item/2010630375/", noKnown,
+  ]],
+  ["TN-sun-studio-memphis", [
+    "https://www.loc.gov/pictures/item/2021756406/", noKnown,
+  ]],
+  ["TN-stax-museum-memphis", [
+    "https://www.loc.gov/pictures/item/2010630848/", noKnown,
+  ]],
+  ["TN-graceland-memphis", [
+    "https://www.loc.gov/pictures/item/2010630456/", noKnown,
+  ]],
+  ["TN-memphis-cotton-exchange", [
+    "https://www.loc.gov/pictures/item/2017755136/", noKnown,
+  ]],
+  ["TN-victorian-village-memphis", [
+    "https://www.loc.gov/pictures/item/2021756387/", noKnown,
+  ]],
   ["AL-court-square-fountain-montgomery", [
     "https://www.loc.gov/pictures/item/2010637415/", noKnown,
   ]],

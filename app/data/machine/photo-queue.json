@@ -14332,6 +14332,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-TN-beale-street-historic-district",
+   "Slug": "TN-beale-street-historic-district",
+   "Entry": "Beale Street Historic District",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-beale-street-historic-district",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-TN-big-south-fork-oscar-blevins-farm",
    "Slug": "TN-big-south-fork-oscar-blevins-farm",
    "Entry": "Big South Fork, Tennessee · The unfinished cellar at the Oscar Blevins farm",
@@ -14482,6 +14497,36 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-TN-graceland-memphis",
+   "Slug": "TN-graceland-memphis",
+   "Entry": "Graceland",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-graceland-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-hotel-chisca-wdia-memphis",
+   "Slug": "TN-hotel-chisca-wdia-memphis",
+   "Entry": "Hotel Chisca & Memphis Black Radio Heritage (WHBQ / WDIA)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-hotel-chisca-wdia-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-TN-brushy-mountain-penitentiary",
    "Slug": "TN-brushy-mountain-penitentiary",
    "Entry": "HT-RES-TN-brushy-mountain-penitentiary — The stone prison in the hollow below Frozen Head",
@@ -14512,6 +14557,51 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-TN-martyrs-park-memphis",
+   "Slug": "TN-martyrs-park-memphis",
+   "Entry": "Martyrs Park (Yellow Fever Memorial)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-martyrs-park-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-mason-temple-memphis",
+   "Slug": "TN-mason-temple-memphis",
+   "Entry": "Mason Temple (Church of God in Christ)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-mason-temple-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-memphis-cotton-exchange",
+   "Slug": "TN-memphis-cotton-exchange",
+   "Entry": "Memphis Cotton Exchange (The Cotton Museum)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-memphis-cotton-exchange",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-TN-union-station",
    "Slug": "TN-union-station",
    "Entry": "Nashville Union Station, the Romanesque terminus that lost its train shed and its landmark status",
@@ -14524,6 +14614,36 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-lorraine-motel-national-civil-rights-museum",
+   "Slug": "TN-lorraine-motel-national-civil-rights-museum",
+   "Entry": "National Civil Rights Museum at the Lorraine Motel",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-lorraine-motel-national-civil-rights-museum",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-overton-park-shell-memphis",
+   "Slug": "TN-overton-park-shell-memphis",
+   "Entry": "Overton Park Shell (Levitt Shell)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-overton-park-shell-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -14557,6 +14677,36 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-TN-burkle-estate-slave-haven",
+   "Slug": "TN-burkle-estate-slave-haven",
+   "Entry": "Slave Haven Underground Railroad Museum (Burkle Estate)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-burkle-estate-slave-haven",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-stax-museum-memphis",
+   "Slug": "TN-stax-museum-memphis",
+   "Entry": "Stax Museum of American Soul Music (Soulsville USA)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-stax-museum-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-TN-stony-point",
    "Slug": "TN-stony-point",
    "Entry": "Stony Point, the stuccoed brick house on the old stage route",
@@ -14569,6 +14719,21 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-sun-studio-memphis",
+   "Slug": "TN-sun-studio-memphis",
+   "Entry": "Sun Studio (Memphis Recording Service)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-sun-studio-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -14599,6 +14764,36 @@
    "Coverage": "then-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-peabody-hotel-memphis",
+   "Slug": "TN-peabody-hotel-memphis",
+   "Entry": "The Peabody Memphis",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-peabody-hotel-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-TN-victorian-village-memphis",
+   "Slug": "TN-victorian-village-memphis",
+   "Entry": "Victorian Village Historic District (Mallory-Neely & Woodruff-Fontaine Houses)",
+   "Town": "Memphis",
+   "State": "Tennessee",
+   "Entry URL": "https://onoldground.com/sites/TN-victorian-village-memphis",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -17048,6 +17243,6 @@
   }
  ],
  "counts": {
-  "items": 1136
+  "items": 1149
  }
 }
