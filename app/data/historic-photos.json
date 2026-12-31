@@ -13804,7 +13804,7 @@
    "imageUrl": "https://cdn.loc.gov/master/pnp/highsm/04600/04695a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2010630679/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions on publication.`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2010630679/",
    "credit": "Carol M. Highsmith, Library of Congress, Prints and Photographs Division",
    "eraRole": "now",
@@ -13816,7 +13816,9 @@
    "height": 682,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "06aaf884d4f94345c1274f5ce612a2e31abe082f0f814636a00545b8abc2f628"
+   "sha256": "06aaf884d4f94345c1274f5ce612a2e31abe082f0f814636a00545b8abc2f628",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-mason-temple-memphis": [
@@ -13828,7 +13830,7 @@
    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Mason_Temple%2C_Church_of_God_in_Christ_Memphis%2C_Tennessee.jpg",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mason_Temple,_Church_of_God_in_Christ_Memphis,_Tennessee.jpg",
    "sourceName": "Source record as cited in the entry package",
-   "license": "`CC BY-SA 4.0` (Creative Commons Attribution-ShareAlike 4.0 International)",
+   "license": "CC BY-SA 4.0",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Mason_Temple,_Church_of_God_in_Christ_Memphis,_Tennessee.jpg",
    "credit": "Wikimedia Commons",
    "eraRole": "now",
@@ -13840,7 +13842,9 @@
    "height": 525,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "5d11315e4be26d7b958229deb72e7526a5e836e16f3120a2738022927ec208fd"
+   "sha256": "5d11315e4be26d7b958229deb72e7526a5e836e16f3120a2738022927ec208fd",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-martyrs-park-memphis": [
@@ -13852,7 +13856,7 @@
    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Martyrs_Park_Memphis_TN_03.jpg",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Martyrs_Park_Memphis_TN_03.jpg",
    "sourceName": "Source record as cited in the entry package",
-   "license": "`CC BY 3.0` (Creative Commons Attribution 3.0 Unported)",
+   "license": "CC BY 3.0",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Martyrs_Park_Memphis_TN_03.jpg",
    "credit": "Wikimedia Commons",
    "eraRole": "now",
@@ -13864,7 +13868,9 @@
    "height": 768,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "8a2a6c6c3a38852dc9c7e9c56c3deb1d0f717492a4111f15a7d5a8cf395a636e"
+   "sha256": "8a2a6c6c3a38852dc9c7e9c56c3deb1d0f717492a4111f15a7d5a8cf395a636e",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-beale-street-historic-district": [
@@ -13876,7 +13882,7 @@
    "imageUrl": "https://tile.loc.gov/storage-services/master/pnp/highsm/04300/04387a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2010630375/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions on publication.`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2010630375/",
    "credit": "Carol M. Highsmith, Library of Congress, Prints and Photographs Division",
    "eraRole": "now",
@@ -13888,7 +13894,9 @@
    "height": 840,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "46c77e6defa362835d2d7a4c2c2ee42165b5f60d5e1ad5e2d443bcb3bd4fabf0"
+   "sha256": "46c77e6defa362835d2d7a4c2c2ee42165b5f60d5e1ad5e2d443bcb3bd4fabf0",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-sun-studio-memphis": [
@@ -13900,7 +13908,7 @@
    "imageUrl": "https://tile.loc.gov/storage-services/master/pnp/highsm/68100/68185a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2021756406/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions on publication.`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2021756406/",
    "credit": "Carol M. Highsmith, Library of Congress, Prints and Photographs Division",
    "eraRole": "now",
@@ -13912,7 +13920,9 @@
    "height": 663,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "34dc3aaa6e976c2864e327f32e9b13b774010cac662f8e55300d9992925890bc"
+   "sha256": "34dc3aaa6e976c2864e327f32e9b13b774010cac662f8e55300d9992925890bc",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-stax-museum-memphis": [
@@ -13924,7 +13934,7 @@
    "imageUrl": "https://cdn.loc.gov/master/pnp/highsm/04800/04867a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2010630848/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions on publication.`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2010630848/",
    "credit": "Carol M. Highsmith, Library of Congress, Prints and Photographs Division",
    "eraRole": "now",
@@ -13936,7 +13946,9 @@
    "height": 691,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "9bdbb5b61f62bcf0f023178fa23d8371724737ea6e2d405efa5a2b1beda88a0e"
+   "sha256": "9bdbb5b61f62bcf0f023178fa23d8371724737ea6e2d405efa5a2b1beda88a0e",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-graceland-memphis": [
@@ -13948,7 +13960,7 @@
    "imageUrl": "https://cdn.loc.gov/master/pnp/highsm/04400/04470a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2010630456/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions on publication.`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2010630456/",
    "credit": "Carol M. Highsmith, Library of Congress, Prints and Photographs Division",
    "eraRole": "now",
@@ -13960,7 +13972,9 @@
    "height": 598,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "12d39b97a331c53f7dee3874cf90a2f2594cb18a7e60658bc16991950487ac8e"
+   "sha256": "12d39b97a331c53f7dee3874cf90a2f2594cb18a7e60658bc16991950487ac8e",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-hotel-chisca-wdia-memphis": [
@@ -13972,7 +13986,7 @@
    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Hotel_Chisca_%28NBY_7144%29.jpg",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hotel_Chisca_(NBY_7144).jpg",
    "sourceName": "Source record as cited in the entry package",
-   "license": "`Public domain` (Bain News Service, Library of Congress Prints & Photographs Division \u2014 no known restrictions)",
+   "license": "Public domain",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hotel_Chisca_(NBY_7144).jpg",
    "credit": "Wikimedia Commons",
    "eraRole": "now",
@@ -13984,7 +13998,9 @@
    "height": 524,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "72f42323a7aaba322a0fbfff6b33c0db3665e7f913612029036c327707d991be"
+   "sha256": "72f42323a7aaba322a0fbfff6b33c0db3665e7f913612029036c327707d991be",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-peabody-hotel-memphis": [
@@ -13996,7 +14012,7 @@
    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Peabody_Hotel%2C_Memphis%2C_TN.jpg",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peabody_Hotel,_Memphis,_TN.jpg",
    "sourceName": "Source record as cited in the entry package",
-   "license": "`CC BY 2.0` (Creative Commons Attribution 2.0 Generic)",
+   "license": "CC BY 2.0",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Peabody_Hotel,_Memphis,_TN.jpg",
    "credit": "Wikimedia Commons",
    "eraRole": "now",
@@ -14008,7 +14024,9 @@
    "height": 1365,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "811fe01a646dc4c5421ca1757d557cc48a917df761d42fd2b8e17b8ca3e26add"
+   "sha256": "811fe01a646dc4c5421ca1757d557cc48a917df761d42fd2b8e17b8ca3e26add",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-memphis-cotton-exchange": [
@@ -14020,7 +14038,7 @@
    "imageUrl": "https://cdn.loc.gov/master/pnp/fsa/8a41000/8a41400/8a41428a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2017755136/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2017755136/",
    "credit": "Library of Congress, Prints & Photographs Division",
    "eraRole": "now",
@@ -14032,7 +14050,9 @@
    "height": 727,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "4d955efcd5bb89a488c7ac73f5a9808c27f274e8a73d82b7aac389b3f831836a"
+   "sha256": "4d955efcd5bb89a488c7ac73f5a9808c27f274e8a73d82b7aac389b3f831836a",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-victorian-village-memphis": [
@@ -14044,7 +14064,7 @@
    "imageUrl": "https://tile.loc.gov/storage-services/master/pnp/highsm/68100/68166a.tif",
    "sourceUrl": "https://www.loc.gov/pictures/item/2021756387/",
    "sourceName": "Library of Congress, Prints and Photographs Division",
-   "license": "`No known restrictions on publication.`",
+   "license": "No known restrictions on publication",
    "licenseUrl": "https://www.loc.gov/pictures/item/2021756387/",
    "credit": "Carol M. Highsmith, Library of Congress, Prints and Photographs Division",
    "eraRole": "now",
@@ -14056,7 +14076,9 @@
    "height": 1204,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "0a825e8ec92927085c727466742cbf72f32acf2f6b40953a07e08f7b7643ad5e"
+   "sha256": "0a825e8ec92927085c727466742cbf72f32acf2f6b40953a07e08f7b7643ad5e",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-overton-park-shell-memphis": [
@@ -14068,7 +14090,7 @@
    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Musicians_at_Levitt_Shell_06-18-2011.JPG",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Musicians_at_Levitt_Shell_06-18-2011.JPG",
    "sourceName": "Source record as cited in the entry package",
-   "license": "`CC BY-SA 3.0` (Creative Commons Attribution-ShareAlike 3.0 Unported)",
+   "license": "CC BY-SA 3.0",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Musicians_at_Levitt_Shell_06-18-2011.JPG",
    "credit": "Wikimedia Commons",
    "eraRole": "now",
@@ -14080,7 +14102,9 @@
    "height": 768,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "6eafeba1b9769004c1038d583e51e738406eacc79dfa7d2074ff5a8dc4eacf60"
+   "sha256": "6eafeba1b9769004c1038d583e51e738406eacc79dfa7d2074ff5a8dc4eacf60",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ],
  "TN-burkle-estate-slave-haven": [
@@ -14092,7 +14116,7 @@
    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Burkle_estate_memphis_slavehaven_sign.jpg",
    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burkle_estate_memphis_slavehaven_sign.jpg",
    "sourceName": "Source record as cited in the entry package",
-   "license": "`CC BY-SA 3.0` (Creative Commons Attribution-ShareAlike 3.0 Unported)",
+   "license": "CC BY-SA 3.0",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Burkle_estate_memphis_slavehaven_sign.jpg",
    "credit": "Wikimedia Commons",
    "eraRole": "now",
@@ -14104,7 +14128,9 @@
    "height": 773,
    "medium": "photograph",
    "modificationNote": "Converted to WebP by On Old Ground; resized to a maximum width of 1024 px; no crop or content edits.",
-   "sha256": "359a259cd9501339bd54f861fdcb05708a4912eec47392aeae42eba42491238b"
+   "sha256": "359a259cd9501339bd54f861fdcb05708a4912eec47392aeae42eba42491238b",
+   "year": null,
+   "dateNote": "Photograph date not stated in the source record."
   }
  ]
 }
