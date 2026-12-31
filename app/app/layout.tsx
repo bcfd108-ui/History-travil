@@ -1,9 +1,10 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { AccountProvider } from "@/lib/account";
 import AccountBar from "@/components/AccountBar";
 import FooterSponsor from "@/components/FooterSponsor";
+import SwRegister from "@/components/SwRegister";
 import { SITE_DESCRIPTION, SITE_NAME, SITE_URL, siteJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -23,6 +24,10 @@ export const metadata: Metadata = {
     title: SITE_NAME,
     description: SITE_DESCRIPTION,
   },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#24272c",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
@@ -74,6 +79,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             </div>
           </footer>
         </AccountProvider>
+        <SwRegister />
       </body>
     </html>
   );
