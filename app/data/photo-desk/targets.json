@@ -1,6 +1,6 @@
 {
  "commit": "88f1fb649f64f283ec1d58f38b75883b306638db",
- "catalogCount": 1140,
+ "catalogCount": 1153,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -50269,6 +50269,67 @@
    }
   },
   {
+   "id": "HT-TN-beale-street-historic-district",
+   "slug": "TN-beale-street-historic-district",
+   "title": "Beale Street Historic District",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Beale Street Historic District",
+   "stableName": "Beale Street Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "Beale Street Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010630375",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Beale Street between Second Street and Fourth Street, Memphis, TN 38103 — Public city street and pedestrian entertainment district open year-round ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-TN-big-south-fork-oscar-blevins-farm",
    "slug": "TN-big-south-fork-oscar-blevins-farm",
    "title": "Big South Fork, Tennessee · The unfinished cellar at the Oscar Blevins farm",
@@ -50880,6 +50941,128 @@
    }
   },
   {
+   "id": "HT-TN-graceland-memphis",
+   "slug": "TN-graceland-memphis",
+   "title": "Graceland",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Graceland",
+   "stableName": "Graceland",
+   "address": "",
+   "locator": {
+    "stableName": "Graceland",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010630456",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "3764 Elvis Presley Boulevard, Memphis, TN 38116 — Graceland historic house museum (ticketed public tours) with lawful public viewing of the iconic stone wall and music-note gates from public sidewalks along Elvis Presley Boulevard ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-hotel-chisca-wdia-memphis",
+   "slug": "TN-hotel-chisca-wdia-memphis",
+   "title": "Hotel Chisca & Memphis Black Radio Heritage (WHBQ / WDIA)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Hotel Chisca & Memphis Black Radio Heritage (WHBQ / WDIA)",
+   "stableName": "Hotel Chisca & Memphis Black Radio Heritage (WHBQ / WDIA)",
+   "address": "",
+   "locator": {
+    "stableName": "Hotel Chisca & Memphis Black Radio Heritage (WHBQ / WDIA)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "272 South Main Street, Memphis, TN 38103 (Hotel Chisca exterior & South Main Historic District public city sidewalks; residential building interior is private)."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-TN-brushy-mountain-penitentiary",
    "slug": "TN-brushy-mountain-penitentiary",
    "title": "HT-RES-TN-brushy-mountain-penitentiary — The stone prison in the hollow below Frozen Head",
@@ -50982,6 +51165,189 @@
    }
   },
   {
+   "id": "HT-TN-martyrs-park-memphis",
+   "slug": "TN-martyrs-park-memphis",
+   "title": "Martyrs Park (Yellow Fever Memorial)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Martyrs Park (Yellow Fever Memorial)",
+   "stableName": "Martyrs Park (Yellow Fever Memorial)",
+   "address": "",
+   "locator": {
+    "stableName": "Martyrs Park (Yellow Fever Memorial)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Martyrs Park, Channel 3 Drive / Riverside Drive along the Memphis riverfront, Memphis, TN 38103 — Public riverfront park with paved multi-use trail and a small public parking lot; open daily from 6:00 a.m. to 30 minutes after sunset ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-mason-temple-memphis",
+   "slug": "TN-mason-temple-memphis",
+   "title": "Mason Temple (Church of God in Christ)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Mason Temple (Church of God in Christ)",
+   "stableName": "Mason Temple (Church of God in Christ)",
+   "address": "",
+   "locator": {
+    "stableName": "Mason Temple (Church of God in Christ)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "938 Mason Street, Memphis, TN 38126 — Active Church of God in Christ headquarters sanctuary; the National Park Service notes the building is not open for walk-in public tours (`OPEN TO PUBLIC: No`), so lawful public access is limited to exterior viewing from public city sidewalks along Mason Street and scheduled public worship services ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-memphis-cotton-exchange",
+   "slug": "TN-memphis-cotton-exchange",
+   "title": "Memphis Cotton Exchange (The Cotton Museum)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Memphis Cotton Exchange (The Cotton Museum)",
+   "stableName": "Memphis Cotton Exchange (The Cotton Museum)",
+   "address": "",
+   "locator": {
+    "stableName": "Memphis Cotton Exchange (The Cotton Museum)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2017755136",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "65 Union Avenue (at Front Street), Memphis, TN 38103 — The Cotton Museum at the Memphis Cotton Exchange (public museum inside the historic trading floor) and public city sidewalks along Union Avenue and Front Street ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-TN-union-station",
    "slug": "TN-union-station",
    "title": "Nashville Union Station, the Romanesque terminus that lost its train shed and its landmark status",
@@ -51034,6 +51400,128 @@
      {
       "key": "Search lead",
       "value": "Gemini Tennessee source pack, December 1, 2026; NPGallery NRIS 69000178; LOC HABS TN-39"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-lorraine-motel-national-civil-rights-museum",
+   "slug": "TN-lorraine-motel-national-civil-rights-museum",
+   "title": "National Civil Rights Museum at the Lorraine Motel",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "National Civil Rights Museum at the Lorraine Motel",
+   "stableName": "National Civil Rights Museum at the Lorraine Motel",
+   "address": "",
+   "locator": {
+    "stableName": "National Civil Rights Museum at the Lorraine Motel",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010630679",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "450 Mulberry Street, Memphis, TN 38103 — National Civil Rights Museum (ticketed public museum) with lawful public viewing of the preserved Lorraine Motel exterior and balcony from the museum courtyard and public city sidewalks along Mulberry Street ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-overton-park-shell-memphis",
+   "slug": "TN-overton-park-shell-memphis",
+   "title": "Overton Park Shell (Levitt Shell)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Overton Park Shell (Levitt Shell)",
+   "stableName": "Overton Park Shell (Levitt Shell)",
+   "address": "",
+   "locator": {
+    "stableName": "Overton Park Shell (Levitt Shell)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1928 Poplar Avenue (Overton Park), Memphis, TN 38104 — Public municipal park and open-air amphitheater grounds accessible daily during park hours ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -51156,6 +51644,128 @@
    }
   },
   {
+   "id": "HT-TN-burkle-estate-slave-haven",
+   "slug": "TN-burkle-estate-slave-haven",
+   "title": "Slave Haven Underground Railroad Museum (Burkle Estate)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Slave Haven Underground Railroad Museum (Burkle Estate)",
+   "stableName": "Slave Haven Underground Railroad Museum (Burkle Estate)",
+   "address": "",
+   "locator": {
+    "stableName": "Slave Haven Underground Railroad Museum (Burkle Estate)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "826 North Second Street, Memphis, TN 38107 — Slave Haven Underground Railroad Museum (public museum with scheduled tours) and public city sidewalks along North Second Street ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-stax-museum-memphis",
+   "slug": "TN-stax-museum-memphis",
+   "title": "Stax Museum of American Soul Music (Soulsville USA)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Stax Museum of American Soul Music (Soulsville USA)",
+   "stableName": "Stax Museum of American Soul Music (Soulsville USA)",
+   "address": "",
+   "locator": {
+    "stableName": "Stax Museum of American Soul Music (Soulsville USA)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010630848",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "926 East McLemore Avenue, Memphis, TN 38106 — Stax Museum of American Soul Music (public museum) and public city sidewalks along East McLemore Avenue ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-TN-stony-point",
    "slug": "TN-stony-point",
    "title": "Stony Point, the stuccoed brick house on the old stage route",
@@ -51211,6 +51821,67 @@
      {
       "key": "Search lead",
       "value": "Gemini Tennessee source pack, December 1, 2026; NPGallery NRIS 73001788"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-sun-studio-memphis",
+   "slug": "TN-sun-studio-memphis",
+   "title": "Sun Studio (Memphis Recording Service)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Sun Studio (Memphis Recording Service)",
+   "stableName": "Sun Studio (Memphis Recording Service)",
+   "address": "",
+   "locator": {
+    "stableName": "Sun Studio (Memphis Recording Service)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2021756406",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "706 Union Avenue (corner of Union Avenue and Marshall Avenue), Memphis, TN 38103 — Sun Studio museum open daily 10:00 a.m.–5:15 p.m. with hourly guided tours, plus lawful exterior viewing from public city sidewalks ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -51325,6 +51996,128 @@
      {
       "key": "Search lead",
       "value": "Gemini Tennessee source pack, December 1, 2026; NPGallery NRIS 70000894; LOC HABS TN-51"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-peabody-hotel-memphis",
+   "slug": "TN-peabody-hotel-memphis",
+   "title": "The Peabody Memphis",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "The Peabody Memphis",
+   "stableName": "The Peabody Memphis",
+   "address": "",
+   "locator": {
+    "stableName": "The Peabody Memphis",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "149 Union Avenue, Memphis, TN 38103 — Operating historic hotel whose grand lobby is open to the public daily, with lawful exterior viewing from public city sidewalks along Union Avenue ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-TN-victorian-village-memphis",
+   "slug": "TN-victorian-village-memphis",
+   "title": "Victorian Village Historic District (Mallory-Neely & Woodruff-Fontaine Houses)",
+   "town": "Memphis",
+   "state": "Tennessee",
+   "stateCode": "TN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Victorian Village Historic District (Mallory-Neely & Woodruff-Fontaine Houses)",
+   "stableName": "Victorian Village Historic District (Mallory-Neely & Woodruff-Fontaine Houses)",
+   "address": "",
+   "locator": {
+    "stableName": "Victorian Village Historic District (Mallory-Neely & Woodruff-Fontaine Houses)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2021756387",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Memphis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Memphis, Tennessee"
+     },
+     {
+      "key": "Public anchor",
+      "value": "652 Adams Avenue (Mallory-Neely House) and 680 Adams Avenue (Woodruff-Fontaine House), Memphis, TN 38105 — Public city sidewalks along Adams Avenue in the Victorian Village Historic District, plus scheduled public museum tours ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }

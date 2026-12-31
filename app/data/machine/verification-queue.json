@@ -3833,6 +3833,30 @@
    "attempts": []
   },
   {
+   "id": "vq_TN-beale-street-historic-district",
+   "slug": "TN-beale-street-historic-district",
+   "name": "Beale Street Historic District",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-beale-street-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-burkle-estate-slave-haven",
+   "slug": "TN-burkle-estate-slave-haven",
+   "name": "Slave Haven Underground Railroad Museum (Burkle Estate)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-burkle-estate-slave-haven.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TN-cloyd-hotel",
    "slug": "TN-cloyd-hotel",
    "name": "Cloyd Hotel, the brick resort hotel raised from its own fire",
@@ -3929,6 +3953,30 @@
    "attempts": []
   },
   {
+   "id": "vq_TN-graceland-memphis",
+   "slug": "TN-graceland-memphis",
+   "name": "Graceland",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-graceland-memphis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-hotel-chisca-wdia-memphis",
+   "slug": "TN-hotel-chisca-wdia-memphis",
+   "name": "Hotel Chisca & Memphis Black Radio Heritage (WHBQ / WDIA)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-hotel-chisca-wdia-memphis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TN-long-island-of-the-holston",
    "slug": "TN-long-island-of-the-holston",
    "name": "Long Island of the Holston, the Cherokee council ground where the Wilderness Road began",
@@ -3937,6 +3985,78 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-TN-long-island-of-the-holston.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-lorraine-motel-national-civil-rights-museum",
+   "slug": "TN-lorraine-motel-national-civil-rights-museum",
+   "name": "National Civil Rights Museum at the Lorraine Motel",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-lorraine-motel-national-civil-rights-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-martyrs-park-memphis",
+   "slug": "TN-martyrs-park-memphis",
+   "name": "Martyrs Park (Yellow Fever Memorial)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-martyrs-park-memphis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-mason-temple-memphis",
+   "slug": "TN-mason-temple-memphis",
+   "name": "Mason Temple (Church of God in Christ)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-mason-temple-memphis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-memphis-cotton-exchange",
+   "slug": "TN-memphis-cotton-exchange",
+   "name": "Memphis Cotton Exchange (The Cotton Museum)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-memphis-cotton-exchange.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-overton-park-shell-memphis",
+   "slug": "TN-overton-park-shell-memphis",
+   "name": "Overton Park Shell (Levitt Shell)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-overton-park-shell-memphis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-peabody-hotel-memphis",
+   "slug": "TN-peabody-hotel-memphis",
+   "name": "The Peabody Memphis",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-peabody-hotel-memphis.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3965,6 +4085,18 @@
    "attempts": []
   },
   {
+   "id": "vq_TN-stax-museum-memphis",
+   "slug": "TN-stax-museum-memphis",
+   "name": "Stax Museum of American Soul Music (Soulsville USA)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-stax-museum-memphis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_TN-stony-point",
    "slug": "TN-stony-point",
    "name": "Stony Point, the stuccoed brick house on the old stage route",
@@ -3973,6 +4105,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-TN-stony-point.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-sun-studio-memphis",
+   "slug": "TN-sun-studio-memphis",
+   "name": "Sun Studio (Memphis Recording Service)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-sun-studio-memphis.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -4009,6 +4153,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-TN-union-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_TN-victorian-village-memphis",
+   "slug": "TN-victorian-village-memphis",
+   "name": "Victorian Village Historic District (Mallory-Neely & Woodruff-Fontaine Houses)",
+   "town": "Memphis",
+   "state": "TN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-TN-victorian-village-memphis.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13686,8 +13842,8 @@
   }
  ],
  "counts": {
-  "items": 1140,
+  "items": 1153,
   "dated": 775,
-  "unrecorded": 365
+  "unrecorded": 378
  }
 }
