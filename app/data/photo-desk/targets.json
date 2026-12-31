@@ -1,6 +1,6 @@
 {
  "commit": "88f1fb649f64f283ec1d58f38b75883b306638db",
- "catalogCount": 1126,
+ "catalogCount": 1140,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -361,6 +361,128 @@
    }
   },
   {
+   "id": "HT-AL-alabama-department-of-archives-and-history",
+   "slug": "AL-alabama-department-of-archives-and-history",
+   "title": "Alabama Department of Archives and History",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Alabama Department of Archives and History",
+   "stableName": "Alabama Department of Archives and History",
+   "address": "",
+   "locator": {
+    "stableName": "Alabama Department of Archives and History",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637392",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "624 Washington Avenue (across from the Alabama State Capitol), Montgomery, AL 36130 — public state museum and archival research room ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-alabama-state-capitol",
+   "slug": "AL-alabama-state-capitol",
+   "title": "Alabama State Capitol",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Alabama State Capitol",
+   "stableName": "Alabama State Capitol",
+   "address": "",
+   "locator": {
+    "stableName": "Alabama State Capitol",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2025661629",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "600 Dexter Avenue, Montgomery, AL 36104 — Alabama State Capitol public grounds, west portico steps, and museum interior operated by the Alabama Historical Commission ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-alabama-theatre",
    "slug": "AL-alabama-theatre",
    "title": "Alabama Theatre for the Performing Arts",
@@ -609,6 +731,311 @@
    }
   },
   {
+   "id": "HT-AL-city-of-st-jude-montgomery",
+   "slug": "AL-city-of-st-jude-montgomery",
+   "title": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
+   "stableName": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
+   "address": "",
+   "locator": {
+    "stableName": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637641",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "2048 West Fairview Avenue, Montgomery, AL 36108 — City of St. Jude campus, interpretive garden, and NPS Selma to Montgomery National Historic Trail wayside ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-civil-rights-memorial-montgomery",
+   "slug": "AL-civil-rights-memorial-montgomery",
+   "title": "Civil Rights Memorial and Memorial Center",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Civil Rights Memorial and Memorial Center",
+   "stableName": "Civil Rights Memorial and Memorial Center",
+   "address": "",
+   "locator": {
+    "stableName": "Civil Rights Memorial and Memorial Center",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010630770",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "400 Washington Avenue, Montgomery, AL 36104 — open-air public memorial plaza (accessible from public Washington Avenue sidewalk) and adjacent Civil Rights Memorial Center ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-court-square-fountain-montgomery",
+   "slug": "AL-court-square-fountain-montgomery",
+   "title": "Court Square and Court Square Fountain",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Court Square and Court Square Fountain",
+   "stableName": "Court Square and Court Square Fountain",
+   "address": "",
+   "locator": {
+    "stableName": "Court Square and Court Square Fountain",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "#82002062",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637415",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Court Square public plaza and sidewalks (intersection of Dexter Avenue, Court Street, Commerce Street, and Montgomery Street), Montgomery, AL 36104 ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-dexter-avenue-king-memorial-baptist-church",
+   "slug": "AL-dexter-avenue-king-memorial-baptist-church",
+   "title": "Dexter Avenue King Memorial Baptist Church",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Dexter Avenue King Memorial Baptist Church",
+   "stableName": "Dexter Avenue King Memorial Baptist Church",
+   "address": "",
+   "locator": {
+    "stableName": "Dexter Avenue King Memorial Baptist Church",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637398",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Dexter Avenue (400 block of Dexter Avenue, directly below the Alabama State Capitol), Montgomery, AL 36104 — active church with public sidewalk frontage and scheduled historic tours ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-dexter-parsonage-museum",
+   "slug": "AL-dexter-parsonage-museum",
+   "title": "Dexter Parsonage Museum (Dexter Avenue Baptist Church Pastorium)",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Dexter Parsonage Museum (Dexter Avenue Baptist Church Pastorium)",
+   "stableName": "Dexter Parsonage Museum (Dexter Avenue Baptist Church Pastorium)",
+   "address": "",
+   "locator": {
+    "stableName": "Dexter Parsonage Museum (Dexter Avenue Baptist Church Pastorium)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "309 South Jackson Street, Montgomery, AL 36104 — Dexter Parsonage Museum and public sidewalk frontage ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-dynamite-hill-smithfield",
    "slug": "AL-dynamite-hill-smithfield",
    "title": "Dynamite Hill",
@@ -792,6 +1219,67 @@
    }
   },
   {
+   "id": "HT-AL-first-white-house-of-the-confederacy",
+   "slug": "AL-first-white-house-of-the-confederacy",
+   "title": "First White House of the Confederacy",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "First White House of the Confederacy",
+   "stableName": "First White House of the Confederacy",
+   "address": "",
+   "locator": {
+    "stableName": "First White House of the Confederacy",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637667",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "644 Washington Avenue, Montgomery, AL 36130 — public historic house museum across from the Alabama State Capitol ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-fort-gaines",
    "slug": "AL-fort-gaines",
    "title": "Fort Gaines, the fort that was finished by the army that seized it",
@@ -912,6 +1400,128 @@
      {
       "key": "Governing CFR/agency specification",
       "value": "Presidential Proclamation 9565, January 12, 2017"
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-freedom-rides-museum-montgomery",
+   "slug": "AL-freedom-rides-museum-montgomery",
+   "title": "Freedom Rides Museum (Historic Montgomery Greyhound Bus Station)",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Freedom Rides Museum (Historic Montgomery Greyhound Bus Station)",
+   "stableName": "Freedom Rides Museum (Historic Montgomery Greyhound Bus Station)",
+   "address": "",
+   "locator": {
+    "stableName": "Freedom Rides Museum (Historic Montgomery Greyhound Bus Station)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637467",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "210 South Court Street, Montgomery, AL 36104 — Freedom Rides Museum, Alabama Historical Commission public museum and sidewalk frontage ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-hank-williams-museum-and-grave",
+   "slug": "AL-hank-williams-museum-and-grave",
+   "title": "Hank Williams Museum and Oakwood Cemetery Annex Gravesite",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Hank Williams Museum and Oakwood Cemetery Annex Gravesite",
+   "stableName": "Hank Williams Museum and Oakwood Cemetery Annex Gravesite",
+   "address": "",
+   "locator": {
+    "stableName": "Hank Williams Museum and Oakwood Cemetery Annex Gravesite",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637677",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Ground (Primary Museum): 118 Commerce Street, Montgomery, AL 36104 — Hank Williams Museum (open daily per Encyclopedia of Alabama / museum schedule) . - Public Ground (Companion Gravesite): Oakwood Cemetery Annex, Upper Wetumpka Road, Montgomery, AL 36107 — public municipal cemetery grounds open during posted daytime hours ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
      },
      {
       "key": "Official manager/operator",
@@ -1221,6 +1831,67 @@
    }
   },
   {
+   "id": "HT-AL-montgomery-union-station",
+   "slug": "AL-montgomery-union-station",
+   "title": "Montgomery Union Station and Trainshed",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Montgomery Union Station and Trainshed",
+   "stableName": "Montgomery Union Station and Trainshed",
+   "address": "",
+   "locator": {
+    "stableName": "Montgomery Union Station and Trainshed",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010646346",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Water Street, Montgomery, AL 36104 (Montgomery Union Station / Montgomery Area Visitors Center and adjacent riverfront trainshed plaza) ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-morris-avenue-historic-district",
    "slug": "AL-morris-avenue-historic-district",
    "title": "Morris Avenue Historic District",
@@ -1269,6 +1940,128 @@
      {
       "key": "Official register listing URL",
       "value": "https://npgallery.nps.gov/AssetDetail/NRIS/73000349"
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-oakwood-cemetery-montgomery",
+   "slug": "AL-oakwood-cemetery-montgomery",
+   "title": "Oakwood Cemetery (Montgomery)",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Oakwood Cemetery (Montgomery)",
+   "stableName": "Oakwood Cemetery (Montgomery)",
+   "address": "",
+   "locator": {
+    "stableName": "Oakwood Cemetery (Montgomery)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637675",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Oakwood Cemetery (829 Columbus Street), Montgomery, AL 36104 — City of Montgomery public municipal cemetery open during posted daytime hours . Observe respectful cemetery etiquette."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-old-alabama-town",
+   "slug": "AL-old-alabama-town",
+   "title": "Old Alabama Town",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old Alabama Town",
+   "stableName": "Old Alabama Town",
+   "address": "",
+   "locator": {
+    "stableName": "Old Alabama Town",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010638470",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "301 Columbus Street / North Hull Street Historic District, Montgomery, AL 36104 — Old Alabama Town visitor center and six-block public museum campus operated by the Landmarks Foundation of Montgomery ."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
      },
      {
       "key": "Governing CFR/agency specification",
@@ -1379,6 +2172,67 @@
      {
       "key": "Public anchor",
       "value": "1137 Second Avenue West, Birmingham, AL 35204 — historic municipal ballpark open for scheduled public visitation, tours, and baseball games [1, 2]."
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Archives West ARK",
+      "value": ""
+     },
+     {
+      "key": "Official register listing URL",
+      "value": ""
+     },
+     {
+      "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-fitzgerald-museum-montgomery",
+   "slug": "AL-fitzgerald-museum-montgomery",
+   "title": "Scott and Zelda Fitzgerald Museum",
+   "town": "Montgomery",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Scott and Zelda Fitzgerald Museum",
+   "stableName": "Scott and Zelda Fitzgerald Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Scott and Zelda Fitzgerald Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "Library of Congress item 2010637647",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montgomery"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montgomery, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "919 Felder Avenue, Montgomery, AL 36106 — Scott and Zelda Fitzgerald Museum in Old Cloverdale and public Felder Avenue sidewalk ."
      },
      {
       "key": "Visitor boundary",
