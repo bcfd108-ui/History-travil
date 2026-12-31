@@ -1,5 +1,5 @@
 # Kaaterskill Falls: The Ledge Between Two Drops
-Kaaterskill Wild Forest | Town of Hunter, Greene County, New York | Private draft
+Kaaterskill Wild Forest | Town of Hunter, Greene County, New York
 
 ## 1. Place and identification
 

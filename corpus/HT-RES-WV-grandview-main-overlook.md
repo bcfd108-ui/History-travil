@@ -1,5 +1,5 @@
 # Grandview Main Overlook: Where the Gorge Put the Railroad
-New River Gorge National Park & Preserve | Beaver, Raleigh County, West Virginia | Private Part 2 draft
+New River Gorge National Park & Preserve | Beaver, Raleigh County, West Virginia
 
 ## 1. Place and identification
 

@@ -1,5 +1,5 @@
 # Valley of Fires: The Island the Lava Went Around
-Valley of Fires Recreation Area | Carrizozo vicinity, Lincoln County, New Mexico | Private geology dossier
+Valley of Fires Recreation Area | Carrizozo vicinity, Lincoln County, New Mexico
 
 ## 1. Place and identification
 

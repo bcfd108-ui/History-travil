@@ -1,5 +1,5 @@
 # Toadstool Geologic Park: A Roof Too Heavy for Its Stem
-Oglala National Grassland | Crawford approach, northwestern Nebraska | Private Part 2 draft
+Oglala National Grassland | Crawford approach, northwestern Nebraska
 
 ## 1. Place and identification
 
