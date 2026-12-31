@@ -7867,12 +7867,72 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KY-ashland-henry-clay-estate-lexington",
+   "Slug": "KY-ashland-henry-clay-estate-lexington",
+   "Entry": "Ashland, The Henry Clay Estate",
+   "Town": "Lexington",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-ashland-henry-clay-estate-lexington",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-berea-college",
+   "Slug": "KY-berea-college",
+   "Entry": "Berea College",
+   "Town": "Berea",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-berea-college",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-blue-licks-battlefield",
+   "Slug": "KY-blue-licks-battlefield",
+   "Entry": "Blue Licks Battlefield",
+   "Town": "Robertson County",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-blue-licks-battlefield",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KY-cedar-sink",
    "Slug": "KY-cedar-sink",
    "Entry": "Cedar Sink: A Stream with the Roof Taken Off",
    "Town": "Brownsville vicinity",
    "State": "Kentucky",
    "Entry URL": "https://onoldground.com/sites/KY-cedar-sink",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-cumberland-falls",
+   "Slug": "KY-cumberland-falls",
+   "Entry": "Cumberland Falls",
+   "Town": "McCreary and Whitley counties",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-cumberland-falls",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -8032,6 +8092,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KY-mill-springs-battlefield",
+   "Slug": "KY-mill-springs-battlefield",
+   "Entry": "Mill Springs Battlefield National Monument",
+   "Town": "Nancy vicinity",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-mill-springs-battlefield",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KY-slade-natural-bridge",
    "Slug": "KY-slade-natural-bridge",
    "Entry": "Natural Bridge at Slade, a sandstone opening left in a narrow ridge",
@@ -8044,6 +8119,36 @@
    "Coverage": "now-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-old-state-capitol-frankfort",
+   "Slug": "KY-old-state-capitol-frankfort",
+   "Entry": "Old State Capitol, Frankfort",
+   "Town": "Frankfort",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-old-state-capitol-frankfort",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-shaker-village-pleasant-hill",
+   "Slug": "KY-shaker-village-pleasant-hill",
+   "Entry": "Shaker Village of Pleasant Hill",
+   "Town": "Pleasant Hill",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-shaker-village-pleasant-hill",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -19463,6 +19568,6 @@
   }
  ],
  "counts": {
-  "items": 1297
+  "items": 1304
  }
 }
