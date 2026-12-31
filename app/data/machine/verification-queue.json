@@ -1457,6 +1457,18 @@
    "attempts": []
   },
   {
+   "id": "vq_CT-battle-of-ridgefield-keeler-tavern-1777",
+   "slug": "CT-battle-of-ridgefield-keeler-tavern-1777",
+   "name": "Battle of Ridgefield & Keeler Tavern (April 27, 1777)",
+   "town": "Ridgefield",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-battle-of-ridgefield-keeler-tavern-1777.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CT-cheney-brothers-manchester",
    "slug": "CT-cheney-brothers-manchester",
    "name": "Cheney Brothers Historic District, the silk-mill village of South Manchester",
@@ -1465,6 +1477,114 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CT-cheney-brothers-manchester.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-coltsville-colt-armory-hartford",
+   "slug": "CT-coltsville-colt-armory-hartford",
+   "name": "Coltsville National Historical Park (Colt Armory)",
+   "town": "Hartford",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-coltsville-colt-armory-hartford.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-fort-griswold-groton-heights",
+   "slug": "CT-fort-griswold-groton-heights",
+   "name": "Fort Griswold Battlefield State Park (Battle of Groton Heights)",
+   "town": "Groton",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-fort-griswold-groton-heights.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-gillette-castle-east-haddam",
+   "slug": "CT-gillette-castle-east-haddam",
+   "name": "Gillette Castle State Park (Seven Sisters Bluffs)",
+   "town": "East Haddam",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-gillette-castle-east-haddam.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-grove-street-cemetery-new-haven",
+   "slug": "CT-grove-street-cemetery-new-haven",
+   "name": "Grove Street Cemetery (New Haven)",
+   "town": "New Haven",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-grove-street-cemetery-new-haven.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-harriet-beecher-stowe-house-hartford",
+   "slug": "CT-harriet-beecher-stowe-house-hartford",
+   "name": "Harriet Beecher Stowe House (Nook Farm)",
+   "town": "Hartford",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-harriet-beecher-stowe-house-hartford.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-mystic-seaport-charles-w-morgan",
+   "slug": "CT-mystic-seaport-charles-w-morgan",
+   "name": "Mystic Seaport Museum and Whaleship Charles W. Morgan",
+   "town": "Mystic (Town of Stonington)",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-mystic-seaport-charles-w-morgan.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-prudence-crandall-museum-canterbury",
+   "slug": "CT-prudence-crandall-museum-canterbury",
+   "name": "Prudence Crandall Museum (Canterbury Female Boarding School)",
+   "town": "Canterbury",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-prudence-crandall-museum-canterbury.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-west-rock-ridge-judges-cave",
+   "slug": "CT-west-rock-ridge-judges-cave",
+   "name": "West Rock Ridge & Judges Cave",
+   "town": "New Haven / Hamden",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-west-rock-ridge-judges-cave.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CT-willimantic-thread-mills-windham",
+   "slug": "CT-willimantic-thread-mills-windham",
+   "name": "Willimantic Thread Mills (Willimantic Linen Company / American Thread)",
+   "town": "Willimantic (Town of Windham)",
+   "state": "CT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CT-willimantic-thread-mills-windham.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14682,8 +14802,8 @@
   }
  ],
  "counts": {
-  "items": 1223,
+  "items": 1233,
   "dated": 775,
-  "unrecorded": 448
+  "unrecorded": 458
  }
 }
