@@ -1,6 +1,6 @@
 {
- "commit": "55aebf9fbd47365df31694bc4b6806acddeeee54",
- "catalogCount": 1251,
+ "commit": "7c91ab665baec1792e5cc5c3e75211d4bc944b98",
+ "catalogCount": 1262,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -13601,6 +13601,202 @@
    }
   },
   {
+   "id": "HT-DE-wilmington-1968-occupation-civil-rights",
+   "slug": "DE-wilmington-1968-occupation-civil-rights",
+   "title": "1968 Wilmington National Guard Occupation Ground (West Center City, Eastside & Rodney Square)",
+   "town": "Wilmington",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "1968 Wilmington National Guard Occupation Ground (West Center City, Eastside & Rodney Square)",
+   "stableName": "1968 Wilmington National Guard Occupation Ground (West Center City, Eastside & Rodney Square)",
+   "address": "",
+   "locator": {
+    "stableName": "1968 Wilmington National Guard Occupation Ground (West Center City, Eastside & Rodney Square)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Wilmington"
+     },
+     {
+      "key": "Historic location",
+      "value": "Wilmington, New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Rodney Square and King Street civic corridor and the Delaware Historical Society/Mitchell Center exterior, 504 North Market Street, Wilmington; use authorized public grounds, respect residential neighborhoods"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-barratts-chapel-frederica",
+   "slug": "DE-barratts-chapel-frederica",
+   "title": "Barratt's Chapel (Frederica)",
+   "town": "Frederica (vicinity)",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Barratt's Chapel (Frederica)",
+   "stableName": "Barratt's Chapel (Frederica)",
+   "address": "",
+   "locator": {
+    "stableName": "Barratt's Chapel (Frederica)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Frederica (vicinity)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Frederica (vicinity), Kent County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Barratt’s Chapel and Museum, U.S. Route 113 north of Frederica; authorized public chapel museum visitation and cemetery rules, check hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-brandywine-valley-woodlawn-first-state-nhp",
+   "slug": "DE-brandywine-valley-woodlawn-first-state-nhp",
+   "title": "Brandywine Valley / Woodlawn Tract (First State National Historical Park)",
+   "town": "Wilmington / Beaver Valley",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Brandywine Valley / Woodlawn Tract (First State National Historical Park)",
+   "stableName": "Brandywine Valley / Woodlawn Tract (First State National Historical Park)",
+   "address": "",
+   "locator": {
+    "stableName": "Brandywine Valley / Woodlawn Tract (First State National Historical Park)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Wilmington / Beaver Valley"
+     },
+     {
+      "key": "Historic location",
+      "value": "Wilmington / Beaver Valley, New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Designated Brandywine Valley/Beaver Valley and Ramsey Farm trailheads, First State National Historical Park near Wilmington. Follow current public trail closures; no private farm access assumed"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-coochs-bridge-1777-battlefield-newark",
+   "slug": "DE-coochs-bridge-1777-battlefield-newark",
+   "title": "Cooch's Bridge Historic Site (1777 Battle of Cooch's Bridge)",
+   "town": "Newark (vicinity)",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Cooch's Bridge Historic Site (1777 Battle of Cooch's Bridge)",
+   "stableName": "Cooch's Bridge Historic Site (1777 Battle of Cooch's Bridge)",
+   "address": "",
+   "locator": {
+    "stableName": "Cooch's Bridge Historic Site (1777 Battle of Cooch's Bridge)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Newark (vicinity)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Newark (vicinity), New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Cooch’s Bridge Historic Site, 961 Old Baltimore Pike near Newark. Scheduled authorized public outdoor tours and lawful public roadside viewing only; no private or unrestricted entry"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-DE-eleutherian-mills",
    "slug": "DE-eleutherian-mills",
    "title": "Eleutherian Mills, the du Pont black powder works on Brandywine Creek",
@@ -13658,6 +13854,153 @@
    }
   },
   {
+   "id": "HT-DE-fort-christina-new-sweden-wilmington",
+   "slug": "DE-fort-christina-new-sweden-wilmington",
+   "title": "Fort Christina National Historic Landmark (New Sweden, 1638)",
+   "town": "Wilmington",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fort Christina National Historic Landmark (New Sweden, 1638)",
+   "stableName": "Fort Christina National Historic Landmark (New Sweden, 1638)",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Christina National Historic Landmark (New Sweden, 1638)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Wilmington"
+     },
+     {
+      "key": "Historic location",
+      "value": "Wilmington, New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort Christina Park, 1110 East 7th Street, Wilmington, Delaware, designated public visitor ground when open. No vessel boarding or shipyard access assumed"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-fort-delaware-pea-patch-island-reflection",
+   "slug": "DE-fort-delaware-pea-patch-island-reflection",
+   "title": "Fort Delaware State Park (Pea Patch Island Civil War POW Camp)",
+   "town": "Delaware City",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Fort Delaware State Park (Pea Patch Island Civil War POW Camp)",
+   "stableName": "Fort Delaware State Park (Pea Patch Island Civil War POW Camp)",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Delaware State Park (Pea Patch Island Civil War POW Camp)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Delaware City"
+     },
+     {
+      "key": "Historic location",
+      "value": "Delaware City (Pea Patch Island), New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort Delaware State Park ferry landing, 55 Clinton Street, Delaware City, and designated Pea Patch Island grounds only. Seasonal ferry and state-park visitor rules govern; no unauthorized island access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-historic-odessa-corbit-sharp-house",
+   "slug": "DE-historic-odessa-corbit-sharp-house",
+   "title": "Historic Odessa (Corbit-Sharp House & Cantwell's Bridge)",
+   "town": "Odessa",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Historic Odessa (Corbit-Sharp House & Cantwell's Bridge)",
+   "stableName": "Historic Odessa (Corbit-Sharp House & Cantwell's Bridge)",
+   "address": "",
+   "locator": {
+    "stableName": "Historic Odessa (Corbit-Sharp House & Cantwell's Bridge)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Odessa"
+     },
+     {
+      "key": "Historic location",
+      "value": "Odessa, New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Historic Odessa and Corbit-Sharp House, 201 Main Street, Odessa. Public street exterior or authorized museum grounds and tours according to current hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-DE-newcastle-old-arsenal",
    "slug": "DE-newcastle-old-arsenal",
    "title": "HT-RES-DE-newcastle-old-arsenal — The Old Arsenal on the Green: New Castle's 1809 federal arsenal turned school",
@@ -13694,6 +14037,202 @@
      {
       "key": "Status",
       "value": "research draft; Delaware seed catalog."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-john-dickinson-plantation-dover",
+   "slug": "DE-john-dickinson-plantation-dover",
+   "title": "John Dickinson Plantation (Poplar Hall)",
+   "town": "Dover",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "John Dickinson Plantation (Poplar Hall)",
+   "stableName": "John Dickinson Plantation (Poplar Hall)",
+   "address": "",
+   "locator": {
+    "stableName": "John Dickinson Plantation (Poplar Hall)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Dover"
+     },
+     {
+      "key": "Historic location",
+      "value": "Dover (Kitts Hummock Road), Kent County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "John Dickinson Plantation, Kitts Hummock Road near Dover; designated museum grounds and authorized tours only, with the burial ground treated with dignity"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-old-swedes-church-wilmington",
+   "slug": "DE-old-swedes-church-wilmington",
+   "title": "Old Swedes Historic Site (Holy Trinity Church, 1698)",
+   "town": "Wilmington",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old Swedes Historic Site (Holy Trinity Church, 1698)",
+   "stableName": "Old Swedes Historic Site (Holy Trinity Church, 1698)",
+   "address": "",
+   "locator": {
+    "stableName": "Old Swedes Historic Site (Holy Trinity Church, 1698)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Wilmington"
+     },
+     {
+      "key": "Historic location",
+      "value": "Wilmington, New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old Swedes Historic Site, 606 North Church Street, Wilmington, Delaware. Authorized visiting hours, cemetery and historic-site rules govern"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-dover-green-old-state-house",
+   "slug": "DE-dover-green-old-state-house",
+   "title": "The Dover Green & Old State House (First State NHP)",
+   "town": "Dover",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "The Dover Green & Old State House (First State NHP)",
+   "stableName": "The Dover Green & Old State House (First State NHP)",
+   "address": "",
+   "locator": {
+    "stableName": "The Dover Green & Old State House (First State NHP)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Dover"
+     },
+     {
+      "key": "Historic location",
+      "value": "Dover, Kent County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public Dover Green and Old State House exterior, State Street, Dover; museum access only through current authorized public opening hours and tours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-DE-thomas-garrett-underground-railroad-wilmington",
+   "slug": "DE-thomas-garrett-underground-railroad-wilmington",
+   "title": "Thomas Garrett & Harriet Tubman Underground Railroad Ground (Wilmington)",
+   "town": "Wilmington",
+   "state": "Delaware",
+   "stateCode": "DE",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Thomas Garrett & Harriet Tubman Underground Railroad Ground (Wilmington)",
+   "stableName": "Thomas Garrett & Harriet Tubman Underground Railroad Ground (Wilmington)",
+   "address": "",
+   "locator": {
+    "stableName": "Thomas Garrett & Harriet Tubman Underground Railroad Ground (Wilmington)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Wilmington"
+     },
+     {
+      "key": "Historic location",
+      "value": "Wilmington, New Castle County, Delaware"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Wilmington Friends Meetinghouse at Fourth and West Streets, Shipley Street historic marker at 330 N. Shipley Street, and public Tubman-Garrett Riverfront Park. Authorized grounds or sidewalk only; burial ground and congregation rules govern"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
