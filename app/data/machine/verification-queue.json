@@ -2873,6 +2873,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KS-battle-of-black-jack",
+   "slug": "KS-battle-of-black-jack",
+   "name": "Battle of Black Jack",
+   "town": "Baldwin City vicinity",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-battle-of-black-jack.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-baxter-springs-route-66-service-station",
    "slug": "KS-baxter-springs-route-66-service-station",
    "name": "Baxter Springs: a filling station that looked like a cottage",
@@ -2897,6 +2909,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KS-fort-riley-first-territorial-capitol",
+   "slug": "KS-fort-riley-first-territorial-capitol",
+   "name": "Fort Riley and the First Territorial Capitol",
+   "town": "Fort Riley",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-fort-riley-first-territorial-capitol.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-garden-city-finnup-high-plains-households",
    "slug": "KS-garden-city-finnup-high-plains-households",
    "name": "Garden City: the park gift and the thirty-six-hour water turn",
@@ -2905,6 +2929,42 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-garden-city-finnup-high-plains-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-goodnow-house-manhattan",
+   "slug": "KS-goodnow-house-manhattan",
+   "name": "Goodnow House State Historic Site, Manhattan",
+   "town": "Manhattan",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-goodnow-house-manhattan.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-grinter-place-kansas-city",
+   "slug": "KS-grinter-place-kansas-city",
+   "name": "Grinter Place, Kansas City, Kansas",
+   "town": "Kansas City",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-grinter-place-kansas-city.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-haskell-indian-nations-university-lawrence",
+   "slug": "KS-haskell-indian-nations-university-lawrence",
+   "name": "Haskell Indian Nations University, Lawrence",
+   "town": "Lawrence",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-haskell-indian-nations-university-lawrence.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2929,6 +2989,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-hollenberg-station-household-work.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-kansas-state-capitol-topeka",
+   "slug": "KS-kansas-state-capitol-topeka",
+   "name": "Kansas State Capitol, Topeka",
+   "town": "Topeka",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-kansas-state-capitol-topeka.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2965,6 +3037,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-nicodemus-township-households.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-shawnee-indian-mission-fairway",
+   "slug": "KS-shawnee-indian-mission-fairway",
+   "name": "Shawnee Indian Mission State Historic Site",
+   "town": "Fairway",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-shawnee-indian-mission-fairway.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15438,8 +15522,8 @@
   }
  ],
  "counts": {
-  "items": 1286,
+  "items": 1293,
   "dated": 775,
-  "unrecorded": 511
+  "unrecorded": 518
  }
 }

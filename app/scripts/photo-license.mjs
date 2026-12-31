@@ -3,6 +3,21 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["KS-shawnee-indian-mission-fairway", [
+    "https://www.loc.gov/pictures/item/ks0018/", federal,
+  ]],
+  ["KS-kansas-state-capitol-topeka", [
+    "https://www.loc.gov/pictures/item/2020742077/", noKnown,
+  ]],
+  ["KS-haskell-indian-nations-university-lawrence", [
+    "https://www.loc.gov/pictures/item/2007662168/", noKnown,
+  ]],
+  ["KS-goodnow-house-manhattan", [
+    "https://www.loc.gov/pictures/item/ks0036/", federal,
+  ]],
+  ["KS-fort-riley-first-territorial-capitol", [
+    "https://www.loc.gov/pictures/item/ks0035/", federal,
+  ]],
   ["IA-old-capitol-iowa-city", [
     "https://www.loc.gov/pictures/item/ia0045/", federal,
   ]],
