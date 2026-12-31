@@ -413,12 +413,16 @@ function convert(filePath, origin) {
   const cand = extractCandidates(S.candSec, isReflection);
 
   const hay = (title + " " + (S.story?.body || "")).toLowerCase();
-  const themes = Object.entries(THEME_KEYWORDS)
+  const detectedThemes = Object.entries(THEME_KEYWORDS)
     .map(([name, kws]) => [name, kws.reduce((n, kw) => n + (hay.split(kw).length - 1), 0)])
     .filter(([, n]) => n > 0)
     .sort((a, b) => b[1] - a[1])
     .slice(0, 4)
     .map(([name]) => name);
+  // Cabildo: retain the existing faith-adjacent classification; the historic
+  // government house and Plessy narrative substantiate civil-rights history.
+  // Mining, Education and Prisons are keyword false positives for this entry.
+  const themes = slug === "LA-cabildo" ? ["Faith & missions", "Civil rights"] : detectedThemes;
 
   return {
     site: {
