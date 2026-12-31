@@ -13,6 +13,7 @@ import {
   type RawQuery,
 } from "@/lib/browse";
 export const metadata = {
+  description: "Browse On Old Ground historic places with verified map points and filter by state; missing coordinates remain unplotted.",
   title: "Catalog map — On Old Ground",
   alternates: { canonical: "/map" },
 };

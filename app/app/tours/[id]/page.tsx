@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { getSite, getTour, getTours } from "@/lib/data";
 import MapSheetFigures from "@/components/MapSheetFigure";
 
+import { plainText, trimForMeta } from "@/lib/seo";
+
 export function generateStaticParams() {
   return getTours().map((t) => ({ id: t.id }));
 }
@@ -12,7 +14,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
   const tour = getTour(id);
   return {
     title: tour ? `${tour.name} — On Old Ground` : "Tour — On Old Ground",
-    ...(tour ? { alternates: { canonical: `/tours/${encodeURIComponent(id)}` } } : {}),
+    ...(tour ? { description: trimForMeta(plainText(tour.description)), alternates: { canonical: `/tours/${encodeURIComponent(id)}` } } : {}),
   };
 }
 

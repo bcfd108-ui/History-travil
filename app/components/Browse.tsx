@@ -249,6 +249,8 @@ export function CatalogBrowse({ p, code = "" }: { p: Query; code?: string }) {
   ];
   const page = pageNumber(p.page, items.length);
   const pageRows = items.slice((page - 1) * PAGE, page * PAGE);
+  const statePlaces = code && !group ? [...rows].sort(byTitle) : [];
+  const statePage = pageNumber(p.page, statePlaces.length);
   return (
     <>
       <Crumbs items={group ? [...crumbs, { name }] : crumbs} />
@@ -301,6 +303,14 @@ export function CatalogBrowse({ p, code = "" }: { p: Query; code?: string }) {
         ))
       ) : (
         <ClusterIndex rows={rows} view={view} code={code} />
+      )}
+      {statePlaces.length > 0 && (
+        <section aria-label="Places in this state">
+          <h2>Places in {label}</h2>
+          <Entries rows={statePlaces.slice((statePage - 1) * PAGE, statePage * PAGE)} ctx={{state: code}} />
+          <Pager n={statePage} total={statePlaces.length}
+            link={(n) => url(base, {view: view === "area" ? "" : view, page: n > 1 ? String(n) : ""})} />
+        </section>
       )}
     </>
   );

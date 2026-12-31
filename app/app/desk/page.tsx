@@ -2,7 +2,8 @@ import Link from "next/link";
 import { DESK_GUIDES } from "@/lib/content";
 import { getStates, getStats } from "@/lib/data";
 
-export const metadata = { title: "Research Desk — On Old Ground", alternates: { canonical: "/desk" } };
+export const metadata = {
+  description: "Explore the research guides, sources, historic-photo gaps and state files behind the On Old Ground catalog.", title: "Research Desk — On Old Ground", alternates: { canonical: "/desk" } };
 
 export default function DeskPage() {
   const states = getStates();
