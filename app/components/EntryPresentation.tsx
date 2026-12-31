@@ -26,7 +26,7 @@ export function EntryTimeline({ view }: { view: EntryPresentation }) {
   return (
     <section className={`entry-sample-timeline${view.quiet ? " entry-sample-quiet" : ""}`} data-entry-presentation="timeline">
       <h2>Timeline</h2>
-      <ol aria-label="Dated events in the record's order">
+      <ol aria-label="Dated events in chronological order">
         {view.events.map((event, i) => (
           <li key={i} data-source-field={event.field}>
             <span className="entry-sample-date">{event.date}</span>

@@ -89,7 +89,8 @@ function ConnectionsPanel({ site }: { site: Site }) {
   const tours = getToursForSite(site.slug);
   const connected = getConnectedSites(site);
   const presentation = getEntryPresentation(site);
-  if (tours.length === 0 && connected.length === 0) return null;
+  const cards = presentation ? presentationCards(site) : [];
+  if (tours.length === 0 && (presentation ? cards.length : connected.length) === 0) return null;
   return (
     <section className="panel" aria-label="Connected ground">
       <h2>Connected ground</h2>
@@ -106,8 +107,8 @@ function ConnectionsPanel({ site }: { site: Site }) {
           </div>
         </>
       )}
-      {connected.length > 0 && (presentation ? (
-        <PresentationConnections cards={presentationCards(site)} quiet={presentation.quiet} />
+      {(presentation ? cards.length : connected.length) > 0 && (presentation ? (
+        <PresentationConnections cards={cards} quiet={presentation.quiet} />
       ) : (
         <div className="rows">
           {connected.map(({ site: other, connection }) => (

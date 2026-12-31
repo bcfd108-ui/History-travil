@@ -1,0 +1,2132 @@
+{
+  "AZ-arizona-biltmore-phoenix": {
+    "sourcePath": "corpus/HT-RES-AZ-arizona-biltmore-phoenix.md",
+    "sourceSha256": "4414c14ada0b947fa3120ad995cc50b350d571760c235d71b60048cc2aa2654d",
+    "dates": [
+      "August 1928",
+      "February 23, 1929"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "2400 East Missouri Avenue, Phoenix, AZ 85016 — Arizona Biltmore main resort lobby, historic gardens, and scheduled history tours.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "August 1928",
+        "text": "construction began in August 1928"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "February 23, 1929",
+        "text": "Opened on February 23, 1929, at 2400 East Missouri Avenue in Phoenix"
+      }
+    ]
+  },
+  "AZ-arizona-state-capitol-museum": {
+    "sourcePath": "corpus/HT-RES-AZ-arizona-state-capitol-museum.md",
+    "sourceSha256": "8f80d6230fc151fe9f75cb730825f46cd6dfaca3053d4fadc37ddf5a7980cb5e",
+    "dates": [
+      "1901",
+      "1912"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "1700 West Washington Street, Phoenix, AZ 85007 — Arizona Capitol Museum (open Monday–Friday 9 a.m.–4 p.m., Saturday 10 a.m.–2 p.m.) and public capitol grounds.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1901",
+        "text": "the historic 1901 Arizona State Capitol"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1912",
+        "text": "following statehood in 1912, the seat of Arizona's state government"
+      }
+    ]
+  },
+  "AZ-bisbee-historic-district-lavender-pit": {
+    "sourcePath": "corpus/HT-RES-AZ-bisbee-historic-district-lavender-pit.md",
+    "sourceSha256": "8ad8e8a68708d2de3418e76b2ad16eb515bdcdd7ac13cbfa009c385d831e61cc",
+    "dates": [
+      "1877",
+      "January 9, 1902",
+      "1954",
+      "mid-1970s"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Old Bisbee Historic District (Main Street & Brewery Gulch), Queen Mine Tour (478 North Dart Road), and the public Lavender Pit Overlook pullout along U.S. Route 80, Bisbee, AZ 85603 — All lawful public streets, city-operated underground mine tour, and highway overlook. Never cross perimeter fencing around the Lavender Pit rim.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1877",
+        "text": "Tucked into steep canyons of the Mule Mountains, Bisbee began in 1877 when civilian tracker Jack Dunn, accompanying a U.S. Army reconnaissance detail, spotted lead, copper, and silver mineralization and staked the first mining claim, followed quickly by prospectors including George Warren ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "January 9, 1902",
+        "text": "Rich ore bodies earned Bisbee the title \"Queen of the Copper Camps,\" driving rapid urban growth and formal municipal incorporation on January 9, 1902, with hillside brick commercial blocks, stairways, and civic infrastructure built to serve thousands of underground miners ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1954",
+        "text": "Between 1954 and 1970 alone, the Lavender Pit yielded roughly 75 million tons of copper, gold, and silver ore"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "mid-1970s",
+        "text": "Phelps Dodge ended major mining in the mid-1970s"
+      }
+    ]
+  },
+  "AZ-bisbee-deportation-reflection": {
+    "sourcePath": "corpus/HT-RES-AZ-bisbee-deportation-reflection.md",
+    "sourceSha256": "72c046aeaa96d39cd1ce6817ce82efb642b883cce5ef214cce52cb4698e3fcc6",
+    "dates": [
+      "February 12, 1977",
+      "April 12, 1920"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Public institutional interior: the museum during its published opening, subject to ordinary admission and operator restrictions.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "February 12, 1977",
+        "text": "Fred Watson, a tool nipper, recalled the event in a taped interview with Robert Houston on February 12, 1977, published in Journal of Arizona History 18 (Summer 1977), pp. 171–184."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 1,
+        "date": "April 12, 1920",
+        "text": "A second evidence layer is the Arizona Memory Project's catalog entry for Watson's April 12, 1920 reimbursement affidavit."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "I'll forget it when I die!",
+      "sourceIndex": 3,
+      "attribution": "Fred Watson",
+      "anchor": "Fred Watson",
+      "anchorField": "story",
+      "anchorIndex": 2,
+      "context": "Fred Watson, a tool nipper, recalled the event in a taped interview with Robert Houston on February 12, 1977, published in Journal of Arizona History 18 (Summer 1977), pp. 171–184."
+    }
+  },
+  "AZ-boothill-graveyard-tombstone": {
+    "sourcePath": "corpus/HT-RES-AZ-boothill-graveyard-tombstone.md",
+    "sourceSha256": "d2f8ae32e10eea74c01932985cc45296fe0e944aaf4ee1ccc547699cb8529d3e",
+    "dates": [],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "408 Arizona State Route 80 (North Highway 80), Tombstone, AZ 85638 — Historic municipal cemetery open daily for respectful self-guided walking along marked gravel paths.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": []
+  },
+  "AZ-cathedral-rock-sedona": {
+    "sourcePath": "corpus/HT-RES-AZ-cathedral-rock-sedona.md",
+    "sourceSha256": "eae6a8af615f89b8728fd618fa44e4b7f8e9520fb07c9021cb85fe9087ed43a9",
+    "dates": [
+      "12.8-million-year-old"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Cathedral Rock Trailhead (Trail No. 170) and Crescent Moon Picnic Site, Coconino National Forest, Sedona, AZ 86336 — U.S. Forest Service public trail and scenic viewing grounds (check Coconino National Forest shuttle/parking advisories before visiting).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "12.8-million-year-old",
+        "text": "Immediately adjacent to the pillars, northwest-oriented 12.8-million-year-old diabase dikes intruded the older Permian sandstone—ancient volcanic conduits that once fed a small volcano directly above Cathedral Rock that has since eroded away ."
+      }
+    ]
+  },
+  "AZ-chiricahua-wonderland-of-rocks": {
+    "sourcePath": "corpus/HT-RES-AZ-chiricahua-wonderland-of-rocks.md",
+    "sourceSha256": "f0eb3bd7a80cddc6e2f28632576cae5fe2c7740e84ef3ec8d487fd20bb3b7491",
+    "dates": [
+      "27 million years ago",
+      "1930s",
+      "October 20, 2026"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "12856 East Rhyolite Creek Road, Willcox, AZ 85643 — Chiricahua National Park Visitor Center, Bonita Canyon Scenic Drive, Massai Point overlook, and public hiking trails including the Ed Riggs Trail and Heart of Rocks loop.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "27 million years ago",
+        "text": "Rising hundreds of feet above Rhyolite Canyon in southeastern Arizona's Chiricahua Mountains, the towering rhyolite rock pinnacles and precariously perched balanced rocks of Chiricahua National Park—popularly called the \"Wonderland of Rocks\"—are the direct geological legacy of a cataclysmic volcanic eruption roughly 27 million years ago ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1930s",
+        "text": "In the 1930s, Civilian Conservation Corps (CCC) crews built the park's stonework trails through the hoodoos and named many of the iconic rock formations visitors hike among today . (Note: NPS updated the park's official web title to Chiricahua National Park as of October 2026.)"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "October 20, 2026",
+        "text": "The Chiricahua National Park Act, Public Law 119-133, was approved October 20, 2026."
+      }
+    ]
+  },
+  "AZ-clifton-morenci-worker-households": {
+    "sourcePath": "corpus/HT-RES-AZ-clifton-morenci-worker-households.md",
+    "sourceSha256": "58978f8923d3b1da2af9b4a1820d6570b73bf74a72925a23c555ece0e5a21f4b",
+    "dates": [
+      "October 27, 2023",
+      "1985–1986",
+      "March 6, 2012",
+      "1913"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The museum occupies the former Eagle Hall, which its operator attributes to Antonio and Ambrose Spezia in 1913.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "October 27, 2023",
+        "text": "The university-hosted Mapping Chicana/Mexicana Voices project publishes excerpts and transcripts from her interview with Jennifer Nájera, October 27, 2023, Tucson."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1985–1986",
+        "text": "University of Arizona Libraries' announcement for O’Leary's March 6, 2012 lecture identifies her as the auxiliary's president in 1985–1986."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "March 6, 2012",
+        "text": "University of Arizona Libraries' announcement for O’Leary's March 6, 2012 lecture identifies her as the auxiliary's president in 1985–1986."
+      },
+      {
+        "field": "stillThere",
+        "sourceIndex": 0,
+        "date": "1913",
+        "text": "The museum occupies the former Eagle Hall, which its operator attributes to Antonio and Ambrose Spezia in 1913."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "We're writing statements. We're writing letters. We're doing the outreach.",
+      "sourceIndex": 1,
+      "attribution": "Anna Ochoa O’Leary",
+      "anchor": "Anna Ochoa O’Leary",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Anna Ochoa O’Leary speaks for herself."
+    }
+  },
+  "AZ-tumamoc-hill-desert-laboratory": {
+    "sourcePath": "corpus/HT-RES-AZ-tumamoc-hill-desert-laboratory.md",
+    "sourceSha256": "19d84dfad02a3e6f30c2fabb0d9d023b824e564c8e52345bd2c48a1a374da008",
+    "dates": [
+      "1903",
+      "December 21, 1965",
+      "1987"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "1675 West Anklam Road, Tucson, AZ 85745 — Public paved walking road up Tumamoc Hill (stay strictly on the paved road; off-trail hiking, pets, and collecting are prohibited to protect active scientific plots and sacred archaeological resources).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1903",
+        "text": "In 1903, scientists established the Desert Laboratory on Tumamoc Hill, launching some of the world's longest-running arid-lands ecological monitoring plots and foundational desert-plant research ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "December 21, 1965",
+        "text": "National Historic Landmark designation was December 21, 1965"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1987",
+        "text": "its boundary was expanded in 1987"
+      }
+    ]
+  },
+  "AZ-dine-weavers-public-history": {
+    "sourcePath": "corpus/HT-RES-AZ-dine-weavers-public-history.md",
+    "sourceSha256": "57d297e1ae75c208fb48380ee57fd7158137fccb8768bb5ab6765d794181529f",
+    "dates": [
+      "2013"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The specific visitable resource is the advertised public exhibition.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "2013",
+        "text": "Collection corroboration: The Heard's textile collection page identifies Schultz's Infusion: Contemporary Wearing Blanket (2013), 4951-71."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "I weave because of my love of weaving and the challenge of creating unique weavings.",
+      "sourceIndex": 1,
+      "attribution": "Marilou Schultz",
+      "anchor": "Marilou Schultz",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "Named first-person source: The U.S. Department of State's Art in Embassies artist page publishes Marilou Schultz's first-person account."
+    }
+  },
+  "AZ-flagstaff-observatory-workers": {
+    "sourcePath": "corpus/HT-RES-AZ-flagstaff-observatory-workers.md",
+    "sourceSha256": "43d23baac6dd0631c6258886889bc08ee54041cd7a77140c11b9a93a72f43a46",
+    "dates": [
+      "1905",
+      "April 1919",
+      "1922",
+      "August 15, 1910"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The verified holdings evidence comprises the item-level letter description and a separately cataloged photograph, Omeka item 1, identified as Elizabeth Langdon Williams, circa 1920.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1905",
+        "text": "Lowell's institutional exhibit describes her employment from 1905 as a human “computer,” beginning in its Boston office."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "April 1919",
+        "text": "It places her move to Flagstaff in April 1919, where calculation and correspondence continued."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1922",
+        "text": "It states that after she married fellow employee George Hall Hamilton in 1922, Constance Lowell asked the couple to leave because of the marriage."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "August 15, 1910",
+        "text": "Specific primary archival record: a handwritten letter by Williams to Percival Lowell, dated August 15, 1910, cataloged as Omeka item 2."
+      }
+    ]
+  },
+  "AZ-grand-canyon-yavapai-geology-museum": {
+    "sourcePath": "corpus/HT-RES-AZ-grand-canyon-yavapai-geology-museum.md",
+    "sourceSha256": "9d2be631ea31fb2cbc51bb54fa23a50bca4f96a499dba425513bb7cb4abd94e1",
+    "dates": [
+      "1928",
+      "70 and 30 million years ago"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Yavapai Geology Museum, Yavapai Point, South Rim, Grand Canyon National Park, AZ 86023 — open daily 8:00 a.m.–6:00 p.m., accessible by public parking, Kaibab Rim (Orange) Route shuttle, or the paved Rim Trail from Mather Point.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1928",
+        "text": "Perched directly on the edge of the South Rim at Yavapai Point—0.7 miles along the Canyon Rim Trail west of Mather Point—the Yavapai Geology Museum was originally built in 1928 as a pioneering National Park Service observation station designed to teach visitors how to read Earth's history directly from the canyon walls ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "70 and 30 million years ago",
+        "text": "Between 70 and 30 million years ago, plate tectonics uplifted the entire Colorado Plateau, setting the stage for the Colorado River's downcutting and erosion to carve the modern canyon ."
+      }
+    ]
+  },
+  "AZ-grand-canyon-havasupai-public-history": {
+    "sourcePath": "corpus/HT-RES-AZ-grand-canyon-havasupai-public-history.md",
+    "sourceSha256": "a8602e9e70d34b0a3b76ef176ef4beb6c336787c62fa140eccfe5460de6993b7",
+    "dates": [
+      "June 7, 2022",
+      "August 13, 2026",
+      "2021"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The verified public resource is a visitor-center interpretation program and the separately accessible published Tribal accounts.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "June 7, 2022",
+        "text": "Named, Tribe-published account: The official Havasupai website links the Tribe's June 7, 2022 Senate hearing testimony under Chairman Thomas Siyuja Sr.'s name."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "August 13, 2026",
+        "text": "Continuing community voice: The Tribal Council's August 13, 2026 broadband announcement includes Chairwoman Melinda Yaiva's statement linking connectivity with education, health, safety and cultural revitalization."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "2021",
+        "text": "Historical memory with separate provenance: A 2021 Havasupai Tribal Council news release, republished by ICT, remembers Rex Tilousi as a longtime advocate and former chairman."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "In our Canyon home, water is life.",
+      "sourceIndex": 1,
+      "attribution": "Chairman Thomas Siyuja Sr.",
+      "anchor": "Thomas Siyuja Sr.",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "Named, Tribe-published account: The official Havasupai website links the Tribe's June 7, 2022 Senate hearing testimony under Chairman Thomas Siyuja Sr.'s name."
+    }
+  },
+  "AZ-heard-museum-phoenix": {
+    "sourcePath": "corpus/HT-RES-AZ-heard-museum-phoenix.md",
+    "sourceSha256": "24867def61e4af235230777ee87da05568364d3637e258b9c3d71c3cdda533de",
+    "dates": [
+      "1929"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "2301 North Central Avenue, Phoenix, AZ 85004 — Heard Museum public campus, courtyards, and galleries.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1929",
+        "text": "Founded in 1929 in central Phoenix, the Heard Museum is the largest private nonprofit museum in the world dedicated to advancing American Indian art and presenting the voices and creative visions of Indigenous artists ."
+      }
+    ]
+  },
+  "AZ-heritage-square-rosson-house": {
+    "sourcePath": "corpus/HT-RES-AZ-heritage-square-rosson-house.md",
+    "sourceSha256": "ed331c89781e072507293df95614205dab622c96797c3227331be0ca24c112da",
+    "dates": [
+      "1882",
+      "1895",
+      "1971"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Heritage Square / Rosson House Museum, 113 North Sixth Street (historic HABS address 139 North Sixth Street, Block 14), Phoenix, AZ 85004 — public heritage plaza, gardens, and guided house museum.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1882",
+        "text": "Anchoring the block is the Rosson House Museum, a Queen Anne and Eastlake Victorian residence built in 1895 for Flora and Dr. Roland Lee Rosson on land the couple had purchased in 1882 ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1895",
+        "text": "Anchoring the block is the Rosson House Museum, a Queen Anne and Eastlake Victorian residence built in 1895 for Flora and Dr. Roland Lee Rosson on land the couple had purchased in 1882 ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1971",
+        "text": "Listed on the National Register of Historic Places in 1971 (NRIS #71000112) and documented by the Historic American Buildings Survey (HABS), the Rosson House survived downtown Phoenix's mid-twentieth-century redevelopment to become a restored historic house museum ."
+      }
+    ]
+  },
+  "AZ-holbrook-roadside-workers": {
+    "sourcePath": "corpus/HT-RES-AZ-holbrook-roadside-workers.md",
+    "sourceSha256": "0f02477f644bf73d579f33c0bc9db0bb290b42018af5aa1328f522e625d637a1",
+    "dates": [
+      "1950",
+      "1988",
+      "September 29, 2026"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "A surviving family-operated motel is documented by its operator, while NPS supplies historical interpretation.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1950",
+        "text": "The NPS identifies the motel as completed in 1950"
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1988",
+        "text": "later reopened by the Lewis family in 1988"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "September 29, 2026",
+        "text": "Named firsthand family voice: Clifton Lewis, speaking about the family's Wigwam Motel preservation and reopening in a September 29, 2026 Arizona's Family report, syndicated by Gray stations."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "Many people are grateful that we have preserved it, and that was our main reason in opening it.",
+      "sourceIndex": 0,
+      "attribution": "Clifton Lewis",
+      "anchor": "Clifton Lewis",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Named firsthand family voice: Clifton Lewis, speaking about the family's Wigwam Motel preservation and reopening in a September 29, 2026 Arizona's Family report, syndicated by Gray stations."
+    }
+  },
+  "AZ-hole-in-the-rock-papago-park": {
+    "sourcePath": "corpus/HT-RES-AZ-hole-in-the-rock-papago-park.md",
+    "sourceSha256": "bf923de46c6354e0194ed8a13d9e6cbb53340662fd57f64c7d28c34b0e4d4912",
+    "dates": [],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Papago Park / Hole-in-the-Rock Trailhead, 625 North Galvin Parkway, Phoenix, AZ 85008 — public City of Phoenix desert park (east of Galvin Pkwy open 5:00 a.m.–7:00 p.m.; west of Galvin Pkwy sunrise to sunset).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": []
+  },
+  "AZ-hopi-public-history": {
+    "sourcePath": "corpus/HT-RES-AZ-hopi-public-history.md",
+    "sourceSha256": "3fe797eb48ec1b9184715b03e9a3ddce39c37bb02dae0efde4b13b500d775bd9",
+    "dates": [
+      "July 28, 2022",
+      "April 7, 2015",
+      "December 2018",
+      "September 25, 2024"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The public newspaper page and dated issue remain readable sources.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "July 28, 2022",
+        "text": "Named first-person, Tribe-published voice: Managing Editor Romalita Laban, writing in the Hopi Tribe's online Hopi Tutuveni page on July 28, 2022, explains why she continues newspaper work during difficult circumstances."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "April 7, 2015",
+        "text": "A dated act of custodianship: Louella Nahsonhoya's report in Hopi Tutuveni, April 7, 2015, page 4, describes the March 23 presentation of digitized H. R. Voth photographs to Cultural Preservation Office Director Leigh Kuwanwisiwma."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 6,
+        "date": "December 2018",
+        "text": "In December 2018 the Hopi Tribe’s Office of the Chairman issued its own account of testimony in a water adjudication."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 7,
+        "date": "September 25, 2024",
+        "text": "The archived Senate hearing of September 25, 2024 adds the words of the speaker himself."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "my way of giving back to those who came before me.",
+      "sourceIndex": 1,
+      "attribution": "Romalita Laban",
+      "anchor": "Romalita Laban",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "Named first-person, Tribe-published voice: Managing Editor Romalita Laban, writing in the Hopi Tribe's online Hopi Tutuveni page on July 28, 2022, explains why she continues newspaper work during difficult circumstances."
+    }
+  },
+  "AZ-douglas-border-households": {
+    "sourcePath": "corpus/HT-RES-AZ-douglas-border-households.md",
+    "sourceSha256": "bf160b8b5b73a34adea57c61f6860b21caaa156291dce0490a6d4e4143931e23",
+    "dates": [
+      "September 12, 2013"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Public museum: the society documents a house-museum, changing displays and a research library.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "September 12, 2013",
+        "text": "Raúl Hector Castro recalls his Douglas-area childhood in a September 12, 2013 interview by Pam Stevenson, recorded by Bill Stevenson."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "why do they ride, and we walk?",
+      "sourceIndex": 0,
+      "attribution": "Raúl Hector Castro",
+      "anchor": "Raúl Hector Castro",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Raúl Hector Castro recalls his Douglas-area childhood in a September 12, 2013 interview by Pam Stevenson, recorded by Bill Stevenson."
+    }
+  },
+  "AZ-mesa-migrant-farm-households": {
+    "sourcePath": "corpus/HT-RES-AZ-mesa-migrant-farm-households.md",
+    "sourceSha256": "69b9e0ca6ec7168ae1c64b360c2cea3ba6952a1782309d2b37fcad6f9675eef1",
+    "dates": [
+      "1918",
+      "November 13, 2013",
+      "1939"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Published family testimony: Historical League's edited transcript preserves a named speaker's account.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1918",
+        "text": "he recounts his paternal family's 1918 arrival and a labor offer for Mesa cotton fields that also provided tent accommodation"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "November 13, 2013",
+        "text": "Interviewed by Pam Stevenson on November 13, 2013"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1939",
+        "text": "His own stated birth year is 1939."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "They picked cotton.",
+      "sourceIndex": 1,
+      "attribution": "Marshall Trimble",
+      "anchor": "Marshall Trimble",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Marshall Trimble's published family oral history supplies a specific Mesa agricultural-household connection."
+    }
+  },
+  "AZ-phoenix-black-community": {
+    "sourcePath": "corpus/HT-RES-AZ-phoenix-black-community.md",
+    "sourceSha256": "dedc6d30ef9e5463606187c3d43c9b4be062dbe619b183dd30fb49af316d0621",
+    "dates": [
+      "November 10, 2023",
+      "September 19, 2001",
+      "1945",
+      "1949"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Publicly readable testimony: the project's published interview-based page is available without entering a historical property.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "November 10, 2023",
+        "text": "Its metadata dates the interview November 10, 2023, and names Summer Cherland and Mary Nunn as faculty interviewers."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "September 19, 2001",
+        "text": "Calvin C. Goode’s September 19, 2001 interview gives another dimension to Black Phoenix community work."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "1945",
+        "text": "The segregated school did not have the course, but Goode recalls that a shop teacher “formed a class of one.” He graduated in 1945 and later returned as school accountant."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "1949",
+        "text": "He recalls keeping the accounts from 1949"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "1954",
+        "text": "the school closed in 1954"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 5,
+        "date": "1926",
+        "text": "The federal nomination and the city’s property survey place the school in an established industrial district in 1926."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "February 2, 2026",
+        "text": "ASU's February 2, 2026 collection announcement identifies Eleanor and Lincoln Ragsdale Sr. as business owners and civil-rights advocates."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "the funeral home business was not my passion.",
+      "sourceIndex": 1,
+      "attribution": "Lincoln Ragsdale Jr.",
+      "anchor": "Lincoln Ragsdale Jr.",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Lincoln Ragsdale Jr. recalls work in his family's Phoenix mortuary business in a published interview-based story by Summer Cherland."
+    }
+  },
+  "AZ-poston-reflection": {
+    "sourcePath": "corpus/HT-RES-AZ-poston-reflection.md",
+    "sourceSha256": "5e19a5a2223259ebac5b5e7e8bb32c89d92e20d00c9ad80a76af493ae213d8d3",
+    "dates": [
+      "1942–1945",
+      "July 30, 2008",
+      "June 4, 2025"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Readable evidence: a transcript segment attributed to a named survivor and a separately published survivor reflection.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1942–1945",
+        "text": "The Alliance places the three Poston camps within the 1942–1945 incarceration period on Colorado River Indian Tribes land."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "July 30, 2008",
+        "text": "Mas Hashimoto, interviewed by Tom Ikeda in Watsonville on July 30, 2008, recalls his mother's work at Poston in segment 23."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "June 4, 2025",
+        "text": "A second directly read survivor source is Joe Okimoto's June 4, 2025 Densho-published reflection."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "Money was hard to come by.",
+      "sourceIndex": 0,
+      "attribution": "Mas Hashimoto",
+      "anchor": "Mas Hashimoto",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Mas Hashimoto, interviewed by Tom Ikeda in Watsonville on July 30, 2008, recalls his mother's work at Poston in segment 23."
+    }
+  },
+  "AZ-seligman-delgadillos-snow-cap": {
+    "sourcePath": "corpus/HT-RES-AZ-seligman-delgadillos-snow-cap.md",
+    "sourceSha256": "27d8c5e0e11d84dbd129d90c311e392e5ef3963c4f37c51069aea427d41dce34",
+    "dates": [
+      "1953"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Chino Avenue restaurant frontage — the site or documented historical frontage; public approach only",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1953",
+        "text": "Juan and Mary Delgadillo established the Snow Cap in 1953."
+      }
+    ]
+  },
+  "AZ-tombstone-crystal-palace-saloon": {
+    "sourcePath": "corpus/HT-RES-AZ-tombstone-crystal-palace-saloon.md",
+    "sourceSha256": "937daf98a233016ca9a19dd5b6a7627f07c97af216b7c8f45d3e84c0fb0a81c1",
+    "dates": [
+      "1879",
+      "1882",
+      "1937",
+      "June 1938"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The Allen and Fifth corner — HABS fixes the historic location and its relationship to neighboring frontages; public sidewalk and crossings",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1879",
+        "text": "The operator dates the brewery to 1879 and names Benjamin Wehfritz and Siegfried Tribolet."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1882",
+        "text": "A fire in 1882 separated the two phases."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "1937",
+        "text": "Frederick D. Nichols's 1937 survey image puts the place into the line of Allen Street buildings."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "June 1938",
+        "text": "Dorothea Lange's June 1938 Farm Security Administration photograph records the bar interior then in use."
+      }
+    ]
+  },
+  "AZ-tucson-civilian-aviation-workers": {
+    "sourcePath": "corpus/HT-RES-AZ-tucson-civilian-aviation-workers.md",
+    "sourceSha256": "587bd112875950cfbf9a1857ac5b8970b99a8b0ed1507218a4f9d5fe347dbf99",
+    "dates": [
+      "2012",
+      "April 17, 2023"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Publicly published personal account: the Q&A can be read remotely before or instead of visiting. Its text is primary testimony embedded in a journalist's edited presentation.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "2012",
+        "text": "The article dates her arrival at Tucson Airport Authority to 2012; that is a historical career statement, not a claim about today's leadership."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "April 17, 2023",
+        "text": "In Jay Gonzales's April 17, 2023 Q&A, she describes choosing airport management after exploring other aviation careers."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "It's not just being a pilot.",
+      "sourceIndex": 1,
+      "attribution": "Danette Bewley",
+      "anchor": "Danette Bewley",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Danette Bewley's published first-person career recollections provide a specific Tucson civilian-work connection."
+    }
+  },
+  "AZ-tucson-hotel-congress-cup-cafe": {
+    "sourcePath": "corpus/HT-RES-AZ-tucson-hotel-congress-cup-cafe.md",
+    "sourceSha256": "040f446812ae00157ce843e6059b62758f2d74717ce6f6ad35e09ec80f74c0f6",
+    "dates": [
+      "1919",
+      "1990"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "East Congress Street hotel frontage — the site or documented historical frontage; public approach only",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1919",
+        "text": "Hotel Congress opened in 1919 beside downtown Tucson's railroad corridor."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1990",
+        "text": "The operator dates the Cup Café to 1990."
+      }
+    ]
+  },
+  "AZ-winslow-turquoise-room": {
+    "sourcePath": "corpus/HT-RES-AZ-winslow-turquoise-room.md",
+    "sourceSha256": "2e332f7adb91322dbe0535c48e3ddf64b27773fb2a6c14bedadf8f596bbf6553",
+    "dates": [
+      "1929",
+      "1930",
+      "1957",
+      "1997"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The La Posada hotel complex, grounds and rail-side setting, read together with the yard boundary and the direction of the railroad — the long view the photograph gives",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1929",
+        "text": "Construction in 1929"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1930",
+        "text": "opening in 1930"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1957",
+        "text": "The operator's account places the end of the earlier dining room in 1957 and later railroad office use after alterations."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1997",
+        "text": "In 1997 Allan Affeldt and Tina Mion acquired the property"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "2000",
+        "text": "the present restaurant opened in 2000 after work on the old dining and kitchen areas"
+      }
+    ]
+  },
+  "AZ-yuma-river-crossing-workers": {
+    "sourcePath": "corpus/HT-RES-AZ-yuma-river-crossing-workers.md",
+    "sourceSha256": "03734023297c928e0e3f2b6d5ad9a89b373d315108c441d19c3d36a0f01a1c05",
+    "dates": [
+      "1861",
+      "1865–1883"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Public interpretation: the operator documents a museum and visitor center.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1861",
+        "text": "Joseph C. Ives's personally authored 1861 report supplies a contemporary observer's account, not a worker's oral history."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1865–1883",
+        "text": "The park operator dates the former Yuma Quartermaster Depot's Army supply function to 1865–1883, describing goods transferred between ocean transport, river steamboats and mule-drawn wagons."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "the labor ... is by no means small",
+      "sourceIndex": 0,
+      "attribution": "Joseph C. Ives",
+      "anchor": "Joseph C. Ives",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Joseph C. Ives's personally authored 1861 report supplies a contemporary observer's account, not a worker's oral history."
+    }
+  },
+  "AZ-jerome-worker-households": {
+    "sourcePath": "corpus/HT-RES-AZ-jerome-worker-households.md",
+    "sourceSha256": "04b2c40c7d761268e45d421ad03b7cf768116ba2e9af7cee145a0c95755ff1c4",
+    "dates": [
+      "December 8, 1977",
+      "October 31, 1974"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The Mine Museum operator describes community displays and household materials alongside mining history, including dishes, milk bottles, newspapers and club-related objects.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "December 8, 1977",
+        "text": "Sharlot Hall Museum's institutional oral-history catalog identifies her December 8, 1977 interview with Cecelia Clack, audio 113A, Side 1, acquisition ACC#2021.068, duration 20:19."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "October 31, 1974",
+        "text": "A second, distinct interview, October 31, 1974, with Virginia Rice, is cataloged as audio 1421–1422, ACC#88.015, duration 1:37:19."
+      }
+    ]
+  },
+  "AZ-kartchner-caverns-state-park": {
+    "sourcePath": "corpus/HT-RES-AZ-kartchner-caverns-state-park.md",
+    "sourceSha256": "1521b746e2457cf41fe44ef9ef49325818249a79780850128efd8342ec8fee24",
+    "dates": [
+      "November 1974",
+      "February 1978",
+      "late 1984",
+      "November 5, 1999"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "2980 South Highway 90, Benson, AZ 85602 — Kartchner Caverns State Park Discovery Center, surface hiking trails, and reservation-only ranger-guided cave tours (strict no-touch, no-photography-inside-cave conservation rules).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "November 1974",
+        "text": "In November 1974, cavers Gary Tenen and Randy Tufts were searching the Whetstone foothills \"for a cave no one had ever found\" when they crawled into a pristine, moisture-rich cavern chamber filled with active calcite formations ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "February 1978",
+        "text": "Recognizing that unregulated visitation would rapidly dry out and destroy the delicate speleothems, Tenen and Tufts kept the cavern completely secret until February 1978, when they disclosed the discovery to landowners James and Lois Kartchner ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "late 1984",
+        "text": "the discoverers and Kartchner family approached the state agency in late 1984 to secure permanent public protection"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "November 5, 1999",
+        "text": "Kartchner Caverns State Park officially opened and was dedicated on November 5, 1999"
+      }
+    ]
+  },
+  "AZ-meteor-crater-barringer": {
+    "sourcePath": "corpus/HT-RES-AZ-meteor-crater-barringer.md",
+    "sourceSha256": "a558d3cba18b1b92ea56ad7df8bacaa26659cdfc04a9985f1a7b318cc4807ea0",
+    "dates": [
+      "50,000 years ago",
+      "late 1950s and 1960"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Meteor Crater Visitor Center & Rim Overlooks, Meteor Crater Road (off I-40 Exit 233), Winslow, AZ 86047 — ticketed public visitor center and rim observation decks (crater floor is closed to unescorted public access; stay on designated rim decks and guided paths).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "50,000 years ago",
+        "text": "Etched sharply into the high desert plains of Coconino County west of Winslow, Meteor Crater (Barringer Meteorite Crater) formed approximately 50,000 years ago when an iron-nickel meteorite—the Canyon Diablo meteorite, weighing roughly 100,000 tons and measuring about 30 meters across—struck the Colorado Plateau at an estimated 12 to 20 kilometers per second ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "late 1950s and 1960",
+        "text": "In the late 1950s and 1960, U.S. Geological Survey geologist Eugene Shoemaker revolutionized planetary science at Meteor Crater by mapping its overturned rim strata, demonstrating the mechanics of hypervelocity impact cratering (comparing the crater's structure to buried nuclear-explosion craters), and identifying coesite—a high-pressure silica polymorph formed only under extreme shock—definitively proving the crater's meteoritic origin ."
+      }
+    ]
+  },
+  "AZ-mission-garden-tucson": {
+    "sourcePath": "corpus/HT-RES-AZ-mission-garden-tucson.md",
+    "sourceSha256": "66d7da4521de29b7ce38a1840d68ad134c1c81febd13bee689bb05ddac883dc5",
+    "dates": [
+      "3,500 years ago"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "946 West Mission Lane, Tucson, AZ 85745 — Free public living agricultural museum open Wednesday–Sunday (April–September: 8:00 a.m.–12:00 p.m.; October–March: 8:00 a.m.–2:00 p.m.; closed Mondays, Tuesdays, and major holidays).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "3,500 years ago",
+        "text": "Situated at the base of Sentinel Peak (\"A\" Mountain) along the west bank of the Santa Cruz River, Mission Garden occupies one of the longest continuously cultivated landscapes in the United States, with more than 4,000 years of documented agriculture in the Tucson Basin—including the oldest known canal-irrigated farming in the United States, beginning at least 3,500 years ago and stewarded by the Tohono O'odham people ."
+      }
+    ]
+  },
+  "AZ-mission-san-xavier-del-bac": {
+    "sourcePath": "corpus/HT-RES-AZ-mission-san-xavier-del-bac.md",
+    "sourceSha256": "31d0080a277d1af7a096008c1b000bac228e2fd726cb2089f83c9cf923093df2",
+    "dates": [
+      "1692",
+      "1700",
+      "1783–1797",
+      "October 9, 1960"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "1950 West San Xavier Road, Tucson, AZ 85746 — Active Catholic parish on Tohono O'odham Nation tribal land; church, museum, and mausoleum are open daily 9:00 a.m.–4:00 p.m., gift shop 8:00 a.m.–5:00 p.m.. Visitors must strictly follow Tohono O'odham Nation tribal regulations and active-parish etiquette; never enter closed tribal residential areas or interrupt liturgical services.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1692",
+        "text": "Standing on the San Xavier District of the Tohono O'odham Nation south of Tucson, Mission San Xavier del Bac occupies the O'odham community of Wa:k (Bac), first visited by Jesuit missionary Father Eusebio Francisco Kino in 1692 ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1700",
+        "text": "Although Father Kino laid foundations for a church in 1700, construction stalled for decades until Jesuit Father Alonso Espinosa began a flat-roofed adobe hall church in 1756 that was serviceable by 1763; Franciscan missionary Father Francisco Garcés inherited that earlier adobe church upon arriving in 1768 ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1783–1797",
+        "text": "Construction of the standing church dates to 1783–1797."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "October 9, 1960",
+        "text": "National Historic Landmark designation was October 9, 1960."
+      }
+    ]
+  },
+  "AZ-montezuma-well-national-monument": {
+    "sourcePath": "corpus/HT-RES-AZ-montezuma-well-national-monument.md",
+    "sourceSha256": "ae7e7e60e212998c518de42f5d9021123a6a00115c1a172a0b28fa11e645ff47",
+    "dates": [
+      "12,000 and 15,000 years ago",
+      "1870",
+      "1889",
+      "1943"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "free National Park Service public trail around the rim, outlet, and historic Back Ranch grounds. Tribal & Sacred Site Notice: Respect NPS rules and the sacred significance of the Well to local Indigenous peoples; stay strictly on paved trails; no swimming, wading, or disturbing archaeological walls.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "12,000 and 15,000 years ago",
+        "text": "Located 11 miles northeast of Montezuma Castle in the Verde Valley, Montezuma Well is a collapsed limestone sinkhole that formed between 12,000 and 15,000 years ago when an underground cavern roof caved in ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1870",
+        "text": "Wales and Jennie Arnold settled here in 1870 and reused the ancient canal"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1889",
+        "text": "William and Margorie Back acquired the property in 1889"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1943",
+        "text": "authorized by Congress in 1943"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1947",
+        "text": "transferred to the National Park Service in 1947"
+      }
+    ]
+  },
+  "AZ-painted-desert-inn": {
+    "sourcePath": "corpus/HT-RES-AZ-painted-desert-inn.md",
+    "sourceSha256": "9a4e219b23f8ccadf91ae1cc97ed34086f0c726167eaea9a76f529d57b28aaef",
+    "dates": [
+      "1920s",
+      "1936",
+      "July 1940",
+      "1947"
+    ],
+    "glance": [
+      {
+        "field": "thenNow",
+        "text": "The nomination-era photograph adopted with this entry is Laura Soullière Harrison's October 1985 view from the southeast: the inn's long stucco mass on its mesa, the Trading Post room's openings dark against the pink walls, the desert falling away behind.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1920s",
+        "text": "A private lodge stood here first: a 1920s stone inn, built partly of petrified wood and mud mortar, serving the desert overlook."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1936",
+        "text": "The National Park Service acquired it in 1936 with WPA funds and set out to rebuild it properly."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "July 1940",
+        "text": "The inn opened in July 1940"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1947",
+        "text": "Harvey's tenure brought the inn's second artistic layer: Mary Colter's 1947 update engaged Hopi artist Fred Kabotie, whose murals — the Zuni salt lake trip, the Buffalo Dance, an eagle, corn grinding — cover the room now called the Kabotie Room, dedicated June 23, 1976."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1963",
+        "text": "the Fred Harvey Company, which operated it from just after the war until 1963"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1986",
+        "text": "The nomination — prepared in 1986 by Laura Soullière Harrison of the NPS Southwest Regional Office, in the Architecture in the Parks National Historic Landmark theme study — gives the period of significance as 1937–1963 and the acreage as less than ten."
+      }
+    ]
+  },
+  "AZ-phoenix-womens-suffrage": {
+    "sourcePath": "corpus/HT-RES-AZ-phoenix-womens-suffrage.md",
+    "sourceSha256": "d94db46d4390dfbb85a8e823ae29b6d909b8a6cac3d316fd9837ef1b92c16764",
+    "dates": [
+      "November 16, 1912",
+      "November 5, 1912",
+      "January 28, 1912",
+      "1948"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Appointed researchers can use the institution's historical collections, including newspapers and government records.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "November 16, 1912",
+        "text": "The University of Arizona reproduces Frances Willard Munds's words from “Greetings to Arizona's New Citizens, The Women,” Tucson Citizen, November 16, 1912, page 4."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "November 5, 1912",
+        "text": "The same exhibit describes the move from legislative disappointment to a popular initiative, approved November 5, 1912."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "January 28, 1912",
+        "text": "Pauline M. O'Neill, in “Equal Suffrage and What it Means to the Women of Arizona,” Tucson Citizen, January 28, 1912, page 4, predicted a future “until women vote in every state”."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 1,
+        "date": "1948",
+        "text": "The Arizona Historical Society describes the 1948 Arizona Supreme Court decision opening registration to Native Americans previously excluded under the state's interpretation, and literacy barriers continuing afterward."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "make a study of the laws that govern women and children",
+      "sourceIndex": 1,
+      "attribution": "Frances Willard Munds",
+      "anchor": "Frances Willard Munds",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "The University of Arizona reproduces Frances Willard Munds's words from “Greetings to Arizona's New Citizens, The Women,” Tucson Citizen, November 16, 1912, page 4."
+    }
+  },
+  "AZ-phoenix-indian-school-reflection": {
+    "sourcePath": "corpus/HT-RES-AZ-phoenix-indian-school-reflection.md",
+    "sourceSha256": "c34cf43a0760852c27e0d88a9ad97885004b2f6c6cd11e99987ca751829a66cb",
+    "dates": [
+      "1891",
+      "1990",
+      "1991"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Steele Indian School Park and Phoenix Indian School Visitor Center, 300 East Indian School Road, Phoenix, AZ 85012 — public City of Phoenix park (open 6:00 a.m.–10:00 p.m.) and historic visitor center.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1891",
+        "text": "Established in 1891 by the federal Bureau of Indian Affairs, the Phoenix Indian Industrial School"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1990",
+        "text": "its closure in 1990"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1991",
+        "text": "Following the school's 1990 closure and a 1991 City of Phoenix specific plan, 72 acres of the former campus were preserved as Steele Indian School Park at 300 East Indian School Road ."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "sourceIndex": 1,
+      "text": "it's cheaper to educate Indians than to kill them",
+      "attribution": "Commissioner of Indian Affairs Thomas Morgan",
+      "anchor": "Thomas Morgan",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "In its early decades, federal policy explicitly aimed at forced cultural assimilation—separating children from their families, languages, and traditions under a regimented military routine"
+    }
+  },
+  "AZ-phoenix-mexican-american-community": {
+    "sourcePath": "corpus/HT-RES-AZ-phoenix-mexican-american-community.md",
+    "sourceSha256": "d6b0d358fcfed157e56071ee2c18774d545dd7cdbd20c4c57bceca52bf482fff",
+    "dates": [
+      "September 29, 2017"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The verified accessible source is the university's published article with attributed family recollections.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "September 29, 2017",
+        "text": "Named firsthand family voice: Diana Hinojosa DeLugan, quoted in Emma Greguska's ASU-published A tale of two families, September 29, 2017."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "His life was straddling both borders",
+      "sourceIndex": 1,
+      "attribution": "Diana Hinojosa DeLugan",
+      "anchor": "Diana Hinojosa DeLugan",
+      "anchorField": "story",
+      "anchorIndex": 0,
+      "context": "Named firsthand family voice: Diana Hinojosa DeLugan, quoted in Emma Greguska's ASU-published A tale of two families, September 29, 2017."
+    }
+  },
+  "AZ-picacho-peak-volcanic-landform": {
+    "sourcePath": "corpus/HT-RES-AZ-picacho-peak-volcanic-landform.md",
+    "sourceSha256": "7a75ef260181efc421ebc0baa28c985060e703fbca9d7f57f02fdcc196458e10",
+    "dates": [
+      "1770s"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "15520 Picacho Peak Road, Picacho, AZ 85141 (I-10 Exit 219) — Picacho Peak State Park visitor center, picnic areas, campgrounds, and marked public hiking trails up the volcanic slopes.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1770s",
+        "text": "Rising 1,500 feet above the Sonoran Desert floor along Interstate 10 northwest of Tucson, Picacho Peak is one of southern Arizona's most unmistakable stone landmarks—an eroded spire of tilted Tertiary volcanic rock that has guided travelers across the Santa Cruz Valley since prehistoric times and was recorded in the 1770s by the Juan Bautista de Anza expedition ."
+      }
+    ]
+  },
+  "AZ-prescott-women-preservation": {
+    "sourcePath": "corpus/HT-RES-AZ-prescott-women-preservation.md",
+    "sourceSha256": "22027cfb8d6ddac56ad167e568e0bdc40c8244e6b24142b3ccea87f1f2203105",
+    "dates": [
+      "July 21, 2007",
+      "1943",
+      "2014",
+      "February 18, 1994"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Public museum campus: admission and seasonal hours are published.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "July 21, 2007",
+        "text": "Historical League publishes a transcript of her interview with Pam Stevenson, filmed by Bill Leverton, July 21, 2007, Prescott."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1943",
+        "text": "A museum article quotes Sharlot Hall's will, written ten years before her 1943 death."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "2014",
+        "text": "The museum's account of Sylvia Neely, its 2014 Sharlot Hall Award recipient, describes oral-history work with Mona McCroskey."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 1,
+        "date": "February 18, 1994",
+        "text": "Museum records list Ruffner's preservation interview with McCroskey on February 18, 1994"
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 1,
+        "date": "May 2, 2001",
+        "text": "another on May 2, 2001"
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "And I'm happy to share whatever I know.",
+      "sourceIndex": 1,
+      "attribution": "Elisabeth Ruffner",
+      "anchor": "Elisabeth Ruffner",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "Elisabeth Ruffner's own account."
+    }
+  },
+  "AZ-presidio-san-agustin-del-tucson": {
+    "sourcePath": "corpus/HT-RES-AZ-presidio-san-agustin-del-tucson.md",
+    "sourceSha256": "7728e28f7d1fe87fdba89c93c79a2ccce0c537ceda855d1e6e84f97594c7ac37",
+    "dates": [
+      "1775"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "196 North Court Avenue, Tucson, AZ 85701 — Presidio San Agustín del Tucsón Museum (public museum in the Presidio Historic District) and public city sidewalks along North Court Avenue.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1775",
+        "text": "Established in 1775 along the Santa Cruz River—the same year Juan Bautista de Anza's overland expedition passed through the valley on its route to establish San Francisco and Spanish authority in Alta California—Presidio San Agustín del Tucsón anchored Spanish colonial and later Mexican territorial Tucson ."
+      }
+    ]
+  },
+  "AZ-sedav-vaaki-museum-phoenix": {
+    "sourcePath": "corpus/HT-RES-AZ-sedav-vaaki-museum-phoenix.md",
+    "sourceSha256": "c503b845686167fbd3c144ed95d25fc9eb3c2c5bf18326d901033d77254ac460",
+    "dates": [
+      "1,500-year-old village",
+      "1929"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "S'edav Va'aki Museum, 4619 East Washington Street, Phoenix, AZ 85034 — City of Phoenix municipal museum and marked outdoor interpretive trail. Tribal & Archaeological Stewardship Notice: Follow all published museum and O'odham stewardship rules; stay strictly on designated walkways; never climb on archaeological features or touch/remove artifacts.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1,500-year-old village",
+        "text": "Located near the Salt River in east Phoenix adjacent to Sky Harbor International Airport, S'edav Va'aki Museum (formerly known as Pueblo Grande Museum and Archaeological Park) preserves a 1,500-year-old village site inhabited by the Ancestral Sonoran Desert People, archaeologically referred to as the Hohokam culture ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1929",
+        "text": "Designated a National Historic Landmark and a Phoenix Point of Pride, S'edav Va'aki has been stewarded by the City of Phoenix since 1929 and constitutes the largest preserved archaeological site within the city limits ."
+      }
+    ]
+  },
+  "AZ-salt-river-pima-maricopa-public-history": {
+    "sourcePath": "corpus/HT-RES-AZ-salt-river-pima-maricopa-public-history.md",
+    "sourceSha256": "cbabede27651323424905f84802d6dd9f3a6c804942ffbd447f65e312978ec12",
+    "dates": [
+      "November 2, 2022",
+      "January 19, 2023",
+      "1965"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The publicly offered resource is the museum gallery.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "November 2, 2022",
+        "text": "Named, Tribe-published voice: In Dodie Manuel's November 2, 2022 O’odham Action News report, Cultural Resources Department Director Kelly Washington describes a collaborative exhibition at a separate Mesa institution."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "January 19, 2023",
+        "text": "A second named account, about this museum: Manuel's January 19, 2023 renovation report quotes Museum Director Gary Owens describing work in the former Salt River Youth Home."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "1965",
+        "text": "It reports construction beginning in 1965 and completion the next year."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "We’re the indigenous people of this area",
+      "sourceIndex": 2,
+      "attribution": "Kelly Washington",
+      "anchor": "Kelly Washington",
+      "anchorField": "story",
+      "anchorIndex": 2,
+      "context": "Named, Tribe-published voice: In Dodie Manuel's November 2, 2022 O’odham Action News report, Cultural Resources Department Director Kelly Washington describes a collaborative exhibition at a separate Mesa institution."
+    }
+  },
+  "AZ-sunset-crater-bonito-lava-flow": {
+    "sourcePath": "corpus/HT-RES-AZ-sunset-crater-bonito-lava-flow.md",
+    "sourceSha256": "40306c7ed81cdd56672f69a147d065530acb6adee65895209d935d65c2fd6ca9",
+    "dates": [
+      "1085 CE",
+      "1930"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Stand on the designated Bonito Vista route for a broad view of the dark, broken lava.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1085 CE",
+        "text": "The eruption began around 1085 CE, according to USGS."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 5,
+        "date": "1930",
+        "text": "The national monument was established in 1930 to protect the volcanic landforms."
+      }
+    ]
+  },
+  "AZ-taliesin-west-scottsdale": {
+    "sourcePath": "corpus/HT-RES-AZ-taliesin-west-scottsdale.md",
+    "sourceSha256": "db7fdd65637985eb61918e72e6ef536f8e7624bbfc5ed2f4987e520d096303e8",
+    "dates": [
+      "1937"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "12621 North Frank Lloyd Wright Boulevard, Scottsdale, AZ 85259 — Taliesin West campus operated by the Frank Lloyd Wright Foundation for scheduled public tours.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1937",
+        "text": "Set in the Sonoran Desert foothills of the McDowell Mountains at 12621 North Frank Lloyd Wright Boulevard in Scottsdale, Taliesin West was established in 1937 by architect Frank Lloyd Wright as his winter home, studio, and desert architectural laboratory ."
+      }
+    ]
+  },
+  "AZ-titan-missile-museum": {
+    "sourcePath": "corpus/HT-RES-AZ-titan-missile-museum.md",
+    "sourceSha256": "128369d2a1fbdbc737b84420cc40edae9961e4d0edd695f743ee5afb64059290",
+    "dates": [
+      "November 11, 1982",
+      "April 19, 1994"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Titan Missile Museum",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "November 11, 1982",
+        "text": "The site came off alert on November 11, 1982."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "April 19, 1994",
+        "text": "National Historic Landmark designation was April 19, 1994."
+      }
+    ]
+  },
+  "AZ-tohono-oodham-public-history": {
+    "sourcePath": "corpus/HT-RES-AZ-tohono-oodham-public-history.md",
+    "sourceSha256": "5a0a648b6e347114567bae796dfd64eed6cb5d8e9f17b55737837b67b435be85",
+    "dates": [
+      "November 10, 2015",
+      "2019"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The verified public resources are the Nation-hosted museum description, historical explanation and dated press release.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "November 10, 2015",
+        "text": "Named, Nation-published account: A release issued by the Tohono O’odham Nation's Office of the Chairman and Vice Chairman on November 10, 2015 describes the documentary Ours Is the Land."
+      },
+      {
+        "field": "stillThere",
+        "sourceIndex": 1,
+        "date": "2019",
+        "text": "The 2019 directory describes museum educational services and an appointment-based library/archive resource."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "we are taught not to bother them, to leave them alone.",
+      "sourceIndex": 1,
+      "attribution": "Art Wilson",
+      "anchor": "Art Wilson",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "Named, Nation-published account: A release issued by the Tohono O’odham Nation's Office of the Chairman and Vice Chairman on November 10, 2015 describes the documentary Ours Is the Land."
+    }
+  },
+  "AZ-tombstone-courthouse-state-historic-park": {
+    "sourcePath": "corpus/HT-RES-AZ-tombstone-courthouse-state-historic-park.md",
+    "sourceSha256": "6f1c5f79628ab5adf0e04866bfa774d1582a9ee0ba7ed9d0f2c049ad1ba224a6",
+    "dates": [
+      "1881",
+      "1882",
+      "1931",
+      "January 5, 1942"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "223 East Toughnut Street, Tombstone, AZ 85638 — Tombstone Courthouse State Historic Park, open daily (June–September: 9:00 a.m.–3:00 p.m.; October–May: 9:00 a.m.–4:30 p.m.; closed Christmas Day).",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1881",
+        "text": "the creation of Cochise County by popular vote in 1881"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1882",
+        "text": "county officials erected this two-story Victorian red-brick courthouse in 1882"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1931",
+        "text": "Housing the county courtroom, sheriff's offices, jail, and administrative chambers, the landmark territorial building served as Cochise County's seat of government for nearly half a century until the county seat relocated to Bisbee in 1931 ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "January 5, 1942",
+        "text": "Cochise County transferred the courthouse to the City of Tombstone on January 5, 1942"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1956",
+        "text": "the first floor was restored and opened to the public in 1956"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1959",
+        "text": "Following advocacy by Commission president Edna Landin after the creation of the Arizona State Parks Board, Tombstone Courthouse State Historic Park was dedicated and opened in 1959, preserving territorial courtrooms, mining artifacts, and civic records of southeastern Arizona ."
+      }
+    ]
+  },
+  "AZ-tubac-print-workers": {
+    "sourcePath": "corpus/HT-RES-AZ-tubac-print-workers.md",
+    "sourceSha256": "ffc38874d3d7ee255a25ddebc9fc7afb925b908799a1749df6f23116a5ef971c",
+    "dates": [
+      "March 3, 1859"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The public museum offers a verified printing-history display, and institutional catalogs identify surviving newspaper issues.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "March 3, 1859",
+        "text": "The first issue is dated March 3, 1859."
+      }
+    ]
+  },
+  "AZ-tucson-barrio-preservation": {
+    "sourcePath": "corpus/HT-RES-AZ-tucson-barrio-preservation.md",
+    "sourceSha256": "6e55a97f2fda4d55bec7bc07f59170cd9256cf5ea8f7e125b000a0cf9072f880",
+    "dates": [
+      "March 1, 1966",
+      "February 13, 2017",
+      "January 16, 2020"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The operator offers southern Arizona historical interpretation during published hours. No specific porch, house fragment, barrio reconstruction or Otero object is promised.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "March 1, 1966",
+        "text": "Otero distinguishes freeway expansion from the Pueblo Center Redevelopment Project, approved by Tucson voters March 1, 1966, which targeted eighty acres of predominantly Mexican American downtown."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "February 13, 2017",
+        "text": "Archive Tucson lists Otero's February 13, 2017 field interview"
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "January 16, 2020",
+        "text": "a January 16, 2020 second part"
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "My parents were both born in this Barrio here, sometimes referred to as Barrio Viejo.",
+      "sourceIndex": 5,
+      "attribution": "Lydia R. Otero",
+      "anchor": "Otero",
+      "anchorField": "story",
+      "anchorIndex": 5,
+      "context": "In the PBS transcript of a filmed interview, Otero says, “My parents were both born in this Barrio here, sometimes referred to as Barrio Viejo.” They recall downtown streets where speaking Spanish was ordinary and where neighbors from several communities shared a language schools had discouraged."
+    }
+  },
+  "AZ-tucson-chinese-grocers": {
+    "sourcePath": "corpus/HT-RES-AZ-tucson-chinese-grocers.md",
+    "sourceSha256": "006a046f1413bc4012fdd093a1ae08efc46cf772757c7b645cbc0a4dfbe5e3cc",
+    "dates": [
+      "1950s",
+      "1937–1945"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "Operator-authorized public exhibit: grocery-store story boards at TCCC during opening. Individual board contents and their current physical arrangement were not inspected onsite.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1950s",
+        "text": "TCCC publishes a first-person recollection by David Lee, son of the owners of Alan's Market in Barrio Hollywood, described as founded in the 1950s."
+      },
+      {
+        "field": "stillThere",
+        "sourceIndex": 0,
+        "date": "1937–1945",
+        "text": "Archival photographic collection: the Arizona Historical Society's Soleng Tom photograph collection, PC 193, approximately 1937–1945, documents Chinese-owned businesses."
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "the imperfect black lettering is my doing.",
+      "sourceIndex": 1,
+      "attribution": "David Lee",
+      "anchor": "David Lee",
+      "anchorField": "story",
+      "anchorIndex": 1,
+      "context": "TCCC publishes a first-person recollection by David Lee, son of the owners of Alan's Market in Barrio Hollywood, described as founded in the 1950s."
+    }
+  },
+  "AZ-tumacacori-national-historical-park": {
+    "sourcePath": "corpus/HT-RES-AZ-tumacacori-national-historical-park.md",
+    "sourceSha256": "e4cd6c944fc6dcac677b02bf975fe7f5e80c93312af505c6cd9b9e795236d173",
+    "dates": [
+      "January 1691",
+      "1767",
+      "September 15, 1908",
+      "August 6, 1990"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "1891 East Frontage Road, Tumacácori, AZ 85640 (I-19 Exit 29) — Tumacácori National Historical Park visitor center, mission church ruins, and Santa Cruz River trailhead.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "January 1691",
+        "text": "Established by Jesuit missionary Father Eusebio Francisco Kino in January 1691—one day before Mission Los Santos Ángeles de Guevavi—Tumacácori is the oldest mission site in what is now Arizona ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1767",
+        "text": "Following the 1751 Pima uprising and the 1767 Jesuit expulsion, Franciscan missionaries relocated the mission to the west bank as San José de Tumacácori and erected the large adobe church whose stabilized ruins dominate the park today ."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "September 15, 1908",
+        "text": "The site was proclaimed a National Monument September 15, 1908"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "August 6, 1990",
+        "text": "redesignated a National Historical Park August 6, 1990"
+      }
+    ]
+  },
+  "AZ-two-guns": {
+    "sourcePath": "corpus/HT-RES-AZ-two-guns.md",
+    "sourceSha256": "3d602d1b9c57cd950970c1334db1a930a83016c099ba63b29e0cdb452d92dc5d",
+    "dates": [
+      "March 17, 1915",
+      "1926",
+      "1925",
+      "1934"
+    ],
+    "glance": [
+      {
+        "field": "thenNow",
+        "text": "The 2018 Carol M. Highsmith photograph adopted below shows the front of Miller's zoo: a roofless stone building whose curved stone parapet still carries its painted sign, MOUNTAIN LIONS, in black letters across the top.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "March 17, 1915",
+        "text": "The Canyon Diablo Bridge opened to traffic on March 17, 1915"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1926",
+        "text": "became part of Route 66 in 1926"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "1925",
+        "text": "a post office opened in 1925"
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1934",
+        "text": "Louise Cundiff and her new husband rebuilt the business; fire destroyed the big trading post in 1934."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1938",
+        "text": "Route 66's last realignment here came in 1938."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1950",
+        "text": "Trader S. I. Richardson acquired the property in 1950 and held it a decade; Ben Dreher followed in 1960, and the 1960s brought a new service station, motel rooms and a campground — later a KOA — with a swimming pool, served by its own Interstate 40 exit."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 3,
+        "date": "1971",
+        "text": "In 1971 fire destroyed Two Guns again, and it was not rebuilt."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "2018",
+        "text": "The 2018 Carol M. Highsmith photograph adopted below shows the front of Miller's zoo: a roofless stone building whose curved stone parapet still carries its painted sign, MOUNTAIN LIONS, in black letters across the top."
+      }
+    ]
+  },
+  "AZ-apache-public-history": {
+    "sourcePath": "corpus/HT-RES-AZ-apache-public-history.md",
+    "sourceSha256": "ba06fa1527fe4f993ef5b74b27e4478d68b86bba8d3d440db18713c109553803",
+    "dates": [
+      "1998",
+      "2007",
+      "May 13, 2021",
+      "2023"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The museum's public interpretive offering is directly verified on its operator's Visit page.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "1998",
+        "text": "The Foundation says it was chartered by this Tribe in 1998 and assists its heritage work."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 1,
+        "date": "2007",
+        "text": "It describes management transfer from the Bureau of Indian Affairs in 2007 and the effort to return the property to active community service."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 2,
+        "date": "May 13, 2021",
+        "text": "Named first-person public account: A May 13, 2021 Foundation press release quotes then-Tribal Chairwoman Gwendena Lee-Gatewood describing the community's stake in interpretation: “Our community needs and deserves a safe and beautiful place to commemorate our history”."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 4,
+        "date": "2023",
+        "text": "A later named voice, independently published: Paulette Beete's 2023 American Artscape article identifies Beazley as White Mountain Apache and describes listening sessions and continuing work."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1870",
+        "text": "the military post's establishment in 1870"
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1922",
+        "text": "its abandonment by the Army in 1922"
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 0,
+        "date": "1923",
+        "text": "the beginning of the Theodore Roosevelt boarding school in 1923"
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "Our community needs and deserves a safe and beautiful place to commemorate our history",
+      "sourceIndex": 2,
+      "attribution": "Gwendena Lee-Gatewood",
+      "anchor": "Gwendena Lee-Gatewood",
+      "anchorField": "story",
+      "anchorIndex": 2,
+      "context": "Named first-person public account: A May 13, 2021 Foundation press release quotes then-Tribal Chairwoman Gwendena Lee-Gatewood describing the community's stake in interpretation: “Our community needs and deserves a safe and beautiful place to commemorate our history”."
+    }
+  },
+  "AZ-winslow-rail-hospitality": {
+    "sourcePath": "corpus/HT-RES-AZ-winslow-rail-hospitality.md",
+    "sourceSha256": "771ebedf12327611fa2e1dbd207a5c3c1cedc213ac025324b3307ac519fe382b",
+    "dates": [
+      "1936",
+      "2003",
+      "1921",
+      "July 1989"
+    ],
+    "glance": [
+      {
+        "field": "stillThere",
+        "text": "The verified resources are named archival descriptions, a producer's interview list and an independent museum with relevant interpretation.",
+        "sourceIndex": 0
+      }
+    ],
+    "events": [
+      {
+        "field": "story",
+        "sourceIndex": 0,
+        "date": "1936",
+        "text": "Arizona State Archives' catalog identifies a 1936 photograph of them as Harvey Girls employed at La Posada Hotel in Winslow, identifier 01-4549.jpg, call-number context RG 99, SG 8 Capitol Museum."
+      },
+      {
+        "field": "story",
+        "sourceIndex": 5,
+        "date": "2003",
+        "text": "In the published 2003 interview narrative she describes alternating shifts across a full day and night."
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 1,
+        "date": "1921",
+        "text": "The museum itself occupies a former financial-institution building dating to 1921"
+      },
+      {
+        "field": "thenNow",
+        "sourceIndex": 1,
+        "date": "July 1989",
+        "text": "it opened as a museum in July 1989"
+      }
+    ],
+    "quote": {
+      "field": "story",
+      "text": "I preferred the two to ten.",
+      "sourceIndex": 5,
+      "attribution": "Verna Northcott Welsh",
+      "anchor": "Verna Northcott Welsh",
+      "anchorField": "story",
+      "anchorIndex": 5,
+      "context": "Verna Northcott Welsh told Alison Owings she had hoped to work at a hotel desk."
+    }
+  }
+}
