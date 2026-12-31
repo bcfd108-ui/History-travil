@@ -1,6 +1,6 @@
 {
- "commit": "3534cfcd577117644f1973899baf7b5fd09445a5",
- "catalogCount": 1286,
+ "commit": "06402795f570037e9af207bb90c2e20a765951a5",
+ "catalogCount": 1293,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -66695,6 +66695,349 @@
      {
       "key": "Public anchor",
       "value": "Public exterior viewing from lawful streets at Commercial and East Fourth Streets, Dubuque riverfront; no assumed access to the interior"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-shawnee-indian-mission-fairway",
+   "slug": "KS-shawnee-indian-mission-fairway",
+   "title": "Shawnee Indian Mission State Historic Site",
+   "town": "Fairway",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Shawnee Indian Mission State Historic Site",
+   "stableName": "Shawnee Indian Mission State Historic Site",
+   "address": "",
+   "locator": {
+    "stableName": "Shawnee Indian Mission State Historic Site",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Fairway"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fairway, Johnson County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "3403 W. 53rd Street, Fairway, KS 66205. Grounds open dawn to dusk; buildings open on posted hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-kansas-state-capitol-topeka",
+   "slug": "KS-kansas-state-capitol-topeka",
+   "title": "Kansas State Capitol, Topeka",
+   "town": "Topeka",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Kansas State Capitol, Topeka",
+   "stableName": "Kansas State Capitol, Topeka",
+   "address": "",
+   "locator": {
+    "stableName": "Kansas State Capitol, Topeka",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Topeka"
+     },
+     {
+      "key": "Historic location",
+      "value": "Topeka, Shawnee County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Kansas State Capitol, Topeka, Kansas. Public statehouse"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-haskell-indian-nations-university-lawrence",
+   "slug": "KS-haskell-indian-nations-university-lawrence",
+   "title": "Haskell Indian Nations University, Lawrence",
+   "town": "Lawrence",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Haskell Indian Nations University, Lawrence",
+   "stableName": "Haskell Indian Nations University, Lawrence",
+   "address": "",
+   "locator": {
+    "stableName": "Haskell Indian Nations University, Lawrence",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Lawrence"
+     },
+     {
+      "key": "Historic location",
+      "value": "Lawrence, Douglas County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Haskell Indian Nations University, Lawrence, Kansas. The campus is an operating university; visitors should use public areas and follow campus rules"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-goodnow-house-manhattan",
+   "slug": "KS-goodnow-house-manhattan",
+   "title": "Goodnow House State Historic Site, Manhattan",
+   "town": "Manhattan",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Goodnow House State Historic Site, Manhattan",
+   "stableName": "Goodnow House State Historic Site, Manhattan",
+   "address": "",
+   "locator": {
+    "stableName": "Goodnow House State Historic Site, Manhattan",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Manhattan"
+     },
+     {
+      "key": "Historic location",
+      "value": "Manhattan, Riley County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Goodnow House State Historic Site, 2309 Claflin Road, Manhattan, Kansas; operator address governs. HABS survey title retains 2301 Claflin Road as archival variant"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-fort-riley-first-territorial-capitol",
+   "slug": "KS-fort-riley-first-territorial-capitol",
+   "title": "Fort Riley and the First Territorial Capitol",
+   "town": "Fort Riley",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fort Riley and the First Territorial Capitol",
+   "stableName": "Fort Riley and the First Territorial Capitol",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Riley and the First Territorial Capitol",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Fort Riley"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fort Riley, Riley County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "First Territorial Capitol, active Fort Riley Army post. Check current gate, identification and museum access procedures before travel; no ordinary unrestricted entrance implied"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-battle-of-black-jack",
+   "slug": "KS-battle-of-black-jack",
+   "title": "Battle of Black Jack",
+   "town": "Baldwin City vicinity",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Battle of Black Jack",
+   "stableName": "Battle of Black Jack",
+   "address": "",
+   "locator": {
+    "stableName": "Battle of Black Jack",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Baldwin City vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Baldwin City vicinity, Douglas County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Black Jack Battlefield, near Baldwin City and Wellsville, Douglas County, Kansas. Public battlefield park. Confirm current access with the local stewards before visiting"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KS-grinter-place-kansas-city",
+   "slug": "KS-grinter-place-kansas-city",
+   "title": "Grinter Place, Kansas City, Kansas",
+   "town": "Kansas City",
+   "state": "Kansas",
+   "stateCode": "KS",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Grinter Place, Kansas City, Kansas",
+   "stableName": "Grinter Place, Kansas City, Kansas",
+   "address": "",
+   "locator": {
+    "stableName": "Grinter Place, Kansas City, Kansas",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Kansas City"
+     },
+     {
+      "key": "Historic location",
+      "value": "Kansas City, Wyandotte County, Kansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Grinter Place, 1420 S. 78th St., Kansas City, KS. State historic site with guided and self-guided tours"
      },
      {
       "key": "Visitor boundary",
