@@ -5,6 +5,90 @@
  "orderRule": "Every live catalog entry, oldest verifiedOn first. A dossier with no Checked date sorts first (unrecorded), then by slug.",
  "items": [
   {
+   "id": "vq_AL-16th-street-baptist-church",
+   "slug": "AL-16th-street-baptist-church",
+   "name": "Sixteenth Street Baptist Church",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-16th-street-baptist-church.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-ag-gaston-motel",
+   "slug": "AL-ag-gaston-motel",
+   "name": "A. G. Gaston Motel",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-ag-gaston-motel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-alabama-theatre",
+   "slug": "AL-alabama-theatre",
+   "name": "Alabama Theatre for the Performing Arts",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-alabama-theatre.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-arlington-antebellum-home",
+   "slug": "AL-arlington-antebellum-home",
+   "name": "Arlington Antebellum Home and Gardens",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-arlington-antebellum-home.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-bethel-baptist-church-collegeville",
+   "slug": "AL-bethel-baptist-church-collegeville",
+   "name": "Historic Bethel Baptist Church",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-bethel-baptist-church-collegeville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-birmingham-civil-rights-institute",
+   "slug": "AL-birmingham-civil-rights-institute",
+   "name": "Birmingham Civil Rights Institute",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-birmingham-civil-rights-institute.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-dynamite-hill-smithfield",
+   "slug": "AL-dynamite-hill-smithfield",
+   "name": "Dynamite Hill",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-dynamite-hill-smithfield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-fort-gaines",
    "slug": "AL-fort-gaines",
    "name": "Fort Gaines, the fort that was finished by the army that seized it",
@@ -13,6 +97,102 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AL-fort-gaines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-fourth-avenue-historic-district",
+   "slug": "AL-fourth-avenue-historic-district",
+   "name": "Fourth Avenue Historic District",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-fourth-avenue-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-heaviest-corner-on-earth",
+   "slug": "AL-heaviest-corner-on-earth",
+   "name": "The Heaviest Corner on Earth",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-heaviest-corner-on-earth.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-kelly-ingram-park",
+   "slug": "AL-kelly-ingram-park",
+   "name": "Kelly Ingram Park",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-kelly-ingram-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-morris-avenue-historic-district",
+   "slug": "AL-morris-avenue-historic-district",
+   "name": "Morris Avenue Historic District",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-morris-avenue-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-red-mountain-park-ore-mines",
+   "slug": "AL-red-mountain-park-ore-mines",
+   "name": "Red Mountain Park",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-red-mountain-park-ore-mines.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-rickwood-field",
+   "slug": "AL-rickwood-field",
+   "name": "Rickwood Field",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-rickwood-field.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-sloss-furnaces",
+   "slug": "AL-sloss-furnaces",
+   "name": "Sloss Furnaces",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-sloss-furnaces.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-vulcan-park-and-museum",
+   "slug": "AL-vulcan-park-and-museum",
+   "name": "Vulcan Park and Museum",
+   "town": "Birmingham",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-vulcan-park-and-museum.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -13338,8 +13518,8 @@
   }
  ],
  "counts": {
-  "items": 1111,
+  "items": 1126,
   "dated": 775,
-  "unrecorded": 336
+  "unrecorded": 351
  }
 }
