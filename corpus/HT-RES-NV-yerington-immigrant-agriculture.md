@@ -2,7 +2,7 @@
 
 Division NV • OP06 • Checked 19 November 2026
 
-**Archive-only entry.** A public museum candidate is identified, but its operator's current winter access could not be verified. No farms, workplaces, utility infrastructure, private homes or community facilities are visitor destinations in this dossier.
+An immigrant agricultural story need not be a straight line from arrival to a successful farm. A public museum candidate is identified, but its operator's current winter access could not be verified. No farms, workplaces, utility infrastructure, private homes or community facilities are visitor destinations in this dossier.
 
 ## 1. Trip gate
 

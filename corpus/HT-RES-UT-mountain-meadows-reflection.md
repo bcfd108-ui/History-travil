@@ -4,7 +4,7 @@
 
 Division UT OP03 • Checked November 19, 2026 UTC • ARCHIVE-ONLY / REFLECTION ONLY
 
-**Archive-only entry. No physical stop, public entrance or winter itinerary is offered.** The Church's inspected regional visitor page describes public memorial interpretation at Mountain Meadows, including self-guided signs. It does not establish a separate cultural interpretation entrance away from burial ground, a current winter opening calendar, maintained winter approaches or a staffed indoor interpretation venue. Its accessibility description is qualified rather than an assurance of an accessible winter visit. [1]
+Begin with **Ron Wright's own published recollection**, not with a diagram of the violence. **No physical stop, public entrance or winter itinerary is offered.** The Church's inspected regional visitor page describes public memorial interpretation at Mountain Meadows, including self-guided signs. It does not establish a separate cultural interpretation entrance away from burial ground, a current winter opening calendar, maintained winter approaches or a staffed indoor interpretation venue. Its accessibility description is qualified rather than an assurance of an accessible winter visit. [1]
 
 This is not a claim that the historical site is closed. It is a narrower finding: a separate, verified public approach away from burial ground has not been established. General public visitation language is insufficient to turn sensitive ground into a travel stop. The Foundation's goal of public access and the Church's 2007 maintenance commitment are not present-day door or road checks. [2–3]
 
