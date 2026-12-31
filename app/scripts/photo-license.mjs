@@ -3,6 +3,18 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["AL-bethel-baptist-church-collegeville", [
+    "https://www.loc.gov/item/al1126/", federal,
+  ]],
+  ["AL-red-mountain-park-ore-mines", [
+    "https://www.loc.gov/item/al0961/", federal,
+  ]],
+  ["AL-heaviest-corner-on-earth", [
+    "https://www.loc.gov/item/al0996/", federal,
+  ]],
+  ["AL-morris-avenue-historic-district", [
+    "https://www.loc.gov/item/al1076/", federal,
+  ]],
   ["RI-pawtucket-modern-diner", [
     "https://www.loc.gov/item/2017702224/", noKnown,
   ]],
