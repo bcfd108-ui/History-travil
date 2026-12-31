@@ -3,6 +3,45 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["AL-court-square-fountain-montgomery", [
+    "https://www.loc.gov/pictures/item/2010637415/", noKnown,
+  ]],
+  ["AL-freedom-rides-museum-montgomery", [
+    "https://www.loc.gov/pictures/item/2010637467/", noKnown,
+  ]],
+  ["AL-hank-williams-museum-and-grave", [
+    "https://www.loc.gov/pictures/item/2010637677/", noKnown,
+  ]],
+  ["AL-dexter-avenue-king-memorial-baptist-church", [
+    "https://www.loc.gov/pictures/item/2010637398/", noKnown,
+  ]],
+  ["AL-alabama-state-capitol", [
+    "https://www.loc.gov/pictures/item/2025661629/", noKnown,
+  ]],
+  ["AL-first-white-house-of-the-confederacy", [
+    "https://www.loc.gov/pictures/item/2010637667/", noKnown,
+  ]],
+  ["AL-civil-rights-memorial-montgomery", [
+    "https://www.loc.gov/pictures/item/2010630770/", noKnown,
+  ]],
+  ["AL-city-of-st-jude-montgomery", [
+    "https://www.loc.gov/pictures/item/2010637641/", noKnown,
+  ]],
+  ["AL-montgomery-union-station", [
+    "https://www.loc.gov/pictures/item/2010646346/", noKnown,
+  ]],
+  ["AL-alabama-department-of-archives-and-history", [
+    "https://www.loc.gov/pictures/item/2010637392/", noKnown,
+  ]],
+  ["AL-old-alabama-town", [
+    "https://www.loc.gov/pictures/item/2010638470/", noKnown,
+  ]],
+  ["AL-fitzgerald-museum-montgomery", [
+    "https://www.loc.gov/pictures/item/2010637647/", noKnown,
+  ]],
+  ["AL-oakwood-cemetery-montgomery", [
+    "https://www.loc.gov/pictures/item/2010637675/", noKnown,
+  ]],
   ["AL-bethel-baptist-church-collegeville", [
     "https://www.loc.gov/item/al1126/", federal,
   ]],
