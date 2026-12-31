@@ -59,7 +59,7 @@ export function trimForMeta(text: string, max = 155): string {
 // Metadata must never be built from the dossier's subtitle, table cells,
 // source apparatus or a process label. "Private property" and a historic
 // draft are substantive prose, unlike "Private Part 2 draft".
-const CHECK_STAMP = /\b(?:checked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))|source check|independently checked|not approved for publication|upload or contact)\b/i;
+const CHECK_STAMP = /\b(?:checked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))|source check|independently checked|not approved for publication|upload or contact|route activation|this (?:assignment|run|pass|draft)|publication approval|this dossier|uploads?\s+or|uploads?,\s*contact|no physical visitor anchor activated)\b/i;
 const PROCESS = /\b(?:private\s+(?:part\s+\d+\s+|rebuilt\s+|research\s+|geology\s+)?(?:draft|dossier)|research\s+(?:draft|checked|dossier)|draft\s+for\s+independent|archive[- ]only|(?:this|winter|november|local)\s+draft|current[- ]mode(?:\s+result)?\s*:|local research dossier|desk review|dash qc|fred\s*→\s*dash|division\s+[A-Z]{2}\b|seed-catalog|checked\s+(?:(?:\d{1,2}\s+[A-Za-z]+)|(?:[A-Za-z]+\s+\d{1,2})),?\s+\d{4})\b/i;
 function firstProse(raw = ""): string {
   for (const paragraph of raw.split(/\n\s*\n/)) {
@@ -82,7 +82,8 @@ export function entryDescription(site: Site): string {
   // Pipe-delimited subtitle dossiers map their first Place and Identification
   // section to access; otherwise the story outranks operational access notes.
   const opening = site.standfirst.includes("|") ? [site.access, site.story] : [site.story, site.access];
-  const text = [...topParagraphs, site.standfirst, site.lead, ...opening,
+  const subtitle = site.standfirst.split(/\n\s*\n/)[0] || "";
+  const text = [...topParagraphs, subtitle, site.lead, ...opening,
     ...site.moreSections.filter(s => /place|identification|proposition|story/i.test(s.title)).map(s => s.body)]
     .map(firstProse).find(Boolean) ||
     [getPublicTitle(site.slug).name, site.town, site.state].filter(Boolean).join(", ");

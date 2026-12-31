@@ -70,6 +70,9 @@ test("catalog-wide descriptions never expose internal subtitle, labels or dangli
   assert.deepEqual(violations, []);
 });
 
+test("archive-labeled Mountain Meadows description starts with the documented historical account", () => {
+  assert.match(seo.entryDescription(data.getSite("UT-mountain-meadows-reflection")), /Ron Wright|Mountain Meadows Monument Foundation/i);
+});
 test("both audit archive-labeled routes and any additional archive labels never appear in metadata", () => {
   for (const slug of ["NV-yerington-immigrant-agriculture","UT-mountain-meadows-reflection","AZ-hopi-public-history","MT-fort-benton-river-labor","MT-miles-city-stockgrowers","WY-eastern-shoshone-public-history"]) {
     const site = data.getSite(slug);
@@ -79,6 +82,6 @@ test("both audit archive-labeled routes and any additional archive labels never 
 });
 
 test("abbreviated check-date and check-run apparatus never become descriptions", () => {
-  const violations = data.getSites().map(s => [s.slug,seo.entryDescription(s)]).filter(([,d]) => /\bchecked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))\b|\b(?:source check|independently checked|not approved for publication|upload or contact)\b/i.test(d));
+  const violations = data.getSites().map(s => [s.slug,seo.entryDescription(s)]).filter(([,d]) => /\bchecked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))\b|\b(?:source check|independently checked|not approved for publication|upload or contact|route activation|this (?:assignment|run|pass|draft)|publication approval|this dossier|uploads?\s+or|uploads?,\s*contact|no physical visitor anchor activated)\b/i.test(d));
   assert.deepEqual(violations, []);
 });
