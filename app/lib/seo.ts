@@ -59,14 +59,15 @@ export function trimForMeta(text: string, max = 155): string {
 // Metadata must never be built from the dossier's subtitle, table cells,
 // source apparatus or a process label. "Private property" and a historic
 // draft are substantive prose, unlike "Private Part 2 draft".
-const PROCESS = /\b(?:private\s+(?:part\s+\d+\s+|rebuilt\s+|research\s+|geology\s+)?(?:draft|dossier)|research\s+(?:draft|checked|dossier)|draft\s+for\s+independent|archive[- ]only\s+(?:draft|research|dossier|as a process)|local research dossier|desk review|dash qc|fred\s*→\s*dash|division\s+[A-Z]{2}\b|seed-catalog|checked\s+(?:(?:\d{1,2}\s+[A-Za-z]+)|(?:[A-Za-z]+\s+\d{1,2})),?\s+\d{4})\b/i;
+const CHECK_STAMP = /\b(?:checked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))|source check|independently checked|not approved for publication|upload or contact)\b/i;
+const PROCESS = /\b(?:private\s+(?:part\s+\d+\s+|rebuilt\s+|research\s+|geology\s+)?(?:draft|dossier)|research\s+(?:draft|checked|dossier)|draft\s+for\s+independent|archive[- ]only|(?:this|winter|november|local)\s+draft|current[- ]mode(?:\s+result)?\s*:|local research dossier|desk review|dash qc|fred\s*→\s*dash|division\s+[A-Z]{2}\b|seed-catalog|checked\s+(?:(?:\d{1,2}\s+[A-Za-z]+)|(?:[A-Za-z]+\s+\d{1,2})),?\s+\d{4})\b/i;
 function firstProse(raw = ""): string {
   for (const paragraph of raw.split(/\n\s*\n/)) {
     const lines = paragraph.split(/\n/).filter(line =>
       !/^\s*(?:#{1,6}\s|[-*+]\s|\|)/.test(line) &&
-      !PROCESS.test(line) && !line.includes("|"));
+      !PROCESS.test(line) && !CHECK_STAMP.test(line) && !line.includes("|"));
     const text = plainText(lines.join(" ")).replace(/^(?:One-minute hook|Public access|Trip gate):\s*/i, "").trim();
-    if (!text || PROCESS.test(text) || text.includes("|") || !/\p{L}/u.test(text)) continue;
+    if (!text || PROCESS.test(text) || CHECK_STAMP.test(text) || text.includes("|") || !/\p{L}/u.test(text)) continue;
     // Exclude standalone info lines / addresses rather than letting a bare
     // place/location subtitle become metadata.
     if (text.split(/\s+/).length < 5 || !/[.!?](?:\s|$)/.test(text)) continue;
@@ -78,9 +79,10 @@ function firstProse(raw = ""): string {
 export function entryDescription(site: Site): string {
   const top = getPlainTop(site.slug);
   const topParagraphs = top?.sections.flatMap(sec => sec.paragraphs ?? []) ?? [];
-  // Access is the first source section for Place and Identification dossiers.
-  // Its legitimate visitor prose takes precedence over the story fallback.
-  const text = [...topParagraphs, site.standfirst, site.lead, site.access, site.story,
+  // Pipe-delimited subtitle dossiers map their first Place and Identification
+  // section to access; otherwise the story outranks operational access notes.
+  const opening = site.standfirst.includes("|") ? [site.access, site.story] : [site.story, site.access];
+  const text = [...topParagraphs, site.standfirst, site.lead, ...opening,
     ...site.moreSections.filter(s => /place|identification|proposition|story/i.test(s.title)).map(s => s.body)]
     .map(firstProse).find(Boolean) ||
     [getPublicTitle(site.slug).name, site.town, site.state].filter(Boolean).join(", ");

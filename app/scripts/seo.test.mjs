@@ -66,6 +66,19 @@ test("BreadcrumbList points to actual home/state/place routes", () => {
   assert.deepEqual(b.itemListElement.map(x => x.item), [seo.SITE_URL, seo.SITE_URL + "/states/ri", seo.entryUrl(site)]);
 });
 test("catalog-wide descriptions never expose internal subtitle, labels or dangling punctuation", () => {
-  const violations = data.getSites().map(s => [s.slug, seo.entryDescription(s)]).filter(([,d]) => /\||\b(?:research draft|private draft|private part \d+|archive-only (?:draft|research)|division [A-Z]{2} seed-catalog|checked \d{1,2} [A-Z][a-z]+ \d{4})\b/i.test(d) || !/[.!?…](?:["'”’])?$/.test(d) || d.length >155);
+  const violations = data.getSites().map(s => [s.slug, seo.entryDescription(s)]).filter(([,d]) => /\||\b(?:research draft|private draft|private part \d+|archive[- ]only|division [A-Z]{2} seed-catalog|checked \d{1,2} [A-Z][a-z]+ \d{4})\b/i.test(d) || !/[.!?…](?:["'”’])?$/.test(d) || d.length >155);
+  assert.deepEqual(violations, []);
+});
+
+test("both audit archive-labeled routes and any additional archive labels never appear in metadata", () => {
+  for (const slug of ["NV-yerington-immigrant-agriculture","UT-mountain-meadows-reflection","AZ-hopi-public-history","MT-fort-benton-river-labor","MT-miles-city-stockgrowers","WY-eastern-shoshone-public-history"]) {
+    const site = data.getSite(slug);
+    assert.ok(site);
+    assert.doesNotMatch(seo.entryDescription(site), /\barchive[- ]only\b|\b(?:this|winter|private|research) draft\b/i, slug);
+  }
+});
+
+test("abbreviated check-date and check-run apparatus never become descriptions", () => {
+  const violations = data.getSites().map(s => [s.slug,seo.entryDescription(s)]).filter(([,d]) => /\bchecked\s+(?:this run|(?:[A-Za-z]+\.?\s+\d{1,2}|\d{1,2}\s+[A-Za-z]+\.?))\b|\b(?:source check|independently checked|not approved for publication|upload or contact)\b/i.test(d));
   assert.deepEqual(violations, []);
 });

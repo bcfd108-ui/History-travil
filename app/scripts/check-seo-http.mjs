@@ -63,7 +63,7 @@ const townPath="/states/md?view=area&group=Annapolis";
 const town=await get(townPath);
 assert.equal(canonical(town),seo.SITE_URL+townPath);
 assert.ok(placeLinks(town).includes("MD-annapolis-maryland-state-house"));
-const samples=["CO-florissant-big-stump","ID-shoshone-falls","KY-cedar-sink","MI-miners-castle","NE-toadstool-geologic-park","NY-kaaterskill-falls","OR-painted-hills-overlook","UT-bryce-natural-bridge","WV-grandview-main-overlook","KS-rock-city-park","NM-valley-of-fires-carrizozo","WI-copper-falls-bad-river","NV-yerington-immigrant-agriculture","OR-fort-rock-homesteading","OR-portland-oregonian-labor","RI-new-touro","AL-dexter-avenue-king-memorial-baptist-church","AL-birmingham-civil-rights-institute"];
+const samples=["CO-florissant-big-stump","ID-shoshone-falls","KY-cedar-sink","MI-miners-castle","NE-toadstool-geologic-park","NY-kaaterskill-falls","OR-painted-hills-overlook","UT-bryce-natural-bridge","WV-grandview-main-overlook","KS-rock-city-park","NM-valley-of-fires-carrizozo","WI-copper-falls-bad-river","NV-yerington-immigrant-agriculture","UT-mountain-meadows-reflection","AZ-hopi-public-history","MT-fort-benton-river-labor","MT-miles-city-stockgrowers","WY-eastern-shoshone-public-history","OR-fort-rock-homesteading","OR-portland-oregonian-labor","RI-new-touro","AL-dexter-avenue-king-memorial-baptist-church","AL-birmingham-civil-rights-institute"];
 let photos=0, geos=0;
 for(const slug of samples) {
   const site=data.getSite(slug); assert.ok(site,slug);
