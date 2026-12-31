@@ -1,6 +1,6 @@
 {
- "commit": "e1475e878bfeaa003668000797706d38d3b0e6a6",
- "catalogCount": 1198,
+ "commit": "8dd284a5f1a110bc1c9929e25023138bd4ce04c3",
+ "catalogCount": 1202,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -600,6 +600,55 @@
      {
       "key": "Official manager/operator",
       "value": "City of Birmingham"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-battle-of-selma-1865",
+   "slug": "AL-battle-of-selma-1865",
+   "title": "Battle of Selma (1865)",
+   "town": "Selma",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Battle of Selma (1865)",
+   "stableName": "Battle of Selma (1865)",
+   "address": "",
+   "locator": {
+    "stableName": "Battle of Selma (1865)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Selma"
+     },
+     {
+      "key": "Historic location",
+      "value": "Selma, Dallas County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Battle of Selma Battlefield Park & Old Depot Museum / Selma riverfront historic markers, Selma, Dallas County, AL 36701 — public battlefield park and municipal historical markers"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -4644,6 +4693,55 @@
    }
   },
   {
+   "id": "HT-AZ-picacho-pass-battlefield",
+   "slug": "AZ-picacho-pass-battlefield",
+   "title": "Picacho Peak State Park (Battle of Picacho Pass)",
+   "town": "Picacho",
+   "state": "Arizona",
+   "stateCode": "AZ",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Picacho Peak State Park (Battle of Picacho Pass)",
+   "stableName": "Picacho Peak State Park (Battle of Picacho Pass)",
+   "address": "",
+   "locator": {
+    "stableName": "Picacho Peak State Park (Battle of Picacho Pass)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Picacho"
+     },
+     {
+      "key": "Historic location",
+      "value": "Picacho, Pinal County, Arizona"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Picacho Peak State Park, I-10 Exit 219, Picacho, AZ 85141 — public Arizona State Parks & Trails visitor center, Civil War monument area, ranger history walks, and trailheads"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AZ-prescott-women-preservation",
    "slug": "AZ-prescott-women-preservation",
    "title": "Prescott women preserving more than buildings",
@@ -6962,6 +7060,55 @@
    }
   },
   {
+   "id": "HT-AR-jenkins-ferry-battleground",
+   "slug": "AR-jenkins-ferry-battleground",
+   "title": "Jenkins' Ferry Battleground State Park",
+   "town": "Leola vicinity",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Jenkins' Ferry Battleground State Park",
+   "stableName": "Jenkins' Ferry Battleground State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Jenkins' Ferry Battleground State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Leola vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Leola vicinity, Grant County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Jenkins' Ferry Battleground State Park, County Road 317 / Forest Road 9010, Leola, AR 72084 — open public Arkansas State Park with interpretive exhibits and Saline River access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-lakeport-plantation-freed-workers",
    "slug": "AR-lakeport-plantation-freed-workers",
    "title": "Lakeport Plantation Museum",
@@ -7474,6 +7621,55 @@
      {
       "key": "Public anchor",
       "value": "1032 Park Avenue, Mountain View, AR 72560 — Ozark Folk Center State Park Craft Village, Heritage Herb Garden, and Ozark Highlands Theater (seasonal operating calendar April–October, plus special events)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-pea-ridge-national-military-park",
+   "slug": "AR-pea-ridge-national-military-park",
+   "title": "Pea Ridge National Military Park",
+   "town": "Garfield",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Pea Ridge National Military Park",
+   "stableName": "Pea Ridge National Military Park",
+   "address": "",
+   "locator": {
+    "stableName": "Pea Ridge National Military Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Garfield"
+     },
+     {
+      "key": "Historic location",
+      "value": "Garfield, Benton County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Pea Ridge National Military Park, 15930 National Park Drive, Garfield, AR 72732 — National Park Service grounds open daily 6:00 a.m. to sunset; Visitor Center open 9:00 a.m.–5:00 p.m. (closed Tue–Wed mid-Nov to early Mar; 479-451-8122)"
      },
      {
       "key": "Visitor boundary",
