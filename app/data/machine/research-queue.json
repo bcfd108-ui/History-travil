@@ -142845,7 +142845,7 @@
   {
    "id": "lq_86d6a708e0516102",
    "projectedSlug": "in-crown-hill-cemetery",
-   "targetSlug": null,
+   "targetSlug": "IN-crown-hill-cemetery-indianapolis",
    "name": "Crown Hill Cemetery",
    "town": "Indianapolis",
    "county": "",
@@ -142867,8 +142867,8 @@
      "role": "listed"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -143127,7 +143127,7 @@
   {
    "id": "lq_cb4a9306f182f8a8",
    "projectedSlug": "in-george-rogers-clark-national-historical-park",
-   "targetSlug": null,
+   "targetSlug": "IN-george-rogers-clark-national-historical-park-vincennes",
    "name": "George Rogers Clark National Historical Park",
    "town": "Vincennes",
    "county": "Knox",
@@ -143143,8 +143143,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -143288,7 +143288,7 @@
   {
    "id": "lq_dfb00992c501acb7",
    "projectedSlug": "in-angel-mounds-state-historic-site",
-   "targetSlug": null,
+   "targetSlug": "IN-angel-mounds-state-historic-site",
    "name": "Angel Mounds State Historic Site",
    "town": "Evansville",
    "county": "Vanderburgh",
@@ -143304,8 +143304,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 74,
-   "queued": 6906
+   "published": 77,
+   "queued": 6903
   },
   "byState": {
    "AK": 121,

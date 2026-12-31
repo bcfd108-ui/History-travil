@@ -3,6 +3,21 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["IN-columbus-first-christian-church-saarinen", [
+    "https://www.loc.gov/item/2016631800/", noKnown,
+  ]],
+  ["IN-corydon-first-state-capitol-and-battle-of-corydon", [
+    "https://www.loc.gov/resource/hhh.in0189.photos.064639p/", federal,
+  ]],
+  ["IN-west-baden-springs-hotel", [
+    "https://www.loc.gov/item/in0122/", federal,
+  ]],
+  ["IN-new-harmony-historic-district", [
+    "https://www.loc.gov/pictures/item/2010630151/", noKnown,
+  ]],
+  ["IN-crown-hill-cemetery-indianapolis", [
+    "https://www.loc.gov/item/in0048/", federal,
+  ]],
   ["DE-barratts-chapel-frederica", [
     "https://www.loc.gov/resource/hhh.de0018.photos/?sp=1", federal,
   ]],

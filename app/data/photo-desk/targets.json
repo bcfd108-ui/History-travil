@@ -1,6 +1,6 @@
 {
- "commit": "7c91ab665baec1792e5cc5c3e75211d4bc944b98",
- "catalogCount": 1262,
+ "commit": "a316d9e270bcacc6a6c53afe82eb30c53162be64",
+ "catalogCount": 1278,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -65527,6 +65527,790 @@
      {
       "key": "Release state",
       "value": "local QC draft; current operator year-round status checked, precise hours and doorway pending; no upload, contact, booking, approval or activation."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-columbus-first-christian-church-saarinen",
+   "slug": "IN-columbus-first-christian-church-saarinen",
+   "title": "First Christian Church, Columbus",
+   "town": "Columbus",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "First Christian Church, Columbus",
+   "stableName": "First Christian Church, Columbus",
+   "address": "",
+   "locator": {
+    "stableName": "First Christian Church, Columbus",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Columbus"
+     },
+     {
+      "key": "Historic location",
+      "value": "Columbus, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public exterior view from Columbus streets; verify independently before visiting the active church interior"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-corydon-first-state-capitol-and-battle-of-corydon",
+   "slug": "IN-corydon-first-state-capitol-and-battle-of-corydon",
+   "title": "Corydon: First State Capitol and Civil War history",
+   "town": "Corydon",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Corydon: First State Capitol and Civil War history",
+   "stableName": "Corydon: First State Capitol and Civil War history",
+   "address": "",
+   "locator": {
+    "stableName": "Corydon: First State Capitol and Civil War history",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Corydon"
+     },
+     {
+      "key": "Historic location",
+      "value": "Corydon, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "First State Capitol and Harrison County Courthouse public lawn, 300 N Capitol; respect the memorial and lawful visitor hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-west-baden-springs-hotel",
+   "slug": "IN-west-baden-springs-hotel",
+   "title": "West Baden Springs Hotel",
+   "town": "West Baden Springs",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "West Baden Springs Hotel",
+   "stableName": "West Baden Springs Hotel",
+   "address": "",
+   "locator": {
+    "stableName": "West Baden Springs Hotel",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "West Baden Springs"
+     },
+     {
+      "key": "Historic location",
+      "value": "West Baden Springs, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "West Baden Springs Hotel, State Route 56; guest rules and authorized viewing govern; no assumed interior or unrestricted grounds access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-george-rogers-clark-national-historical-park-vincennes",
+   "slug": "IN-george-rogers-clark-national-historical-park-vincennes",
+   "title": "George Rogers Clark National Historical Park",
+   "town": "Vincennes",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "George Rogers Clark National Historical Park",
+   "stableName": "George Rogers Clark National Historical Park",
+   "address": "",
+   "locator": {
+    "stableName": "George Rogers Clark National Historical Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Vincennes"
+     },
+     {
+      "key": "Historic location",
+      "value": "Vincennes, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "National Historical Park visitor center, museum and authorized memorial grounds in Vincennes"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-lincoln-boyhood-national-memorial",
+   "slug": "IN-lincoln-boyhood-national-memorial",
+   "title": "Lincoln Boyhood National Memorial",
+   "town": "Lincoln City",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Lincoln Boyhood National Memorial",
+   "stableName": "Lincoln Boyhood National Memorial",
+   "address": "",
+   "locator": {
+    "stableName": "Lincoln Boyhood National Memorial",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Lincoln City"
+     },
+     {
+      "key": "Historic location",
+      "value": "Lincoln City, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "NPS visitor center, cabin-site memorial, living historical farm and gravesite; respect burial ground and posted closures"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-new-harmony-historic-district",
+   "slug": "IN-new-harmony-historic-district",
+   "title": "New Harmony Historic District",
+   "town": "New Harmony",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "New Harmony Historic District",
+   "stableName": "New Harmony Historic District",
+   "address": "",
+   "locator": {
+    "stableName": "New Harmony Historic District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New Harmony"
+     },
+     {
+      "key": "Historic location",
+      "value": "New Harmony, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public streets of the historic district around Main and Church streets; respect private residences and authorized visiting hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-crown-hill-cemetery-indianapolis",
+   "slug": "IN-crown-hill-cemetery-indianapolis",
+   "title": "Crown Hill Cemetery",
+   "town": "Indianapolis",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Crown Hill Cemetery",
+   "stableName": "Crown Hill Cemetery",
+   "address": "",
+   "locator": {
+    "stableName": "Crown Hill Cemetery",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Indianapolis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Indianapolis, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Crown Hill Cemetery, 34th Street Gate and Chapel; observe posted visiting hours, avoid funerals and respect families"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-indiana-dunes-national-park",
+   "slug": "IN-indiana-dunes-national-park",
+   "title": "Indiana Dunes National Park",
+   "town": "Porter",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Indiana Dunes National Park",
+   "stableName": "Indiana Dunes National Park",
+   "address": "",
+   "locator": {
+    "stableName": "Indiana Dunes National Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Porter"
+     },
+     {
+      "key": "Historic location",
+      "value": "Porter, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Indiana Dunes Visitor Center, 1215 N State Road 49, Porter; authorized beaches and trails only, observe rip-current and storm advisories"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-spring-mill-state-park-pioneer-village",
+   "slug": "IN-spring-mill-state-park-pioneer-village",
+   "title": "Spring Mill State Park Pioneer Village",
+   "town": "Mitchell",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Spring Mill State Park Pioneer Village",
+   "stableName": "Spring Mill State Park Pioneer Village",
+   "address": "",
+   "locator": {
+    "stableName": "Spring Mill State Park Pioneer Village",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mitchell"
+     },
+     {
+      "key": "Historic location",
+      "value": "Mitchell, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Spring Mill State Park, 3333 State Road 60 E, Mitchell; authorized village grounds and seasonal operating rules"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-wyandotte-caves-obannon-woods",
+   "slug": "IN-wyandotte-caves-obannon-woods",
+   "title": "Wyandotte Caves, O’Bannon Woods State Park",
+   "town": "Leavenworth vicinity",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Wyandotte Caves, O’Bannon Woods State Park",
+   "stableName": "Wyandotte Caves, O’Bannon Woods State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Wyandotte Caves, O’Bannon Woods State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Leavenworth vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Leavenworth vicinity, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Managed seasonal supervised tours only through Indiana DNR; no unsupervised cave or closed-area entry"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-falls-of-the-ohio-state-park-fossil-beds",
+   "slug": "IN-falls-of-the-ohio-state-park-fossil-beds",
+   "title": "Falls of the Ohio State Park fossil beds",
+   "town": "Clarksville",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Falls of the Ohio State Park fossil beds",
+   "stableName": "Falls of the Ohio State Park fossil beds",
+   "address": "",
+   "locator": {
+    "stableName": "Falls of the Ohio State Park fossil beds",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Clarksville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Clarksville, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "201 W Riverside Drive, Clarksville; marked public park routes, observe river levels and facility rules, no fossil removal"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-angel-mounds-state-historic-site",
+   "slug": "IN-angel-mounds-state-historic-site",
+   "title": "Angel Mounds State Historic Site",
+   "town": "Evansville",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Angel Mounds State Historic Site",
+   "stableName": "Angel Mounds State Historic Site",
+   "address": "",
+   "locator": {
+    "stableName": "Angel Mounds State Historic Site",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Evansville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Evansville, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Authorized visitor center, exhibits and trails at Angel Mounds; respect Indigenous heritage and operating rules"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-studebaker-south-bend-industrial-district",
+   "slug": "IN-studebaker-south-bend-industrial-district",
+   "title": "Studebaker and South Michigan Street Industrial District",
+   "town": "South Bend",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Studebaker and South Michigan Street Industrial District",
+   "stableName": "Studebaker and South Michigan Street Industrial District",
+   "address": "",
+   "locator": {
+    "stableName": "Studebaker and South Michigan Street Industrial District",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "South Bend"
+     },
+     {
+      "key": "Historic location",
+      "value": "South Bend, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Studebaker National Museum, 201 Chapin Street, and public streets around South Michigan and Monroe; ticketed facilities and posted hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-michigan-city-old-lighthouse-harriet-colfax",
+   "slug": "IN-michigan-city-old-lighthouse-harriet-colfax",
+   "title": "Michigan City Old Lighthouse and Harriet Colfax",
+   "town": "Michigan City",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Michigan City Old Lighthouse and Harriet Colfax",
+   "stableName": "Michigan City Old Lighthouse and Harriet Colfax",
+   "address": "",
+   "locator": {
+    "stableName": "Michigan City Old Lighthouse and Harriet Colfax",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Michigan City"
+     },
+     {
+      "key": "Historic location",
+      "value": "Michigan City, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old Lighthouse Museum, Washington Park; lawful park grounds, seasonal parking charges and authorized museum hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-indianapolis-motor-speedway",
+   "slug": "IN-indianapolis-motor-speedway",
+   "title": "Indianapolis Motor Speedway",
+   "town": "Speedway",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Indianapolis Motor Speedway",
+   "stableName": "Indianapolis Motor Speedway",
+   "address": "",
+   "locator": {
+    "stableName": "Indianapolis Motor Speedway",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Speedway"
+     },
+     {
+      "key": "Historic location",
+      "value": "Speedway, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Indianapolis Motor Speedway and Museum, 4790 West 16th Street; ticketed museums and authorized tours, track access varies by event"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IN-madam-cj-walker-building-indianapolis",
+   "slug": "IN-madam-cj-walker-building-indianapolis",
+   "title": "Madam C.J. Walker Building and Indiana Avenue",
+   "town": "Indianapolis",
+   "state": "Indiana",
+   "stateCode": "IN",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Madam C.J. Walker Building and Indiana Avenue",
+   "stableName": "Madam C.J. Walker Building and Indiana Avenue",
+   "address": "",
+   "locator": {
+    "stableName": "Madam C.J. Walker Building and Indiana Avenue",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Indianapolis"
+     },
+     {
+      "key": "Historic location",
+      "value": "Indianapolis, Indiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Madam Walker Legacy Center, 617 Indiana Avenue; public exterior sidewalks and authorized scheduled events/tours only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }

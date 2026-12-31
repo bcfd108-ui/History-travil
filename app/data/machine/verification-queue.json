@@ -2549,6 +2549,198 @@
    "attempts": []
   },
   {
+   "id": "vq_IN-angel-mounds-state-historic-site",
+   "slug": "IN-angel-mounds-state-historic-site",
+   "name": "Angel Mounds State Historic Site",
+   "town": "Evansville",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-angel-mounds-state-historic-site.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-columbus-first-christian-church-saarinen",
+   "slug": "IN-columbus-first-christian-church-saarinen",
+   "name": "First Christian Church, Columbus",
+   "town": "Columbus",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-columbus-first-christian-church-saarinen.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-corydon-first-state-capitol-and-battle-of-corydon",
+   "slug": "IN-corydon-first-state-capitol-and-battle-of-corydon",
+   "name": "Corydon: First State Capitol and Civil War history",
+   "town": "Corydon",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-corydon-first-state-capitol-and-battle-of-corydon.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-crown-hill-cemetery-indianapolis",
+   "slug": "IN-crown-hill-cemetery-indianapolis",
+   "name": "Crown Hill Cemetery",
+   "town": "Indianapolis",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-crown-hill-cemetery-indianapolis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-falls-of-the-ohio-state-park-fossil-beds",
+   "slug": "IN-falls-of-the-ohio-state-park-fossil-beds",
+   "name": "Falls of the Ohio State Park fossil beds",
+   "town": "Clarksville",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-falls-of-the-ohio-state-park-fossil-beds.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-george-rogers-clark-national-historical-park-vincennes",
+   "slug": "IN-george-rogers-clark-national-historical-park-vincennes",
+   "name": "George Rogers Clark National Historical Park",
+   "town": "Vincennes",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-george-rogers-clark-national-historical-park-vincennes.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-indiana-dunes-national-park",
+   "slug": "IN-indiana-dunes-national-park",
+   "name": "Indiana Dunes National Park",
+   "town": "Porter",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-indiana-dunes-national-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-indianapolis-motor-speedway",
+   "slug": "IN-indianapolis-motor-speedway",
+   "name": "Indianapolis Motor Speedway",
+   "town": "Speedway",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-indianapolis-motor-speedway.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-lincoln-boyhood-national-memorial",
+   "slug": "IN-lincoln-boyhood-national-memorial",
+   "name": "Lincoln Boyhood National Memorial",
+   "town": "Lincoln City",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-lincoln-boyhood-national-memorial.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-madam-cj-walker-building-indianapolis",
+   "slug": "IN-madam-cj-walker-building-indianapolis",
+   "name": "Madam C.J. Walker Building and Indiana Avenue",
+   "town": "Indianapolis",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-madam-cj-walker-building-indianapolis.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-michigan-city-old-lighthouse-harriet-colfax",
+   "slug": "IN-michigan-city-old-lighthouse-harriet-colfax",
+   "name": "Michigan City Old Lighthouse and Harriet Colfax",
+   "town": "Michigan City",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-michigan-city-old-lighthouse-harriet-colfax.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-new-harmony-historic-district",
+   "slug": "IN-new-harmony-historic-district",
+   "name": "New Harmony Historic District",
+   "town": "New Harmony",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-new-harmony-historic-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-spring-mill-state-park-pioneer-village",
+   "slug": "IN-spring-mill-state-park-pioneer-village",
+   "name": "Spring Mill State Park Pioneer Village",
+   "town": "Mitchell",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-spring-mill-state-park-pioneer-village.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-studebaker-south-bend-industrial-district",
+   "slug": "IN-studebaker-south-bend-industrial-district",
+   "name": "Studebaker and South Michigan Street Industrial District",
+   "town": "South Bend",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-studebaker-south-bend-industrial-district.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-west-baden-springs-hotel",
+   "slug": "IN-west-baden-springs-hotel",
+   "name": "West Baden Springs Hotel",
+   "town": "West Baden Springs",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-west-baden-springs-hotel.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IN-wyandotte-caves-obannon-woods",
+   "slug": "IN-wyandotte-caves-obannon-woods",
+   "name": "Wyandotte Caves, O’Bannon Woods State Park",
+   "town": "Leavenworth vicinity",
+   "state": "IN",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IN-wyandotte-caves-obannon-woods.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-abilene-independent-telephone-workers",
    "slug": "KS-abilene-independent-telephone-workers",
    "name": "Abilene: the people who connected the calls",
@@ -15150,8 +15342,8 @@
   }
  ],
  "counts": {
-  "items": 1262,
+  "items": 1278,
   "dated": 775,
-  "unrecorded": 487
+  "unrecorded": 503
  }
 }
