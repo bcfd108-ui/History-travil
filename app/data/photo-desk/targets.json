@@ -1,6 +1,6 @@
 {
- "commit": "1b35f3b6b9a2c2b7062e642dc3882c0afbd95036",
- "catalogCount": 1207,
+ "commit": "553034072bf6d45f0fca6cb3c4e17efc563763f5",
+ "catalogCount": 1214,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -829,6 +829,55 @@
    }
   },
   {
+   "id": "HT-AL-brown-chapel-ame-church-selma",
+   "slug": "AL-brown-chapel-ame-church-selma",
+   "title": "Brown Chapel AME Church",
+   "town": "Selma",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Brown Chapel AME Church",
+   "stableName": "Brown Chapel AME Church",
+   "address": "",
+   "locator": {
+    "stableName": "Brown Chapel AME Church",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Selma"
+     },
+     {
+      "key": "Historic location",
+      "value": "Selma, Dallas County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Brown Chapel AME Church, 410 Martin Luther King Street, Selma, Alabama: public sidewalk view of the exterior and memorial plaza. Respect worship, restoration and posted access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-city-of-st-jude-montgomery",
    "slug": "AL-city-of-st-jude-montgomery",
    "title": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
@@ -1317,6 +1366,55 @@
    }
   },
   {
+   "id": "HT-AL-first-baptist-church-selma",
+   "slug": "AL-first-baptist-church-selma",
+   "title": "First Baptist Church, Selma",
+   "town": "Selma",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "First Baptist Church, Selma",
+   "stableName": "First Baptist Church, Selma",
+   "address": "",
+   "locator": {
+    "stableName": "First Baptist Church, Selma",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Selma"
+     },
+     {
+      "key": "Historic location",
+      "value": "Selma, Dallas County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "709 Martin Luther King Jr. Street, Selma, Alabama: respectful exterior view from public sidewalk only unless worship or an arranged visit. NPS identifies no regular unscheduled public entry"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-first-white-house-of-the-confederacy",
    "slug": "AL-first-white-house-of-the-confederacy",
    "title": "First White House of the Confederacy",
@@ -1738,6 +1836,55 @@
    }
   },
   {
+   "id": "HT-AL-hayneville-jonathan-daniels-reflection",
+   "slug": "AL-hayneville-jonathan-daniels-reflection",
+   "title": "Jonathan Daniels Memorial and Lowndes County Courthouse",
+   "town": "Hayneville",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Jonathan Daniels Memorial and Lowndes County Courthouse",
+   "stableName": "Jonathan Daniels Memorial and Lowndes County Courthouse",
+   "address": "",
+   "locator": {
+    "stableName": "Jonathan Daniels Memorial and Lowndes County Courthouse",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hayneville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hayneville, Lowndes County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Lowndes County Courthouse Square and Jonathan Daniels Memorial, 1 South Washington Street, Hayneville, Alabama: public commemorative grounds and courthouse square only. No entry to active court rooms is promised"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-kelly-ingram-park",
    "slug": "AL-kelly-ingram-park",
    "title": "Kelly Ingram Park",
@@ -1924,6 +2071,55 @@
      {
       "key": "Hunts",
       "value": "DISABLED"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-lowndes-interpretive-center-tent-city",
+   "slug": "AL-lowndes-interpretive-center-tent-city",
+   "title": "Lowndes Interpretive Center and Tent City",
+   "town": "White Hall",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Lowndes Interpretive Center and Tent City",
+   "stableName": "Lowndes Interpretive Center and Tent City",
+   "address": "",
+   "locator": {
+    "stableName": "Lowndes Interpretive Center and Tent City",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "White Hall"
+     },
+     {
+      "key": "Historic location",
+      "value": "White Hall / Hayneville vicinity, Lowndes County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Lowndes Interpretive Center, 7002 U.S. Highway 80 West, White Hall, Alabama: National Park Service public visitor center and exhibits when open. Follow posted access and current NPS hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -2344,6 +2540,55 @@
    }
   },
   {
+   "id": "HT-AL-rosie-steele-campsite-2-us80",
+   "slug": "AL-rosie-steele-campsite-2-us80",
+   "title": "Rosie Steele Property (Campsite 2)",
+   "town": "",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Rosie Steele Property (Campsite 2)",
+   "stableName": "Rosie Steele Property (Campsite 2)",
+   "address": "",
+   "locator": {
+    "stableName": "Rosie Steele Property (Campsite 2)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": ""
+     },
+     {
+      "key": "Historic location",
+      "value": "Lowndes County (U.S. Highway 80 corridor), Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Rosie Steele Property (Campsite 2), U.S. Highway 80 corridor, Lowndes County, Alabama: public NPS wayside and roadside marker only. Respect private property beyond public right-of-way"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AL-fitzgerald-museum-montgomery",
    "slug": "AL-fitzgerald-museum-montgomery",
    "title": "Scott and Zelda Fitzgerald Museum",
@@ -2395,6 +2640,55 @@
      },
      {
       "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-selma-interpretive-center-nps",
+   "slug": "AL-selma-interpretive-center-nps",
+   "title": "Selma Interpretive Center",
+   "town": "Selma",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Selma Interpretive Center",
+   "stableName": "Selma Interpretive Center",
+   "address": "",
+   "locator": {
+    "stableName": "Selma Interpretive Center",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Selma"
+     },
+     {
+      "key": "Historic location",
+      "value": "Selma, Dallas County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "2 Broad Street, Selma, Alabama: exterior and public bridgehead streetscape only. The center is closed for renovation, with reopening anticipated in 2028; check NPS alerts rather than assuming entry"
+     },
+     {
+      "key": "Visitor boundary",
       "value": ""
      },
      {
@@ -2627,6 +2921,55 @@
      },
      {
       "key": "Governing CFR/agency specification",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AL-viola-liuzzo-memorial-reflection",
+   "slug": "AL-viola-liuzzo-memorial-reflection",
+   "title": "Viola Liuzzo Memorial",
+   "town": "Lowndesboro",
+   "state": "Alabama",
+   "stateCode": "AL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Viola Liuzzo Memorial",
+   "stableName": "Viola Liuzzo Memorial",
+   "address": "",
+   "locator": {
+    "stableName": "Viola Liuzzo Memorial",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Lowndesboro"
+     },
+     {
+      "key": "Historic location",
+      "value": "Lowndesboro vicinity, Lowndes County, Alabama"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Viola Liuzzo Memorial, 2093 U.S. Highway 80 East, Lowndesboro, Alabama: use only the public roadside memorial grounds and posted safe approach, with quiet respect"
+     },
+     {
+      "key": "Visitor boundary",
       "value": ""
      },
      {

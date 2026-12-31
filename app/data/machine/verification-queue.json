@@ -125,6 +125,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-brown-chapel-ame-church-selma",
+   "slug": "AL-brown-chapel-ame-church-selma",
+   "name": "Brown Chapel AME Church",
+   "town": "Selma",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-brown-chapel-ame-church-selma.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-city-of-st-jude-montgomery",
    "slug": "AL-city-of-st-jude-montgomery",
    "name": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
@@ -193,6 +205,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AL-dynamite-hill-smithfield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-first-baptist-church-selma",
+   "slug": "AL-first-baptist-church-selma",
+   "name": "First Baptist Church, Selma",
+   "town": "Selma",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-first-baptist-church-selma.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -269,6 +293,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-hayneville-jonathan-daniels-reflection",
+   "slug": "AL-hayneville-jonathan-daniels-reflection",
+   "name": "Jonathan Daniels Memorial and Lowndes County Courthouse",
+   "town": "Hayneville",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-hayneville-jonathan-daniels-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-heaviest-corner-on-earth",
    "slug": "AL-heaviest-corner-on-earth",
    "name": "The Heaviest Corner on Earth",
@@ -289,6 +325,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AL-kelly-ingram-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-lowndes-interpretive-center-tent-city",
+   "slug": "AL-lowndes-interpretive-center-tent-city",
+   "name": "Lowndes Interpretive Center and Tent City",
+   "town": "White Hall",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-lowndes-interpretive-center-tent-city.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -377,6 +425,30 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-rosie-steele-campsite-2-us80",
+   "slug": "AL-rosie-steele-campsite-2-us80",
+   "name": "Rosie Steele Property (Campsite 2)",
+   "town": "",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-rosie-steele-campsite-2-us80.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-selma-interpretive-center-nps",
+   "slug": "AL-selma-interpretive-center-nps",
+   "name": "Selma Interpretive Center",
+   "town": "Selma",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-selma-interpretive-center-nps.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-sloss-furnaces",
    "slug": "AL-sloss-furnaces",
    "name": "Sloss Furnaces",
@@ -397,6 +469,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AL-tannehill-ironworks-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AL-viola-liuzzo-memorial-reflection",
+   "slug": "AL-viola-liuzzo-memorial-reflection",
+   "name": "Viola Liuzzo Memorial",
+   "town": "Lowndesboro",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-viola-liuzzo-memorial-reflection.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14490,8 +14574,8 @@
   }
  ],
  "counts": {
-  "items": 1207,
+  "items": 1214,
   "dated": 775,
-  "unrecorded": 432
+  "unrecorded": 439
  }
 }
