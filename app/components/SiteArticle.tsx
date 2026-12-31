@@ -17,6 +17,8 @@ import {
 import { Md } from "@/lib/md";
 import { getHubsForSite, HUB_TIERS } from "@/lib/hubs";
 import { entryJsonLd, entryBreadcrumbJsonLd } from "@/lib/seo";
+import { getEntryPresentation, presentationCards } from "@/lib/entry-presentation";
+import { AtAGlance, EntryTimeline, PrimaryVoice, PresentationConnections } from "./EntryPresentation";
 import VisitorUpdate from "@/components/VisitorUpdate";
 import SiteActions from "@/components/SiteActions";
 import ClaimFind from "@/components/ClaimFind";
@@ -71,7 +73,7 @@ function LocatorCard({ site }: { site: Site }) {
           </a>{" "}
           {isSantanoni
             ? "This DEC point marks the parking area and trailhead, not the main camp, which is about five miles away by the carriage road. Public motor vehicles are not permitted on the trail."
-            : "— the point as printed in the dossier’s locator record. A pin is not a public entrance; the Before you go section above says where you may stand."}
+            : "— the point as printed in the dossier’s locator record. A pin is not a public entrance; the " + (getEntryPresentation(site) ? "Stand here" : "Before you go") + " section above says where you may stand."}
         </p>
       )}
     </section>
@@ -86,7 +88,9 @@ function LocatorCard({ site }: { site: Site }) {
 function ConnectionsPanel({ site }: { site: Site }) {
   const tours = getToursForSite(site.slug);
   const connected = getConnectedSites(site);
-  if (tours.length === 0 && connected.length === 0) return null;
+  const presentation = getEntryPresentation(site);
+  const cards = presentation ? presentationCards(site) : [];
+  if (tours.length === 0 && (presentation ? cards.length : connected.length) === 0) return null;
   return (
     <section className="panel" aria-label="Connected ground">
       <h2>Connected ground</h2>
@@ -103,7 +107,9 @@ function ConnectionsPanel({ site }: { site: Site }) {
           </div>
         </>
       )}
-      {connected.length > 0 && (
+      {(presentation ? cards.length : connected.length) > 0 && (presentation ? (
+        <PresentationConnections cards={cards} quiet={presentation.quiet} />
+      ) : (
         <div className="rows">
           {connected.map(({ site: other, connection }) => (
             <Link key={other.slug} className="row" href={`/sites/${other.slug}`}>
@@ -117,7 +123,7 @@ function ConnectionsPanel({ site }: { site: Site }) {
             </Link>
           ))}
         </div>
-      )}
+      ))}
     </section>
   );
 }
@@ -181,7 +187,7 @@ function AnchorPanel({ site }: { site: Site }) {
       )}
       <p className="small">
         The visitable anchor as named in the dossier&apos;s locator record ({anchor.basis}).
-        The Before you go section below says where you may stand — a historic pin is not a public
+        The {getEntryPresentation(site) ? "Stand here" : "Before you go"} section below says where you may stand — a historic pin is not a public
         entrance.
       </p>
     </section>
@@ -200,8 +206,7 @@ function HistoricLocation({ site }: { site: Site }) {
       <h2>Where it was</h2>
       <p className="small">
         The historic location as the record gives it — information, not an entrance and not
-        directions. A historic pin is not a public entrance; the visitable anchor and the Before
-        you go section govern where you may stand.
+        directions. A historic pin is not a public entrance; the visitable anchor and the {getEntryPresentation(site) ? "Stand here" : "Before you go"} section govern where you may stand.
       </p>
       <dl className="locator-grid">
         {fields.map((f) => (
@@ -218,6 +223,7 @@ function HistoricLocation({ site }: { site: Site }) {
 export default function SiteArticle({ site, context }: { site: Site; context?: Query }) {
   const {slug} = site;
   const publicTitle = getPublicTitle(slug);
+  const presentation = getEntryPresentation(site);
   const themes = catalog().find(r=>r.slug === slug)!.themes;
   const isReflection = site.stopType === "reflection";
   const isFlight93 = slug === "PA-flight-93-national-memorial-reflection";
@@ -249,6 +255,7 @@ export default function SiteArticle({ site, context }: { site: Site; context?: Q
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(entryBreadcrumbJsonLd(site)).replace(/</g, "\\u003c") }} />
       <EntryNavigation slug={slug} context={context}/>
       <h1>{publicTitle.name}</h1>
+      {presentation && <AtAGlance view={presentation} />}
       {publicTitle.dek && <p className="lede entry-dek">{publicTitle.dek}</p>}
       <p>
         {site.town ? `${site.town}, ` : ""}{site.state}
@@ -299,8 +306,8 @@ export default function SiteArticle({ site, context }: { site: Site; context?: Q
 
       <AnchorPanel site={site} />
 
-      <section className="access-card" aria-label="Before you go">
-        <h2>Before you go</h2>
+      <section className={`access-card${presentation ? " entry-sample-stand" : ""}`} aria-label={presentation ? "Stand here" : "Before you go"} data-entry-presentation={presentation ? "stand-here" : undefined}>
+        <h2>{presentation ? (presentation.remote ? "Stand here — remote reading" : "Stand here") : "Before you go"}</h2>
         {site.access ? (
           <Md text={site.access} />
         ) : (
@@ -347,6 +354,9 @@ export default function SiteArticle({ site, context }: { site: Site; context?: Q
           <ClaimFind slug={site.slug} finds={panelFinds} />
         </section>
       )}
+
+      {presentation && <EntryTimeline view={presentation} />}
+      {presentation && <PrimaryVoice view={presentation} />}
 
       {site.story && (
         <section>
