@@ -1,6 +1,6 @@
 {
- "commit": "6b3980e8cd75c0dca19661f6b57e25d39787c8c2",
- "catalogCount": 1282,
+ "commit": "3534cfcd577117644f1973899baf7b5fd09445a5",
+ "catalogCount": 1286,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -66499,6 +66499,202 @@
      {
       "key": "Public anchor",
       "value": "Trail of Tears State Forest, 3240 State Forest Road, and authorized Hamburg Hill Trailhead, Water Plant Lane near Jonesboro. Use marked routes; quiet reflection only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IA-old-capitol-iowa-city",
+   "slug": "IA-old-capitol-iowa-city",
+   "title": "Old Capitol Museum, Iowa City",
+   "town": "Iowa City",
+   "state": "Iowa",
+   "stateCode": "IA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old Capitol Museum, Iowa City",
+   "stableName": "Old Capitol Museum, Iowa City",
+   "address": "",
+   "locator": {
+    "stableName": "Old Capitol Museum, Iowa City",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Iowa City"
+     },
+     {
+      "key": "Historic location",
+      "value": "Iowa City, Iowa"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old Capitol Museum, 21 N Clinton Street, University of Iowa Pentacrest; public museum and authorized grounds"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IA-iowa-state-capitol-des-moines",
+   "slug": "IA-iowa-state-capitol-des-moines",
+   "title": "Iowa State Capitol, Des Moines",
+   "town": "Des Moines",
+   "state": "Iowa",
+   "stateCode": "IA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Iowa State Capitol, Des Moines",
+   "stableName": "Iowa State Capitol, Des Moines",
+   "address": "",
+   "locator": {
+    "stableName": "Iowa State Capitol, Des Moines",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Des Moines"
+     },
+     {
+      "key": "Historic location",
+      "value": "Des Moines, Iowa"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1007 East Grand Avenue, Des Moines; authorized state capitol grounds and scheduled public tours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IA-mines-of-spain-dubuque",
+   "slug": "IA-mines-of-spain-dubuque",
+   "title": "Mines of Spain State Recreation Area",
+   "town": "Dubuque",
+   "state": "Iowa",
+   "stateCode": "IA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mines of Spain State Recreation Area",
+   "stableName": "Mines of Spain State Recreation Area",
+   "address": "",
+   "locator": {
+    "stableName": "Mines of Spain State Recreation Area",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Dubuque"
+     },
+     {
+      "key": "Historic location",
+      "value": "Dubuque, Iowa"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Mines of Spain State Recreation Area, 8991 Bellevue Heights, and E.B. Lyons Interpretive Center, Dubuque. Respect Indigenous heritage and sensitive ground; remain on marked lawful trails"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IA-dubuque-shot-tower",
+   "slug": "IA-dubuque-shot-tower",
+   "title": "Dubuque Shot Tower",
+   "town": "Dubuque",
+   "state": "Iowa",
+   "stateCode": "IA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Dubuque Shot Tower",
+   "stableName": "Dubuque Shot Tower",
+   "address": "",
+   "locator": {
+    "stableName": "Dubuque Shot Tower",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Dubuque"
+     },
+     {
+      "key": "Historic location",
+      "value": "Dubuque, Iowa"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public exterior viewing from lawful streets at Commercial and East Fourth Streets, Dubuque riverfront; no assumed access to the interior"
      },
      {
       "key": "Visitor boundary",

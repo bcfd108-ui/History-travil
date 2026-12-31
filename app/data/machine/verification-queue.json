@@ -2081,6 +2081,18 @@
    "attempts": []
   },
   {
+   "id": "vq_IA-dubuque-shot-tower",
+   "slug": "IA-dubuque-shot-tower",
+   "name": "Dubuque Shot Tower",
+   "town": "Dubuque",
+   "state": "IA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IA-dubuque-shot-tower.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_IA-eldon-american-gothic-house",
    "slug": "IA-eldon-american-gothic-house",
    "name": "Eldon — The window that made it into the painting",
@@ -2113,6 +2125,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-IA-fort-dodge-gypsum-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IA-iowa-state-capitol-des-moines",
+   "slug": "IA-iowa-state-capitol-des-moines",
+   "name": "Iowa State Capitol, Des Moines",
+   "town": "Des Moines",
+   "state": "IA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IA-iowa-state-capitol-des-moines.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2153,6 +2177,18 @@
    "attempts": []
   },
   {
+   "id": "vq_IA-mines-of-spain-dubuque",
+   "slug": "IA-mines-of-spain-dubuque",
+   "name": "Mines of Spain State Recreation Area",
+   "town": "Dubuque",
+   "state": "IA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IA-mines-of-spain-dubuque.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_IA-mount-pisgah-mormon-trail-reflection",
    "slug": "IA-mount-pisgah-mormon-trail-reflection",
    "name": "Mount Pisgah — The teams that came back",
@@ -2161,6 +2197,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-IA-mount-pisgah-mormon-trail-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IA-old-capitol-iowa-city",
+   "slug": "IA-old-capitol-iowa-city",
+   "name": "Old Capitol Museum, Iowa City",
+   "town": "Iowa City",
+   "state": "IA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IA-old-capitol-iowa-city.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15390,8 +15438,8 @@
   }
  ],
  "counts": {
-  "items": 1282,
+  "items": 1286,
   "dated": 775,
-  "unrecorded": 507
+  "unrecorded": 511
  }
 }
