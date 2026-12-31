@@ -1,6 +1,6 @@
 {
- "commit": "0f01f02d3f2d7acef4a8b945a9950618cfa1d26f",
- "catalogCount": 1177,
+ "commit": "e1475e878bfeaa003668000797706d38d3b0e6a6",
+ "catalogCount": 1198,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -5552,6 +5552,153 @@
    }
   },
   {
+   "id": "HT-AR-arkansas-state-capitol-little-rock",
+   "slug": "AR-arkansas-state-capitol-little-rock",
+   "title": "Arkansas State Capitol",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Arkansas State Capitol",
+   "stableName": "Arkansas State Capitol",
+   "address": "",
+   "locator": {
+    "stableName": "Arkansas State Capitol",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "Historic location",
+      "value": "Little Rock, Pulaski County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Arkansas State Capitol, 500 Woodlane Street, Little Rock, AR 72201 — public statehouse grounds, rotunda, and Secretary of State exhibits"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-blanchard-springs-caverns",
+   "slug": "AR-blanchard-springs-caverns",
+   "title": "Blanchard Springs Caverns (Ozark-St. Francis National Forest)",
+   "town": "Fifty Six / Mountain View",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Blanchard Springs Caverns (Ozark-St. Francis National Forest)",
+   "stableName": "Blanchard Springs Caverns (Ozark-St. Francis National Forest)",
+   "address": "",
+   "locator": {
+    "stableName": "Blanchard Springs Caverns (Ozark-St. Francis National Forest)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Fifty Six / Mountain View"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fifty Six / Mountain View (Stone County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "704 Blanchard Springs Road, Fifty Six, AR 72533 — U.S. Forest Service Blanchard Springs Caverns Visitor Information Center, Mirror Lake / Blanchard Spring trail, and guided ranger cave tours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-buffalo-national-river",
+   "slug": "AR-buffalo-national-river",
+   "title": "Buffalo National River (Ozark Karst Bluffs & Free-Flowing River)",
+   "town": "Harrison / Jasper / St. Joe",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Buffalo National River (Ozark Karst Bluffs & Free-Flowing River)",
+   "stableName": "Buffalo National River (Ozark Karst Bluffs & Free-Flowing River)",
+   "address": "",
+   "locator": {
+    "stableName": "Buffalo National River (Ozark Karst Bluffs & Free-Flowing River)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Harrison / Jasper / St. Joe"
+     },
+     {
+      "key": "Historic location",
+      "value": "Harrison / Jasper / St. Joe (Newton, Searcy, Marion & Baxter Counties), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Tyler Bend Visitor Center (170 Ranger Road, St. Joe, AR 72675), Buffalo Point, and Steel Creek public river accesses — National Park Service lands open daily year-round"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-calico-rock-river-and-rail-workers",
    "slug": "AR-calico-rock-river-and-rail-workers",
    "title": "Calico Rock — A grocer and a newspaper on the same block",
@@ -5900,6 +6047,153 @@
    }
   },
   {
+   "id": "HT-AR-crowleys-ridge-geology",
+   "slug": "AR-crowleys-ridge-geology",
+   "title": "Crowley's Ridge and Crowley's Ridge State Park",
+   "town": "Paragould",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Crowley's Ridge and Crowley's Ridge State Park",
+   "stableName": "Crowley's Ridge and Crowley's Ridge State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Crowley's Ridge and Crowley's Ridge State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Paragould"
+     },
+     {
+      "key": "Historic location",
+      "value": "Paragould (Greene County; ridge spans Clay County to Phillips County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Crowley's Ridge State Park, 2092 Highway 168 North, Paragould, AR 72450 — public Arkansas State Park with visitor center, trails, and 1930s CCC log-and-stone structures (870-573-6751)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-daisy-bates-house-little-rock",
+   "slug": "AR-daisy-bates-house-little-rock",
+   "title": "Daisy and L. C. Bates House",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Daisy and L. C. Bates House",
+   "stableName": "Daisy and L. C. Bates House",
+   "address": "",
+   "locator": {
+    "stableName": "Daisy and L. C. Bates House",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "Historic location",
+      "value": "Little Rock, Pulaski County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Daisy and L. C. Bates House Museum, 1207 West 28th Street, Little Rock, AR 72206 — National Historic Landmark open to the public by scheduled tour through the Daisy Bates House Museum Foundation (501-375-1957) and viewable from the public sidewalk"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-devils-den-state-park",
+   "slug": "AR-devils-den-state-park",
+   "title": "Devil's Den State Park (CCC Historic District & Sandstone Crevice Caves)",
+   "town": "West Fork",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Devil's Den State Park (CCC Historic District & Sandstone Crevice Caves)",
+   "stableName": "Devil's Den State Park (CCC Historic District & Sandstone Crevice Caves)",
+   "address": "",
+   "locator": {
+    "stableName": "Devil's Den State Park (CCC Historic District & Sandstone Crevice Caves)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "West Fork"
+     },
+     {
+      "key": "Historic location",
+      "value": "West Fork (Washington County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "11333 West Arkansas Highway 74, West Fork, AR 72774 — Devil's Den State Park visitor center, CCC stone dam and cabins, and public hiking trails (note: cave interiors may be seasonally or permanently closed to protect bat populations from white-nose syndrome; obey all posted cave closures)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-dyess-colony-households",
    "slug": "AR-dyess-colony-households",
    "title": "Dyess — What came with twenty acres",
@@ -6165,6 +6459,55 @@
    }
   },
   {
+   "id": "HT-AR-fort-smith-trail-of-tears-overlook",
+   "slug": "AR-fort-smith-trail-of-tears-overlook",
+   "title": "Fort Smith Trail of Tears Riverfront Overlook (Fort Smith National Historic Site)",
+   "town": "Fort Smith",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Fort Smith Trail of Tears Riverfront Overlook (Fort Smith National Historic Site)",
+   "stableName": "Fort Smith Trail of Tears Riverfront Overlook (Fort Smith National Historic Site)",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Smith Trail of Tears Riverfront Overlook (Fort Smith National Historic Site)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Fort Smith"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fort Smith, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "301 Parker Avenue, Fort Smith, AR 72901 — Fort Smith National Historic Site Visitor Center, Indian Removal exhibits, and public paved Trail of Tears Riverfront Overlook along the Arkansas River"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-helena-delta-freedom-and-river-workers",
    "slug": "AR-helena-delta-freedom-and-river-workers",
    "title": "Helena — A wage promised at the river",
@@ -6213,6 +6556,55 @@
      {
       "key": "Official manager or operator",
       "value": "Delta Cultural Center, Arkansas Heritage [1, 2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-historic-washington-state-park",
+   "slug": "AR-historic-washington-state-park",
+   "title": "Historic Washington State Park",
+   "town": "Washington",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Historic Washington State Park",
+   "stableName": "Historic Washington State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Historic Washington State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Washington"
+     },
+     {
+      "key": "Historic location",
+      "value": "Washington, Hempstead County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Historic Washington State Park (1874 Hempstead County Courthouse Visitor Center & historic town grounds), Washington, AR 71862 — public Arkansas State Park with guided building tours and walkable public streets"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -6319,6 +6711,55 @@
      {
       "key": "Official manager or operator",
       "value": "National Park Service, Hot Springs National Park [1, 2]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-hot-springs-thermal-geology",
+   "slug": "AR-hot-springs-thermal-geology",
+   "title": "Hot Springs National Park — Thermal Springs & Arkansas Novaculite Geology",
+   "town": "Hot Springs",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Hot Springs National Park — Thermal Springs & Arkansas Novaculite Geology",
+   "stableName": "Hot Springs National Park — Thermal Springs & Arkansas Novaculite Geology",
+   "address": "",
+   "locator": {
+    "stableName": "Hot Springs National Park — Thermal Springs & Arkansas Novaculite Geology",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hot Springs"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hot Springs, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "369 Central Avenue (Grand Promenade, Tufa Terrace, Display Springs, and Hot Springs Mountain Drive), Hot Springs, AR 71901 — Open year-round public National Park Service grounds, paved promenade, and public jug-fountain springs"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -6630,6 +7071,55 @@
    }
   },
   {
+   "id": "HT-AR-little-rock-arsenal-macarthur-park",
+   "slug": "AR-little-rock-arsenal-macarthur-park",
+   "title": "Little Rock Arsenal (MacArthur Museum of Arkansas Military History)",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Little Rock Arsenal (MacArthur Museum of Arkansas Military History)",
+   "stableName": "Little Rock Arsenal (MacArthur Museum of Arkansas Military History)",
+   "address": "",
+   "locator": {
+    "stableName": "Little Rock Arsenal (MacArthur Museum of Arkansas Military History)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "Historic location",
+      "value": "Little Rock, Pulaski County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "MacArthur Museum of Arkansas Military History, 503 East Ninth Street (MacArthur Park), Little Rock, AR 72202 — free City of Little Rock museum (Tue–Sat 10:00 a.m.–5:00 p.m., Sun 1:00–5:00 p.m.) and public park grounds"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-little-rock-central-high-students",
    "slug": "AR-little-rock-central-high-students",
    "title": "Little Rock Central High School National Historic Site",
@@ -6801,6 +7291,251 @@
    }
   },
   {
+   "id": "HT-AR-mosaic-templars-cultural-center",
+   "slug": "AR-mosaic-templars-cultural-center",
+   "title": "Mosaic Templars Cultural Center",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mosaic Templars Cultural Center",
+   "stableName": "Mosaic Templars Cultural Center",
+   "address": "",
+   "locator": {
+    "stableName": "Mosaic Templars Cultural Center",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "Historic location",
+      "value": "Little Rock, Pulaski County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Mosaic Templars Cultural Center, 501 West Ninth Street, Little Rock, AR 72201 — public state museum operated by the Division of Arkansas Heritage"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-mount-magazine-state-park",
+   "slug": "AR-mount-magazine-state-park",
+   "title": "Mount Magazine State Park (Signal Hill & Magazine Mountain Plateau)",
+   "town": "Paris",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mount Magazine State Park (Signal Hill & Magazine Mountain Plateau)",
+   "stableName": "Mount Magazine State Park (Signal Hill & Magazine Mountain Plateau)",
+   "address": "",
+   "locator": {
+    "stableName": "Mount Magazine State Park (Signal Hill & Magazine Mountain Plateau)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Paris"
+     },
+     {
+      "key": "Historic location",
+      "value": "Paris (Logan County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "16878 State Highway 309 South, Paris, AR 72855 — Mount Magazine State Park visitor center, Signal Hill Trail (highest point in Arkansas), and Cameron Bluff overlooks, open daily"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-old-state-house-little-rock",
+   "slug": "AR-old-state-house-little-rock",
+   "title": "Old State House Museum",
+   "town": "Little Rock",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old State House Museum",
+   "stableName": "Old State House Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Old State House Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Little Rock"
+     },
+     {
+      "key": "Historic location",
+      "value": "Little Rock, Pulaski County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old State House Museum, 300 West Markham Street, Little Rock, AR 72201 — public state history museum operated by the Division of Arkansas Heritage"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-ozark-folk-center-state-park",
+   "slug": "AR-ozark-folk-center-state-park",
+   "title": "Ozark Folk Center State Park (Mountain View)",
+   "town": "Mountain View",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Ozark Folk Center State Park (Mountain View)",
+   "stableName": "Ozark Folk Center State Park (Mountain View)",
+   "address": "",
+   "locator": {
+    "stableName": "Ozark Folk Center State Park (Mountain View)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Mountain View"
+     },
+     {
+      "key": "Historic location",
+      "value": "Mountain View (Stone County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1032 Park Avenue, Mountain View, AR 72560 — Ozark Folk Center State Park Craft Village, Heritage Herb Garden, and Ozark Highlands Theater (seasonal operating calendar April–October, plus special events)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-petit-jean-state-park",
+   "slug": "AR-petit-jean-state-park",
+   "title": "Petit Jean State Park (CCC Mather Lodge, Cedar Falls & Sandstone Formations)",
+   "town": "Morrilton",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Petit Jean State Park (CCC Mather Lodge, Cedar Falls & Sandstone Formations)",
+   "stableName": "Petit Jean State Park (CCC Mather Lodge, Cedar Falls & Sandstone Formations)",
+   "address": "",
+   "locator": {
+    "stableName": "Petit Jean State Park (CCC Mather Lodge, Cedar Falls & Sandstone Formations)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Morrilton"
+     },
+     {
+      "key": "Historic location",
+      "value": "Morrilton (Conway County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "1285 Petit Jean Mountain Road, Morrilton, AR 72110 — Petit Jean State Park, open daily year-round with Mather Lodge, Stout's Point overlook, Cedar Falls Trail, and public sandstone rock-formation trails"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-piggott-hemingway-pfeiffer-print-and-farm-work",
    "slug": "AR-piggott-hemingway-pfeiffer-print-and-farm-work",
    "title": "Piggott — The work behind the writing room",
@@ -6862,6 +7597,55 @@
    }
   },
   {
+   "id": "HT-AR-pinnacle-mountain-geology",
+   "slug": "AR-pinnacle-mountain-geology",
+   "title": "Pinnacle Mountain State Park (Pinnacle Mountain)",
+   "town": "Roland / Little Rock vicinity",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Pinnacle Mountain State Park (Pinnacle Mountain)",
+   "stableName": "Pinnacle Mountain State Park (Pinnacle Mountain)",
+   "address": "",
+   "locator": {
+    "stableName": "Pinnacle Mountain State Park (Pinnacle Mountain)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Roland / Little Rock vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Roland / Little Rock vicinity, Pulaski County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Pinnacle Mountain State Park Visitor Center & Summit Trailheads, 9600 Highway 300, Roland, AR 72135 — public day-use Arkansas State Park"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-scott-plantation-agriculture-workers",
    "slug": "AR-scott-plantation-agriculture-workers",
    "title": "Plantation Agriculture Museum and Steele–Dortch General Store, Scott",
@@ -6910,6 +7694,55 @@
      {
       "key": "Official manager or operator",
       "value": "Arkansas State Parks, Plantation Agriculture Museum [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-plum-bayou-mounds-scott",
+   "slug": "AR-plum-bayou-mounds-scott",
+   "title": "Plum Bayou Mounds Archeological State Park (Toltec Mounds)",
+   "town": "Scott",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Plum Bayou Mounds Archeological State Park (Toltec Mounds)",
+   "stableName": "Plum Bayou Mounds Archeological State Park (Toltec Mounds)",
+   "address": "",
+   "locator": {
+    "stableName": "Plum Bayou Mounds Archeological State Park (Toltec Mounds)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Scott"
+     },
+     {
+      "key": "Historic location",
+      "value": "Scott, Lonoke County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Plum Bayou Mounds Archeological State Park, 490 Toltec Mounds Road, Scott, AR 72142 — public Arkansas State Park with visitor center, interpretive boardwalks, and guided tours (501-961-9442).  Stay strictly on designated trails and boardwalks; never climb mounds or disturb archaeological ground"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -6968,6 +7801,55 @@
    }
   },
   {
+   "id": "HT-AR-clinton-birthplace-home-hope",
+   "slug": "AR-clinton-birthplace-home-hope",
+   "title": "President William Jefferson Clinton Birthplace Home National Historic Site",
+   "town": "Hope",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "President William Jefferson Clinton Birthplace Home National Historic Site",
+   "stableName": "President William Jefferson Clinton Birthplace Home National Historic Site",
+   "address": "",
+   "locator": {
+    "stableName": "President William Jefferson Clinton Birthplace Home National Historic Site",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hope"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hope, Hempstead County, Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "President William Jefferson Clinton Birthplace Home National Historic Site, 117 South Hervey Street, Hope, AR 71801 — free National Park Service visitor center, exhibits, and ranger-led tours of the birthplace home"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-tyronza-tenant-farmers-union",
    "slug": "AR-tyronza-tenant-farmers-union",
    "title": "Southern Tenant Farmers Museum, Tyronza",
@@ -7021,6 +7903,55 @@
    }
   },
   {
+   "id": "HT-AR-thorncrown-chapel",
+   "slug": "AR-thorncrown-chapel",
+   "title": "Thorncrown Chapel (Eureka Springs)",
+   "town": "Eureka Springs",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Thorncrown Chapel (Eureka Springs)",
+   "stableName": "Thorncrown Chapel (Eureka Springs)",
+   "address": "",
+   "locator": {
+    "stableName": "Thorncrown Chapel (Eureka Springs)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Eureka Springs"
+     },
+     {
+      "key": "Historic location",
+      "value": "Eureka Springs (Carroll County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "12968 U.S. Highway 62 West, Eureka Springs, AR 72632 — Thorncrown Chapel, open to the public for quiet visitation outside scheduled private weddings and worship services"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-AR-walnut-ridge-rail-and-airfield-workers",
    "slug": "AR-walnut-ridge-rail-and-airfield-workers",
    "title": "Walnut Ridge Army Air Field and Wings of Honor Museum",
@@ -7069,6 +8000,104 @@
      {
       "key": "Official manager or operator",
       "value": "Wings of Honor Museum [1]"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-war-eagle-mill",
+   "slug": "AR-war-eagle-mill",
+   "title": "War Eagle Mill & Blackburn Mill Site (Benton County)",
+   "town": "Rogers",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "War Eagle Mill & Blackburn Mill Site (Benton County)",
+   "stableName": "War Eagle Mill & Blackburn Mill Site (Benton County)",
+   "address": "",
+   "locator": {
+    "stableName": "War Eagle Mill & Blackburn Mill Site (Benton County)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Rogers"
+     },
+     {
+      "key": "Historic location",
+      "value": "Rogers (Benton County), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "11045 War Eagle Road, Rogers, AR 72756 — Working public gristmill, mill store, and adjacent public county road / War Eagle Bridge crossing over War Eagle Creek"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-AR-whitaker-point-hawksbill-crag",
+   "slug": "AR-whitaker-point-hawksbill-crag",
+   "title": "Whitaker Point / Hawksbill Crag (Upper Buffalo Wilderness)",
+   "town": "Kingston / Ponca",
+   "state": "Arkansas",
+   "stateCode": "AR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Whitaker Point / Hawksbill Crag (Upper Buffalo Wilderness)",
+   "stableName": "Whitaker Point / Hawksbill Crag (Upper Buffalo Wilderness)",
+   "address": "",
+   "locator": {
+    "stableName": "Whitaker Point / Hawksbill Crag (Upper Buffalo Wilderness)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Kingston / Ponca"
+     },
+     {
+      "key": "Historic location",
+      "value": "Kingston / Ponca (Newton County, Ozark-St. Francis National Forest), Arkansas"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Whitaker Point (Hawksbill Crag) Trailhead, Ozark–St. Francis National Forest, Newton County, AR (Lat: 35.89836, Lon: -93.45803) — Free U.S. Forest Service trailhead open 24 hours/day (no restrooms or potable water; exercise extreme cliff-edge caution on the exposed sandstone outcrop)"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
