@@ -3,6 +3,18 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["GA-atlanta-1906-race-massacre-reflection", [
+    "https://www.loc.gov/pictures/item/93504999/", "No known restrictions on publication. No renewal in Copyright office.",
+  ]],
+  ["GA-oakland-cemetery-atlanta", [
+    "https://www.loc.gov/pictures/item/2017883822/", noKnown,
+  ]],
+  ["GA-stone-mountain-geology-carving", [
+    "https://www.loc.gov/pictures/item/2017883473/", noKnown,
+  ]],
+  ["GA-first-african-baptist-church-savannah", [
+    "https://www.loc.gov/resource/highsm.43604/", noKnown,
+  ]],
   ["FL-kingsley-plantation-jacksonville-reflection", [
     "https://www.loc.gov/pictures/item/fl0539/", federal,
   ]],

@@ -1,6 +1,6 @@
 {
- "commit": "f440f2acfa089becf32a2b2089fa5a479d947ff4",
- "catalogCount": 1241,
+ "commit": "55aebf9fbd47365df31694bc4b6806acddeeee54",
+ "catalogCount": 1251,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -14262,6 +14262,153 @@
    }
   },
   {
+   "id": "HT-GA-atlanta-1906-race-massacre-reflection",
+   "slug": "GA-atlanta-1906-race-massacre-reflection",
+   "title": "Atlanta Race Massacre — Five Points Reflection",
+   "town": "Atlanta",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Atlanta Race Massacre — Five Points Reflection",
+   "stableName": "Atlanta Race Massacre — Five Points Reflection",
+   "address": "",
+   "locator": {
+    "stableName": "Atlanta Race Massacre — Five Points Reflection",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Atlanta"
+     },
+     {
+      "key": "Historic location",
+      "value": "Atlanta (Downtown / Five Points / Auburn Ave.), Fulton County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Five Points / Marietta Street & Peachtree Street public streetscapes and Woodruff Park, downtown Atlanta, GA 30303 — public municipal plaza and streetscape"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-etowah-indian-mounds-cartersville",
+   "slug": "GA-etowah-indian-mounds-cartersville",
+   "title": "Etowah Indian Mounds State Historic Site",
+   "town": "Cartersville",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Etowah Indian Mounds State Historic Site",
+   "stableName": "Etowah Indian Mounds State Historic Site",
+   "address": "",
+   "locator": {
+    "stableName": "Etowah Indian Mounds State Historic Site",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Cartersville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Cartersville, Bartow County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Etowah Indian Mounds State Historic Site, 813 Indian Mounds Road SE, Cartersville, GA 30120 — public Georgia State Historic Site with museum, riverfront grounds, and designated mound staircases"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-first-african-baptist-church-savannah",
+   "slug": "GA-first-african-baptist-church-savannah",
+   "title": "First African Baptist Church (Savannah)",
+   "town": "Savannah",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "First African Baptist Church (Savannah)",
+   "stableName": "First African Baptist Church (Savannah)",
+   "address": "",
+   "locator": {
+    "stableName": "First African Baptist Church (Savannah)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Savannah"
+     },
+     {
+      "key": "Historic location",
+      "value": "Chatham County — Savannah (Franklin Square)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "First African Baptist Church, 23 Montgomery Street (Franklin Square), Savannah, Georgia; active congregation exterior view from public sidewalks. Check operator for current tour availability, no interior access assumed"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-GA-andalusia-farm",
    "slug": "GA-andalusia-farm",
    "title": "GA-andalusia-farm",
@@ -14506,6 +14653,55 @@
    }
   },
   {
+   "id": "HT-GA-oakland-cemetery-atlanta",
+   "slug": "GA-oakland-cemetery-atlanta",
+   "title": "Historic Oakland Cemetery (Atlanta)",
+   "town": "Atlanta",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Historic Oakland Cemetery (Atlanta)",
+   "stableName": "Historic Oakland Cemetery (Atlanta)",
+   "address": "",
+   "locator": {
+    "stableName": "Historic Oakland Cemetery (Atlanta)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Atlanta"
+     },
+     {
+      "key": "Historic location",
+      "value": "Atlanta, Fulton County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Historic Oakland Cemetery, 248 Oakland Avenue SE / 374 Martin Luther King, Jr. Drive SE, Atlanta, GA 30312 — free public City of Atlanta historic cemetery and arboretum"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-GA-atlanta-the-varsity",
    "slug": "GA-atlanta-the-varsity",
    "title": "HT-RES-GA-atlanta-the-varsity — A small North Avenue restaurant that grew around cars",
@@ -14705,6 +14901,300 @@
      {
       "key": "Search lead",
       "value": "Desk source pack, Architecture, December 1, 2026; NPGallery NRIS 91000681"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-mlk-nhp-sweet-auburn-atlanta",
+   "slug": "GA-mlk-nhp-sweet-auburn-atlanta",
+   "title": "Martin Luther King, Jr. National Historical Park & Sweet Auburn",
+   "town": "Atlanta",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Martin Luther King, Jr. National Historical Park & Sweet Auburn",
+   "stableName": "Martin Luther King, Jr. National Historical Park & Sweet Auburn",
+   "address": "",
+   "locator": {
+    "stableName": "Martin Luther King, Jr. National Historical Park & Sweet Auburn",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Atlanta"
+     },
+     {
+      "key": "Historic location",
+      "value": "Atlanta (Sweet Auburn), Fulton County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Martin Luther King, Jr. National Historical Park Visitor Center & Auburn Avenue Historic District, 450 Auburn Avenue NE (free visitor parking at 423 John Wesley Dobbs Ave. NE), Atlanta, GA 30312 — free National Park Service historical park"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-new-echota-cherokee-capital-reflection",
+   "slug": "GA-new-echota-cherokee-capital-reflection",
+   "title": "New Echota State Historic Site (Cherokee Nation Capital & Trail of Tears Ground)",
+   "town": "Calhoun",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "New Echota State Historic Site (Cherokee Nation Capital & Trail of Tears Ground)",
+   "stableName": "New Echota State Historic Site (Cherokee Nation Capital & Trail of Tears Ground)",
+   "address": "",
+   "locator": {
+    "stableName": "New Echota State Historic Site (Cherokee Nation Capital & Trail of Tears Ground)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Calhoun"
+     },
+     {
+      "key": "Historic location",
+      "value": "Calhoun, Gordon County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "New Echota State Historic Site, 1211 Chatsworth Highway NE (GA-225), Calhoun, GA 30701 — public Georgia State Historic Site with preserved and reconstructed Cherokee capital buildings and nature trail"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-ocmulgee-mounds-national-park-macon",
+   "slug": "GA-ocmulgee-mounds-national-park-macon",
+   "title": "Ocmulgee Mounds National Park (Macon)",
+   "town": "Macon",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Ocmulgee Mounds National Park (Macon)",
+   "stableName": "Ocmulgee Mounds National Park (Macon)",
+   "address": "",
+   "locator": {
+    "stableName": "Ocmulgee Mounds National Park (Macon)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Macon"
+     },
+     {
+      "key": "Historic location",
+      "value": "Bibb County — Macon"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Ocmulgee Mounds National Park visitor center and designated public mounds grounds, Macon, Bibb County, Georgia. Follow current published visitor hours, route restrictions and protection rules"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-roswell-mill-1864-deportation-reflection",
+   "slug": "GA-roswell-mill-1864-deportation-reflection",
+   "title": "Roswell Mill & Deportation of the Roswell Mill Women (Vickery Creek)",
+   "town": "Roswell",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Roswell Mill & Deportation of the Roswell Mill Women (Vickery Creek)",
+   "stableName": "Roswell Mill & Deportation of the Roswell Mill Women (Vickery Creek)",
+   "address": "",
+   "locator": {
+    "stableName": "Roswell Mill & Deportation of the Roswell Mill Women (Vickery Creek)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Roswell"
+     },
+     {
+      "key": "Historic location",
+      "value": "Roswell, Fulton County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Vickery Creek Unit (Chattahoochee River National Recreation Area) & Old Mill Park / Roswell Mill Women Memorial, 95 Mill Street, Roswell, GA 30075 — free National Park Service / municipal park trails and brick mill ruins"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-sapelo-island-hog-hammock-gullah-geechee",
+   "slug": "GA-sapelo-island-hog-hammock-gullah-geechee",
+   "title": "Sapelo Island — Hog Hammock Historic District (Gullah Geechee Community)",
+   "town": "Hog Hammock (Sapelo Island)",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Sapelo Island — Hog Hammock Historic District (Gullah Geechee Community)",
+   "stableName": "Sapelo Island — Hog Hammock Historic District (Gullah Geechee Community)",
+   "address": "",
+   "locator": {
+    "stableName": "Sapelo Island — Hog Hammock Historic District (Gullah Geechee Community)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hog Hammock (Sapelo Island)"
+     },
+     {
+      "key": "Historic location",
+      "value": "McIntosh County — Sapelo Island (Hog Hammock)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Use only an officially authorized island tour or approved guest arrangements; the church is not represented as open for entry; no private homes or community property access implied"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-GA-stone-mountain-geology-carving",
+   "slug": "GA-stone-mountain-geology-carving",
+   "title": "Stone Mountain (Granite Monadnock Geology & Contested Confederate Carving)",
+   "town": "Stone Mountain",
+   "state": "Georgia",
+   "stateCode": "GA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Stone Mountain (Granite Monadnock Geology & Contested Confederate Carving)",
+   "stableName": "Stone Mountain (Granite Monadnock Geology & Contested Confederate Carving)",
+   "address": "",
+   "locator": {
+    "stableName": "Stone Mountain (Granite Monadnock Geology & Contested Confederate Carving)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Stone Mountain"
+     },
+     {
+      "key": "Historic location",
+      "value": "Stone Mountain, DeKalb County, Georgia"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Stone Mountain Park Walk-Up Trail & Public Park Grounds, 1000 Robert E. Lee Boulevard, Stone Mountain, GA 30083 — public state-owned park grounds"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
