@@ -1601,6 +1601,102 @@
    "attempts": []
   },
   {
+   "id": "vq_FL-florida-keys-memorial-1935-hurricane-islamorada",
+   "slug": "FL-florida-keys-memorial-1935-hurricane-islamorada",
+   "name": "Florida Keys Memorial — 1935 Labor Day Hurricane (Islamorada)",
+   "town": "Islamorada",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-florida-keys-memorial-1935-hurricane-islamorada.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-fort-caroline-jacksonville",
+   "slug": "FL-fort-caroline-jacksonville",
+   "name": "Fort Caroline National Memorial (Timucuan Preserve)",
+   "town": "Jacksonville",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-fort-caroline-jacksonville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-fort-pickens-pensacola-gulf-islands",
+   "slug": "FL-fort-pickens-pensacola-gulf-islands",
+   "name": "Fort Pickens (Gulf Islands National Seashore, Pensacola Bay)",
+   "town": "Pensacola Beach (Santa Rosa Island)",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-fort-pickens-pensacola-gulf-islands.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-jacksonville-great-fire-1901-lavilla",
+   "slug": "FL-jacksonville-great-fire-1901-lavilla",
+   "name": "Great Fire of 1901 Ground (LaVilla & Downtown Jacksonville)",
+   "town": "Jacksonville (LaVilla & Downtown)",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-jacksonville-great-fire-1901-lavilla.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-kingsley-plantation-jacksonville-reflection",
+   "slug": "FL-kingsley-plantation-jacksonville-reflection",
+   "name": "Kingsley Plantation (Fort George Island / Timucuan Preserve)",
+   "town": "Jacksonville (Fort George Island)",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-kingsley-plantation-jacksonville-reflection.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-mary-mcleod-bethune-home-daytona",
+   "slug": "FL-mary-mcleod-bethune-home-daytona",
+   "name": "Mary McLeod Bethune Home (Bethune-Cookman University)",
+   "town": "Daytona Beach",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-mary-mcleod-bethune-home-daytona.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-mission-san-luis-tallahassee",
+   "slug": "FL-mission-san-luis-tallahassee",
+   "name": "Mission San Luis de Apalachee (Tallahassee)",
+   "town": "Tallahassee",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-mission-san-luis-tallahassee.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_FL-tallahassee-old-capitol-1956-boycott",
+   "slug": "FL-tallahassee-old-capitol-1956-boycott",
+   "name": "Florida Historic Capitol & 1956 Tallahassee Bus Boycott Corridor",
+   "town": "Tallahassee",
+   "state": "FL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-FL-tallahassee-old-capitol-1956-boycott.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_GA-log-dogtrot-house",
    "slug": "GA-log-dogtrot-house",
    "name": "Log Dogtrot House, a hand-hewn dogtrot that never took electricity or plumbing",
@@ -14802,8 +14898,8 @@
   }
  ],
  "counts": {
-  "items": 1233,
+  "items": 1241,
   "dated": 775,
-  "unrecorded": 458
+  "unrecorded": 466
  }
 }

@@ -1,6 +1,6 @@
 {
- "commit": "f41354a1df8212130dfe7e696cbc33b87ebeb05e",
- "catalogCount": 1233,
+ "commit": "f440f2acfa089becf32a2b2089fa5a479d947ff4",
+ "catalogCount": 1241,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -13865,6 +13865,398 @@
      {
       "key": "Official manager/operator",
       "value": "National Park Service"
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-tallahassee-old-capitol-1956-boycott",
+   "slug": "FL-tallahassee-old-capitol-1956-boycott",
+   "title": "Florida Historic Capitol & 1956 Tallahassee Bus Boycott Corridor",
+   "town": "Tallahassee",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Florida Historic Capitol & 1956 Tallahassee Bus Boycott Corridor",
+   "stableName": "Florida Historic Capitol & 1956 Tallahassee Bus Boycott Corridor",
+   "address": "",
+   "locator": {
+    "stableName": "Florida Historic Capitol & 1956 Tallahassee Bus Boycott Corridor",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tallahassee"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tallahassee, Leon County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Florida Historic Capitol Museum & Capitol Courtyard, 400 South Monroe Street, Tallahassee, FL 32399 — free public state museum and downtown civic plaza"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-florida-keys-memorial-1935-hurricane-islamorada",
+   "slug": "FL-florida-keys-memorial-1935-hurricane-islamorada",
+   "title": "Florida Keys Memorial — 1935 Labor Day Hurricane (Islamorada)",
+   "town": "Islamorada",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Florida Keys Memorial — 1935 Labor Day Hurricane (Islamorada)",
+   "stableName": "Florida Keys Memorial — 1935 Labor Day Hurricane (Islamorada)",
+   "address": "",
+   "locator": {
+    "stableName": "Florida Keys Memorial — 1935 Labor Day Hurricane (Islamorada)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Islamorada"
+     },
+     {
+      "key": "Historic location",
+      "value": "Monroe County — Islamorada (U.S. 1 at Mile Marker 81.5)"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Florida Keys Memorial (Hurricane Monument), U.S. 1 at Mile Marker 81.5, Islamorada, Monroe County, Florida — public roadside memorial plaza. Check official operator for current access and parking details; quiet remembrance only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-fort-caroline-jacksonville",
+   "slug": "FL-fort-caroline-jacksonville",
+   "title": "Fort Caroline National Memorial (Timucuan Preserve)",
+   "town": "Jacksonville",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fort Caroline National Memorial (Timucuan Preserve)",
+   "stableName": "Fort Caroline National Memorial (Timucuan Preserve)",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Caroline National Memorial (Timucuan Preserve)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Jacksonville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Jacksonville, Duval County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort Caroline National Memorial & Timucuan Preserve Visitor Center, 12713 Fort Caroline Road, Jacksonville, FL 32225 — free National Park Service memorial and riverfront trails"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-fort-pickens-pensacola-gulf-islands",
+   "slug": "FL-fort-pickens-pensacola-gulf-islands",
+   "title": "Fort Pickens (Gulf Islands National Seashore, Pensacola Bay)",
+   "town": "Pensacola Beach (Santa Rosa Island)",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fort Pickens (Gulf Islands National Seashore, Pensacola Bay)",
+   "stableName": "Fort Pickens (Gulf Islands National Seashore, Pensacola Bay)",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Pickens (Gulf Islands National Seashore, Pensacola Bay)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Pensacola Beach (Santa Rosa Island)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Pensacola Beach (Santa Rosa Island), Escambia County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort Pickens Area, Gulf Islands National Seashore, 1400 Fort Pickens Road, Pensacola Beach, FL 32561 — National Park Service coastal fortification and barrier-island park"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-jacksonville-great-fire-1901-lavilla",
+   "slug": "FL-jacksonville-great-fire-1901-lavilla",
+   "title": "Great Fire of 1901 Ground (LaVilla & Downtown Jacksonville)",
+   "town": "Jacksonville (LaVilla & Downtown)",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Great Fire of 1901 Ground (LaVilla & Downtown Jacksonville)",
+   "stableName": "Great Fire of 1901 Ground (LaVilla & Downtown Jacksonville)",
+   "address": "",
+   "locator": {
+    "stableName": "Great Fire of 1901 Ground (LaVilla & Downtown Jacksonville)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Jacksonville (LaVilla & Downtown)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Jacksonville (LaVilla & Downtown), Duval County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "St. Andrew's Parish Episcopal Church exterior (317 A. Philip Randolph Blvd. / Florida Ave.) & LaVilla / James Weldon Johnson Park downtown streetscapes, Jacksonville, FL 32202 — public municipal streetscape and park"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-kingsley-plantation-jacksonville-reflection",
+   "slug": "FL-kingsley-plantation-jacksonville-reflection",
+   "title": "Kingsley Plantation (Fort George Island / Timucuan Preserve)",
+   "town": "Jacksonville (Fort George Island)",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Kingsley Plantation (Fort George Island / Timucuan Preserve)",
+   "stableName": "Kingsley Plantation (Fort George Island / Timucuan Preserve)",
+   "address": "",
+   "locator": {
+    "stableName": "Kingsley Plantation (Fort George Island / Timucuan Preserve)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Jacksonville (Fort George Island)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Jacksonville (Fort George Island), Duval County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Kingsley Plantation (Timucuan Ecological & Historic Preserve), 11676 Palmetto Avenue, Jacksonville, FL 32226 — free National Park Service historic site and tabby cabin grounds"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-mary-mcleod-bethune-home-daytona",
+   "slug": "FL-mary-mcleod-bethune-home-daytona",
+   "title": "Mary McLeod Bethune Home (Bethune-Cookman University)",
+   "town": "Daytona Beach",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mary McLeod Bethune Home (Bethune-Cookman University)",
+   "stableName": "Mary McLeod Bethune Home (Bethune-Cookman University)",
+   "address": "",
+   "locator": {
+    "stableName": "Mary McLeod Bethune Home (Bethune-Cookman University)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Daytona Beach"
+     },
+     {
+      "key": "Historic location",
+      "value": "Daytona Beach, Volusia County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Mary McLeod Bethune Home & Foundation National Historic Landmark, 640 Dr. Mary McLeod Bethune Boulevard, Bethune-Cookman University campus, Daytona Beach, FL 32114 — public university heritage museum"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-FL-mission-san-luis-tallahassee",
+   "slug": "FL-mission-san-luis-tallahassee",
+   "title": "Mission San Luis de Apalachee (Tallahassee)",
+   "town": "Tallahassee",
+   "state": "Florida",
+   "stateCode": "FL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Mission San Luis de Apalachee (Tallahassee)",
+   "stableName": "Mission San Luis de Apalachee (Tallahassee)",
+   "address": "",
+   "locator": {
+    "stableName": "Mission San Luis de Apalachee (Tallahassee)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Tallahassee"
+     },
+     {
+      "key": "Historic location",
+      "value": "Tallahassee, Leon County, Florida"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Mission San Luis Living History Museum, 2100 West Tennessee Street, Tallahassee, FL 32304 — State of Florida living-history museum and National Historic Landmark"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
