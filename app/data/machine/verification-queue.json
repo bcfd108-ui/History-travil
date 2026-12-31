@@ -2897,6 +2897,54 @@
    "attempts": []
   },
   {
+   "id": "vq_KS-big-basin-clark-county",
+   "slug": "KS-big-basin-clark-county",
+   "name": "Big Basin and Little Basin",
+   "town": "Clark County",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-big-basin-clark-county.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-carry-nation-house-medicine-lodge",
+   "slug": "KS-carry-nation-house-medicine-lodge",
+   "name": "Carry Nation House",
+   "town": "Medicine Lodge",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-carry-nation-house-medicine-lodge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-castle-rock-gove-county",
+   "slug": "KS-castle-rock-gove-county",
+   "name": "Castle Rock",
+   "town": "Gove County",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-castle-rock-gove-county.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-cheyenne-bottoms-barton-county",
+   "slug": "KS-cheyenne-bottoms-barton-county",
+   "name": "Cheyenne Bottoms",
+   "town": "Great Bend vicinity",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-cheyenne-bottoms-barton-county.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-council-grove-kaw-mission-witness",
    "slug": "KS-council-grove-kaw-mission-witness",
    "name": "Council Grove’s Kaw Mission — two records of the same years",
@@ -3017,6 +3065,30 @@
    "attempts": []
   },
   {
+   "id": "vq_KS-little-jerusalem-badlands-logan-county",
+   "slug": "KS-little-jerusalem-badlands-logan-county",
+   "name": "Little Jerusalem Badlands State Park",
+   "town": "Logan County",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-little-jerusalem-badlands-logan-county.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-monument-rocks-gove-county",
+   "slug": "KS-monument-rocks-gove-county",
+   "name": "Monument Rocks",
+   "town": "Gove County",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-monument-rocks-gove-county.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KS-newton-main-street-district",
    "slug": "KS-newton-main-street-district",
    "name": "Newton Main Street Historic District II, the Santa Fe division point's commercial spine",
@@ -3049,6 +3121,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KS-shawnee-indian-mission-fairway.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-sternberg-museum-hays",
+   "slug": "KS-sternberg-museum-hays",
+   "name": "Sternberg Museum of Natural History",
+   "town": "Hays",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-sternberg-museum-hays.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KS-strataca-hutchinson-salt-museum",
+   "slug": "KS-strataca-hutchinson-salt-museum",
+   "name": "Strataca, Kansas Underground Salt Museum",
+   "town": "Hutchinson",
+   "state": "KS",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KS-strataca-hutchinson-salt-museum.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15522,8 +15618,8 @@
   }
  ],
  "counts": {
-  "items": 1293,
+  "items": 1301,
   "dated": 775,
-  "unrecorded": 518
+  "unrecorded": 526
  }
 }

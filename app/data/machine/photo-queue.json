@@ -7132,6 +7132,66 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KS-big-basin-clark-county",
+   "Slug": "KS-big-basin-clark-county",
+   "Entry": "Big Basin and Little Basin",
+   "Town": "Clark County",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-big-basin-clark-county",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-carry-nation-house-medicine-lodge",
+   "Slug": "KS-carry-nation-house-medicine-lodge",
+   "Entry": "Carry Nation House",
+   "Town": "Medicine Lodge",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-carry-nation-house-medicine-lodge",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-castle-rock-gove-county",
+   "Slug": "KS-castle-rock-gove-county",
+   "Entry": "Castle Rock",
+   "Town": "Gove County",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-castle-rock-gove-county",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-cheyenne-bottoms-barton-county",
+   "Slug": "KS-cheyenne-bottoms-barton-county",
+   "Entry": "Cheyenne Bottoms",
+   "Town": "Great Bend vicinity",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-cheyenne-bottoms-barton-county",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KS-cimarron-santa-fe-crossing-witness",
    "Slug": "KS-cimarron-santa-fe-crossing-witness",
    "Entry": "Cimarron Crossing — A letter at the Arkansas",
@@ -7537,6 +7597,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KS-little-jerusalem-badlands-logan-county",
+   "Slug": "KS-little-jerusalem-badlands-logan-county",
+   "Entry": "Little Jerusalem Badlands State Park",
+   "Town": "Logan County",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-little-jerusalem-badlands-logan-county",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KS-marysville-pony-express-barn-work",
    "Slug": "KS-marysville-pony-express-barn-work",
    "Entry": "Marysville: the stock tender behind the Pony Express relay",
@@ -7549,6 +7624,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-monument-rocks-gove-county",
+   "Slug": "KS-monument-rocks-gove-county",
+   "Entry": "Monument Rocks",
+   "Town": "Gove County",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-monument-rocks-gove-county",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -7684,6 +7774,36 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-sternberg-museum-hays",
+   "Slug": "KS-sternberg-museum-hays",
+   "Entry": "Sternberg Museum of Natural History",
+   "Town": "Hays",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-sternberg-museum-hays",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KS-strataca-hutchinson-salt-museum",
+   "Slug": "KS-strataca-hutchinson-salt-museum",
+   "Entry": "Strataca, Kansas Underground Salt Museum",
+   "Town": "Hutchinson",
+   "State": "Kansas",
+   "Entry URL": "https://onoldground.com/sites/KS-strataca-hutchinson-salt-museum",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -19343,6 +19463,6 @@
   }
  ],
  "counts": {
-  "items": 1289
+  "items": 1297
  }
 }
