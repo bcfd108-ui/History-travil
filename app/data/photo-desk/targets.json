@@ -1,6 +1,6 @@
 {
- "commit": "12dd83accd51ef036f0711e961022c5b1043ec86",
- "catalogCount": 1219,
+ "commit": "fd519b539bf443ecb3b44595fe434d6b5e4c2298",
+ "catalogCount": 1223,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -11112,6 +11112,104 @@
    }
   },
   {
+   "id": "HT-CO-black-canyon-of-the-gunnison-painted-wall",
+   "slug": "CO-black-canyon-of-the-gunnison-painted-wall",
+   "title": "Black Canyon of the Gunnison (Painted Wall)",
+   "town": "Montrose (vicinity)",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Black Canyon of the Gunnison (Painted Wall)",
+   "stableName": "Black Canyon of the Gunnison (Painted Wall)",
+   "address": "",
+   "locator": {
+    "stableName": "Black Canyon of the Gunnison (Painted Wall)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Montrose (vicinity)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Montrose (vicinity), Montrose County, Colorado"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Designated South Rim Drive overlooks, Black Canyon of the Gunnison National Park, off U.S. Highway 50 and CO-347 near Montrose. Respect current closures; view from authorized overlooks only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-colorado-national-monument-rim-rock-drive",
+   "slug": "CO-colorado-national-monument-rim-rock-drive",
+   "title": "Colorado National Monument (Rim Rock Drive & John Otto)",
+   "town": "Fruita / Grand Junction (vicinity)",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Colorado National Monument (Rim Rock Drive & John Otto)",
+   "stableName": "Colorado National Monument (Rim Rock Drive & John Otto)",
+   "address": "",
+   "locator": {
+    "stableName": "Colorado National Monument (Rim Rock Drive & John Otto)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Fruita / Grand Junction (vicinity)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fruita / Grand Junction (vicinity), Mesa County, Colorado"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Rim Rock Drive, Saddlehorn Visitor Center and designated Fruita Canyon or Monument Canyon overlooks, Colorado National Monument; current closures and operating conditions govern"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
    "id": "HT-CO-colorado-springs-tuberculosis-care",
    "slug": "CO-colorado-springs-tuberculosis-care",
    "title": "Colorado Springs care history: a physician writes to the future",
@@ -11319,6 +11417,55 @@
      {
       "key": "Release state",
       "value": "Local draft only; winter holiday, accessibility and image gaps remain; no upload, contact, route activation or QC approval."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-echo-park-steamboat-rock-dinosaur-nm",
+   "slug": "CO-echo-park-steamboat-rock-dinosaur-nm",
+   "title": "Echo Park & Steamboat Rock (Dinosaur National Monument)",
+   "town": "Dinosaur (vicinity)",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Echo Park & Steamboat Rock (Dinosaur National Monument)",
+   "stableName": "Echo Park & Steamboat Rock (Dinosaur National Monument)",
+   "address": "",
+   "locator": {
+    "stableName": "Echo Park & Steamboat Rock (Dinosaur National Monument)",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Dinosaur (vicinity)"
+     },
+     {
+      "key": "Historic location",
+      "value": "Dinosaur (vicinity), Moffat County, Colorado"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Echo Park, Dinosaur National Monument, via Harpers Corner Road and Echo Park Road near Dinosaur. The seasonal unpaved access road is steep and can be impassable when wet; check conditions and suitable vehicle requirements before travel. No sedan or arrival assumption"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }
@@ -12408,6 +12555,55 @@
      {
       "key": "Public operator URL",
       "value": "https://www.nps.gov/meve/planyourvisit/meve_vc.htm This is the entrance public visitor institution, not the closed museum, a research collection, an ancestral place or a general park pin. No coordinates, grave locators or cultural-ground directions. The operator's actual gate remains separate from the locator record."
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-CO-molly-brown-house-denver",
+   "slug": "CO-molly-brown-house-denver",
+   "title": "Molly Brown House Museum",
+   "town": "Denver",
+   "state": "Colorado",
+   "stateCode": "CO",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Molly Brown House Museum",
+   "stableName": "Molly Brown House Museum",
+   "address": "",
+   "locator": {
+    "stableName": "Molly Brown House Museum",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Denver"
+     },
+     {
+      "key": "Historic location",
+      "value": "Denver, Denver County, Colorado"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Molly Brown House Museum, 1340 Pennsylvania Street, Denver. Public street exterior; indoor museum access depends on operating hours and admission"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
      }
     ]
    }

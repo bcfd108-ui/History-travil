@@ -1385,6 +1385,42 @@
    "attempts": []
   },
   {
+   "id": "vq_CO-black-canyon-of-the-gunnison-painted-wall",
+   "slug": "CO-black-canyon-of-the-gunnison-painted-wall",
+   "name": "Black Canyon of the Gunnison (Painted Wall)",
+   "town": "Montrose (vicinity)",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-black-canyon-of-the-gunnison-painted-wall.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-colorado-national-monument-rim-rock-drive",
+   "slug": "CO-colorado-national-monument-rim-rock-drive",
+   "name": "Colorado National Monument (Rim Rock Drive & John Otto)",
+   "town": "Fruita / Grand Junction (vicinity)",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-colorado-national-monument-rim-rock-drive.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-echo-park-steamboat-rock-dinosaur-nm",
+   "slug": "CO-echo-park-steamboat-rock-dinosaur-nm",
+   "name": "Echo Park & Steamboat Rock (Dinosaur National Monument)",
+   "town": "Dinosaur (vicinity)",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-echo-park-steamboat-rock-dinosaur-nm.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_CO-great-sand-dunes-dunefield",
    "slug": "CO-great-sand-dunes-dunefield",
    "name": "Great Sand Dunes, where a mountain valley recycles its sand",
@@ -1405,6 +1441,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-CO-la-junta-harvey-house-workers.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_CO-molly-brown-house-denver",
+   "slug": "CO-molly-brown-house-denver",
+   "name": "Molly Brown House Museum",
+   "town": "Denver",
+   "state": "CO",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-CO-molly-brown-house-denver.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14634,8 +14682,8 @@
   }
  ],
  "counts": {
-  "items": 1219,
+  "items": 1223,
   "dated": 775,
-  "unrecorded": 444
+  "unrecorded": 448
  }
 }
