@@ -3,6 +3,24 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["FL-kingsley-plantation-jacksonville-reflection", [
+    "https://www.loc.gov/pictures/item/fl0539/", federal,
+  ]],
+  ["FL-fort-caroline-jacksonville", [
+    "https://www.loc.gov/item/fl0601/", federal,
+  ]],
+  ["FL-mission-san-luis-tallahassee", [
+    "https://www.loc.gov/pictures/item/2020720417/", noKnown,
+  ]],
+  ["FL-tallahassee-old-capitol-1956-boycott", [
+    "https://www.loc.gov/pictures/item/2020720320/", noKnown,
+  ]],
+  ["FL-jacksonville-great-fire-1901-lavilla", [
+    "https://www.loc.gov/pictures/item/fl0265/", federal,
+  ]],
+  ["FL-florida-keys-memorial-1935-hurricane-islamorada", [
+    "https://www.loc.gov/item/2021670725/", "Library of Congress World Digital Library: no known restrictions; collection materials free to use and reuse absent restrictions",
+  ]],
   ["CT-west-rock-ridge-judges-cave", [
     "https://www.loc.gov/item/2025663574/", noKnown,
   ]],
