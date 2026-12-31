@@ -1,6 +1,6 @@
 {
- "commit": "a316d9e270bcacc6a6c53afe82eb30c53162be64",
- "catalogCount": 1278,
+ "commit": "6b3980e8cd75c0dca19661f6b57e25d39787c8c2",
+ "catalogCount": 1282,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -66303,6 +66303,202 @@
      {
       "key": "Public anchor",
       "value": "Madam Walker Legacy Center, 617 Indiana Avenue; public exterior sidewalks and authorized scheduled events/tours only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IL-old-state-capitol-springfield",
+   "slug": "IL-old-state-capitol-springfield",
+   "title": "Old State Capitol State Historic Site",
+   "town": "Springfield",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Old State Capitol State Historic Site",
+   "stableName": "Old State Capitol State Historic Site",
+   "address": "",
+   "locator": {
+    "stableName": "Old State Capitol State Historic Site",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Springfield"
+     },
+     {
+      "key": "Historic location",
+      "value": "Springfield, Illinois"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Old State Capitol Plaza, 6th and Adams streets; public exterior, check Illinois DNR for current authorized interior access/restoration and hours"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IL-north-alton-confederate-cemetery-prison",
+   "slug": "IL-north-alton-confederate-cemetery-prison",
+   "title": "North Alton Confederate Cemetery and Alton Military Prison Ground",
+   "town": "Alton",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "North Alton Confederate Cemetery and Alton Military Prison Ground",
+   "stableName": "North Alton Confederate Cemetery and Alton Military Prison Ground",
+   "address": "",
+   "locator": {
+    "stableName": "North Alton Confederate Cemetery and Alton Military Prison Ground",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Alton"
+     },
+     {
+      "key": "Historic location",
+      "value": "Alton, Illinois"
+     },
+     {
+      "key": "Public anchor",
+      "value": "North Alton Confederate Cemetery, 635 Rozier Street, Alton; visitors respect the burial ground and VA cemetery rules, sunrise to sunset"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IL-fort-de-chartres-french-colonial-illinois",
+   "slug": "IL-fort-de-chartres-french-colonial-illinois",
+   "title": "Fort de Chartres State Historic Site",
+   "town": "Prairie du Rocher",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fort de Chartres State Historic Site",
+   "stableName": "Fort de Chartres State Historic Site",
+   "address": "",
+   "locator": {
+    "stableName": "Fort de Chartres State Historic Site",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Prairie du Rocher"
+     },
+     {
+      "key": "Historic location",
+      "value": "Prairie du Rocher, Illinois"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort de Chartres State Historic Site, 1350 Illinois Route 155; IDNR authorized grounds and museum hours, no off-route access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-IL-trail-of-tears-state-forest-hamburg-hill",
+   "slug": "IL-trail-of-tears-state-forest-hamburg-hill",
+   "title": "Trail of Tears State Forest and Hamburg Hill",
+   "town": "Jonesboro",
+   "state": "Illinois",
+   "stateCode": "IL",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Trail of Tears State Forest and Hamburg Hill",
+   "stableName": "Trail of Tears State Forest and Hamburg Hill",
+   "address": "",
+   "locator": {
+    "stableName": "Trail of Tears State Forest and Hamburg Hill",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Jonesboro"
+     },
+     {
+      "key": "Historic location",
+      "value": "Jonesboro, Illinois"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Trail of Tears State Forest, 3240 State Forest Road, and authorized Hamburg Hill Trailhead, Water Plant Lane near Jonesboro. Use marked routes; quiet reflection only"
      },
      {
       "key": "Visitor boundary",

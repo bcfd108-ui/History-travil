@@ -140148,7 +140148,7 @@
   {
    "id": "lq_05f9d9c9fc17a5b6",
    "projectedSlug": "il-fort-de-chartres-state-historic-site",
-   "targetSlug": null,
+   "targetSlug": "IL-fort-de-chartres-french-colonial-illinois",
    "name": "Fort de Chartres State Historic Site",
    "town": "Prairie du Rocher",
    "county": "Randolph",
@@ -140164,8 +140164,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -140976,7 +140976,7 @@
   {
    "id": "lq_5be26ef471760968",
    "projectedSlug": "il-old-state-capitol-state-historic-site",
-   "targetSlug": null,
+   "targetSlug": "IL-old-state-capitol-springfield",
    "name": "Old State Capitol State Historic Site",
    "town": "Springfield",
    "county": "",
@@ -140992,8 +140992,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 77,
-   "queued": 6903
+   "published": 79,
+   "queued": 6901
   },
   "byState": {
    "AK": 121,

@@ -2549,6 +2549,54 @@
    "attempts": []
   },
   {
+   "id": "vq_IL-fort-de-chartres-french-colonial-illinois",
+   "slug": "IL-fort-de-chartres-french-colonial-illinois",
+   "name": "Fort de Chartres State Historic Site",
+   "town": "Prairie du Rocher",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-fort-de-chartres-french-colonial-illinois.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-north-alton-confederate-cemetery-prison",
+   "slug": "IL-north-alton-confederate-cemetery-prison",
+   "name": "North Alton Confederate Cemetery and Alton Military Prison Ground",
+   "town": "Alton",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-north-alton-confederate-cemetery-prison.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-old-state-capitol-springfield",
+   "slug": "IL-old-state-capitol-springfield",
+   "name": "Old State Capitol State Historic Site",
+   "town": "Springfield",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-old-state-capitol-springfield.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_IL-trail-of-tears-state-forest-hamburg-hill",
+   "slug": "IL-trail-of-tears-state-forest-hamburg-hill",
+   "name": "Trail of Tears State Forest and Hamburg Hill",
+   "town": "Jonesboro",
+   "state": "IL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-IL-trail-of-tears-state-forest-hamburg-hill.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_IN-angel-mounds-state-historic-site",
    "slug": "IN-angel-mounds-state-historic-site",
    "name": "Angel Mounds State Historic Site",
@@ -15342,8 +15390,8 @@
   }
  ],
  "counts": {
-  "items": 1278,
+  "items": 1282,
   "dated": 775,
-  "unrecorded": 503
+  "unrecorded": 507
  }
 }
