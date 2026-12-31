@@ -6802,6 +6802,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-IA-dubuque-shot-tower",
+   "Slug": "IA-dubuque-shot-tower",
+   "Entry": "Dubuque Shot Tower",
+   "Town": "Dubuque",
+   "State": "Iowa",
+   "Entry URL": "https://onoldground.com/sites/IA-dubuque-shot-tower",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-IA-effigy-mounds-public-visitor-center",
    "Slug": "IA-effigy-mounds-public-visitor-center",
    "Entry": "Effigy Mounds — Whose history the park was entrusted to hold",
@@ -6877,6 +6892,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-IA-iowa-state-capitol-des-moines",
+   "Slug": "IA-iowa-state-capitol-des-moines",
+   "Entry": "Iowa State Capitol, Des Moines",
+   "Town": "Des Moines",
+   "State": "Iowa",
+   "Entry URL": "https://onoldground.com/sites/IA-iowa-state-capitol-des-moines",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-IA-keokuk-lock-and-dam-workers",
    "Slug": "IA-keokuk-lock-and-dam-workers",
    "Entry": "Keokuk — Three ways through the rapids",
@@ -6922,6 +6952,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-IA-mines-of-spain-dubuque",
+   "Slug": "IA-mines-of-spain-dubuque",
+   "Entry": "Mines of Spain State Recreation Area",
+   "Town": "Dubuque",
+   "State": "Iowa",
+   "Entry URL": "https://onoldground.com/sites/IA-mines-of-spain-dubuque",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-IA-mount-pisgah-mormon-trail-reflection",
    "Slug": "IA-mount-pisgah-mormon-trail-reflection",
    "Entry": "Mount Pisgah — The teams that came back",
@@ -6934,6 +6979,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-IA-old-capitol-iowa-city",
+   "Slug": "IA-old-capitol-iowa-city",
+   "Entry": "Old Capitol Museum, Iowa City",
+   "Town": "Iowa City",
+   "State": "Iowa",
+   "Entry URL": "https://onoldground.com/sites/IA-old-capitol-iowa-city",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -19178,6 +19238,6 @@
   }
  ],
  "counts": {
-  "items": 1278
+  "items": 1282
  }
 }

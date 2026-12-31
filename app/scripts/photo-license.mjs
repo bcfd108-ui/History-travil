@@ -3,6 +3,15 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["IA-old-capitol-iowa-city", [
+    "https://www.loc.gov/pictures/item/ia0045/", federal,
+  ]],
+  ["IA-iowa-state-capitol-des-moines", [
+    "https://www.loc.gov/pictures/item/2017778434/", "No known restrictions. For information, see U.S. Farm Security Administration/Office of War Information Black & White Photographs http://www.loc.gov/rr/print/res/071_fsab.html",
+  ]],
+  ["IA-dubuque-shot-tower", [
+    "https://www.loc.gov/pictures/resource/hhh.ia0032.color.571495c/", federal,
+  ]],
   ["IL-old-state-capitol-springfield", [
     "https://www.loc.gov/pictures/item/2011633468/", noKnown,
   ]],
