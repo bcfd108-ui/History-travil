@@ -3187,6 +3187,36 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-CO-black-canyon-of-the-gunnison-painted-wall",
+   "Slug": "CO-black-canyon-of-the-gunnison-painted-wall",
+   "Entry": "Black Canyon of the Gunnison (Painted Wall)",
+   "Town": "Montrose (vicinity)",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-black-canyon-of-the-gunnison-painted-wall",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CO-colorado-national-monument-rim-rock-drive",
+   "Slug": "CO-colorado-national-monument-rim-rock-drive",
+   "Entry": "Colorado National Monument (Rim Rock Drive & John Otto)",
+   "Town": "Fruita / Grand Junction (vicinity)",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-colorado-national-monument-rim-rock-drive",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-CO-colorado-springs-tuberculosis-care",
    "Slug": "CO-colorado-springs-tuberculosis-care",
    "Entry": "Colorado Springs care history: a physician writes to the future",
@@ -3244,6 +3274,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CO-echo-park-steamboat-rock-dinosaur-nm",
+   "Slug": "CO-echo-park-steamboat-rock-dinosaur-nm",
+   "Entry": "Echo Park & Steamboat Rock (Dinosaur National Monument)",
+   "Town": "Dinosaur (vicinity)",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-echo-park-steamboat-rock-dinosaur-nm",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -3574,6 +3619,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-CO-molly-brown-house-denver",
+   "Slug": "CO-molly-brown-house-denver",
+   "Entry": "Molly Brown House Museum",
+   "Town": "Denver",
+   "State": "Colorado",
+   "Entry URL": "https://onoldground.com/sites/CO-molly-brown-house-denver",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -18233,6 +18293,6 @@
   }
  ],
  "counts": {
-  "items": 1215
+  "items": 1219
  }
 }
