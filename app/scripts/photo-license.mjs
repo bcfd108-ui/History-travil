@@ -3,6 +3,12 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["AL-tannehill-ironworks-state-park", [
+    "https://www.loc.gov/item/al1170/", federal,
+  ]],
+  ["AL-brierfield-ironworks-state-park", [
+    "https://www.loc.gov/item/al0991/", federal,
+  ]],
   ["AR-old-state-house-little-rock", [
     "https://www.loc.gov/item/2020741772/", noKnown,
   ]],

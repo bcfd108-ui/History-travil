@@ -113,6 +113,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-brierfield-ironworks-state-park",
+   "slug": "AL-brierfield-ironworks-state-park",
+   "name": "Brierfield Ironworks Historical State Park",
+   "town": "Brierfield",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-brierfield-ironworks-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-city-of-st-jude-montgomery",
    "slug": "AL-city-of-st-jude-montgomery",
    "name": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
@@ -329,6 +341,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-phoenix-fire-museum-mobile",
+   "slug": "AL-phoenix-fire-museum-mobile",
+   "name": "Phoenix Fire Museum (Phoenix Volunteer Fire Company No. 6)",
+   "town": "Mobile",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-phoenix-fire-museum-mobile.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-red-mountain-park-ore-mines",
    "slug": "AL-red-mountain-park-ore-mines",
    "name": "Red Mountain Park",
@@ -365,6 +389,18 @@
    "attempts": []
   },
   {
+   "id": "vq_AL-tannehill-ironworks-state-park",
+   "slug": "AL-tannehill-ironworks-state-park",
+   "name": "Tannehill Ironworks Historical State Park",
+   "town": "McCalla / Bucksville (Roupes Valley)",
+   "state": "AL",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AL-tannehill-ironworks-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_AL-vulcan-park-and-museum",
    "slug": "AL-vulcan-park-and-museum",
    "name": "Vulcan Park and Museum",
@@ -385,6 +421,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AR-arkansas-state-capitol-little-rock.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AR-bauxite-aluminum-mining-district",
+   "slug": "AR-bauxite-aluminum-mining-district",
+   "name": "Bauxite Mining District and Company Town (Saline County)",
+   "town": "Bauxite",
+   "state": "AR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AR-bauxite-aluminum-mining-district.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -877,6 +925,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-AZ-grand-canyon-yavapai-geology-museum.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_AZ-grandview-fire-lookout-tower",
+   "slug": "AZ-grandview-fire-lookout-tower",
+   "name": "Grandview Lookout Tower (Kaibab National Forest)",
+   "town": "Tusayan / Grand Canyon South Rim vicinity",
+   "state": "AZ",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-AZ-grandview-fire-lookout-tower.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -14430,8 +14490,8 @@
   }
  ],
  "counts": {
-  "items": 1202,
+  "items": 1207,
   "dated": 775,
-  "unrecorded": 427
+  "unrecorded": 432
  }
 }

@@ -1755,7 +1755,7 @@
   {
    "id": "lq_79a075e25536f9a6",
    "projectedSlug": "al-brierfield-ironworks-historical-state-park",
-   "targetSlug": null,
+   "targetSlug": "AL-brierfield-ironworks-state-park",
    "name": "Brierfield Ironworks Historical State Park",
    "town": "Brierfield",
    "county": "Bibb",
@@ -1771,8 +1771,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 73,
-   "queued": 6907
+   "published": 74,
+   "queued": 6906
   },
   "byState": {
    "AK": 121,

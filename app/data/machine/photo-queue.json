@@ -202,6 +202,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AL-brierfield-ironworks-state-park",
+   "Slug": "AL-brierfield-ironworks-state-park",
+   "Entry": "Brierfield Ironworks Historical State Park",
+   "Town": "Brierfield",
+   "State": "Alabama",
+   "Entry URL": "https://onoldground.com/sites/AL-brierfield-ironworks-state-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AL-city-of-st-jude-montgomery",
    "Slug": "AL-city-of-st-jude-montgomery",
    "Entry": "City of St. Jude (Selma-to-Montgomery Campsite 4)",
@@ -532,6 +547,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-AL-phoenix-fire-museum-mobile",
+   "Slug": "AL-phoenix-fire-museum-mobile",
+   "Entry": "Phoenix Fire Museum (Phoenix Volunteer Fire Company No. 6)",
+   "Town": "Mobile",
+   "State": "Alabama",
+   "Entry URL": "https://onoldground.com/sites/AL-phoenix-fire-museum-mobile",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-AL-red-mountain-park-ore-mines",
    "Slug": "AL-red-mountain-park-ore-mines",
    "Entry": "Red Mountain Park",
@@ -604,6 +634,21 @@
    "Coverage": "now-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-AL-tannehill-ironworks-state-park",
+   "Slug": "AL-tannehill-ironworks-state-park",
+   "Entry": "Tannehill Ironworks Historical State Park",
+   "Town": "McCalla / Bucksville (Roupes Valley)",
+   "State": "Alabama",
+   "Entry URL": "https://onoldground.com/sites/AL-tannehill-ironworks-state-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -883,6 +928,21 @@
    "Town": "Grand Canyon National Park",
    "State": "Arizona",
    "Entry URL": "https://onoldground.com/sites/AZ-grand-canyon-yavapai-geology-museum",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-AZ-grandview-fire-lookout-tower",
+   "Slug": "AZ-grandview-fire-lookout-tower",
+   "Entry": "Grandview Lookout Tower (Kaibab National Forest)",
+   "Town": "Tusayan / Grand Canyon South Rim vicinity",
+   "State": "Arizona",
+   "Entry URL": "https://onoldground.com/sites/AZ-grandview-fire-lookout-tower",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -1588,6 +1648,21 @@
    "Town": "Little Rock",
    "State": "Arkansas",
    "Entry URL": "https://onoldground.com/sites/AR-arkansas-state-capitol-little-rock",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-AR-bauxite-aluminum-mining-district",
+   "Slug": "AR-bauxite-aluminum-mining-district",
+   "Entry": "Bauxite Mining District and Company Town (Saline County)",
+   "Town": "Bauxite",
+   "State": "Arkansas",
+   "Entry URL": "https://onoldground.com/sites/AR-bauxite-aluminum-mining-district",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -17978,6 +18053,6 @@
   }
  ],
  "counts": {
-  "items": 1198
+  "items": 1203
  }
 }
