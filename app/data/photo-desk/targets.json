@@ -1,6 +1,6 @@
 {
- "commit": "8b727b893845498d9aa12f2dc852b5ee01522722",
- "catalogCount": 1336,
+ "commit": "1d9d72ffd9dc3da618e69bf6d5d2bb21bb87104a",
+ "catalogCount": 1337,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -69145,6 +69145,55 @@
      {
       "key": "Public anchor",
       "value": "Harriet Tubman Underground Railroad Visitor Center, 4068 Golden Hill Road, Church Creek, Dorchester County, Maryland; designated public visitor areas only and check National Park Service and Maryland State Parks for current access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MA-charlestown-navy-yard",
+   "slug": "MA-charlestown-navy-yard",
+   "title": "Charlestown Navy Yard",
+   "town": "Charlestown, Boston",
+   "state": "Massachusetts",
+   "stateCode": "MA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Charlestown Navy Yard",
+   "stableName": "Charlestown Navy Yard",
+   "address": "",
+   "locator": {
+    "stableName": "Charlestown Navy Yard",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Charlestown, Boston"
+     },
+     {
+      "key": "Historic location",
+      "value": "Charlestown, Boston, Suffolk County, Massachusetts"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Charlestown Navy Yard, Boston National Historical Park, Massachusetts, designated public visitor grounds only; check National Park Service current access and respect posted closures and restricted property"
      },
      {
       "key": "Visitor boundary",
