@@ -9217,6 +9217,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MD-baltimore-fire-1904",
+   "Slug": "MD-baltimore-fire-1904",
+   "Entry": "Great Baltimore Fire of 1904",
+   "Town": "Baltimore",
+   "State": "Maryland",
+   "Entry URL": "https://onoldground.com/sites/MD-baltimore-fire-1904",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MD-annapolis-chase-lloyd-house",
    "Slug": "MD-annapolis-chase-lloyd-house",
    "Entry": "HT-RES-MD-annapolis-chase-lloyd-house — Annapolis: the mansion a signer began",
@@ -19958,6 +19973,6 @@
   }
  ],
  "counts": {
-  "items": 1330
+  "items": 1331
  }
 }

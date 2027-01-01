@@ -18838,5 +18838,31 @@
    "year": null,
    "dateNote": "Exact capture date not stated independently; filed source date June 13, 2022."
   }
+ ],
+ "MD-baltimore-fire-1904": [
+  {
+   "targetSlug": "MD-baltimore-fire-1904",
+   "targetId": "HT-MD-baltimore-fire-1904",
+   "rowId": "95a398fabc",
+   "src": "/photos/md-baltimore-fire-1904-9c8b7553cd.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/cph/3a10000/3a18000/3a18700/3a18763r.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2012646415/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/pictures/item/2012646415/",
+   "credit": "Library of Congress, Prints & Photographs Division",
+   "eraRole": "then",
+   "caption": "Baltimore Street east from Hanover following the Great Baltimore Fire of 1904.",
+   "alt": "Baltimore Street east from Hanover following the Great Baltimore Fire of 1904.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Baltimore Street east from Hanover following the Great Baltimore Fire of 1904.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 640,
+   "height": 483,
+   "medium": "photograph",
+   "modificationNote": "Converted from exact LOC 640 \u00d7 483 JPEG to WebP without resizing, cropping or content edits.",
+   "sha256": "9c8b7553cdf02cc53d658cba6df8c9b90b2597ce1a3e8b834042330e52a7e514",
+   "year": 1904,
+   "dateNote": "1904"
+  }
  ]
 }

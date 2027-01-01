@@ -3,6 +3,9 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["MD-baltimore-fire-1904", [
+    "https://www.loc.gov/pictures/item/2012646415/", noKnown,
+  ]],
   ["ME-katahdin-baxter-state-park", [
     "https://www.loc.gov/pictures/item/2011630251/", noKnown,
   ]],
