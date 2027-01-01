@@ -9232,6 +9232,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MD-harriet-tubman-underground-railroad",
+   "Slug": "MD-harriet-tubman-underground-railroad",
+   "Entry": "Harriet Tubman Underground Railroad National Historical Park",
+   "Town": "Church Creek",
+   "State": "Maryland",
+   "Entry URL": "https://onoldground.com/sites/MD-harriet-tubman-underground-railroad",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MD-annapolis-chase-lloyd-house",
    "Slug": "MD-annapolis-chase-lloyd-house",
    "Entry": "HT-RES-MD-annapolis-chase-lloyd-house — Annapolis: the mansion a signer began",
@@ -19973,6 +19988,6 @@
   }
  ],
  "counts": {
-  "items": 1331
+  "items": 1332
  }
 }

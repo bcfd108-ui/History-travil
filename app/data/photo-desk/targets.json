@@ -1,6 +1,6 @@
 {
- "commit": "b16cc0049367692d3ba33b84d1386e52d7b66c8e",
- "catalogCount": 1335,
+ "commit": "8b727b893845498d9aa12f2dc852b5ee01522722",
+ "catalogCount": 1336,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -69096,6 +69096,55 @@
      {
       "key": "Public anchor",
       "value": "Public downtown Baltimore streets around Baltimore Street and Hanover Street, Baltimore, Maryland. The historical photograph does not establish present-day street conditions or a particular memorial structure"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MD-harriet-tubman-underground-railroad",
+   "slug": "MD-harriet-tubman-underground-railroad",
+   "title": "Harriet Tubman Underground Railroad National Historical Park",
+   "town": "Church Creek",
+   "state": "Maryland",
+   "stateCode": "MD",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Harriet Tubman Underground Railroad National Historical Park",
+   "stableName": "Harriet Tubman Underground Railroad National Historical Park",
+   "address": "",
+   "locator": {
+    "stableName": "Harriet Tubman Underground Railroad National Historical Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Church Creek"
+     },
+     {
+      "key": "Historic location",
+      "value": "Church Creek, Dorchester County, Maryland"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Harriet Tubman Underground Railroad Visitor Center, 4068 Golden Hill Road, Church Creek, Dorchester County, Maryland; designated public visitor areas only and check National Park Service and Maryland State Parks for current access"
      },
      {
       "key": "Visitor boundary",
