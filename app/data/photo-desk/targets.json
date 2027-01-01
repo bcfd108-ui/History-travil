@@ -1,6 +1,6 @@
 {
- "commit": "6cdd3b68f4c4fcd7abe203f39d2619703836ef1a",
- "catalogCount": 1315,
+ "commit": "e8ae80e6220ae24ad5f3b14b74a69ddd58c760ee",
+ "catalogCount": 1318,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -68116,6 +68116,153 @@
      {
       "key": "Public anchor",
       "value": "Milner Historic Recreation Area, off Idaho 30, authorized BLM public recreation ground only; day-use fees apply, no dam crossing or access to operational equipment inferred"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MT-bannack-state-park",
+   "slug": "MT-bannack-state-park",
+   "title": "Bannack State Park",
+   "town": "Bannack",
+   "state": "Montana",
+   "stateCode": "MT",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Bannack State Park",
+   "stableName": "Bannack State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Bannack State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bannack"
+     },
+     {
+      "key": "Historic location",
+      "value": "Bannack, Beaverhead County, Montana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Bannack State Park visitor center and designated grounds, Beaverhead County, Montana; entry to abandoned buildings is not assumed"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OR-fort-stevens-state-park",
+   "slug": "OR-fort-stevens-state-park",
+   "title": "Fort Stevens",
+   "town": "Hammond",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Fort Stevens",
+   "stableName": "Fort Stevens",
+   "address": "",
+   "locator": {
+    "stableName": "Fort Stevens",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Hammond"
+     },
+     {
+      "key": "Historic location",
+      "value": "Hammond, near Astoria, Clatsop County, Oregon"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Fort Stevens State Park, Hammond, Oregon, designated public park grounds and current tours; fees, closures and seasonal restrictions apply"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-OR-crater-lake-national-park",
+   "slug": "OR-crater-lake-national-park",
+   "title": "Crater Lake National Park",
+   "town": "Crater Lake",
+   "state": "Oregon",
+   "stateCode": "OR",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Crater Lake National Park",
+   "stableName": "Crater Lake National Park",
+   "address": "",
+   "locator": {
+    "stableName": "Crater Lake National Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Crater Lake"
+     },
+     {
+      "key": "Historic location",
+      "value": "Crater Lake, Klamath County, Oregon"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Crater Lake National Park rim viewpoints and visitor facilities only; respect sacred ground, seasonal Rim Drive and North Entrance closures, and current park conditions"
      },
      {
       "key": "Visitor boundary",

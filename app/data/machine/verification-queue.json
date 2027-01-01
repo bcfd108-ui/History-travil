@@ -4877,6 +4877,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MT-bannack-state-park",
+   "slug": "MT-bannack-state-park",
+   "name": "Bannack State Park",
+   "town": "Bannack",
+   "state": "MT",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MT-bannack-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MT-butte-anaconda-historic-district",
    "slug": "MT-butte-anaconda-historic-district",
    "name": "Butte-Anaconda Historic District, the copper nation's landmark landscape",
@@ -5581,6 +5593,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-OK-washita-cheyenne-witness.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-crater-lake-national-park",
+   "slug": "OR-crater-lake-national-park",
+   "name": "Crater Lake National Park",
+   "town": "Crater Lake",
+   "state": "OR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OR-crater-lake-national-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_OR-fort-stevens-state-park",
+   "slug": "OR-fort-stevens-state-park",
+   "name": "Fort Stevens",
+   "town": "Hammond",
+   "state": "OR",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-OR-fort-stevens-state-park.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15786,8 +15822,8 @@
   }
  ],
  "counts": {
-  "items": 1315,
+  "items": 1318,
   "dated": 775,
-  "unrecorded": 540
+  "unrecorded": 543
  }
 }
