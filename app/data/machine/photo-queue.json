@@ -12097,6 +12097,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MT-bannack-state-park",
+   "Slug": "MT-bannack-state-park",
+   "Entry": "Bannack State Park",
+   "Town": "Bannack",
+   "State": "Montana",
+   "Entry URL": "https://onoldground.com/sites/MT-bannack-state-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MT-bear-paw-reflection",
    "Slug": "MT-bear-paw-reflection",
    "Entry": "Bear Paw: separation, survival, and remembrance",
@@ -15652,6 +15667,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-OR-crater-lake-national-park",
+   "Slug": "OR-crater-lake-national-park",
+   "Entry": "Crater Lake National Park",
+   "Town": "Crater Lake",
+   "State": "Oregon",
+   "Entry URL": "https://onoldground.com/sites/OR-crater-lake-national-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-OR-crown-point-promontory",
    "Slug": "OR-crown-point-promontory",
    "Entry": "Crown Point, where lava filled a canyon and became a cliff",
@@ -15694,6 +15724,21 @@
    "Coverage": "none",
    "Eligibility": "DESK REVIEW",
    "Gap": "FIRST PHOTO NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-OR-fort-stevens-state-park",
+   "Slug": "OR-fort-stevens-state-park",
+   "Entry": "Fort Stevens",
+   "Town": "Hammond",
+   "State": "Oregon",
+   "Entry URL": "https://onoldground.com/sites/OR-fort-stevens-state-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
    "Access decision": ""
   },
   {
@@ -19673,6 +19718,6 @@
   }
  ],
  "counts": {
-  "items": 1311
+  "items": 1314
  }
 }

@@ -18344,5 +18344,83 @@
    "year": null,
    "dateNote": "Capture date not stated in source record."
   }
+ ],
+ "MT-bannack-state-park": [
+  {
+   "targetSlug": "MT-bannack-state-park",
+   "targetId": "HT-MT-bannack-state-park",
+   "rowId": "6b80e4b2cb",
+   "src": "/photos/mt-bannack-state-park-f77c4bcc5f.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c22000/8c22000/8c22021r.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2017815203/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "John Vachon / FSA/OWI / Library of Congress",
+   "eraRole": "then",
+   "caption": "Historic photograph of Main Street at Bannack, Montana. John Vachon / Library of Congress FSA/OWI.",
+   "alt": "Historic photograph of Main Street at Bannack, Montana. John Vachon / Library of Congress FSA/OWI.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Historic photograph of Main Street at Bannack, Montana. John Vachon / Library of Congress FSA/OWI.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 640,
+   "height": 493,
+   "medium": "photograph",
+   "modificationNote": "Converted exact source photograph to WebP, no crop or content edit.",
+   "sha256": "f77c4bcc5f7f67f4a86d71a25e33cefbdd1be95575b16dcdcfa7c88384fa2f2a",
+   "year": 1942,
+   "dateNote": "1942 Apr."
+  }
+ ],
+ "OR-fort-stevens-state-park": [
+  {
+   "targetSlug": "OR-fort-stevens-state-park",
+   "targetId": "HT-OR-fort-stevens-state-park",
+   "rowId": "63f4d8a845",
+   "src": "/photos/or-fort-stevens-state-park-db0fc8d7c1.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/highsm/50600/50674r.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2018698876/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/rr/print/195_copr.html",
+   "credit": "Carol M. Highsmith / Library of Congress",
+   "eraRole": "now",
+   "caption": "Historical military display at Fort Stevens State Park, Oregon. Carol M. Highsmith / LOC.",
+   "alt": "Historical military display at Fort Stevens State Park, Oregon. Carol M. Highsmith / LOC.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Historical military display at Fort Stevens State Park, Oregon. Carol M. Highsmith / LOC.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 640,
+   "height": 480,
+   "medium": "photograph",
+   "modificationNote": "Converted exact source photograph to WebP, no crop or content edit.",
+   "sha256": "db0fc8d7c118766032298373b5f04c8dd9ff3db1dbcdaa2d641c6c00c9227201",
+   "year": 2018,
+   "dateNote": "2018-05-22."
+  }
+ ],
+ "OR-crater-lake-national-park": [
+  {
+   "targetSlug": "OR-crater-lake-national-park",
+   "targetId": "HT-OR-crater-lake-national-park",
+   "rowId": "5977d23520",
+   "src": "/photos/or-crater-lake-national-park-1f49ec0472.webp",
+   "imageUrl": "https://cdn.loc.gov/service/pnp/highsm/11800/11852v.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2011630046/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/rr/print/195_copr.html",
+   "credit": "Carol M. Highsmith / Library of Congress",
+   "eraRole": "now",
+   "caption": "Crater Lake from the rim. Carol M. Highsmith / LOC.",
+   "alt": "Crater Lake from the rim. Carol M. Highsmith / LOC.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Crater Lake from the rim. Carol M. Highsmith / LOC.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 788,
+   "height": 1024,
+   "medium": "photograph",
+   "modificationNote": "Converted exact source photograph to WebP, no crop or content edit.",
+   "sha256": "1f49ec04722cd708866a6d86fe8a3522c260e87a1b836a608d3e4d4f062211d1",
+   "year": null,
+   "dateNote": "Exact capture date not stated; LOC range between 1980 and 2006."
+  }
  ]
 }

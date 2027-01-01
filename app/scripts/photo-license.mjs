@@ -3,6 +3,15 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["MT-bannack-state-park", [
+    "https://www.loc.gov/pictures/item/2017815203/", noKnown,
+  ]],
+  ["OR-fort-stevens-state-park", [
+    "https://www.loc.gov/pictures/item/2018698876/", noKnown,
+  ]],
+  ["OR-crater-lake-national-park", [
+    "https://www.loc.gov/pictures/item/2011630046/", noKnown,
+  ]],
   ["ID-boise-union-pacific-depot", [
     "https://www.loc.gov/pictures/item/id0010.photos.058849p/", federal,
   ]],
