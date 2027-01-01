@@ -3785,6 +3785,42 @@
    "attempts": []
   },
   {
+   "id": "vq_ME-sabbathday-lake-shaker-village",
+   "slug": "ME-sabbathday-lake-shaker-village",
+   "name": "Sabbathday Lake Shaker Village",
+   "town": "New Gloucester",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-sabbathday-lake-shaker-village.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ME-victoria-mansion-portland",
+   "slug": "ME-victoria-mansion-portland",
+   "name": "Victoria Mansion",
+   "town": "Portland",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-victoria-mansion-portland.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ME-wadsworth-longfellow-house",
+   "slug": "ME-wadsworth-longfellow-house",
+   "name": "Wadsworth-Longfellow House",
+   "town": "Portland",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-wadsworth-longfellow-house.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MN-gooseberry-middle-falls",
    "slug": "MN-gooseberry-middle-falls",
    "name": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
@@ -15930,8 +15966,8 @@
   }
  ],
  "counts": {
-  "items": 1327,
+  "items": 1330,
   "dated": 775,
-  "unrecorded": 552
+  "unrecorded": 555
  }
 }

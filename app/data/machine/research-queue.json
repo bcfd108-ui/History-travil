@@ -160856,7 +160856,7 @@
   {
    "id": "lq_2c4e8a0660816ec9",
    "projectedSlug": "me-victoria-mansion",
-   "targetSlug": null,
+   "targetSlug": "ME-victoria-mansion-portland",
    "name": "Victoria Mansion",
    "town": "Portland",
    "county": "",
@@ -160872,8 +160872,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -161385,7 +161385,7 @@
   {
    "id": "lq_d6a87cf57b957b9c",
    "projectedSlug": "me-sabbathday-lake-shaker-village",
-   "targetSlug": null,
+   "targetSlug": "ME-sabbathday-lake-shaker-village",
    "name": "Sabbathday Lake Shaker Village",
    "town": "New Gloucester",
    "county": "Cumberland",
@@ -161401,8 +161401,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 83,
-   "queued": 6897
+   "published": 85,
+   "queued": 6895
   },
   "byState": {
    "AK": 121,
