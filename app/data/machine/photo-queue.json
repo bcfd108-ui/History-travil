@@ -9112,12 +9112,57 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-ME-katahdin-baxter-state-park",
+   "Slug": "ME-katahdin-baxter-state-park",
+   "Entry": "Katahdin and Baxter State Park",
+   "Town": "Baxter State Park",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-katahdin-baxter-state-park",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ME-katahdin-woods-and-waters",
+   "Slug": "ME-katahdin-woods-and-waters",
+   "Entry": "Katahdin Woods and Waters National Monument",
+   "Town": "Penobscot County",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-katahdin-woods-and-waters",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-ME-sabbathday-lake-shaker-village",
    "Slug": "ME-sabbathday-lake-shaker-village",
    "Entry": "Sabbathday Lake Shaker Village",
    "Town": "New Gloucester",
    "State": "Maine",
    "Entry URL": "https://onoldground.com/sites/ME-sabbathday-lake-shaker-village",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ME-acadia-fire-of-1947",
+   "Slug": "ME-acadia-fire-of-1947",
+   "Entry": "The Fire of 1947, Mount Desert Island",
+   "Town": "Bar Harbor and Mount Desert Island",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-acadia-fire-of-1947",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -19913,6 +19958,6 @@
   }
  ],
  "counts": {
-  "items": 1327
+  "items": 1330
  }
 }

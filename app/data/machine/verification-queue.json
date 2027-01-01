@@ -3773,6 +3773,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ME-acadia-fire-of-1947",
+   "slug": "ME-acadia-fire-of-1947",
+   "name": "The Fire of 1947, Mount Desert Island",
+   "town": "Bar Harbor and Mount Desert Island",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-acadia-fire-of-1947.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ME-cadillac-mountain-granite-summit",
    "slug": "ME-cadillac-mountain-granite-summit",
    "name": "Cadillac Mountain, granite at the summit of Mount Desert Island",
@@ -3781,6 +3793,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-ME-cadillac-mountain-granite-summit.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ME-katahdin-baxter-state-park",
+   "slug": "ME-katahdin-baxter-state-park",
+   "name": "Katahdin and Baxter State Park",
+   "town": "Baxter State Park",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-katahdin-baxter-state-park.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ME-katahdin-woods-and-waters",
+   "slug": "ME-katahdin-woods-and-waters",
+   "name": "Katahdin Woods and Waters National Monument",
+   "town": "Penobscot County",
+   "state": "ME",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ME-katahdin-woods-and-waters.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15978,8 +16014,8 @@
   }
  ],
  "counts": {
-  "items": 1331,
+  "items": 1334,
   "dated": 775,
-  "unrecorded": 556
+  "unrecorded": 559
  }
 }
