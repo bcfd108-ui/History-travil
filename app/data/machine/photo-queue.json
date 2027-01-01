@@ -7987,6 +7987,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KY-belle-of-louisville",
+   "Slug": "KY-belle-of-louisville",
+   "Entry": "Belle of Louisville",
+   "Town": "Louisville",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-belle-of-louisville",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KY-berea-college",
    "Slug": "KY-berea-college",
    "Entry": "Berea College",
@@ -8047,6 +8062,36 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KY-farmington-louisville",
+   "Slug": "KY-farmington-louisville",
+   "Entry": "Farmington Historic Home",
+   "Town": "Louisville",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-farmington-louisville",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-locust-grove-louisville",
+   "Slug": "KY-locust-grove-louisville",
+   "Entry": "Historic Locust Grove",
+   "Town": "Louisville",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-locust-grove-louisville",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KY-bardstown-old-talbott-tavern",
    "Slug": "KY-bardstown-old-talbott-tavern",
    "Entry": "HT-RES-KY-bardstown-old-talbott-tavern — The Court Square stone house between a stage road and a coffee shop",
@@ -8074,6 +8119,21 @@
    "Coverage": "now-only",
    "Eligibility": "DESK REVIEW",
    "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-jefferson-davis-monument-fairview",
+   "Slug": "KY-jefferson-davis-monument-fairview",
+   "Entry": "Jefferson Davis Monument, Fairview",
+   "Town": "Fairview",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-jefferson-davis-monument-fairview",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -8242,12 +8302,57 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-KY-riverside-farnsley-moremen-landing",
+   "Slug": "KY-riverside-farnsley-moremen-landing",
+   "Entry": "Riverside, the Farnsley-Moremen Landing",
+   "Town": "Louisville vicinity",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-riverside-farnsley-moremen-landing",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "now-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-KY-shaker-village-pleasant-hill",
    "Slug": "KY-shaker-village-pleasant-hill",
    "Entry": "Shaker Village of Pleasant Hill",
    "Town": "Pleasant Hill",
    "State": "Kentucky",
    "Entry URL": "https://onoldground.com/sites/KY-shaker-village-pleasant-hill",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-south-union-shaker-village",
+   "Slug": "KY-south-union-shaker-village",
+   "Entry": "South Union Shaker Village",
+   "Town": "South Union",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-south-union-shaker-village",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-KY-zachary-taylor-national-cemetery-louisville",
+   "Slug": "KY-zachary-taylor-national-cemetery-louisville",
+   "Entry": "Zachary Taylor National Cemetery",
+   "Town": "Louisville",
+   "State": "Kentucky",
+   "Entry URL": "https://onoldground.com/sites/KY-zachary-taylor-national-cemetery-louisville",
    "What was searched": "Awaiting first desk search",
    "Why photo is needed": "Photo research pending.",
    "Next desk or field action": "Desk — verify missing era and rights",
@@ -19718,6 +19823,6 @@
   }
  ],
  "counts": {
-  "items": 1314
+  "items": 1321
  }
 }

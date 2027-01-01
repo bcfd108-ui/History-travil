@@ -3,6 +3,24 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["KY-zachary-taylor-national-cemetery-louisville", [
+    "https://www.loc.gov/pictures/item/ky0421.photos.364902p/", federal,
+  ]],
+  ["KY-belle-of-louisville", [
+    "https://www.loc.gov/pictures/item/2020722187/", noKnown,
+  ]],
+  ["KY-south-union-shaker-village", [
+    "https://www.loc.gov/pictures/item/ky0026/", federal,
+  ]],
+  ["KY-jefferson-davis-monument-fairview", [
+    "https://www.loc.gov/pictures/item/2005680087/", noKnown,
+  ]],
+  ["KY-farmington-louisville", [
+    "https://www.loc.gov/pictures/item/2020722181/", noKnown,
+  ]],
+  ["KY-locust-grove-louisville", [
+    "https://www.loc.gov/pictures/item/2020722234/", noKnown,
+  ]],
   ["MT-bannack-state-park", [
     "https://www.loc.gov/pictures/item/2017815203/", noKnown,
   ]],
