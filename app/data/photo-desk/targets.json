@@ -1,6 +1,6 @@
 {
- "commit": "36f4fdca22a3b4700897ae57451eb61b32a9993b",
- "catalogCount": 1331,
+ "commit": "71c014b685a1ee5a670af4f2a96c5d421bf54654",
+ "catalogCount": 1334,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -68900,6 +68900,153 @@
      {
       "key": "Public anchor",
       "value": "The Flint Sit-Down historical marker at Sitdowners Memorial Park, 1901 Executive Plaza Drive, Flint, Michigan; remain on marked public visitor ground where permitted, with no entry into industrial plants"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ME-katahdin-baxter-state-park",
+   "slug": "ME-katahdin-baxter-state-park",
+   "title": "Katahdin and Baxter State Park",
+   "town": "Baxter State Park",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Katahdin and Baxter State Park",
+   "stableName": "Katahdin and Baxter State Park",
+   "address": "",
+   "locator": {
+    "stableName": "Katahdin and Baxter State Park",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Baxter State Park"
+     },
+     {
+      "key": "Historic location",
+      "value": "Baxter State Park, Piscataquis County, Maine"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Baxter State Park, Piscataquis County, Maine, using designated public operator routes when open; check seasonal road and weather conditions, with no claim of drive-up access to the pictured Appalachian Trail view"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ME-acadia-fire-of-1947",
+   "slug": "ME-acadia-fire-of-1947",
+   "title": "The Fire of 1947, Mount Desert Island",
+   "town": "Bar Harbor and Mount Desert Island",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "The Fire of 1947, Mount Desert Island",
+   "stableName": "The Fire of 1947, Mount Desert Island",
+   "address": "",
+   "locator": {
+    "stableName": "The Fire of 1947, Mount Desert Island",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Bar Harbor and Mount Desert Island"
+     },
+     {
+      "key": "Historic location",
+      "value": "Bar Harbor and Mount Desert Island, Hancock County, Maine"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Great Head and Sand Beach area, Acadia National Park, Mount Desert Island, on current authorized park visitor routes only; archival photo is not proof of a trail being open"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ME-katahdin-woods-and-waters",
+   "slug": "ME-katahdin-woods-and-waters",
+   "title": "Katahdin Woods and Waters National Monument",
+   "town": "Penobscot County",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Katahdin Woods and Waters National Monument",
+   "stableName": "Katahdin Woods and Waters National Monument",
+   "address": "",
+   "locator": {
+    "stableName": "Katahdin Woods and Waters National Monument",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Penobscot County"
+     },
+     {
+      "key": "Historic location",
+      "value": "Penobscot County, Maine"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Seasonal public vehicle anchor at Katahdin Overlook, mile 6.4 of the Loop Road, Penobscot County, Maine; gates are closed to wheeled vehicles late fall to late spring; check current NPS conditions. The pictured Barnard Mountain trail view is a different location and not the drive-up stop"
      },
      {
       "key": "Visitor boundary",

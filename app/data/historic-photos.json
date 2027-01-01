@@ -18760,5 +18760,83 @@
    "year": 1937,
    "dateNote": "January\u2013February 1937"
   }
+ ],
+ "ME-katahdin-baxter-state-park": [
+  {
+   "targetSlug": "ME-katahdin-baxter-state-park",
+   "targetId": "HT-ME-katahdin-baxter-state-park",
+   "rowId": "3621541507",
+   "src": "/photos/me-katahdin-baxter-state-park-8c4af0d3e7.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/highsm/12000/12055v.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2011630251/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/pictures/item/2011630251/",
+   "credit": "Carol M. Highsmith / Library of Congress",
+   "eraRole": "now",
+   "caption": "Mount Katahdin from the Appalachian Trail landscape, Baxter State Park, Maine; not a claim of drive-up access to this exact viewpoint.",
+   "alt": "Mount Katahdin from the Appalachian Trail landscape, Baxter State Park, Maine; not a claim of drive-up access to this exact viewpoint.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Mount Katahdin from the Appalachian Trail landscape, Baxter State Park, Maine; not a claim of drive-up access to this exact viewpoint.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 823,
+   "height": 1024,
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP; reduced to fit 1024 pixels, no crop or content edits.",
+   "sha256": "8c4af0d3e7fe2302e7c551b4489f0a3218bd48901c16904f003928f3efe2f556",
+   "year": null,
+   "dateNote": "Exact capture date not stated; LOC dates photograph between 1980 and 2006."
+  }
+ ],
+ "ME-acadia-fire-of-1947": [
+  {
+   "targetSlug": "ME-acadia-fire-of-1947",
+   "targetId": "HT-ME-acadia-fire-of-1947",
+   "rowId": "0f1c963210",
+   "src": "/photos/me-acadia-fire-of-1947-122da3de44.webp",
+   "imageUrl": "https://www.nps.gov/common/uploads/cropped_image/primary/5676DAE3-DE75-6F89-D6FDBAB2BE831964.jpg",
+   "sourceUrl": "https://www.nps.gov/places/fire-ecology.htm",
+   "sourceName": "National Park Service",
+   "license": "Public domain \u2014 NPS photo",
+   "licenseUrl": "https://www.nps.gov/places/fire-ecology.htm",
+   "credit": "National Park Service",
+   "eraRole": "then",
+   "caption": "Archival NPS photograph of Great Head following the 1947 fire, with Satterlee Teahouse surviving on the hill.",
+   "alt": "Archival NPS photograph of Great Head following the 1947 fire, with Satterlee Teahouse surviving on the hill.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Archival NPS photograph of Great Head following the 1947 fire, with Satterlee Teahouse surviving on the hill.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1024,
+   "height": 576,
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP; reduced to fit 1024 pixels, no crop or content edits.",
+   "sha256": "122da3de44212062c0b85e2f50dc4ff9dd92fe9b23d3684feec491e672801457",
+   "year": null,
+   "dateNote": "1947 fire aftermath; exact capture date not stated."
+  }
+ ],
+ "ME-katahdin-woods-and-waters": [
+  {
+   "targetSlug": "ME-katahdin-woods-and-waters",
+   "targetId": "HT-ME-katahdin-woods-and-waters",
+   "rowId": "8ed9381a6c",
+   "src": "/photos/me-katahdin-woods-and-waters-6619e0bef0.webp",
+   "imageUrl": "https://www.nps.gov/common/uploads/cropped_image/primary/8147721E-C504-5D70-97F0E5D027E6C044.jpg?width=1600&quality=90&mode=crop",
+   "sourceUrl": "https://www.nps.gov/places/barnard-mountain.htm",
+   "sourceName": "National Park Service",
+   "license": "Public domain \u2014 NPS photo",
+   "licenseUrl": "https://www.nps.gov/places/barnard-mountain.htm",
+   "credit": "Jason Gablaski / National Park Service",
+   "eraRole": "now",
+   "caption": "Mount Katahdin viewed from Barnard Mountain in Katahdin Woods and Waters National Monument; this is not the drive-up Katahdin Overlook.",
+   "alt": "Mount Katahdin viewed from Barnard Mountain in Katahdin Woods and Waters National Monument; this is not the drive-up Katahdin Overlook.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Mount Katahdin viewed from Barnard Mountain in Katahdin Woods and Waters National Monument; this is not the drive-up Katahdin Overlook.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1024,
+   "height": 576,
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP; reduced to fit 1024 pixels, no crop or content edits.",
+   "sha256": "6619e0bef0860637e40df1109969757a5323c340086f61423298841189bc9a81",
+   "year": null,
+   "dateNote": "Exact capture date not stated independently; filed source date June 13, 2022."
+  }
  ]
 }

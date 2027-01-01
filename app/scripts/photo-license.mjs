@@ -3,6 +3,9 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["ME-katahdin-baxter-state-park", [
+    "https://www.loc.gov/pictures/item/2011630251/", noKnown,
+  ]],
   ["MI-flint-sit-down-strike", [
     "https://www.loc.gov/item/2017790322/", noKnown,
   ]],
