@@ -3,6 +3,18 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["ID-boise-union-pacific-depot", [
+    "https://www.loc.gov/pictures/item/id0010.photos.058849p/", federal,
+  ]],
+  ["ID-swan-falls-dam-1901-hydroelectric", [
+    "https://www.loc.gov/pictures/item/id0150.photos.059849p/", federal,
+  ]],
+  ["ID-arrowrock-dam-1915-reclamation", [
+    "https://www.loc.gov/pictures/item/2008676796/", noKnown,
+  ]],
+  ["ID-milner-dam-1905-magic-valley", [
+    "https://www.loc.gov/pictures/item/id0139.photos.059575p/", federal,
+  ]],
   ["ID-palouse-loess-and-moscow-university-of-idaho", [
     "https://www.loc.gov/pictures/item/2023698438/", noKnown,
   ]],

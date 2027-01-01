@@ -4627,6 +4627,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-ID-arrowrock-dam-1915-reclamation",
+   "Slug": "ID-arrowrock-dam-1915-reclamation",
+   "Entry": "Arrowrock Dam — Federal Reclamation History",
+   "Town": "Boise vicinity",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-arrowrock-dam-1915-reclamation",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-ID-avery-depot",
    "Slug": "ID-avery-depot",
    "Entry": "Avery Depot, the Milwaukee Road frame depot in the St. Joe River canyon",
@@ -4714,6 +4729,21 @@
    "Coverage": "now-only",
    "Eligibility": "PUBLIC GROUND",
    "Gap": "THEN NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ID-boise-union-pacific-depot",
+   "Slug": "ID-boise-union-pacific-depot",
+   "Entry": "Boise Union Pacific Railroad Depot",
+   "Town": "Boise",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-boise-union-pacific-depot",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
    "Access decision": ""
   },
   {
@@ -5587,6 +5617,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-ID-milner-dam-1905-magic-valley",
+   "Slug": "ID-milner-dam-1905-magic-valley",
+   "Entry": "Milner Dam and Magic Valley Irrigation",
+   "Town": "Milner",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-milner-dam-1905-magic-valley",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-ID-minidoka",
    "Slug": "ID-minidoka",
    "Entry": "Minidoka National Historic Site",
@@ -5870,6 +5915,21 @@
    "Eligibility": "ARCHIVAL-ONLY",
    "Gap": "no lawful ground photo — not a field task",
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
+  },
+  {
+   "Entry ID": "HT-ID-swan-falls-dam-1901-hydroelectric",
+   "Slug": "ID-swan-falls-dam-1901-hydroelectric",
+   "Entry": "Swan Falls Dam and Historic Powerhouse",
+   "Town": "Kuna",
+   "State": "Idaho",
+   "Entry URL": "https://onoldground.com/sites/ID-swan-falls-dam-1901-hydroelectric",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
   },
   {
    "Entry ID": "HT-ID-teton-dam",
@@ -19613,6 +19673,6 @@
   }
  ],
  "counts": {
-  "items": 1307
+  "items": 1311
  }
 }
