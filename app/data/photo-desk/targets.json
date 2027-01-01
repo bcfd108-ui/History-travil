@@ -1,6 +1,6 @@
 {
- "commit": "d4519cec9436dcb4726f7c42bd63ac915fa00cd0",
- "catalogCount": 1330,
+ "commit": "36f4fdca22a3b4700897ae57451eb61b32a9993b",
+ "catalogCount": 1331,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -68851,6 +68851,55 @@
      {
       "key": "Public anchor",
       "value": "Wadsworth-Longfellow House, 487 Congress Street, Portland, Maine, designated public visitor areas"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MI-flint-sit-down-strike",
+   "slug": "MI-flint-sit-down-strike",
+   "title": "Flint Sit-Down Strike",
+   "town": "Flint",
+   "state": "Michigan",
+   "stateCode": "MI",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Flint Sit-Down Strike",
+   "stableName": "Flint Sit-Down Strike",
+   "address": "",
+   "locator": {
+    "stableName": "Flint Sit-Down Strike",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Flint"
+     },
+     {
+      "key": "Historic location",
+      "value": "Flint, Genesee County, Michigan"
+     },
+     {
+      "key": "Public anchor",
+      "value": "The Flint Sit-Down historical marker at Sitdowners Memorial Park, 1901 Executive Plaza Drive, Flint, Michigan; remain on marked public visitor ground where permitted, with no entry into industrial plants"
      },
      {
       "key": "Visitor boundary",

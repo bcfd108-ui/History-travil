@@ -18734,5 +18734,31 @@
    "year": 1936,
    "dateNote": "April 27, 1936"
   }
+ ],
+ "MI-flint-sit-down-strike": [
+  {
+   "targetSlug": "MI-flint-sit-down-strike",
+   "targetId": "HT-MI-flint-sit-down-strike",
+   "rowId": "575ec9f5e2",
+   "src": "/photos/mi-flint-sit-down-strike-ff827588c6.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/fsa/8c28000/8c28600/8c28665v.jpg",
+   "sourceUrl": "https://www.loc.gov/item/2017790322/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/rr/print/res/071_fsab.html",
+   "credit": "Sheldon Dick, Farm Security Administration/Office of War Information, Library of Congress",
+   "eraRole": "then",
+   "caption": "National Guard presence overlooking the Chevrolet factories in Flint during the 1937 labor strike, photographed by Sheldon Dick in January\u2013February 1937.",
+   "alt": "National Guard presence overlooking the Chevrolet factories in Flint during the 1937 labor strike, photographed by Sheldon Dick in January\u2013February 1937.",
+   "groundReview": "Exact source description and visually inspected depicted ground: National Guard presence overlooking the Chevrolet factories in Flint during the 1937 labor strike, photographed by Sheldon Dick in January\u2013February 1937.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1024,
+   "height": 789,
+   "medium": "photograph",
+   "modificationNote": "WebP conversion from exact LOC federal archive JPEG; no crop or upscale.",
+   "sha256": "ff827588c64959612fe035ce567afb9386f619b7114d303afc22b8ed956220c7",
+   "year": 1937,
+   "dateNote": "January\u2013February 1937"
+  }
  ]
 }
