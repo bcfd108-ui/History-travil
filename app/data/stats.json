@@ -1,7 +1,7 @@
 {
   "generatedFrom": "corpus dossiers (~/workspace/history-travel/corpus + home-bench root)",
-  "filesSeen": 1315,
-  "sitesConverted": 1308,
+  "filesSeen": 1318,
+  "sitesConverted": 1311,
   "perState": {
     "AL": 52,
     "AK": 5,
@@ -13,7 +13,7 @@
     "DE": 13,
     "FL": 11,
     "GA": 18,
-    "ID": 91,
+    "ID": 94,
     "IL": 29,
     "IN": 19,
     "IA": 29,
@@ -61,17 +61,17 @@
   "withAnyLocatorId": 822,
   "withNrhp": 454,
   "withHmdb": 111,
-  "blankCoordinates": 1049,
-  "reflection": 332,
-  "view": 976,
+  "blankCoordinates": 1052,
+  "reflection": 333,
+  "view": 978,
   "reflectionSignals": {
     "slug": 56,
-    "candSec": 229,
+    "candSec": 230,
     "preamble": 138,
-    "gate": 113
+    "gate": 114
   },
   "formatVariants": {
-    "boldSection1": 501,
+    "boldSection1": 504,
     "altLocatorScheme": 14
   },
   "sec8ApparatusSeen": 378,
@@ -80,7 +80,7 @@
   "sec8FieldLinesDropped": 51,
   "candidateFindsSurfaced": 19,
   "sitesWithCandidates": 8,
-  "townsRecorded": 1149,
+  "townsRecorded": 1152,
   "emptyAccess": 14,
   "emptyStory": 0,
   "unmappedSectionsCarried": 491,

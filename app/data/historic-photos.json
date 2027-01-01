@@ -18162,5 +18162,83 @@
    "year": 2020,
    "dateNote": "2020-07-19"
   }
+ ],
+ "ID-clearwater-battlefield-1877-nez-perce-nhp": [
+  {
+   "targetSlug": "ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "targetId": "HT-ID-clearwater-battlefield-1877-nez-perce-nhp",
+   "rowId": "c4f463ee69",
+   "src": "/photos/id-clearwater-battlefield-1877-nez-perce-nhp-0ab05db3fb.webp",
+   "imageUrl": "https://www.nps.gov/npgallery/GetAsset/31b6887f-d806-4cb3-9981-e1cd931d77a0/proxy/hires",
+   "sourceUrl": "https://www.nps.gov/media/photo/view.htm?id=31b6887f-d806-4cb3-9981-e1cd931d77a0",
+   "sourceName": "National Park Service",
+   "license": "Public domain",
+   "licenseUrl": "https://www.nps.gov/media/photo/view.htm?id=31b6887f-d806-4cb3-9981-e1cd931d77a0",
+   "credit": "National Park Service; NPS media asset 31b6887f-d806-4cb3-9981-e1cd931d77a0",
+   "eraRole": "then",
+   "caption": "Clearwater Battlefield landscape, Idaho. Archival NPS source view, not a public access instruction; read from designated highway turnout only.",
+   "alt": "Clearwater Battlefield landscape, Idaho. Archival NPS source view, not a public access instruction; read from designated highway turnout only.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Clearwater Battlefield landscape, Idaho. Archival NPS source view, not a public access instruction; read from designated highway turnout only.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 999,
+   "height": 666,
+   "medium": "photograph",
+   "modificationNote": "Exact source photograph converted to WebP, no crop/content edit.",
+   "sha256": "0ab05db3fb46736ab343d28cbafbc6bee37b691b144546b8382ab2320b405188",
+   "year": null,
+   "dateNote": "Capture date not stated in source record."
+  }
+ ],
+ "ID-dworshak-dam-and-fish-hatchery-orofino": [
+  {
+   "targetSlug": "ID-dworshak-dam-and-fish-hatchery-orofino",
+   "targetId": "HT-ID-dworshak-dam-and-fish-hatchery-orofino",
+   "rowId": "99ca558c13",
+   "src": "/photos/id-dworshak-dam-and-fish-hatchery-orofino-0c3e3a7ccd.webp",
+   "imageUrl": "https://doifwsnextprod.prod.acquia-sites.com/sites/default/files/styles/ratio_16x9/public/2021-11/20190628_160939.jpg.webp",
+   "sourceUrl": "https://www.fws.gov/locations/dworshak-national-fish-hatchery/about-us",
+   "sourceName": "U.S. Fish and Wildlife Service",
+   "license": "Public domain",
+   "licenseUrl": "https://www.fws.gov/locations/dworshak-national-fish-hatchery/about-us",
+   "credit": "U.S. Fish and Wildlife Service, Dworshak National Fish Hatchery",
+   "eraRole": "now",
+   "caption": "Dworshak National Fish Hatchery main feed building, Idaho, with agency and partner emblems. This is not a dam or river-basin panorama.",
+   "alt": "Dworshak National Fish Hatchery main feed building, Idaho, with agency and partner emblems. This is not a dam or river-basin panorama.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Dworshak National Fish Hatchery main feed building, Idaho, with agency and partner emblems. This is not a dam or river-basin panorama.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1200,
+   "height": 675,
+   "medium": "photograph",
+   "modificationNote": "Exact source photograph converted to WebP; proportionally reduced to 1200 pixels maximum, no crop/content edit.",
+   "sha256": "0c3e3a7ccdbea244f5e4ac970311bfa47df5151cfb2f8aaa9dfae723b31fa3e9",
+   "year": null,
+   "dateNote": "Capture date not stated in source record."
+  }
+ ],
+ "ID-palouse-loess-and-moscow-university-of-idaho": [
+  {
+   "targetSlug": "ID-palouse-loess-and-moscow-university-of-idaho",
+   "targetId": "HT-ID-palouse-loess-and-moscow-university-of-idaho",
+   "rowId": "dc3d3becfb",
+   "src": "/photos/id-palouse-loess-and-moscow-university-of-idaho-6ad6bb19d6.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/highsm/71800/71806r.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2023698438/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/rr/print/195_copr.html",
+   "credit": "Carol M. Highsmith Archive, Library of Congress",
+   "eraRole": "now",
+   "caption": "University of Idaho historic Administration Building, Moscow, Idaho, photographed October 13, 2022. This is not a Palouse geology landscape photograph.",
+   "alt": "University of Idaho historic Administration Building, Moscow, Idaho, photographed October 13, 2022. This is not a Palouse geology landscape photograph.",
+   "groundReview": "Exact source description and visually inspected depicted ground: University of Idaho historic Administration Building, Moscow, Idaho, photographed October 13, 2022. This is not a Palouse geology landscape photograph.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 640,
+   "height": 631,
+   "medium": "photograph",
+   "modificationNote": "Exact source photograph converted to WebP, no crop/content edit.",
+   "sha256": "6ad6bb19d68d3a4d3d1083bc1c2a55e6198ad267ffa63e2437e4aa5a91572652",
+   "year": 2022,
+   "dateNote": "2022-10-13."
+  }
  ]
 }
