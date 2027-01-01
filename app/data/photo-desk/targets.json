@@ -1,6 +1,6 @@
 {
- "commit": "71c014b685a1ee5a670af4f2a96c5d421bf54654",
- "catalogCount": 1334,
+ "commit": "b16cc0049367692d3ba33b84d1386e52d7b66c8e",
+ "catalogCount": 1335,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -69047,6 +69047,55 @@
      {
       "key": "Public anchor",
       "value": "Seasonal public vehicle anchor at Katahdin Overlook, mile 6.4 of the Loop Road, Penobscot County, Maine; gates are closed to wheeled vehicles late fall to late spring; check current NPS conditions. The pictured Barnard Mountain trail view is a different location and not the drive-up stop"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-MD-baltimore-fire-1904",
+   "slug": "MD-baltimore-fire-1904",
+   "title": "Great Baltimore Fire of 1904",
+   "town": "Baltimore",
+   "state": "Maryland",
+   "stateCode": "MD",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Great Baltimore Fire of 1904",
+   "stableName": "Great Baltimore Fire of 1904",
+   "address": "",
+   "locator": {
+    "stableName": "Great Baltimore Fire of 1904",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Baltimore"
+     },
+     {
+      "key": "Historic location",
+      "value": "Baltimore, Maryland"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Public downtown Baltimore streets around Baltimore Street and Hanover Street, Baltimore, Maryland. The historical photograph does not establish present-day street conditions or a particular memorial structure"
      },
      {
       "key": "Visitor boundary",

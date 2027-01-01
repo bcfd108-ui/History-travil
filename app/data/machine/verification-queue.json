@@ -3761,6 +3761,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MD-baltimore-fire-1904",
+   "slug": "MD-baltimore-fire-1904",
+   "name": "Great Baltimore Fire of 1904",
+   "town": "Baltimore",
+   "state": "MD",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MD-baltimore-fire-1904.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MD-chesapeake-and-ohio-canal",
    "slug": "MD-chesapeake-and-ohio-canal",
    "name": "Chesapeake and Ohio Canal, 184.5 miles of towpath from Georgetown to Cumberland",
@@ -16014,8 +16026,8 @@
   }
  ],
  "counts": {
-  "items": 1334,
+  "items": 1335,
   "dated": 775,
-  "unrecorded": 559
+  "unrecorded": 560
  }
 }
