@@ -9382,6 +9382,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MI-flint-sit-down-strike",
+   "Slug": "MI-flint-sit-down-strike",
+   "Entry": "Flint Sit-Down Strike",
+   "Town": "Flint",
+   "State": "Michigan",
+   "Entry URL": "https://onoldground.com/sites/MI-flint-sit-down-strike",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MI-fayette-historic-state-park",
    "Slug": "MI-fayette-historic-state-park",
    "Entry": "HT-RES-MI-fayette-historic-state-park — Two limestone furnaces on a deep harbor, and the town that burned its forest",
@@ -19898,6 +19913,6 @@
   }
  ],
  "counts": {
-  "items": 1326
+  "items": 1327
  }
 }

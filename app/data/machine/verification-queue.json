@@ -3821,6 +3821,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MI-flint-sit-down-strike",
+   "slug": "MI-flint-sit-down-strike",
+   "name": "Flint Sit-Down Strike",
+   "town": "Flint",
+   "state": "MI",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MI-flint-sit-down-strike.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MN-gooseberry-middle-falls",
    "slug": "MN-gooseberry-middle-falls",
    "name": "Gooseberry River at Middle Falls | Two Harbors vicinity, Minnesota",
@@ -15966,8 +15978,8 @@
   }
  ],
  "counts": {
-  "items": 1330,
+  "items": 1331,
   "dated": 775,
-  "unrecorded": 555
+  "unrecorded": 556
  }
 }
