@@ -3,6 +3,15 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["ME-sabbathday-lake-shaker-village", [
+    "https://www.loc.gov/pictures/item/me0005/", federal,
+  ]],
+  ["ME-victoria-mansion-portland", [
+    "https://www.loc.gov/item/me0023/", federal,
+  ]],
+  ["ME-wadsworth-longfellow-house", [
+    "https://www.loc.gov/pictures/item/me0018/", federal,
+  ]],
   ["LA-louisiana-state-capitol", [
     "https://www.loc.gov/item/2011630726/", noKnown,
   ]],

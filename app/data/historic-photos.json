@@ -18656,5 +18656,83 @@
    "year": null,
    "dateNote": "Exact capture date not stated; 1895\u20131900 (LOC catalog range)"
   }
+ ],
+ "ME-sabbathday-lake-shaker-village": [
+  {
+   "targetSlug": "ME-sabbathday-lake-shaker-village",
+   "targetId": "HT-ME-sabbathday-lake-shaker-village",
+   "rowId": "786dfcd10c",
+   "src": "/photos/me-sabbathday-lake-shaker-village-dc223e255b.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/habshaer/me/me0000/me0005/photos/087963pv.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/me0005/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+   "licenseUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+   "credit": "Elmer R. Pearson, Historic American Buildings Survey, Library of Congress",
+   "eraRole": "then",
+   "caption": "Sabbathday Lake Shaker Community Meetinghouse, looking east, 1969.",
+   "alt": "Sabbathday Lake Shaker Community Meetinghouse, looking east, 1969.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Sabbathday Lake Shaker Community Meetinghouse, looking east, 1969.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1024,
+   "height": 816,
+   "medium": "photograph",
+   "modificationNote": "WebP conversion from exact HABS federal archive JPEG; no crop or upscale.",
+   "sha256": "dc223e255b2dcdf6d869a9426051dec302490be370db2c729474d41cdf0eefff",
+   "year": 1969,
+   "dateNote": "1969"
+  }
+ ],
+ "ME-victoria-mansion-portland": [
+  {
+   "targetSlug": "ME-victoria-mansion-portland",
+   "targetId": "HT-ME-victoria-mansion-portland",
+   "rowId": "985f25216f",
+   "src": "/photos/me-victoria-mansion-portland-b5b0dd476c.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/habshaer/me/me0000/me0023/photos/087803pv.jpg",
+   "sourceUrl": "https://www.loc.gov/item/me0023/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+   "licenseUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+   "credit": "Historic American Buildings Survey, Library of Congress",
+   "eraRole": "then",
+   "caption": "Morse-Libby House, the south elevation from the street, looking north; HABS photograph.",
+   "alt": "Morse-Libby House, the south elevation from the street, looking north; HABS photograph.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Morse-Libby House, the south elevation from the street, looking north; HABS photograph.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 786,
+   "height": 1024,
+   "medium": "photograph",
+   "modificationNote": "WebP conversion from exact HABS federal archive JPEG; no crop or upscale.",
+   "sha256": "b5b0dd476c332a34bdaad1a73fd9fa5c9845bff6d1f4bdecd3510a4c5bdffb08",
+   "year": null,
+   "dateNote": "Exact capture date not stated"
+  }
+ ],
+ "ME-wadsworth-longfellow-house": [
+  {
+   "targetSlug": "ME-wadsworth-longfellow-house",
+   "targetId": "HT-ME-wadsworth-longfellow-house",
+   "rowId": "ca6d00edfc",
+   "src": "/photos/me-wadsworth-longfellow-house-d821a539df.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/habshaer/me/me0000/me0018/photos/087931pv.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/me0018/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.",
+   "licenseUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+   "credit": "Allen L. Hubbard, Historic American Buildings Survey, Library of Congress",
+   "eraRole": "then",
+   "caption": "South elevation of the Henry Wadsworth Longfellow House, April 27, 1936.",
+   "alt": "South elevation of the Henry Wadsworth Longfellow House, April 27, 1936.",
+   "groundReview": "Exact source description and visually inspected depicted ground: South elevation of the Henry Wadsworth Longfellow House, April 27, 1936.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 737,
+   "height": 1024,
+   "medium": "photograph",
+   "modificationNote": "WebP conversion from exact HABS federal archive JPEG; no crop or upscale.",
+   "sha256": "d821a539df503a6901bfd59e1430b146477f218c3abda3c5882ef7aef0be7968",
+   "year": 1936,
+   "dateNote": "April 27, 1936"
+  }
  ]
 }

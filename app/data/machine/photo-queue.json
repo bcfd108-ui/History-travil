@@ -9112,6 +9112,51 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-ME-sabbathday-lake-shaker-village",
+   "Slug": "ME-sabbathday-lake-shaker-village",
+   "Entry": "Sabbathday Lake Shaker Village",
+   "Town": "New Gloucester",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-sabbathday-lake-shaker-village",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ME-victoria-mansion-portland",
+   "Slug": "ME-victoria-mansion-portland",
+   "Entry": "Victoria Mansion",
+   "Town": "Portland",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-victoria-mansion-portland",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
+   "Entry ID": "HT-ME-wadsworth-longfellow-house",
+   "Slug": "ME-wadsworth-longfellow-house",
+   "Entry": "Wadsworth-Longfellow House",
+   "Town": "Portland",
+   "State": "Maine",
+   "Entry URL": "https://onoldground.com/sites/ME-wadsworth-longfellow-house",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MD-chesapeake-and-ohio-canal",
    "Slug": "MD-chesapeake-and-ohio-canal",
    "Entry": "Chesapeake and Ohio Canal, 184.5 miles of towpath from Georgetown to Cumberland",
@@ -19853,6 +19898,6 @@
   }
  ],
  "counts": {
-  "items": 1323
+  "items": 1326
  }
 }

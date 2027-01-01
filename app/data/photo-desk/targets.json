@@ -1,6 +1,6 @@
 {
- "commit": "9cec3a69838f224d3c1a0fade2644343a730f40c",
- "catalogCount": 1327,
+ "commit": "d4519cec9436dcb4726f7c42bd63ac915fa00cd0",
+ "catalogCount": 1330,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -68704,6 +68704,153 @@
      {
       "key": "Public anchor",
       "value": "Plaquemine Lock State Historic Site, 57730 Main Street, Plaquemine; confirm current public hours with the local city/parish operator before travel; no water-edge access implied"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ME-sabbathday-lake-shaker-village",
+   "slug": "ME-sabbathday-lake-shaker-village",
+   "title": "Sabbathday Lake Shaker Village",
+   "town": "New Gloucester",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Sabbathday Lake Shaker Village",
+   "stableName": "Sabbathday Lake Shaker Village",
+   "address": "",
+   "locator": {
+    "stableName": "Sabbathday Lake Shaker Village",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "New Gloucester"
+     },
+     {
+      "key": "Historic location",
+      "value": "New Gloucester, Maine"
+     },
+     {
+      "key": "Public anchor",
+      "value": "The village's designated public visitor areas in New Gloucester, Maine, Cumberland County, with respect for the living Shaker community"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ME-victoria-mansion-portland",
+   "slug": "ME-victoria-mansion-portland",
+   "title": "Victoria Mansion",
+   "town": "Portland",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Victoria Mansion",
+   "stableName": "Victoria Mansion",
+   "address": "",
+   "locator": {
+    "stableName": "Victoria Mansion",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Portland"
+     },
+     {
+      "key": "Historic location",
+      "value": "Portland, Cumberland County, Maine"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Victoria Mansion, 109 Danforth Street, Portland, Maine, only designated public visitor areas"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ME-wadsworth-longfellow-house",
+   "slug": "ME-wadsworth-longfellow-house",
+   "title": "Wadsworth-Longfellow House",
+   "town": "Portland",
+   "state": "Maine",
+   "stateCode": "ME",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Wadsworth-Longfellow House",
+   "stableName": "Wadsworth-Longfellow House",
+   "address": "",
+   "locator": {
+    "stableName": "Wadsworth-Longfellow House",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Portland"
+     },
+     {
+      "key": "Historic location",
+      "value": "Portland, Cumberland County, Maine"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Wadsworth-Longfellow House, 487 Congress Street, Portland, Maine, designated public visitor areas"
      },
      {
       "key": "Visitor boundary",
