@@ -173357,7 +173357,7 @@
   {
    "id": "lq_97407caf87a8689e",
    "projectedSlug": "la-louisiana-state-capitol",
-   "targetSlug": null,
+   "targetSlug": "LA-louisiana-state-capitol",
    "name": "Louisiana State Capitol",
    "town": "Baton Rouge",
    "county": "Louisiana",
@@ -173373,8 +173373,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 82,
-   "queued": 6898
+   "published": 83,
+   "queued": 6897
   },
   "byState": {
    "AK": 121,

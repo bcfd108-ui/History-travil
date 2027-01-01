@@ -8647,6 +8647,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-LA-louisiana-state-capitol",
+   "Slug": "LA-louisiana-state-capitol",
+   "Entry": "Louisiana State Capitol",
+   "Town": "Baton Rouge",
+   "State": "Louisiana",
+   "Entry URL": "https://onoldground.com/sites/LA-louisiana-state-capitol",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-LA-angola-state-penitentiary",
    "Slug": "LA-angola-state-penitentiary",
    "Entry": "Louisiana State Penitentiary (Angola) — Tunica Hills plantation prison, Red Hat Cell Block, and Point Lookout",
@@ -8825,6 +8840,21 @@
    "Eligibility": "ARCHIVAL-ONLY",
    "Gap": "no lawful ground photo — not a field task",
    "Access decision": "The dossier provides no current, ordinary public viewpoint of this subject."
+  },
+  {
+   "Entry ID": "HT-LA-plaquemine-lock",
+   "Slug": "LA-plaquemine-lock",
+   "Entry": "Plaquemine Lock",
+   "Town": "Plaquemine",
+   "State": "Louisiana",
+   "Entry URL": "https://onoldground.com/sites/LA-plaquemine-lock",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
   },
   {
    "Entry ID": "HT-LA-river-road-african-american-museum",
@@ -19823,6 +19853,6 @@
   }
  ],
  "counts": {
-  "items": 1321
+  "items": 1323
  }
 }

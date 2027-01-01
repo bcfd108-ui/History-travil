@@ -3,6 +3,12 @@
 const noKnown = "No known restrictions on publication";
 const federal = "No known restrictions on images made by the U.S. Government; images copied from other sources may be restricted.";
 const reviewedLoc = new Map([
+  ["LA-louisiana-state-capitol", [
+    "https://www.loc.gov/item/2011630726/", noKnown,
+  ]],
+  ["LA-plaquemine-lock", [
+    "https://www.loc.gov/item/2008679086/", noKnown,
+  ]],
   ["KY-zachary-taylor-national-cemetery-louisville", [
     "https://www.loc.gov/pictures/item/ky0421.photos.364902p/", federal,
   ]],
