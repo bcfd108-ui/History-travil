@@ -18864,5 +18864,31 @@
    "year": 1904,
    "dateNote": "1904"
   }
+ ],
+ "MD-harriet-tubman-underground-railroad": [
+  {
+   "targetSlug": "MD-harriet-tubman-underground-railroad",
+   "targetId": "HT-MD-harriet-tubman-underground-railroad",
+   "rowId": "4e81903c2b",
+   "src": "/photos/md-harriet-tubman-underground-railroad-c4d2a7d553.webp",
+   "imageUrl": "https://npgallery.nps.gov/GetAsset/fb3548a5-0c40-4dfa-94a3-6a91857f80f5/proxymdres.jpg",
+   "sourceUrl": "https://npgallery.nps.gov/AssetDetail/fb3548a5-0c40-4dfa-94a3-6a91857f80f5",
+   "sourceName": "National Park Service",
+   "license": "Public domain \u2014 NPS full granting rights",
+   "licenseUrl": "https://npgallery.nps.gov/AssetDetail/fb3548a5-0c40-4dfa-94a3-6a91857f80f5",
+   "credit": "National Park Service",
+   "eraRole": "now",
+   "caption": "Harriet Tubman Underground Railroad Visitor Center, photographed in 2016; modern interpretive building, not a historic birthplace.",
+   "alt": "Harriet Tubman Underground Railroad Visitor Center, photographed in 2016; modern interpretive building, not a historic birthplace.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Harriet Tubman Underground Railroad Visitor Center, photographed in 2016; modern interpretive building, not a historic birthplace.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 999,
+   "height": 666,
+   "medium": "photograph",
+   "modificationNote": "Converted from exact NPS 999 \u00d7 666 JPEG to WebP without resizing, cropping or content edits.",
+   "sha256": "c4d2a7d553f45421bd0514d3cb0ed43d47441aea3af4a695f9ac2bb91a29ae7e",
+   "year": 2016,
+   "dateNote": "November 9, 2016"
+  }
  ]
 }
