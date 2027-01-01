@@ -18604,5 +18604,57 @@
    "year": 2020,
    "dateNote": "2020-07-12."
   }
+ ],
+ "LA-louisiana-state-capitol": [
+  {
+   "targetSlug": "LA-louisiana-state-capitol",
+   "targetId": "HT-LA-louisiana-state-capitol",
+   "rowId": "6b96225291",
+   "src": "/photos/la-louisiana-state-capitol-51f71b756d.webp",
+   "imageUrl": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:12500:12532/full/pct:25/0/default.jpg",
+   "sourceUrl": "https://www.loc.gov/item/2011630726/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/item/2011630726/",
+   "credit": "Carol M. Highsmith / Library of Congress",
+   "eraRole": "then",
+   "caption": "Louisiana State Capitol Art Deco tower and surrounding grounds, Baton Rouge.",
+   "alt": "Louisiana State Capitol Art Deco tower and surrounding grounds, Baton Rouge.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Louisiana State Capitol Art Deco tower and surrounding grounds, Baton Rouge.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 825,
+   "height": 1024,
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP; reduced to fit 1024 pixels, no crop or content edits.",
+   "sha256": "51f71b756d1e20c6e27d4513577ea05bbdccb5eaba26bf96ac504ee94845d103",
+   "year": null,
+   "dateNote": "Exact capture date not stated; 1980\u20132006 (LOC catalog range)"
+  }
+ ],
+ "LA-plaquemine-lock": [
+  {
+   "targetSlug": "LA-plaquemine-lock",
+   "targetId": "HT-LA-plaquemine-lock",
+   "rowId": "f79292c97e",
+   "src": "/photos/la-plaquemine-lock-64d58b1191.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/cph/3c30000/3c37000/3c37900/3c37987v.jpg",
+   "sourceUrl": "https://www.loc.gov/item/2008679086/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/item/2008679086/",
+   "credit": "Unknown photographer / Library of Congress",
+   "eraRole": "then",
+   "caption": "Archival photograph of the lock foundation under construction at Plaquemine, not a current-condition or entry-access claim.",
+   "alt": "Archival photograph of the lock foundation under construction at Plaquemine, not a current-condition or entry-access claim.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Archival photograph of the lock foundation under construction at Plaquemine, not a current-condition or entry-access claim.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1024,
+   "height": 823,
+   "medium": "photograph",
+   "modificationNote": "Converted to WebP; reduced to fit 1024 pixels, no crop or content edits.",
+   "sha256": "64d58b11911fe52c400fb72abbe49bcfcdfb28552636d4ae509fa397b52d81cd",
+   "year": null,
+   "dateNote": "Exact capture date not stated; 1895\u20131900 (LOC catalog range)"
+  }
  ]
 }

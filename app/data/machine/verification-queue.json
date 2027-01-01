@@ -3581,6 +3581,18 @@
    "attempts": []
   },
   {
+   "id": "vq_LA-louisiana-state-capitol",
+   "slug": "LA-louisiana-state-capitol",
+   "name": "Louisiana State Capitol",
+   "town": "Baton Rouge",
+   "state": "LA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-LA-louisiana-state-capitol.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_LA-magnolia-plantation-public-unit",
    "slug": "LA-magnolia-plantation-public-unit",
    "name": "Magnolia Plantation NPS unit",
@@ -3649,6 +3661,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-LA-pinecrest-supports-services-center-pineville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_LA-plaquemine-lock",
+   "slug": "LA-plaquemine-lock",
+   "name": "Plaquemine Lock",
+   "town": "Plaquemine",
+   "state": "LA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-LA-plaquemine-lock.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15906,8 +15930,8 @@
   }
  ],
  "counts": {
-  "items": 1325,
+  "items": 1327,
   "dated": 775,
-  "unrecorded": 550
+  "unrecorded": 552
  }
 }

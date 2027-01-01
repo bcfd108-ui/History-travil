@@ -1,6 +1,6 @@
 {
- "commit": "6f7f9cd8cf8090a6b59c2bcacd3fdf10a4fa86a9",
- "catalogCount": 1325,
+ "commit": "9cec3a69838f224d3c1a0fade2644343a730f40c",
+ "catalogCount": 1327,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -68606,6 +68606,104 @@
      {
       "key": "Public anchor",
       "value": "Historic Locust Grove, 561 Blankenbaker Lane, Louisville, designated museum grounds and current hours, no unrestricted interiors"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-LA-louisiana-state-capitol",
+   "slug": "LA-louisiana-state-capitol",
+   "title": "Louisiana State Capitol",
+   "town": "Baton Rouge",
+   "state": "Louisiana",
+   "stateCode": "LA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Louisiana State Capitol",
+   "stableName": "Louisiana State Capitol",
+   "address": "",
+   "locator": {
+    "stableName": "Louisiana State Capitol",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Baton Rouge"
+     },
+     {
+      "key": "Historic location",
+      "value": "Baton Rouge, East Baton Rouge Parish, Louisiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Louisiana State Capitol, Baton Rouge; consult the Louisiana House of Representatives for current public tour hours and security rules; use authorized public areas only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-LA-plaquemine-lock",
+   "slug": "LA-plaquemine-lock",
+   "title": "Plaquemine Lock",
+   "town": "Plaquemine",
+   "state": "Louisiana",
+   "stateCode": "LA",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Plaquemine Lock",
+   "stableName": "Plaquemine Lock",
+   "address": "",
+   "locator": {
+    "stableName": "Plaquemine Lock",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Plaquemine"
+     },
+     {
+      "key": "Historic location",
+      "value": "Plaquemine, Iberville Parish, Louisiana"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Plaquemine Lock State Historic Site, 57730 Main Street, Plaquemine; confirm current public hours with the local city/parish operator before travel; no water-edge access implied"
      },
      {
       "key": "Visitor boundary",
