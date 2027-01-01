@@ -1,6 +1,6 @@
 {
- "commit": "2a64024de5d04c44d2e9495725bd75b91327d337",
- "catalogCount": 1311,
+ "commit": "6cdd3b68f4c4fcd7abe203f39d2619703836ef1a",
+ "catalogCount": 1315,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -67920,6 +67920,202 @@
      {
       "key": "Public anchor",
       "value": "University of Idaho Administration Building exterior and authorized public campus grounds, Moscow, and lawful public scenic pullouts only; respect private farmland, students and active classes"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-boise-union-pacific-depot",
+   "slug": "ID-boise-union-pacific-depot",
+   "title": "Boise Union Pacific Railroad Depot",
+   "town": "Boise",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Boise Union Pacific Railroad Depot",
+   "stableName": "Boise Union Pacific Railroad Depot",
+   "address": "",
+   "locator": {
+    "stableName": "Boise Union Pacific Railroad Depot",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Boise"
+     },
+     {
+      "key": "Historic location",
+      "value": "Boise, Ada County, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Boise Depot and Platt Gardens public overlook, 2603 West Eastover Terrace, Boise; respect current closures and construction, Great Hall and tower restoration scheduled through late August 2027"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-swan-falls-dam-1901-hydroelectric",
+   "slug": "ID-swan-falls-dam-1901-hydroelectric",
+   "title": "Swan Falls Dam and Historic Powerhouse",
+   "town": "Kuna",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Swan Falls Dam and Historic Powerhouse",
+   "stableName": "Swan Falls Dam and Historic Powerhouse",
+   "address": "",
+   "locator": {
+    "stableName": "Swan Falls Dam and Historic Powerhouse",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Kuna"
+     },
+     {
+      "key": "Historic location",
+      "value": "Kuna vicinity, Ada County, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Swan Falls Dam Park and authorized historic powerhouse museum and designated Snake River canyon overlooks; follow operator and BLM restrictions, archival view is not a visitor access route"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-arrowrock-dam-1915-reclamation",
+   "slug": "ID-arrowrock-dam-1915-reclamation",
+   "title": "Arrowrock Dam — Federal Reclamation History",
+   "town": "Boise vicinity",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Arrowrock Dam — Federal Reclamation History",
+   "stableName": "Arrowrock Dam — Federal Reclamation History",
+   "address": "",
+   "locator": {
+    "stableName": "Arrowrock Dam — Federal Reclamation History",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Boise vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Boise River, Elmore and Boise Counties, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Arrowrock Reservoir designated Boise National Forest public recreation grounds and public road viewing where allowed; subject to current road, operator and seasonal restrictions; no dam-crest access or interior access established"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-ID-milner-dam-1905-magic-valley",
+   "slug": "ID-milner-dam-1905-magic-valley",
+   "title": "Milner Dam and Magic Valley Irrigation",
+   "town": "Milner",
+   "state": "Idaho",
+   "stateCode": "ID",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Milner Dam and Magic Valley Irrigation",
+   "stableName": "Milner Dam and Magic Valley Irrigation",
+   "address": "",
+   "locator": {
+    "stableName": "Milner Dam and Magic Valley Irrigation",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Milner"
+     },
+     {
+      "key": "Historic location",
+      "value": "Milner, Cassia and Twin Falls Counties, Idaho"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Milner Historic Recreation Area, off Idaho 30, authorized BLM public recreation ground only; day-use fees apply, no dam crossing or access to operational equipment inferred"
      },
      {
       "key": "Visitor boundary",

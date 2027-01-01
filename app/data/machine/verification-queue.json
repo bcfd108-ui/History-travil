@@ -2273,6 +2273,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-arrowrock-dam-1915-reclamation",
+   "slug": "ID-arrowrock-dam-1915-reclamation",
+   "name": "Arrowrock Dam — Federal Reclamation History",
+   "town": "Boise vicinity",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-arrowrock-dam-1915-reclamation.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-avery-depot",
    "slug": "ID-avery-depot",
    "name": "Avery Depot, the Milwaukee Road frame depot in the St. Joe River canyon",
@@ -2317,6 +2329,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-ID-boise-uberuaga-boardinghouse.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-boise-union-pacific-depot",
+   "slug": "ID-boise-union-pacific-depot",
+   "name": "Boise Union Pacific Railroad Depot",
+   "town": "Boise",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-boise-union-pacific-depot.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -2501,6 +2525,18 @@
    "attempts": []
   },
   {
+   "id": "vq_ID-milner-dam-1905-magic-valley",
+   "slug": "ID-milner-dam-1905-magic-valley",
+   "name": "Milner Dam and Magic Valley Irrigation",
+   "town": "Milner",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-milner-dam-1905-magic-valley.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_ID-mountain-home-titan-i",
    "slug": "ID-mountain-home-titan-i",
    "name": "Mountain Home AFB Titan I Missile Field (569th Strategic Missile Squadron): Complexes 569-A, 569-B, and 569-C",
@@ -2605,6 +2641,18 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-ID-stanley-valley-creek-ranger-station.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_ID-swan-falls-dam-1901-hydroelectric",
+   "slug": "ID-swan-falls-dam-1901-hydroelectric",
+   "name": "Swan Falls Dam and Historic Powerhouse",
+   "town": "Kuna",
+   "state": "ID",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-ID-swan-falls-dam-1901-hydroelectric.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15738,8 +15786,8 @@
   }
  ],
  "counts": {
-  "items": 1311,
+  "items": 1315,
   "dated": 775,
-  "unrecorded": 536
+  "unrecorded": 540
  }
 }
