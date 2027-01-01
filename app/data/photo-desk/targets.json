@@ -1,6 +1,6 @@
 {
- "commit": "e8ae80e6220ae24ad5f3b14b74a69ddd58c760ee",
- "catalogCount": 1318,
+ "commit": "6f7f9cd8cf8090a6b59c2bcacd3fdf10a4fa86a9",
+ "catalogCount": 1325,
  "entries": [
   {
    "id": "HT-AL-legacy-museum-national-memorial-montgomery",
@@ -68263,6 +68263,349 @@
      {
       "key": "Public anchor",
       "value": "Crater Lake National Park rim viewpoints and visitor facilities only; respect sacred ground, seasonal Rim Drive and North Entrance closures, and current park conditions"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-zachary-taylor-national-cemetery-louisville",
+   "slug": "KY-zachary-taylor-national-cemetery-louisville",
+   "title": "Zachary Taylor National Cemetery",
+   "town": "Louisville",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Zachary Taylor National Cemetery",
+   "stableName": "Zachary Taylor National Cemetery",
+   "address": "",
+   "locator": {
+    "stableName": "Zachary Taylor National Cemetery",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Louisville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Louisville, Jefferson County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Zachary Taylor National Cemetery, 4701 Brownsboro Road, Louisville; approved cemetery visitor areas only, no mausoleum interior access"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-belle-of-louisville",
+   "slug": "KY-belle-of-louisville",
+   "title": "Belle of Louisville",
+   "town": "Louisville",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Belle of Louisville",
+   "stableName": "Belle of Louisville",
+   "address": "",
+   "locator": {
+    "stableName": "Belle of Louisville",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Louisville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Louisville, Jefferson County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Louisville public waterfront at the Belle's dock; boarding requires the operator's current admission and operating schedule"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-south-union-shaker-village",
+   "slug": "KY-south-union-shaker-village",
+   "title": "South Union Shaker Village",
+   "town": "South Union",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "South Union Shaker Village",
+   "stableName": "South Union Shaker Village",
+   "address": "",
+   "locator": {
+    "stableName": "South Union Shaker Village",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "South Union"
+     },
+     {
+      "key": "Historic location",
+      "value": "South Union, Logan County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "South Union Shaker Village, 850 Shaker Museum Road, South Union, Logan County, Kentucky, designated museum grounds and authorized interiors only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-jefferson-davis-monument-fairview",
+   "slug": "KY-jefferson-davis-monument-fairview",
+   "title": "Jefferson Davis Monument, Fairview",
+   "town": "Fairview",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "view",
+   "subject": "Jefferson Davis Monument, Fairview",
+   "stableName": "Jefferson Davis Monument, Fairview",
+   "address": "",
+   "locator": {
+    "stableName": "Jefferson Davis Monument, Fairview",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Fairview"
+     },
+     {
+      "key": "Historic location",
+      "value": "Fairview, Todd County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Jefferson Davis State Historic Site, Fairview, Todd County, authorized visitor areas only; no unrestricted tower access or celebration"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-riverside-farnsley-moremen-landing",
+   "slug": "KY-riverside-farnsley-moremen-landing",
+   "title": "Riverside, the Farnsley-Moremen Landing",
+   "town": "Louisville vicinity",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Riverside, the Farnsley-Moremen Landing",
+   "stableName": "Riverside, the Farnsley-Moremen Landing",
+   "address": "",
+   "locator": {
+    "stableName": "Riverside, the Farnsley-Moremen Landing",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Louisville vicinity"
+     },
+     {
+      "key": "Historic location",
+      "value": "Louisville vicinity, Jefferson County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Riverside, the Farnsley-Moremen Landing historic house museum, designated grounds and current visitor arrangements, Jefferson County, Kentucky"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-farmington-louisville",
+   "slug": "KY-farmington-louisville",
+   "title": "Farmington Historic Home",
+   "town": "Louisville",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Farmington Historic Home",
+   "stableName": "Farmington Historic Home",
+   "address": "",
+   "locator": {
+    "stableName": "Farmington Historic Home",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Louisville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Louisville, Jefferson County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Farmington Historic Home, 3033 Bardstown Road, Louisville, designated museum grounds and scheduled public interiors only"
+     },
+     {
+      "key": "Visitor boundary",
+      "value": ""
+     },
+     {
+      "key": "Official manager/operator",
+      "value": ""
+     }
+    ]
+   }
+  },
+  {
+   "id": "HT-KY-locust-grove-louisville",
+   "slug": "KY-locust-grove-louisville",
+   "title": "Historic Locust Grove",
+   "town": "Louisville",
+   "state": "Kentucky",
+   "stateCode": "KY",
+   "coordinates": null,
+   "coordinateKind": "",
+   "stopType": "reflection",
+   "subject": "Historic Locust Grove",
+   "stableName": "Historic Locust Grove",
+   "address": "",
+   "locator": {
+    "stableName": "Historic Locust Grove",
+    "address": "",
+    "latitude": "",
+    "longitude": "",
+    "coordinateSource": "",
+    "nrhp": "",
+    "hmdb": "",
+    "ark": "",
+    "archiveId": "",
+    "registerUrl": "",
+    "operator": "",
+    "extra": [
+     {
+      "key": "Town",
+      "value": "Louisville"
+     },
+     {
+      "key": "Historic location",
+      "value": "Louisville, Jefferson County, Kentucky"
+     },
+     {
+      "key": "Public anchor",
+      "value": "Historic Locust Grove, 561 Blankenbaker Lane, Louisville, designated museum grounds and current hours, no unrestricted interiors"
      },
      {
       "key": "Visitor boundary",

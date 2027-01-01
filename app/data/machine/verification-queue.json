@@ -3293,6 +3293,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KY-belle-of-louisville",
+   "slug": "KY-belle-of-louisville",
+   "name": "Belle of Louisville",
+   "town": "Louisville",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-belle-of-louisville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KY-berea-college",
    "slug": "KY-berea-college",
    "name": "Berea College",
@@ -3325,6 +3337,42 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KY-cumberland-falls.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-farmington-louisville",
+   "slug": "KY-farmington-louisville",
+   "name": "Farmington Historic Home",
+   "town": "Louisville",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-farmington-louisville.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-jefferson-davis-monument-fairview",
+   "slug": "KY-jefferson-davis-monument-fairview",
+   "name": "Jefferson Davis Monument, Fairview",
+   "town": "Fairview",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-jefferson-davis-monument-fairview.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-locust-grove-louisville",
+   "slug": "KY-locust-grove-louisville",
+   "name": "Historic Locust Grove",
+   "town": "Louisville",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-locust-grove-louisville.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -3365,6 +3413,18 @@
    "attempts": []
   },
   {
+   "id": "vq_KY-riverside-farnsley-moremen-landing",
+   "slug": "KY-riverside-farnsley-moremen-landing",
+   "name": "Riverside, the Farnsley-Moremen Landing",
+   "town": "Louisville vicinity",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-riverside-farnsley-moremen-landing.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_KY-shaker-village-pleasant-hill",
    "slug": "KY-shaker-village-pleasant-hill",
    "name": "Shaker Village of Pleasant Hill",
@@ -3385,6 +3445,30 @@
    "verifiedOn": null,
    "verifiedOnSource": "unrecorded",
    "corpusFile": "HT-RES-KY-slade-natural-bridge.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-south-union-shaker-village",
+   "slug": "KY-south-union-shaker-village",
+   "name": "South Union Shaker Village",
+   "town": "South Union",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-south-union-shaker-village.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
+   "id": "vq_KY-zachary-taylor-national-cemetery-louisville",
+   "slug": "KY-zachary-taylor-national-cemetery-louisville",
+   "name": "Zachary Taylor National Cemetery",
+   "town": "Louisville",
+   "state": "KY",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-KY-zachary-taylor-national-cemetery-louisville.md",
    "queueState": "queued",
    "attempts": []
   },
@@ -15822,8 +15906,8 @@
   }
  ],
  "counts": {
-  "items": 1318,
+  "items": 1325,
   "dated": 775,
-  "unrecorded": 543
+  "unrecorded": 550
  }
 }

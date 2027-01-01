@@ -16977,7 +16977,7 @@
   {
    "id": "lq_cd6c6287121f3810",
    "projectedSlug": "ky-zachary-taylor-national-cemetery",
-   "targetSlug": null,
+   "targetSlug": "KY-zachary-taylor-national-cemetery-louisville",
    "name": "Zachary Taylor National Cemetery",
    "town": "Louisville",
    "county": "Jefferson",
@@ -16993,8 +16993,8 @@
      "role": "lead"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -18330,7 +18330,7 @@
   {
    "id": "lq_92536c3a8eee3d1f",
    "projectedSlug": "ky-belle-of-louisville",
-   "targetSlug": null,
+   "targetSlug": "KY-belle-of-louisville",
    "name": "Belle of Louisville",
    "town": "Louisville",
    "county": "",
@@ -18352,8 +18352,8 @@
      "role": "listed"
     }
    ],
-   "queueState": "queued",
-   "reconcile": null,
+   "queueState": "published",
+   "reconcile": "published",
    "attempts": []
   },
   {
@@ -179646,8 +179646,8 @@
   "byQueueState": {
    "checked-dead": 23,
    "held": 27,
-   "published": 80,
-   "queued": 6900
+   "published": 82,
+   "queued": 6898
   },
   "byState": {
    "AK": 121,
