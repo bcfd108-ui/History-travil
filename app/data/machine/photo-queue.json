@@ -9307,6 +9307,21 @@
    "Access decision": ""
   },
   {
+   "Entry ID": "HT-MA-charlestown-navy-yard",
+   "Slug": "MA-charlestown-navy-yard",
+   "Entry": "Charlestown Navy Yard",
+   "Town": "Charlestown, Boston",
+   "State": "Massachusetts",
+   "Entry URL": "https://onoldground.com/sites/MA-charlestown-navy-yard",
+   "What was searched": "Awaiting first desk search",
+   "Why photo is needed": "Photo research pending.",
+   "Next desk or field action": "Desk — verify missing era and rights",
+   "Coverage": "then-only",
+   "Eligibility": "DESK REVIEW",
+   "Gap": "NOW NEEDED",
+   "Access decision": ""
+  },
+  {
    "Entry ID": "HT-MA-holyoke-canal-system",
    "Slug": "MA-holyoke-canal-system",
    "Entry": "Holyoke Canal System, three levels of power canals under the Connecticut River dam",
@@ -19988,6 +20003,6 @@
   }
  ],
  "counts": {
-  "items": 1332
+  "items": 1333
  }
 }

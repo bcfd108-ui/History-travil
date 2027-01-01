@@ -18890,5 +18890,31 @@
    "year": 2016,
    "dateNote": "November 9, 2016"
   }
+ ],
+ "MA-charlestown-navy-yard": [
+  {
+   "targetSlug": "MA-charlestown-navy-yard",
+   "targetId": "HT-MA-charlestown-navy-yard",
+   "rowId": "b3e62e7d5b",
+   "src": "/photos/ma-charlestown-navy-yard-396543c3e1.webp",
+   "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/ds/02400/02429v.jpg",
+   "sourceUrl": "https://www.loc.gov/pictures/item/2013647062/",
+   "sourceName": "Library of Congress, Prints and Photographs Division",
+   "license": "No known restrictions on publication",
+   "licenseUrl": "https://www.loc.gov/pictures/item/2013647062/",
+   "credit": "Rotograph Company / Library of Congress, Prints and Photographs Division",
+   "eraRole": "then",
+   "caption": "Charlestown Navy Yard waterfront and sailing craft, circa 1905, in a historical photograph-based panoramic postcard published by the Rotograph Company.",
+   "alt": "Charlestown Navy Yard waterfront and sailing craft, circa 1905, in a historical photograph-based panoramic postcard published by the Rotograph Company.",
+   "groundReview": "Exact source description and visually inspected depicted ground: Charlestown Navy Yard waterfront and sailing craft, circa 1905, in a historical photograph-based panoramic postcard published by the Rotograph Company.",
+   "rightsReview": "Exact original source page, image medium, explicit rights and credit verified in signed source preflight.",
+   "width": 1024,
+   "height": 330,
+   "medium": "photograph",
+   "modificationNote": "WebP converted from exact native LOC photograph-based postcard rendition, no crop or upscale. Original medium: photomechanical print (postcard).",
+   "sha256": "396543c3e1dbbe20a8ff890384fa6fe39c0707758eab945bcd6acc345641f84d",
+   "year": 1905,
+   "dateNote": "Circa 1905"
+  }
  ]
 }

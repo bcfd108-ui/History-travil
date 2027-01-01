@@ -3737,6 +3737,18 @@
    "attempts": []
   },
   {
+   "id": "vq_MA-charlestown-navy-yard",
+   "slug": "MA-charlestown-navy-yard",
+   "name": "Charlestown Navy Yard",
+   "town": "Charlestown, Boston",
+   "state": "MA",
+   "verifiedOn": null,
+   "verifiedOnSource": "unrecorded",
+   "corpusFile": "HT-RES-MA-charlestown-navy-yard.md",
+   "queueState": "queued",
+   "attempts": []
+  },
+  {
    "id": "vq_MA-holyoke-canal-system",
    "slug": "MA-holyoke-canal-system",
    "name": "Holyoke Canal System, three levels of power canals under the Connecticut River dam",
@@ -16038,8 +16050,8 @@
   }
  ],
  "counts": {
-  "items": 1336,
+  "items": 1337,
   "dated": 775,
-  "unrecorded": 561
+  "unrecorded": 562
  }
 }
